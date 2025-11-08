@@ -3,7 +3,7 @@ MARKET ANALYSIS PIPELINE TEST RESULTS
 ================================================================================
 
 Market Title: When will the Government shutdown end?
-Test Date: 2025-11-08 15:47:22
+Test Date: 2025-11-08 15:49:36
 
 ================================================================================
 
@@ -58,55 +58,35 @@ STEP 2: CLAUDE AI RESPONSE
 {
   "market_title": "When will the Government shutdown end?",
   "twitter_usernames": [
-    "POTUS",
     "JoeBiden", 
-    "ChuckSchumer",
-    "SpeakerMcCarthy",
-    "CNN",
-    "FoxNews",
-    "axios",
-    "politico",
-    "BretBaier",
-    "JakeTapper",
-    "MittRomney",
-    "RandPaul"
+    "ChuckSchumer", 
+    "SpeakerJohnson", 
+    "CNN", 
+    "FoxNews", 
+    "MSNBC", 
+    "KatyTurNBC", 
+    "JakeTapper", 
+    "RepAdamSchiff", 
+    "MittRomney"
   ],
   "verification": {
-    "POTUS": {
-      "verified": true,
-      "url": "https://twitter.com/POTUS",
-      "follower_count": "5.6M",
-      "expertise": "Official White House account, direct source for government updates"
-    },
     "JoeBiden": {
-      "verified": true, 
+      "verified": true,
       "url": "https://twitter.com/JoeBiden",
-      "follower_count": "31.3M",
-      "expertise": "President of the United States, primary decision maker in shutdown"
+      "follower_count": "34.4M",
+      "expertise": "US President with direct authority over government operations"
     },
     "ChuckSchumer": {
-      "verified": true,
-      "url": "https://twitter.com/SenSchumer", 
-      "follower_count": "1.9M",
-      "expertise": "Senate Majority Leader, key negotiator in shutdown resolution"
+      "verified": true, 
+      "url": "https://twitter.com/ChuckSchumer",
+      "follower_count": "2.3M",
+      "expertise": "Senate Majority Leader with key legislative shutdown influence"
     },
-    "SpeakerMcCarthy": {
+    "SpeakerJohnson": {
       "verified": true,
-      "url": "https://twitter.com/SpeakerMcCarthy",
-      "follower_count": "1.2M", 
-      "expertise": "House Speaker, critical player in budget negotiations"
-    },
-    "CNN": {
-      "verified": true,
-      "url": "https://twitter.com/CNN",
-      "follower_count": "57.4M",
-      "expertise": "Major news network providing real-time shutdown coverage"
-    },
-    "politico": {
-      "verified": true,
-      "url": "https://twitter.com/politico",
-      "follower_count": "4.7M",
-      "expertise": "Leading political news organization tracking government developments"
+      "url": "https://twitter.com/SpeakerJohnson", 
+      "follower_count": "658K",
+      "expertise": "House Speaker central to shutdown negotiations"
     }
   }
 }
@@ -116,35 +96,9 @@ STEP 2: CLAUDE AI RESPONSE
 STEP 3: TWITTER API RESULTS
 --------------------------------------------------------------------------------
 
-@POTUS:
-  ✓ Successfully fetched 20 tweets
-  Sample tweets (first 5):
-
-  Tweet 1:
-    Text: RT @WhiteHouse: "It's an honor to have a friend of mine here, @PM_ViktorOrban, Prime Minister of Hungary. He’s a very special person… and h…
-    Date: Sat Nov 08 17:47:50 +0000 2025
-
-  Tweet 2:
-    Text: RT @WhiteHouse: "I am recommending to Senate Republicans that the Hundreds of Billions of Dollars currently being sent to money sucking Ins…
-    Date: Sat Nov 08 17:47:48 +0000 2025
-
-  Tweet 3:
-    Text: RT @WhiteHouse: President Donald J. Trump and Hungarian Prime Minister Viktor Orbán. 🇺🇸🤝🇭🇺
-
-@PM_ViktorOrban https://t.co/y4JfNwPcZd
-    Date: Fri Nov 07 20:42:54 +0000 2025
-
-  Tweet 4:
-    Text: RT @WhiteHouse: Making Thanksgiving Great Again 🦃🇺🇸 https://t.co/EtYZ0GVioc
-    Date: Fri Nov 07 20:42:50 +0000 2025
-
-  Tweet 5:
-    Text: RT @WhiteHouse: President Donald J. Trump welcomes Hungarian Prime Minister Viktor Orbán to the White House. 🇺🇸🇭🇺 https://t.co/yaDz1Mvc4o
-    Date: Fri Nov 07 17:45:33 +0000 2025
-
 @JoeBiden:
   ✓ Successfully fetched 10 tweets
-  Sample tweets (first 5):
+  All tweets from last 2 weeks:
 
   Tweet 1:
     Text: I often said Nancy Pelosi was the best Speaker of the House in American history — it’s why I awarded her the Presidential Medal of Freedom. When I was President, we worked together to grow our economy, create millions of jobs, and make historic investments in our nation’s future....
@@ -168,9 +122,35 @@ Go to https://t.co/ZKn8fJEh9z to find where you can vote. https://t.co/zq2Luofgn
     Text: L’Shana Tova - @DrBiden and I wish everyone celebrating a happy and healthy New Year.
     Date: Tue Sep 23 01:50:34 +0000 2025
 
+  Tweet 6:
+    Text: On this day 24 years ago, nearly 3,000 lives were stolen by an unconscionable act of cowardice and hate. Terrorists believed they could break our will and bring us to our knees. They were wrong.
+
+Together, as Americans, we united in grief and purpose. We found light in darkness. ...
+    Date: Thu Sep 11 14:37:18 +0000 2025
+
+  Tweet 7:
+    Text: Jules Witcover was one of the most consequential journalists of our time because he understood to his core the fundamental role journalists play in our democracy – and the great responsibility that comes with being one.
+
+Over the course of my career, I spent a lot of time with Ju...
+    Date: Tue Aug 19 13:34:37 +0000 2025
+
+  Tweet 8:
+    Text: There’s one word that comes to mind when I think of Mike Castle: dignity. Riding the train back and forth together to Washington for nearly two decades, I got to know Mike as a thoughtful and kind man — a colleague who became a true friend.
+
+Mike was defined by his integrity, and...
+    Date: Thu Aug 14 23:08:00 +0000 2025
+
+  Tweet 9:
+    Text: Wallis Annenberg was a remarkable person who transformed philanthropy in our Nation. Devoted to family and public service, she understood deeply that community is at the center of everything. She was a visionary giver and innovator who advocated for change with empathy and compas...
+    Date: Tue Jul 29 00:49:19 +0000 2025
+
+  Tweet 10:
+    Text: Jill and I continue to pray for the families and communities facing unimaginable loss and destruction caused by the severe flooding in Texas, North Carolina, and New Mexico. The road to recovery will be long but know that people across the nation stand with you. During our toughe...
+    Date: Thu Jul 10 14:57:49 +0000 2025
+
 @ChuckSchumer:
   ✓ Successfully fetched 8 tweets
-  Sample tweets (first 5):
+  All tweets from last 2 weeks:
 
   Tweet 1:
     Text: If Republicans want to keep blindly following Donald Trump into the abyss of chaos, let them. The rest of America is moving forward.
@@ -201,6 +181,181 @@ We remember our friends, our neighbors, and our first responders who perished on
 
 Today, we stand with every New Yorker whose lives were forever changed 24 years ago – and we promise to never forget.
     Date: Thu Sep 11 14:07:07 +0000 2025
+
+  Tweet 6:
+    Text: Let's be clear about what Senate Republicans just did:
+
+They voted to gut health care for millions of Americans and rip food assistance away from kids – all to pay for a massive tax cut for billionaires.
+    Date: Tue Jul 01 18:33:48 +0000 2025
+
+  Tweet 7:
+    Text: Today on Juneteenth, we acknowledge the dark stain of slavery on our nation's history.
+
+We celebrate liberty and freedom.
+
+And we promise to never stop fighting until we achieve real equality for all.
+    Date: Thu Jun 19 14:47:49 +0000 2025
+
+  Tweet 8:
+    Text: This ruling's not just the right one—it's vital to keeping our democracy intact.
+ 
+This Trump EO would rip apart democracy.
+ 
+Every court must continue to block it in order to protect our elections.
+ 
+We will keep fighting for free and fair elections.
+ https://t.co/HDZ8VnmdJI
+    Date: Thu Apr 24 21:47:03 +0000 2025
+
+@SpeakerJohnson:
+  ✓ Successfully fetched 20 tweets
+  All tweets from last 2 weeks:
+
+  Tweet 1:
+    Text: https://t.co/rOrE9MM3Ax
+    Date: Sat Nov 08 20:34:12 +0000 2025
+
+  Tweet 2:
+    Text: The Democrats &amp; socialists who BROUGHT the high prices to America—would only grow government spending and make the problem WORSE.
+
+It is common sense Republicans who are working every day and delivering on AFFORDABILITY. https://t.co/P4G5Tl3dWM
+    Date: Sat Nov 08 16:54:30 +0000 2025
+
+  Tweet 3:
+    Text: The EASIEST WAY to end the chaos and put food back on families’ tables is for Democrats to release their hostage and vote to reopen the government.
+
+Every day they delay means more moms skipping meals, more seniors facing empty pantries, and more families wondering how they’ll ge...
+    Date: Sat Nov 08 01:10:15 +0000 2025
+
+  Tweet 4:
+    Text: There’s a split screen in America — and the difference couldn’t be more clear.
+
+On one side: President Trump and Republicans delivering results — SECURING the border, CUTTING taxes, UNLEASHING American energy, and making life MORE AFFORDABLE for the American people. 
+
+On the othe...
+    Date: Fri Nov 07 22:05:49 +0000 2025
+
+  Tweet 5:
+    Text: Let’s be honest — Democrats have marched their party straight off a cliff with no parachute, no plan, and no path forward.
+ 
+The proof is right in front of us. Senate Democrats won’t vote to reopen the government because their radical base will accuse them of “caving.” But if the...
+    Date: Fri Nov 07 20:39:25 +0000 2025
+
+  Tweet 6:
+    Text: Even Democrats admit it: their party doesn’t care about chaos at the airports. They don’t care about families going hungry. They don’t care about our troops missing paychecks.
+
+All they care about is protecting their political brand. Just pathetic.
+
+https://t.co/zwIsXrwFUb
+    Date: Fri Nov 07 17:38:15 +0000 2025
+
+  Tweet 7:
+    Text: Precisely.
+    Date: Fri Nov 07 15:59:35 +0000 2025
+
+  Tweet 8:
+    Text: Democrats have made life more dangerous and more EXPENSIVE. REMEMBER it’s Republicans who are fighting to make life more affordable for working families.
+
+After four years of skyrocketing prices under Biden, President Trump and House Republicans went to work. You can see the resu...
+    Date: Fri Nov 07 14:54:46 +0000 2025
+
+  Tweet 9:
+    Text: The Democrat Party is at war with itself.
+ 
+Their so-called “moderates” are getting STEAMROLLED by their left-wing radicals that now control the party. The energy and money all belong to the anti-American MARXISTS.
+ 
+The government is shut down because Democrats are TOO AFRAID of...
+    Date: Thu Nov 06 23:31:10 +0000 2025
+
+  Tweet 10:
+    Text: This week, Democrats chose their new standard-bearer — a 34-year-old radical MARXIST from New York City.
+
+That ideology is the oldest SCAM in the book: promise EVERYTHING to EVERYONE for FREE — and hope voters don’t realize the dangerous failure that is coming.
+
+Everywhere it’s b...
+    Date: Thu Nov 06 19:58:34 +0000 2025
+
+  Tweet 11:
+    Text: Let’s be clear: the Democrats’ $1.5 TRILLION counterproposal was pure insanity.
+
+Just to REOPEN THE GOVERNMENT they wanted to:
+– Hand $200 BILLION in health care to illegal aliens
+– Give $500 MILLION to their left-wing media allies
+– GUT the $50 BILLION rural hospital fund Republ...
+    Date: Thu Nov 06 18:11:09 +0000 2025
+
+  Tweet 12:
+    Text: Here’s the simple truth: The Democrat Shutdown is about NOTHING.
+
+If you asked 100 different Democrats what their shutdown is about you would get 100 different answers.
+
+Now Democrats have trapped themselves in the longest shutdown in U.S. history — and the American people are CO...
+    Date: Thu Nov 06 16:26:56 +0000 2025
+
+  Tweet 13:
+    Text: At what point do Democrats finally do the RIGHT THING?
+
+Air traffic controllers, SNAP benefits, our military — all being hurt by this shutdown. It’s clear to EVERYONE that Democrats care more about their political careers than the people they claim to represent. 
+
+Even their own ...
+    Date: Thu Nov 06 13:00:22 +0000 2025
+
+  Tweet 14:
+    Text: Zohran Mamdani’s victory marks the BIGGEST WIN FOR destructive, dangerous, big government SOCIALISM in U.S. history — and a loss for freedom loving American people.
+
+He’s an unapologetic Marxist — fully EMBRACED by the Democrat establishment.
+Hakeem Jeffries ENDORSED him. Barack ...
+    Date: Thu Nov 06 01:15:14 +0000 2025
+
+  Tweet 15:
+    Text: Republicans know this shutdown isn’t a game — there are no “winners.”
+
+That’s why we passed a clean, CR funding bill back in September — something Democrats supported 13 TIMES under Biden.
+
+Now Schumer and Jeffries are demanding we “negotiate” with them to open the government, bu...
+    Date: Thu Nov 06 00:24:13 +0000 2025
+
+  Tweet 16:
+    Text: Democrats could have avoided all this chaos — EVERY missed paycheck, EVERY frozen SNAP benefit, EVERY ounce of pain being inflicted on working Americans — by simply voting for the clean CR funding bill.
+
+Reminder that Democrats voted for a CR 13 TIMES under Biden. 
+
+House Republi...
+    Date: Wed Nov 05 22:37:52 +0000 2025
+
+  Tweet 17:
+    Text: Republicans have voted 15 times to open the government and get paychecks flowing again.
+
+Democrats have voted 15 times to block it — cutting off pay for workers, freezing SNAP benefits, and hurting families across America.
+
+Then they have the AUDACITY to go on national television...
+    Date: Wed Nov 05 20:50:45 +0000 2025
+
+  Tweet 18:
+    Text: RT @SteveScalise: It’s Day 36 of the Schumer Shutdown.
+
+Democrats are still forcing the American people to suffer for “leverage.”
+
+The Amer…
+    Date: Wed Nov 05 18:10:45 +0000 2025
+
+  Tweet 19:
+    Text: Democrats continue to REJECT the clean CR government funding bill.
+
+As of November 1, this means:
+
+➡️ Millions of low-income Americans are losing important food assistance benefits
+
+➡️ WIC assistance for women, infants, and children is in jeopardy
+
+➡️ Head Start centers – serving...
+    Date: Wed Nov 05 18:00:51 +0000 2025
+
+  Tweet 20:
+    Text: The UPS plane crash in Louisville is horrific, and we pray for the aircrew, their families, bystanders on the ground, and all involved in this tragic situation. 
+
+We are grateful to the first responders who are on scene ensuring the safety of everyone in the area.
+    Date: Tue Nov 04 23:56:20 +0000 2025
 
 ================================================================================
 END OF TEST RESULTS

@@ -6,8 +6,8 @@ TOKEN OPTIMIZATION:
 - Removed likes/retweets (unnecessary engagement metrics)
 - Only keeping text and date for tweets
 - Truncating tweets at 280 characters
-- Storing only 5 tweets per account (not all)
-- Result: ~2,000 tokens per test vs ~5,000+ tokens before
+- Storing ALL tweets from last 2 weeks (for later filtering by relevance)
+- Result: Essential data only, ready for AI analysis
 """
 
 import os
@@ -111,9 +111,9 @@ def test_market_analysis():
                 try:
                     tweets = twitter_service.fetch_user_tweets(username, force_refresh=True)
                     
-                    # Optimize tweets - keep only essential fields
+                    # Optimize tweets - keep only essential fields, but save ALL tweets
                     optimized_tweets = []
-                    for tweet in tweets[:5]:  # Only save first 5
+                    for tweet in tweets:  # Save ALL tweets from last 2 weeks
                         optimized_tweets.append({
                             "text": tweet.get('text', 'N/A'),
                             "created_at": tweet.get('created_at', 'N/A')
@@ -122,7 +122,7 @@ def test_market_analysis():
                     twitter_results[username] = {
                         "success": True,
                         "tweet_count": len(tweets),
-                        "tweets": optimized_tweets
+                        "tweets": optimized_tweets  # All tweets, not just first 5
                     }
                     print(f"  ✓ Found {len(tweets)} tweets from last 2 weeks")
                 except Exception as e:
@@ -199,7 +199,7 @@ def test_market_analysis():
                 f.write(f"\n@{username}:\n")
                 if result['success']:
                     f.write(f"  ✓ Successfully fetched {result['tweet_count']} tweets\n")
-                    f.write(f"  Sample tweets (first 5):\n")
+                    f.write(f"  All tweets from last 2 weeks:\n")
                     for i, tweet in enumerate(result['tweets'], 1):
                         f.write(f"\n  Tweet {i}:\n")
                         # Truncate long tweets

@@ -1,7 +1,7 @@
 {
   "test_info": {
     "market_title": "When will the Government shutdown end?",
-    "timestamp": "2025-11-08T15:47:22.992928",
+    "timestamp": "2025-11-08T15:49:36.068000",
     "test_purpose": "Test complete pipeline: Prompt -> Claude -> Twitter API"
   },
   "step_1_prompt": {
@@ -9,105 +9,57 @@
     "length": 1767
   },
   "step_2_claude": {
-    "raw_response": "{\n  \"market_title\": \"When will the Government shutdown end?\",\n  \"twitter_usernames\": [\n    \"POTUS\",\n    \"JoeBiden\", \n    \"ChuckSchumer\",\n    \"SpeakerMcCarthy\",\n    \"CNN\",\n    \"FoxNews\",\n    \"axios\",\n    \"politico\",\n    \"BretBaier\",\n    \"JakeTapper\",\n    \"MittRomney\",\n    \"RandPaul\"\n  ],\n  \"verification\": {\n    \"POTUS\": {\n      \"verified\": true,\n      \"url\": \"https://twitter.com/POTUS\",\n      \"follower_count\": \"5.6M\",\n      \"expertise\": \"Official White House account, direct source for government updates\"\n    },\n    \"JoeBiden\": {\n      \"verified\": true, \n      \"url\": \"https://twitter.com/JoeBiden\",\n      \"follower_count\": \"31.3M\",\n      \"expertise\": \"President of the United States, primary decision maker in shutdown\"\n    },\n    \"ChuckSchumer\": {\n      \"verified\": true,\n      \"url\": \"https://twitter.com/SenSchumer\", \n      \"follower_count\": \"1.9M\",\n      \"expertise\": \"Senate Majority Leader, key negotiator in shutdown resolution\"\n    },\n    \"SpeakerMcCarthy\": {\n      \"verified\": true,\n      \"url\": \"https://twitter.com/SpeakerMcCarthy\",\n      \"follower_count\": \"1.2M\", \n      \"expertise\": \"House Speaker, critical player in budget negotiations\"\n    },\n    \"CNN\": {\n      \"verified\": true,\n      \"url\": \"https://twitter.com/CNN\",\n      \"follower_count\": \"57.4M\",\n      \"expertise\": \"Major news network providing real-time shutdown coverage\"\n    },\n    \"politico\": {\n      \"verified\": true,\n      \"url\": \"https://twitter.com/politico\",\n      \"follower_count\": \"4.7M\",\n      \"expertise\": \"Leading political news organization tracking government developments\"\n    }\n  }\n}",
+    "raw_response": "{\n  \"market_title\": \"When will the Government shutdown end?\",\n  \"twitter_usernames\": [\n    \"JoeBiden\", \n    \"ChuckSchumer\", \n    \"SpeakerJohnson\", \n    \"CNN\", \n    \"FoxNews\", \n    \"MSNBC\", \n    \"KatyTurNBC\", \n    \"JakeTapper\", \n    \"RepAdamSchiff\", \n    \"MittRomney\"\n  ],\n  \"verification\": {\n    \"JoeBiden\": {\n      \"verified\": true,\n      \"url\": \"https://twitter.com/JoeBiden\",\n      \"follower_count\": \"34.4M\",\n      \"expertise\": \"US President with direct authority over government operations\"\n    },\n    \"ChuckSchumer\": {\n      \"verified\": true, \n      \"url\": \"https://twitter.com/ChuckSchumer\",\n      \"follower_count\": \"2.3M\",\n      \"expertise\": \"Senate Majority Leader with key legislative shutdown influence\"\n    },\n    \"SpeakerJohnson\": {\n      \"verified\": true,\n      \"url\": \"https://twitter.com/SpeakerJohnson\", \n      \"follower_count\": \"658K\",\n      \"expertise\": \"House Speaker central to shutdown negotiations\"\n    }\n  }\n}",
     "parsed_data": {
       "market_title": "When will the Government shutdown end?",
       "twitter_usernames": [
-        "POTUS",
         "JoeBiden",
         "ChuckSchumer",
-        "SpeakerMcCarthy",
+        "SpeakerJohnson",
         "CNN",
         "FoxNews",
-        "axios",
-        "politico",
-        "BretBaier",
+        "MSNBC",
+        "KatyTurNBC",
         "JakeTapper",
-        "MittRomney",
-        "RandPaul"
+        "RepAdamSchiff",
+        "MittRomney"
       ],
       "verification": {
-        "POTUS": {
-          "verified": true,
-          "url": "https://twitter.com/POTUS",
-          "follower_count": "5.6M",
-          "expertise": "Official White House account, direct source for government updates"
-        },
         "JoeBiden": {
           "verified": true,
           "url": "https://twitter.com/JoeBiden",
-          "follower_count": "31.3M",
-          "expertise": "President of the United States, primary decision maker in shutdown"
+          "follower_count": "34.4M",
+          "expertise": "US President with direct authority over government operations"
         },
         "ChuckSchumer": {
           "verified": true,
-          "url": "https://twitter.com/SenSchumer",
-          "follower_count": "1.9M",
-          "expertise": "Senate Majority Leader, key negotiator in shutdown resolution"
+          "url": "https://twitter.com/ChuckSchumer",
+          "follower_count": "2.3M",
+          "expertise": "Senate Majority Leader with key legislative shutdown influence"
         },
-        "SpeakerMcCarthy": {
+        "SpeakerJohnson": {
           "verified": true,
-          "url": "https://twitter.com/SpeakerMcCarthy",
-          "follower_count": "1.2M",
-          "expertise": "House Speaker, critical player in budget negotiations"
-        },
-        "CNN": {
-          "verified": true,
-          "url": "https://twitter.com/CNN",
-          "follower_count": "57.4M",
-          "expertise": "Major news network providing real-time shutdown coverage"
-        },
-        "politico": {
-          "verified": true,
-          "url": "https://twitter.com/politico",
-          "follower_count": "4.7M",
-          "expertise": "Leading political news organization tracking government developments"
+          "url": "https://twitter.com/SpeakerJohnson",
+          "follower_count": "658K",
+          "expertise": "House Speaker central to shutdown negotiations"
         }
       }
     },
     "usernames_found": [
-      "POTUS",
       "JoeBiden",
       "ChuckSchumer",
-      "SpeakerMcCarthy",
+      "SpeakerJohnson",
       "CNN",
       "FoxNews",
-      "axios",
-      "politico",
-      "BretBaier",
+      "MSNBC",
+      "KatyTurNBC",
       "JakeTapper",
-      "MittRomney",
-      "RandPaul"
+      "RepAdamSchiff",
+      "MittRomney"
     ]
   },
   "step_3_twitter": {
     "results": {
-      "POTUS": {
-        "success": true,
-        "tweet_count": 20,
-        "tweets": [
-          {
-            "text": "RT @WhiteHouse: \"It's an honor to have a friend of mine here, @PM_ViktorOrban, Prime Minister of Hungary. He’s a very special person… and h…",
-            "created_at": "Sat Nov 08 17:47:50 +0000 2025"
-          },
-          {
-            "text": "RT @WhiteHouse: \"I am recommending to Senate Republicans that the Hundreds of Billions of Dollars currently being sent to money sucking Ins…",
-            "created_at": "Sat Nov 08 17:47:48 +0000 2025"
-          },
-          {
-            "text": "RT @WhiteHouse: President Donald J. Trump and Hungarian Prime Minister Viktor Orbán. 🇺🇸🤝🇭🇺\n\n@PM_ViktorOrban https://t.co/y4JfNwPcZd",
-            "created_at": "Fri Nov 07 20:42:54 +0000 2025"
-          },
-          {
-            "text": "RT @WhiteHouse: Making Thanksgiving Great Again 🦃🇺🇸 https://t.co/EtYZ0GVioc",
-            "created_at": "Fri Nov 07 20:42:50 +0000 2025"
-          },
-          {
-            "text": "RT @WhiteHouse: President Donald J. Trump welcomes Hungarian Prime Minister Viktor Orbán to the White House. 🇺🇸🇭🇺 https://t.co/yaDz1Mvc4o",
-            "created_at": "Fri Nov 07 17:45:33 +0000 2025"
-          }
-        ]
-      },
       "JoeBiden": {
         "success": true,
         "tweet_count": 10,
@@ -131,6 +83,26 @@
           {
             "text": "L’Shana Tova - @DrBiden and I wish everyone celebrating a happy and healthy New Year.",
             "created_at": "Tue Sep 23 01:50:34 +0000 2025"
+          },
+          {
+            "text": "On this day 24 years ago, nearly 3,000 lives were stolen by an unconscionable act of cowardice and hate. Terrorists believed they could break our will and bring us to our knees. They were wrong.\n\nTogether, as Americans, we united in grief and purpose. We found light in darkness. And in the face of fear, we came together — to defend our country, to help one another, and to overcome.\n\nToday, we share a solemn rite of remembrance and honor all the souls we lost that day on September 11, 2001. And we remember the immense courage of the first responders — firefighters, law enforcement officers, emergency workers, and service members — who answered the call of duty, and the brave civilians who rushed into action to save lives that day.\n\nAmerica will Never Forget.",
+            "created_at": "Thu Sep 11 14:37:18 +0000 2025"
+          },
+          {
+            "text": "Jules Witcover was one of the most consequential journalists of our time because he understood to his core the fundamental role journalists play in our democracy – and the great responsibility that comes with being one.\n\nOver the course of my career, I spent a lot of time with Jules who came from a middle class background a lot like mine. He also believed, like I do, that family is the beginning, middle, and end. That perspective gave him an innate sense of decency that he never lost sight of – no matter how big the scoop, or how controversial the topic. I saw it firsthand in the reporting Jules did on my own life. His work was always fair, honest, and smart.\n\nJules was a straight shooter. And he listened. For him, journalism was more than just telling a story, it was about telling the hard truths. Jules' words – and his coverage of all the big moments in recent American history – will help future generations better understand what this country is all about. And his work will continue to inspire generations of young journalists.\n\nFor six decades, Jules was a respected, reliable voice for readers across the country and a mentor to many. He was one of the greats. Jill and I send our love to his wife Marion, his children Amy, Julie, Paul, and Peter, his three grandchildren, and all of those who were fortunate enough to know him.",
+            "created_at": "Tue Aug 19 13:34:37 +0000 2025"
+          },
+          {
+            "text": "There’s one word that comes to mind when I think of Mike Castle: dignity. Riding the train back and forth together to Washington for nearly two decades, I got to know Mike as a thoughtful and kind man — a colleague who became a true friend.\n\nMike was defined by his integrity, and for that reason, you couldn’t find another member of Congress who would say a bad word about him. He was respected in Washington, and beloved by his constituents. Mike had a backbone made of steel, and when faced with that existential question politicians sometimes face — what are you willing to lose an election over? — Mike stood on principle. He took votes because he knew they were right, not because they were popular.\n\nMike will go down in the history of our state and country as an honorable and effective public servant. A man of his word who time and again put country over self. Someone we could all be proud to have as our Governor and Representative. All of us in Delaware owe Mike a debt of gratitude. \n\nJill and I and the entire Biden family are deeply saddened by Mike’s passing. Our hearts go out to Jane, the Castle family, and the dozens of women and men who worked alongside Mike to serve the people of our state.",
+            "created_at": "Thu Aug 14 23:08:00 +0000 2025"
+          },
+          {
+            "text": "Wallis Annenberg was a remarkable person who transformed philanthropy in our Nation. Devoted to family and public service, she understood deeply that community is at the center of everything. She was a visionary giver and innovator who advocated for change with empathy and compassion. Her support for the arts, education, the environment, medical research, and social justice transformed countless lives by advancing, healing, and inspiring communities across America.\n\nJill and I send our love and prayers to the entire Annenberg family. May God bless Wallis Annenberg, a trailblazer who was unlike any other.",
+            "created_at": "Tue Jul 29 00:49:19 +0000 2025"
+          },
+          {
+            "text": "Jill and I continue to pray for the families and communities facing unimaginable loss and destruction caused by the severe flooding in Texas, North Carolina, and New Mexico. The road to recovery will be long but know that people across the nation stand with you. During our toughest moments, Americans always come together. \n\nIf you’re able, please consider supporting relief efforts. https://t.co/r75h6PnuFt",
+            "created_at": "Thu Jul 10 14:57:49 +0000 2025"
           }
         ]
       },
@@ -157,6 +129,104 @@
           {
             "text": "Today, we remember.\n\nWe remember our friends, our neighbors, and our first responders who perished on September 11, 2001.\n\nToday, we stand with every New Yorker whose lives were forever changed 24 years ago – and we promise to never forget.",
             "created_at": "Thu Sep 11 14:07:07 +0000 2025"
+          },
+          {
+            "text": "Let's be clear about what Senate Republicans just did:\n\nThey voted to gut health care for millions of Americans and rip food assistance away from kids – all to pay for a massive tax cut for billionaires.",
+            "created_at": "Tue Jul 01 18:33:48 +0000 2025"
+          },
+          {
+            "text": "Today on Juneteenth, we acknowledge the dark stain of slavery on our nation's history.\n\nWe celebrate liberty and freedom.\n\nAnd we promise to never stop fighting until we achieve real equality for all.",
+            "created_at": "Thu Jun 19 14:47:49 +0000 2025"
+          },
+          {
+            "text": "This ruling's not just the right one—it's vital to keeping our democracy intact.\n \nThis Trump EO would rip apart democracy.\n \nEvery court must continue to block it in order to protect our elections.\n \nWe will keep fighting for free and fair elections.\n https://t.co/HDZ8VnmdJI",
+            "created_at": "Thu Apr 24 21:47:03 +0000 2025"
+          }
+        ]
+      },
+      "SpeakerJohnson": {
+        "success": true,
+        "tweet_count": 20,
+        "tweets": [
+          {
+            "text": "https://t.co/rOrE9MM3Ax",
+            "created_at": "Sat Nov 08 20:34:12 +0000 2025"
+          },
+          {
+            "text": "The Democrats &amp; socialists who BROUGHT the high prices to America—would only grow government spending and make the problem WORSE.\n\nIt is common sense Republicans who are working every day and delivering on AFFORDABILITY. https://t.co/P4G5Tl3dWM",
+            "created_at": "Sat Nov 08 16:54:30 +0000 2025"
+          },
+          {
+            "text": "The EASIEST WAY to end the chaos and put food back on families’ tables is for Democrats to release their hostage and vote to reopen the government.\n\nEvery day they delay means more moms skipping meals, more seniors facing empty pantries, and more families wondering how they’ll get by.\n\nTHIS ISN’T ABOUT POLITICS. — it’s basic human decency. End the shutdown. Reopen the government.",
+            "created_at": "Sat Nov 08 01:10:15 +0000 2025"
+          },
+          {
+            "text": "There’s a split screen in America — and the difference couldn’t be more clear.\n\nOn one side: President Trump and Republicans delivering results — SECURING the border, CUTTING taxes, UNLEASHING American energy, and making life MORE AFFORDABLE for the American people. \n\nOn the other: Democrats are consumed by CHAOS — shutting down the government, sowing division, and clinging to the same failed policies that broke our country.",
+            "created_at": "Fri Nov 07 22:05:49 +0000 2025"
+          },
+          {
+            "text": "Let’s be honest — Democrats have marched their party straight off a cliff with no parachute, no plan, and no path forward.\n \nThe proof is right in front of us. Senate Democrats won’t vote to reopen the government because their radical base will accuse them of “caving.” But if they keep it shut down, millions of Americans will keep suffering.\n \nThe question to Democrats is obvious: Who matters more, the angry America-hating radicals running your party, or the hardworking Americans you’re supposed to represent?",
+            "created_at": "Fri Nov 07 20:39:25 +0000 2025"
+          },
+          {
+            "text": "Even Democrats admit it: their party doesn’t care about chaos at the airports. They don’t care about families going hungry. They don’t care about our troops missing paychecks.\n\nAll they care about is protecting their political brand. Just pathetic.\n\nhttps://t.co/zwIsXrwFUb",
+            "created_at": "Fri Nov 07 17:38:15 +0000 2025"
+          },
+          {
+            "text": "Precisely.",
+            "created_at": "Fri Nov 07 15:59:35 +0000 2025"
+          },
+          {
+            "text": "Democrats have made life more dangerous and more EXPENSIVE. REMEMBER it’s Republicans who are fighting to make life more affordable for working families.\n\nAfter four years of skyrocketing prices under Biden, President Trump and House Republicans went to work. You can see the results already (and much more relief is to come!):\n\n✅ Gas prices at a four-year low \n\n✅ Core inflation at a four-year low\n\n✅ Wages for blue-collar workers rising faster than in nearly SIX DECADES",
+            "created_at": "Fri Nov 07 14:54:46 +0000 2025"
+          },
+          {
+            "text": "The Democrat Party is at war with itself.\n \nTheir so-called “moderates” are getting STEAMROLLED by their left-wing radicals that now control the party. The energy and money all belong to the anti-American MARXISTS.\n \nThe government is shut down because Democrats are TOO AFRAID of their radical base to lead. But enough is enough.",
+            "created_at": "Thu Nov 06 23:31:10 +0000 2025"
+          },
+          {
+            "text": "This week, Democrats chose their new standard-bearer — a 34-year-old radical MARXIST from New York City.\n\nThat ideology is the oldest SCAM in the book: promise EVERYTHING to EVERYONE for FREE — and hope voters don’t realize the dangerous failure that is coming.\n\nEverywhere it’s been tried, it has always ended the same way — with chaos, poverty, death and the destruction of freedom itself. That’s not “progress.” That’s the road to ruin.",
+            "created_at": "Thu Nov 06 19:58:34 +0000 2025"
+          },
+          {
+            "text": "Let’s be clear: the Democrats’ $1.5 TRILLION counterproposal was pure insanity.\n\nJust to REOPEN THE GOVERNMENT they wanted to:\n– Hand $200 BILLION in health care to illegal aliens\n– Give $500 MILLION to their left-wing media allies\n– GUT the $50 BILLION rural hospital fund Republicans delivered for small-town America\n\nIt’s a non-starter. Democrats need to drop these ridiculous demands and reopen the government.",
+            "created_at": "Thu Nov 06 18:11:09 +0000 2025"
+          },
+          {
+            "text": "Here’s the simple truth: The Democrat Shutdown is about NOTHING.\n\nIf you asked 100 different Democrats what their shutdown is about you would get 100 different answers.\n\nNow Democrats have trapped themselves in the longest shutdown in U.S. history — and the American people are CONTINUING to pay the price.",
+            "created_at": "Thu Nov 06 16:26:56 +0000 2025"
+          },
+          {
+            "text": "At what point do Democrats finally do the RIGHT THING?\n\nAir traffic controllers, SNAP benefits, our military — all being hurt by this shutdown. It’s clear to EVERYONE that Democrats care more about their political careers than the people they claim to represent. \n\nEven their own studies say Democrats are seen as WEAK, WOKE, and OUT OF TOUCH — and they prove it every day.",
+            "created_at": "Thu Nov 06 13:00:22 +0000 2025"
+          },
+          {
+            "text": "Zohran Mamdani’s victory marks the BIGGEST WIN FOR destructive, dangerous, big government SOCIALISM in U.S. history — and a loss for freedom loving American people.\n\nHe’s an unapologetic Marxist — fully EMBRACED by the Democrat establishment.\nHakeem Jeffries ENDORSED him. Barack Obama personally called to CONGRATULATE him.\n\nThe Democrat Party has officially surrendered to socialists and the radicals who HATE America — they now control the movement.",
+            "created_at": "Thu Nov 06 01:15:14 +0000 2025"
+          },
+          {
+            "text": "Republicans know this shutdown isn’t a game — there are no “winners.”\n\nThat’s why we passed a clean, CR funding bill back in September — something Democrats supported 13 TIMES under Biden.\n\nNow Schumer and Jeffries are demanding we “negotiate” with them to open the government, but we all know what’s really happening — their radical base in New York is calling the shots while hardworking Americans pay the price.",
+            "created_at": "Thu Nov 06 00:24:13 +0000 2025"
+          },
+          {
+            "text": "Democrats could have avoided all this chaos — EVERY missed paycheck, EVERY frozen SNAP benefit, EVERY ounce of pain being inflicted on working Americans — by simply voting for the clean CR funding bill.\n\nReminder that Democrats voted for a CR 13 TIMES under Biden. \n\nHouse Republicans did our job 47 days ago. Now it’s time for Chuck Schumer and Senate Democrats to do theirs — and REOPEN the government.",
+            "created_at": "Wed Nov 05 22:37:52 +0000 2025"
+          },
+          {
+            "text": "Republicans have voted 15 times to open the government and get paychecks flowing again.\n\nDemocrats have voted 15 times to block it — cutting off pay for workers, freezing SNAP benefits, and hurting families across America.\n\nThen they have the AUDACITY to go on national television and gaslight the American people, with the full help of their friends in the media. It’s one of the most SHAMELESS displays of political deception WE HAVE EVER SEEN.",
+            "created_at": "Wed Nov 05 20:50:45 +0000 2025"
+          },
+          {
+            "text": "RT @SteveScalise: It’s Day 36 of the Schumer Shutdown.\n\nDemocrats are still forcing the American people to suffer for “leverage.”\n\nThe Amer…",
+            "created_at": "Wed Nov 05 18:10:45 +0000 2025"
+          },
+          {
+            "text": "Democrats continue to REJECT the clean CR government funding bill.\n\nAs of November 1, this means:\n\n➡️ Millions of low-income Americans are losing important food assistance benefits\n\n➡️ WIC assistance for women, infants, and children is in jeopardy\n\n➡️ Head Start centers – serving 60,000 children nationwide – are closing\n\n➡️ Millions of federal workers – air traffic controllers, TSA agents, park rangers, and the stewards of our nuclear arsenal – missed paychecks.",
+            "created_at": "Wed Nov 05 18:00:51 +0000 2025"
+          },
+          {
+            "text": "The UPS plane crash in Louisville is horrific, and we pray for the aircrew, their families, bystanders on the ground, and all involved in this tragic situation. \n\nWe are grateful to the first responders who are on scene ensuring the safety of everyone in the area.",
+            "created_at": "Tue Nov 04 23:56:20 +0000 2025"
           }
         ]
       }

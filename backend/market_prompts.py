@@ -153,7 +153,10 @@ Return ONLY valid JSON with verified ticker symbols."""
         Returns:
             Formatted prompt ready to send to AI
         """
-        prompt = os.getenv('PROMPT_TWITTER', cls.DEFAULT_TWITTER_PROMPT)
+        prompt = os.getenv('PROMPT_TWITTER', '')
+        # Use default if empty or is a placeholder
+        if not prompt or prompt.startswith('[Put in prompt'):
+            prompt = cls.DEFAULT_TWITTER_PROMPT
         return prompt.replace('{MARKET_TITLE}', market_title)
     
     @classmethod

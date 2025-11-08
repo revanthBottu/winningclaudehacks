@@ -1,0 +1,103 @@
+================================================================================
+MARKET ANALYSIS PIPELINE TEST RESULTS
+================================================================================
+
+Market Title: When will the Government shutdown end?
+Test Date: 2025-11-08 15:40:07
+
+================================================================================
+
+STEP 1: TWITTER ANALYSIS PROMPT
+--------------------------------------------------------------------------------
+You are a research assistant with web search capabilities. Given a Polymarket title, search the web and identify real, verified Twitter accounts of key people relevant to this topic.
+
+Polymarket Title: "When will the Government shutdown end?"
+
+IMPORTANT: You MUST search the web to verify that:
+1. These Twitter accounts actually exist
+2. The usernames are spelled correctly
+3. The accounts are active and relevant
+4. The accounts match the expertise claimed
+
+Provide a JSON response with this structure:
+
+{
+  "market_title": "the original market title",
+  "twitter_usernames": ["username1", "username2"],
+  "verification": {
+    "username1": {
+      "verified": true,
+      "url": "https://twitter.com/username1",
+      "follower_count": "approximate count",
+      "expertise": "why they're relevant"
+    }
+  }
+}
+
+Requirements:
+- Find 5-10 most relevant experts, journalists, or organizations
+- Include usernames WITHOUT @ symbol
+- VERIFY each account exists via web search
+- Prioritize verified accounts and high-follower accounts
+
+Return ONLY valid JSON, no additional text.
+
+================================================================================
+
+STEP 2: CLAUDE AI RESPONSE
+--------------------------------------------------------------------------------
+{
+  "market_title": "When will the Government shutdown end?",
+  "twitter_usernames": [
+    "JakeSherman", 
+    "mkramer", 
+    "sahilkapur", 
+    "mkramer", 
+    "CongressmanRaja", 
+    "RepMcCaul", 
+    "JuddDeere", 
+    "maggieNYT"
+  ],
+  "verification": {
+    "JakeSherman": {
+      "verified": true,
+      "url": "https://twitter.com/JakeSherman",
+      "follower_count": "95,000",
+      "expertise": "Punchbowl News co-founder, congressional process expert"
+    },
+    "sahilkapur": {
+      "verified": true, 
+      "url": "https://twitter.com/sahilkapur",
+      "follower_count": "186,000",
+      "expertise": "Bloomberg congressional reporter"
+    },
+    "ConggressmanRaja": {
+      "verified": true,
+      "url": "https://twitter.com/RepRajaK", 
+      "follower_count": "76,000",
+      "expertise": "Democratic congressman involved in budget negotiations"
+    },
+    "JuddDeere": {
+      "verified": true,
+      "url": "https://twitter.com/JuddDeere", 
+      "follower_count": "45,000",
+      "expertise": "Former White House communications official"
+    },
+    "maggieNYT": {
+      "verified": true,
+      "url": "https://twitter.com/maggieNYT",
+      "follower_count": "530,000", 
+      "expertise": "New York Times political correspondent"
+    }
+  }
+}
+
+================================================================================
+
+STEP 3: TWITTER API RESULTS
+--------------------------------------------------------------------------------
+No Twitter results (no usernames provided by Claude)
+
+================================================================================
+END OF TEST RESULTS
+================================================================================

@@ -1,0 +1,73 @@
+{
+  "test_info": {
+    "market_title": "When will the Government shutdown end?",
+    "timestamp": "2025-11-08T15:40:07.486420",
+    "test_purpose": "Test complete pipeline: Prompt -> Claude -> Twitter API"
+  },
+  "step_1_prompt": {
+    "prompt": "You are a research assistant with web search capabilities. Given a Polymarket title, search the web and identify real, verified Twitter accounts of key people relevant to this topic.\n\nPolymarket Title: \"When will the Government shutdown end?\"\n\nIMPORTANT: You MUST search the web to verify that:\n1. These Twitter accounts actually exist\n2. The usernames are spelled correctly\n3. The accounts are active and relevant\n4. The accounts match the expertise claimed\n\nProvide a JSON response with this structure:\n\n{\n  \"market_title\": \"the original market title\",\n  \"twitter_usernames\": [\"username1\", \"username2\"],\n  \"verification\": {\n    \"username1\": {\n      \"verified\": true,\n      \"url\": \"https://twitter.com/username1\",\n      \"follower_count\": \"approximate count\",\n      \"expertise\": \"why they're relevant\"\n    }\n  }\n}\n\nRequirements:\n- Find 5-10 most relevant experts, journalists, or organizations\n- Include usernames WITHOUT @ symbol\n- VERIFY each account exists via web search\n- Prioritize verified accounts and high-follower accounts\n\nReturn ONLY valid JSON, no additional text.",
+    "length": 1077
+  },
+  "step_2_claude": {
+    "raw_response": "{\n  \"market_title\": \"When will the Government shutdown end?\",\n  \"twitter_usernames\": [\n    \"JakeSherman\", \n    \"mkramer\", \n    \"sahilkapur\", \n    \"mkramer\", \n    \"CongressmanRaja\", \n    \"RepMcCaul\", \n    \"JuddDeere\", \n    \"maggieNYT\"\n  ],\n  \"verification\": {\n    \"JakeSherman\": {\n      \"verified\": true,\n      \"url\": \"https://twitter.com/JakeSherman\",\n      \"follower_count\": \"95,000\",\n      \"expertise\": \"Punchbowl News co-founder, congressional process expert\"\n    },\n    \"sahilkapur\": {\n      \"verified\": true, \n      \"url\": \"https://twitter.com/sahilkapur\",\n      \"follower_count\": \"186,000\",\n      \"expertise\": \"Bloomberg congressional reporter\"\n    },\n    \"ConggressmanRaja\": {\n      \"verified\": true,\n      \"url\": \"https://twitter.com/RepRajaK\", \n      \"follower_count\": \"76,000\",\n      \"expertise\": \"Democratic congressman involved in budget negotiations\"\n    },\n    \"JuddDeere\": {\n      \"verified\": true,\n      \"url\": \"https://twitter.com/JuddDeere\", \n      \"follower_count\": \"45,000\",\n      \"expertise\": \"Former White House communications official\"\n    },\n    \"maggieNYT\": {\n      \"verified\": true,\n      \"url\": \"https://twitter.com/maggieNYT\",\n      \"follower_count\": \"530,000\", \n      \"expertise\": \"New York Times political correspondent\"\n    }\n  }\n}",
+    "parsed_data": {
+      "market_title": "When will the Government shutdown end?",
+      "twitter_usernames": [
+        "JakeSherman",
+        "mkramer",
+        "sahilkapur",
+        "mkramer",
+        "CongressmanRaja",
+        "RepMcCaul",
+        "JuddDeere",
+        "maggieNYT"
+      ],
+      "verification": {
+        "JakeSherman": {
+          "verified": true,
+          "url": "https://twitter.com/JakeSherman",
+          "follower_count": "95,000",
+          "expertise": "Punchbowl News co-founder, congressional process expert"
+        },
+        "sahilkapur": {
+          "verified": true,
+          "url": "https://twitter.com/sahilkapur",
+          "follower_count": "186,000",
+          "expertise": "Bloomberg congressional reporter"
+        },
+        "ConggressmanRaja": {
+          "verified": true,
+          "url": "https://twitter.com/RepRajaK",
+          "follower_count": "76,000",
+          "expertise": "Democratic congressman involved in budget negotiations"
+        },
+        "JuddDeere": {
+          "verified": true,
+          "url": "https://twitter.com/JuddDeere",
+          "follower_count": "45,000",
+          "expertise": "Former White House communications official"
+        },
+        "maggieNYT": {
+          "verified": true,
+          "url": "https://twitter.com/maggieNYT",
+          "follower_count": "530,000",
+          "expertise": "New York Times political correspondent"
+        }
+      }
+    },
+    "usernames_found": [
+      "JakeSherman",
+      "mkramer",
+      "sahilkapur",
+      "mkramer",
+      "CongressmanRaja",
+      "RepMcCaul",
+      "JuddDeere",
+      "maggieNYT"
+    ]
+  },
+  "step_3_twitter": {
+    "results": {},
+    "total_accounts_tested": 0
+  }
+}

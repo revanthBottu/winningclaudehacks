@@ -3,21 +3,28 @@ MARKET ANALYSIS PIPELINE TEST RESULTS
 ================================================================================
 
 Market Title: When will the Government shutdown end?
-Test Date: 2025-11-08 15:40:07
+Test Date: 2025-11-08 15:42:18
 
 ================================================================================
 
 STEP 1: TWITTER ANALYSIS PROMPT
 --------------------------------------------------------------------------------
-You are a research assistant with web search capabilities. Given a Polymarket title, search the web and identify real, verified Twitter accounts of key people relevant to this topic.
+You are a research assistant with web search capabilities. Given a Polymarket title, search the web and identify real, verified Twitter accounts of the MOST FAMOUS and INFLUENTIAL people relevant to this topic.
 
 Polymarket Title: "When will the Government shutdown end?"
 
+CRITICAL SELECTION CRITERIA - Prioritize in this order:
+1. **Major public figures** (Presidents, CEOs, celebrities, top politicians, billionaires)
+2. **Blue checkmark verified accounts** with 500K+ followers minimum
+3. **Industry leaders and experts** who are household names
+4. **Major news organizations** (CNN, Fox News, NBC, etc.) and their top reporters
+5. People who actively tweet about this topic and have massive influence
+
 IMPORTANT: You MUST search the web to verify that:
-1. These Twitter accounts actually exist
+1. These Twitter accounts actually exist and are currently active
 2. The usernames are spelled correctly
-3. The accounts are active and relevant
-4. The accounts match the expertise claimed
+3. The accounts have massive followings (prefer 1M+ followers)
+4. These are THE most famous/influential voices on this topic
 
 Provide a JSON response with this structure:
 
@@ -29,16 +36,18 @@ Provide a JSON response with this structure:
       "verified": true,
       "url": "https://twitter.com/username1",
       "follower_count": "approximate count",
-      "expertise": "why they're relevant"
+      "expertise": "why they're relevant and why they're influential"
     }
   }
 }
 
 Requirements:
-- Find 5-10 most relevant experts, journalists, or organizations
+- Find 8-12 of the MOST FAMOUS and INFLUENTIAL accounts
 - Include usernames WITHOUT @ symbol
 - VERIFY each account exists via web search
-- Prioritize verified accounts and high-follower accounts
+- ONLY include accounts with 500K+ followers (prefer 1M+)
+- Prioritize people who tweet frequently about this topic
+- Include a mix: major politicians, CEOs, celebrities, top journalists, organizations
 
 Return ONLY valid JSON, no additional text.
 
@@ -49,45 +58,47 @@ STEP 2: CLAUDE AI RESPONSE
 {
   "market_title": "When will the Government shutdown end?",
   "twitter_usernames": [
-    "JakeSherman", 
-    "mkramer", 
-    "sahilkapur", 
-    "mkramer", 
-    "CongressmanRaja", 
-    "RepMcCaul", 
-    "JuddDeere", 
-    "maggieNYT"
+    "POTUS", 
+    "ChuckSchumer", 
+    "SpeakerMcCarthy", 
+    "JakeTapper", 
+    "maddow", 
+    "CNN", 
+    "FoxNews", 
+    "axios", 
+    "JoeBiden", 
+    "GOPLeader"
   ],
   "verification": {
-    "JakeSherman": {
+    "POTUS": {
       "verified": true,
-      "url": "https://twitter.com/JakeSherman",
-      "follower_count": "95,000",
-      "expertise": "Punchbowl News co-founder, congressional process expert"
+      "url": "https://twitter.com/POTUS",
+      "follower_count": "6.7M",
+      "expertise": "Official White House account with direct involvement in shutdown negotiations"
     },
-    "sahilkapur": {
+    "ChuckSchumer": {
       "verified": true, 
-      "url": "https://twitter.com/sahilkapur",
-      "follower_count": "186,000",
-      "expertise": "Bloomberg congressional reporter"
+      "url": "https://twitter.com/ChuckSchumer",
+      "follower_count": "2.5M",
+      "expertise": "Senate Majority Leader, critical in shutdown resolution discussions"
     },
-    "ConggressmanRaja": {
+    "SpeakerMcCarthy": {
       "verified": true,
-      "url": "https://twitter.com/RepRajaK", 
-      "follower_count": "76,000",
-      "expertise": "Democratic congressman involved in budget negotiations"
+      "url": "https://twitter.com/SpeakerMcCarthy", 
+      "follower_count": "1.2M",
+      "expertise": "House Speaker directly involved in budget negotiations"
     },
-    "JuddDeere": {
+    "JakeTapper": {
       "verified": true,
-      "url": "https://twitter.com/JuddDeere", 
-      "follower_count": "45,000",
-      "expertise": "Former White House communications official"
+      "url": "https://twitter.com/JakeTapper",
+      "follower_count": "2.9M", 
+      "expertise": "Top CNN political correspondent providing shutdown analysis"
     },
-    "maggieNYT": {
+    "JoeBiden": {
       "verified": true,
-      "url": "https://twitter.com/maggieNYT",
-      "follower_count": "530,000", 
-      "expertise": "New York Times political correspondent"
+      "url": "https://twitter.com/JoeBiden",
+      "follower_count": "7.3M",
+      "expertise": "President of the United States with ultimate authority on government funding"
     }
   }
 }

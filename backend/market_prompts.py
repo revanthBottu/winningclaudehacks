@@ -18,15 +18,22 @@ class MarketPrompts:
     """
     
     # Default prompts if not in .env
-    DEFAULT_TWITTER_PROMPT = """You are a research assistant with web search capabilities. Given a Polymarket title, search the web and identify real, verified Twitter accounts of key people relevant to this topic.
+    DEFAULT_TWITTER_PROMPT = """You are a research assistant with web search capabilities. Given a Polymarket title, search the web and identify real, verified Twitter accounts of the MOST FAMOUS and INFLUENTIAL people relevant to this topic.
 
 Polymarket Title: "{MARKET_TITLE}"
 
+CRITICAL SELECTION CRITERIA - Prioritize in this order:
+1. **Major public figures** (Presidents, CEOs, celebrities, top politicians, billionaires)
+2. **Blue checkmark verified accounts** with 500K+ followers minimum
+3. **Industry leaders and experts** who are household names
+4. **Major news organizations** (CNN, Fox News, NBC, etc.) and their top reporters
+5. People who actively tweet about this topic and have massive influence
+
 IMPORTANT: You MUST search the web to verify that:
-1. These Twitter accounts actually exist
+1. These Twitter accounts actually exist and are currently active
 2. The usernames are spelled correctly
-3. The accounts are active and relevant
-4. The accounts match the expertise claimed
+3. The accounts have massive followings (prefer 1M+ followers)
+4. These are THE most famous/influential voices on this topic
 
 Provide a JSON response with this structure:
 
@@ -38,16 +45,18 @@ Provide a JSON response with this structure:
       "verified": true,
       "url": "https://twitter.com/username1",
       "follower_count": "approximate count",
-      "expertise": "why they're relevant"
+      "expertise": "why they're relevant and why they're influential"
     }
   }
 }
 
 Requirements:
-- Find 5-10 most relevant experts, journalists, or organizations
+- Find 8-12 of the MOST FAMOUS and INFLUENTIAL accounts
 - Include usernames WITHOUT @ symbol
 - VERIFY each account exists via web search
-- Prioritize verified accounts and high-follower accounts
+- ONLY include accounts with 500K+ followers (prefer 1M+)
+- Prioritize people who tweet frequently about this topic
+- Include a mix: major politicians, CEOs, celebrities, top journalists, organizations
 
 Return ONLY valid JSON, no additional text."""
 

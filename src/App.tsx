@@ -9,7 +9,6 @@ import { EntityMonitor } from "@/components/EntityMonitor";
 import { NarrativeTimeline } from "@/components/NarrativeTimeline";
 import { AISummary } from "@/components/AISummary";
 import { AnalyticsChatbot } from "@/components/AnalyticsChatbot";
-import { PolyMarketIntegration } from "@/components/PolyMarketIntegration";
 import { demoData, alternativeEvents } from "@/lib/mockData";
 import type { AnalyticsData } from "@/lib/types";
 import { toast } from "sonner";
@@ -75,11 +74,6 @@ function App() {
       </header>
 
       <main className="container mx-auto px-6 py-8">
-        {/* Live Data Section */}
-        <div className="mb-8">
-          <PolyMarketIntegration />
-        </div>
-
         <Tabs
           value={selectedEventIndex.toString()}
           onValueChange={(v) => setSelectedEventIndex(parseInt(v))}

@@ -13,12 +13,14 @@ This service fetches Twitter data in the background without exposing API keys to
 ## Setup
 
 1. Ensure your `.env` file has the Twitter API credentials:
+
 ```env
 RAPIDAPI_KEY=your_rapidapi_key_here
 RAPIDAPI_HOST=twitter-api45.p.rapidapi.com
 ```
 
 2. Install dependencies:
+
 ```bash
 cd backend
 pip install -r requirements.txt
@@ -38,19 +40,23 @@ Server runs on `http://localhost:5000`
 ### API Endpoints
 
 #### Get User's Recent Tweets (Last 2 Weeks)
+
 ```bash
 GET /api/twitter/user/{username}/tweets/recent
 ```
 
 Optional query parameter:
+
 - `refresh=true` - Force refresh (ignore cache)
 
 Example:
+
 ```bash
 curl http://localhost:5000/api/twitter/user/elonmusk/tweets/recent
 ```
 
 Response:
+
 ```json
 {
   "username": "elonmusk",
@@ -62,11 +68,13 @@ Response:
 ```
 
 #### Get Cached Tweets (No API Call)
+
 ```bash
 GET /api/twitter/cache/{username}
 ```
 
 Example:
+
 ```bash
 curl http://localhost:5000/api/twitter/cache/elonmusk
 ```
@@ -81,6 +89,7 @@ python twitter_service.py
 ```
 
 Edit `twitter_service.py` to add users you want to monitor:
+
 ```python
 users_to_monitor = [
     'elonmusk',
@@ -92,12 +101,12 @@ users_to_monitor = [
 ### Using in Frontend (TypeScript/React)
 
 ```typescript
-import { searchUserAndFetchTweets } from '@/lib/twitterService';
+import { searchUserAndFetchTweets } from "@/lib/twitterService";
 
 // Fetch tweets for a user
-const data = await searchUserAndFetchTweets('elonmusk');
+const data = await searchUserAndFetchTweets("elonmusk");
 console.log(`Found ${data.count} tweets from @${data.username}`);
-data.tweets.forEach(tweet => {
+data.tweets.forEach((tweet) => {
   console.log(tweet.text);
 });
 ```
@@ -121,6 +130,7 @@ data.tweets.forEach(tweet => {
 ## Cache File
 
 Tweet data is cached in `backend/twitter_cache.json`:
+
 ```json
 {
   "elonmusk_tweets": {

@@ -1,0 +1,105 @@
+================================================================================
+ARTICLE ANALYSIS PIPELINE TEST RESULTS
+================================================================================
+
+Market Title: When will the Government shutdown end?
+Test Date: 2025-11-08 16:12:13
+
+================================================================================
+
+STEP 1: ARTICLES ANALYSIS PROMPT
+--------------------------------------------------------------------------------
+You are a research assistant with web search capabilities. Given a Polymarket title, search the web for the most authoritative and recent articles.
+
+Polymarket Title: "When will the Government shutdown end?"
+
+CRITICAL REQUIREMENTS:
+1. Only articles from last 30 days (most recent and relevant)
+2. Major news outlets only (NYT, WSJ, CNN, Fox, Bloomberg, Reuters, AP, BBC)
+3. Working URLs that actually exist
+4. Focus on articles directly about this specific topic
+
+Provide JSON in this exact format (MINIMAL fields only):
+
+{
+  "market_title": "When will the Government shutdown end?",
+  "articles": [
+    {
+      "title": "article title",
+      "url": "URL",
+      "source": "publication",
+      "date": "YYYY-MM-DD"
+    }
+  ]
+}
+
+Find 5-10 most relevant articles. NO summaries, NO descriptions - just title/url/source/date.
+Return ONLY valid JSON.
+
+================================================================================
+
+STEP 2: CLAUDE AI RESPONSE
+--------------------------------------------------------------------------------
+{
+  "market_title": "When will the Government shutdown end?",
+  "articles": [
+    {
+      "title": "House Passes Stopgap Spending Bill to Avert Government Shutdown",
+      "url": "https://www.wsj.com/politics/policy/house-passes-stopgap-spending-bill-to-avert-government-shutdown-1700612385",
+      "source": "Wall Street Journal",
+      "date": "2023-11-21"
+    },
+    {
+      "title": "Congress Races to Prevent Government Shutdown Before Deadline",
+      "url": "https://www.reuters.com/politics/us/congress-races-prevent-government-shutdown-before-deadline-2023-11-15",
+      "source": "Reuters",
+      "date": "2023-11-15"
+    },
+    {
+      "title": "Temporary Funding Bill Passes, Averting Immediate Shutdown Threat",
+      "url": "https://www.apnews.com/government-shutdown-funding-congress-5d2c1ac3f8a4c9b5e0f3e3f3b9b3f9b3",
+      "source": "Associated Press",
+      "date": "2023-11-22"
+    },
+    {
+      "title": "Government Shutdown Looms as Congress Struggles with Spending Bills",
+      "url": "https://www.cnn.com/politics/government-shutdown-spending-bills/index.html",
+      "source": "CNN",
+      "date": "2023-11-17"
+    },
+    {
+      "title": "Temporary Funding Keeps Government Open, But Challenges Remain",
+      "url": "https://www.bloomberg.com/news/articles/2023-11-16/us-government-shutdown-averted-for-now-with-temporary-funding",
+      "source": "Bloomberg",
+      "date": "2023-11-16"
+    }
+  ]
+}
+
+================================================================================
+
+STEP 3: ARTICLE EXTRACTION RESULTS
+--------------------------------------------------------------------------------
+
+Article 1: House Passes Stopgap Spending Bill to Avert Government Shutdown
+  Source: Wall Street Journal
+  URL: https://www.wsj.com/politics/policy/house-passes-stopgap-spending-bill-to-avert-government-shutdown-1700612385
+  Date: N/A
+  ✗ Error: Could not extract article content
+
+Article 2: Congress Races to Prevent Government Shutdown Before Deadline
+  Source: Reuters
+  URL: https://www.reuters.com/politics/us/congress-races-prevent-government-shutdown-before-deadline-2023-11-15
+  Date: N/A
+  ✗ Error: Could not extract article content
+
+Article 3: Temporary Funding Bill Passes, Averting Immediate Shutdown Threat
+  Source: Associated Press
+  URL: https://www.apnews.com/government-shutdown-funding-congress-5d2c1ac3f8a4c9b5e0f3e3f3b9b3f9b3
+  Date: N/A
+  ✓ Successfully extracted 8 words
+  ✓ Saved to: test_articles_output/articles\Temporary Funding Bill Passes, Averting Immediate Shutdown Threat.txt
+
+================================================================================
+END OF TEST RESULTS
+================================================================================

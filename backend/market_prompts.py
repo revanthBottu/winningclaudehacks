@@ -171,7 +171,10 @@ Return ONLY valid JSON."""
         Returns:
             Formatted prompt ready to send to AI
         """
-        prompt = os.getenv('PROMPT_ARTICLES', cls.DEFAULT_ARTICLES_PROMPT)
+        prompt = os.getenv('PROMPT_ARTICLES', '')
+        # Use default if empty or is a placeholder
+        if not prompt or prompt.startswith('[Put in prompt'):
+            prompt = cls.DEFAULT_ARTICLES_PROMPT
         return prompt.replace('{MARKET_TITLE}', market_title)
     
     @classmethod
@@ -185,7 +188,10 @@ Return ONLY valid JSON."""
         Returns:
             Formatted prompt ready to send to AI
         """
-        prompt = os.getenv('PROMPT_REDDIT', cls.DEFAULT_REDDIT_PROMPT)
+        prompt = os.getenv('PROMPT_REDDIT', '')
+        # Use default if empty or is a placeholder
+        if not prompt or prompt.startswith('[Put in prompt'):
+            prompt = cls.DEFAULT_REDDIT_PROMPT
         return prompt.replace('{MARKET_TITLE}', market_title)
     
     @classmethod
@@ -199,7 +205,10 @@ Return ONLY valid JSON."""
         Returns:
             Formatted prompt ready to send to AI
         """
-        prompt = os.getenv('PROMPT_STOCKS', cls.DEFAULT_STOCKS_PROMPT)
+        prompt = os.getenv('PROMPT_STOCKS', '')
+        # Use default if empty or is a placeholder
+        if not prompt or prompt.startswith('[Put in prompt'):
+            prompt = cls.DEFAULT_STOCKS_PROMPT
         return prompt.replace('{MARKET_TITLE}', market_title)
     
     @classmethod

@@ -1,0 +1,117 @@
+{
+  "test_info": {
+    "market_title": "When will the Government shutdown end?",
+    "timestamp": "2025-11-08T16:12:13.350758",
+    "test_purpose": "Test complete pipeline: Prompt -> Claude -> Article Extraction"
+  },
+  "step_1_prompt": {
+    "prompt": "You are a research assistant with web search capabilities. Given a Polymarket title, search the web for the most authoritative and recent articles.\n\nPolymarket Title: \"When will the Government shutdown end?\"\n\nCRITICAL REQUIREMENTS:\n1. Only articles from last 30 days (most recent and relevant)\n2. Major news outlets only (NYT, WSJ, CNN, Fox, Bloomberg, Reuters, AP, BBC)\n3. Working URLs that actually exist\n4. Focus on articles directly about this specific topic\n\nProvide JSON in this exact format (MINIMAL fields only):\n\n{\n  \"market_title\": \"When will the Government shutdown end?\",\n  \"articles\": [\n    {\n      \"title\": \"article title\",\n      \"url\": \"URL\",\n      \"source\": \"publication\",\n      \"date\": \"YYYY-MM-DD\"\n    }\n  ]\n}\n\nFind 5-10 most relevant articles. NO summaries, NO descriptions - just title/url/source/date.\nReturn ONLY valid JSON.",
+    "length": 846
+  },
+  "step_2_claude": {
+    "raw_response": "{\n  \"market_title\": \"When will the Government shutdown end?\",\n  \"articles\": [\n    {\n      \"title\": \"House Passes Stopgap Spending Bill to Avert Government Shutdown\",\n      \"url\": \"https://www.wsj.com/politics/policy/house-passes-stopgap-spending-bill-to-avert-government-shutdown-1700612385\",\n      \"source\": \"Wall Street Journal\",\n      \"date\": \"2023-11-21\"\n    },\n    {\n      \"title\": \"Congress Races to Prevent Government Shutdown Before Deadline\",\n      \"url\": \"https://www.reuters.com/politics/us/congress-races-prevent-government-shutdown-before-deadline-2023-11-15\",\n      \"source\": \"Reuters\",\n      \"date\": \"2023-11-15\"\n    },\n    {\n      \"title\": \"Temporary Funding Bill Passes, Averting Immediate Shutdown Threat\",\n      \"url\": \"https://www.apnews.com/government-shutdown-funding-congress-5d2c1ac3f8a4c9b5e0f3e3f3b9b3f9b3\",\n      \"source\": \"Associated Press\",\n      \"date\": \"2023-11-22\"\n    },\n    {\n      \"title\": \"Government Shutdown Looms as Congress Struggles with Spending Bills\",\n      \"url\": \"https://www.cnn.com/politics/government-shutdown-spending-bills/index.html\",\n      \"source\": \"CNN\",\n      \"date\": \"2023-11-17\"\n    },\n    {\n      \"title\": \"Temporary Funding Keeps Government Open, But Challenges Remain\",\n      \"url\": \"https://www.bloomberg.com/news/articles/2023-11-16/us-government-shutdown-averted-for-now-with-temporary-funding\",\n      \"source\": \"Bloomberg\",\n      \"date\": \"2023-11-16\"\n    }\n  ]\n}",
+    "parsed_data": {
+      "market_title": "When will the Government shutdown end?",
+      "articles": [
+        {
+          "title": "House Passes Stopgap Spending Bill to Avert Government Shutdown",
+          "url": "https://www.wsj.com/politics/policy/house-passes-stopgap-spending-bill-to-avert-government-shutdown-1700612385",
+          "source": "Wall Street Journal",
+          "date": "2023-11-21"
+        },
+        {
+          "title": "Congress Races to Prevent Government Shutdown Before Deadline",
+          "url": "https://www.reuters.com/politics/us/congress-races-prevent-government-shutdown-before-deadline-2023-11-15",
+          "source": "Reuters",
+          "date": "2023-11-15"
+        },
+        {
+          "title": "Temporary Funding Bill Passes, Averting Immediate Shutdown Threat",
+          "url": "https://www.apnews.com/government-shutdown-funding-congress-5d2c1ac3f8a4c9b5e0f3e3f3b9b3f9b3",
+          "source": "Associated Press",
+          "date": "2023-11-22"
+        },
+        {
+          "title": "Government Shutdown Looms as Congress Struggles with Spending Bills",
+          "url": "https://www.cnn.com/politics/government-shutdown-spending-bills/index.html",
+          "source": "CNN",
+          "date": "2023-11-17"
+        },
+        {
+          "title": "Temporary Funding Keeps Government Open, But Challenges Remain",
+          "url": "https://www.bloomberg.com/news/articles/2023-11-16/us-government-shutdown-averted-for-now-with-temporary-funding",
+          "source": "Bloomberg",
+          "date": "2023-11-16"
+        }
+      ]
+    },
+    "articles_found": [
+      {
+        "title": "House Passes Stopgap Spending Bill to Avert Government Shutdown",
+        "url": "https://www.wsj.com/politics/policy/house-passes-stopgap-spending-bill-to-avert-government-shutdown-1700612385",
+        "source": "Wall Street Journal",
+        "date": "2023-11-21"
+      },
+      {
+        "title": "Congress Races to Prevent Government Shutdown Before Deadline",
+        "url": "https://www.reuters.com/politics/us/congress-races-prevent-government-shutdown-before-deadline-2023-11-15",
+        "source": "Reuters",
+        "date": "2023-11-15"
+      },
+      {
+        "title": "Temporary Funding Bill Passes, Averting Immediate Shutdown Threat",
+        "url": "https://www.apnews.com/government-shutdown-funding-congress-5d2c1ac3f8a4c9b5e0f3e3f3b9b3f9b3",
+        "source": "Associated Press",
+        "date": "2023-11-22"
+      },
+      {
+        "title": "Government Shutdown Looms as Congress Struggles with Spending Bills",
+        "url": "https://www.cnn.com/politics/government-shutdown-spending-bills/index.html",
+        "source": "CNN",
+        "date": "2023-11-17"
+      },
+      {
+        "title": "Temporary Funding Keeps Government Open, But Challenges Remain",
+        "url": "https://www.bloomberg.com/news/articles/2023-11-16/us-government-shutdown-averted-for-now-with-temporary-funding",
+        "source": "Bloomberg",
+        "date": "2023-11-16"
+      }
+    ]
+  },
+  "step_3_extraction": {
+    "results": [
+      {
+        "article": {
+          "title": "House Passes Stopgap Spending Bill to Avert Government Shutdown",
+          "url": "https://www.wsj.com/politics/policy/house-passes-stopgap-spending-bill-to-avert-government-shutdown-1700612385",
+          "source": "Wall Street Journal",
+          "date": "2023-11-21"
+        },
+        "success": false,
+        "error": "Could not extract article content"
+      },
+      {
+        "article": {
+          "title": "Congress Races to Prevent Government Shutdown Before Deadline",
+          "url": "https://www.reuters.com/politics/us/congress-races-prevent-government-shutdown-before-deadline-2023-11-15",
+          "source": "Reuters",
+          "date": "2023-11-15"
+        },
+        "success": false,
+        "error": "Could not extract article content"
+      },
+      {
+        "article": {
+          "title": "Temporary Funding Bill Passes, Averting Immediate Shutdown Threat",
+          "url": "https://www.apnews.com/government-shutdown-funding-congress-5d2c1ac3f8a4c9b5e0f3e3f3b9b3f9b3",
+          "source": "Associated Press",
+          "date": "2023-11-22"
+        },
+        "success": true,
+        "word_count": 8,
+        "saved_to": "test_articles_output/articles\\Temporary Funding Bill Passes, Averting Immediate Shutdown Threat.txt"
+      }
+    ],
+    "total_articles_tested": 3
+  }
+}

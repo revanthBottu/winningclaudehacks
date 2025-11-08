@@ -215,20 +215,92 @@ def test_stock_analysis():
                     profile = finnhub.get('profile', {})
                     
                     if quote:
-                        f.write(f"   ✓ Current Price: ${quote.get('current_price', 0):.2f}\n")
-                        f.write(f"   ✓ Change: {quote.get('change', 0):+.2f} ({quote.get('percent_change', 0):+.2f}%)\n")
-                        f.write(f"   ✓ Day Range: ${quote.get('low', 0):.2f} - ${quote.get('high', 0):.2f}\n")
+                        f.write(f"\n   PRICE & TRADING:\n")
+                        f.write(f"   • Current Price: ${quote.get('current_price', 0):.2f}\n")
+                        f.write(f"   • Change: {quote.get('change', 0):+.2f} ({quote.get('percent_change', 0):+.2f}%)\n")
+                        f.write(f"   • Day Range: ${quote.get('low', 0):.2f} - ${quote.get('high', 0):.2f}\n")
+                        f.write(f"   • Volume: {quote.get('volume', 0):,} (Avg: {quote.get('avg_volume', 0):,})\n")
+                        f.write(f"   • 52-Week Range: ${quote.get('fifty_two_week_low', 0):.2f} - ${quote.get('fifty_two_week_high', 0):.2f}\n")
+                        f.write(f"   • 52-Week Change: {quote.get('fifty_two_week_change_percent', 0):+.2f}%\n")
                     
                     if profile:
-                        f.write(f"   ✓ Company: {profile.get('name', 'N/A')}\n")
-                        f.write(f"   ✓ Industry: {profile.get('industry', 'N/A')}\n")
-                        f.write(f"   ✓ Market Cap: ${profile.get('market_cap', 0):,.0f}M\n")
-                    
-                    news = finnhub.get('news', [])
-                    if news:
-                        f.write(f"   ✓ Recent News ({len(news)} articles):\n")
-                        for article in news[:3]:
-                            f.write(f"      • {article.get('headline', 'N/A')[:100]}\n")
+                        f.write(f"\n   COMPANY INFO:\n")
+                        f.write(f"   • Name: {profile.get('name', 'N/A')}\n")
+                        f.write(f"   • Industry: {profile.get('industry', 'N/A')}\n")
+                        f.write(f"   • Sector: {profile.get('sector', 'N/A')}\n")
+                        f.write(f"   • Country: {profile.get('country', 'N/A')}\n")
+                        f.write(f"   • Employees: {profile.get('employees', 0):,}\n")
+                        
+                        f.write(f"\n   VALUATION:\n")
+                        f.write(f"   • Market Cap: {profile.get('market_cap_formatted', 'N/A')}\n")
+                        f.write(f"   • Enterprise Value: {profile.get('enterprise_value_formatted', 'N/A')}\n")
+                        f.write(f"   • P/E Ratio: {profile.get('pe_ratio', 'N/A')}\n")
+                        f.write(f"   • Forward P/E: {profile.get('forward_pe', 'N/A')}\n")
+                        f.write(f"   • Price to Book: {profile.get('price_to_book', 'N/A')}\n")
+                        f.write(f"   • Price to Sales: {profile.get('price_to_sales', 'N/A')}\n")
+                        
+                        f.write(f"\n   FINANCIAL HEALTH:\n")
+                        f.write(f"   • Revenue: {profile.get('revenue_formatted', 'N/A')}\n")
+                        
+                        profit_margin = profile.get('profit_margin')
+                        if profit_margin is not None:
+                            f.write(f"   • Profit Margin: {profit_margin}%\n")
+                        else:
+                            f.write(f"   • Profit Margin: N/A\n")
+                        
+                        operating_margin = profile.get('operating_margin')
+                        if operating_margin is not None:
+                            f.write(f"   • Operating Margin: {operating_margin}%\n")
+                        else:
+                            f.write(f"   • Operating Margin: N/A\n")
+                        
+                        roe = profile.get('roe')
+                        if roe is not None:
+                            f.write(f"   • Return on Equity: {roe}%\n")
+                        else:
+                            f.write(f"   • Return on Equity: N/A\n")
+                        
+                        debt_to_equity = profile.get('debt_to_equity')
+                        if debt_to_equity is not None:
+                            f.write(f"   • Debt to Equity: {debt_to_equity}\n")
+                        else:
+                            f.write(f"   • Debt to Equity: N/A\n")
+                        
+                        current_ratio = profile.get('current_ratio')
+                        if current_ratio is not None:
+                            f.write(f"   • Current Ratio: {current_ratio}\n")
+                        else:
+                            f.write(f"   • Current Ratio: N/A\n")
+                        
+                        f.write(f"\n   GROWTH & PERFORMANCE:\n")
+                        
+                        revenue_growth = profile.get('revenue_growth')
+                        if revenue_growth is not None:
+                            f.write(f"   • Revenue Growth: {revenue_growth}%\n")
+                        else:
+                            f.write(f"   • Revenue Growth: N/A\n")
+                        
+                        earnings_growth = profile.get('earnings_growth')
+                        if earnings_growth is not None:
+                            f.write(f"   • Earnings Growth: {earnings_growth}%\n")
+                        else:
+                            f.write(f"   • Earnings Growth: N/A\n")
+                        
+                        beta = profile.get('beta')
+                        if beta is not None:
+                            f.write(f"   • Beta: {beta}\n")
+                        else:
+                            f.write(f"   • Beta: N/A\n")
+                        
+                        f.write(f"\n   ANALYST OUTLOOK:\n")
+                        f.write(f"   • Rating: {profile.get('analyst_rating', 'N/A')}\n")
+                        f.write(f"   • Recommendation: {profile.get('recommendation', 'N/A')}\n")
+                        
+                        target_price = profile.get('target_price')
+                        if target_price:
+                            f.write(f"   • Target Price: ${target_price:.2f}\n")
+                        else:
+                            f.write(f"   • Target Price: N/A\n")
                 else:
                     f.write(f"   ✗ Error: {result.get('error', 'Unknown error')}\n")
         else:

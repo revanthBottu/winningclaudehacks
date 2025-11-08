@@ -1,7 +1,7 @@
 {
   "test_info": {
     "market_title": "When will the Government shutdown end?",
-    "timestamp": "2025-11-08T16:35:58.178152",
+    "timestamp": "2025-11-08T16:41:54.995218",
     "test_purpose": "Test complete pipeline: Claude -> Finnhub API"
   },
   "step_1_prompt": {
@@ -9,7 +9,7 @@
     "length": 895
   },
   "step_2_claude": {
-    "raw_response": "{\n  \"market_title\": \"When will the Government shutdown end?\",\n  \"stocks\": [\n    {\n      \"ticker\": \"BA\",\n      \"company\": \"Boeing\",\n      \"exchange\": \"NYSE\",\n      \"impact\": \"negative\",\n      \"relevance\": \"Government defense contracts suspended\"\n    },\n    {\n      \"ticker\": \"LMT\",\n      \"company\": \"Lockheed Martin\",\n      \"exchange\": \"NYSE\", \n      \"impact\": \"negative\",\n      \"relevance\": \"Defense and aerospace contracts disrupted\"\n    },\n    {\n      \"ticker\": \"RTX\",\n      \"company\": \"Raytheon Technologies\",\n      \"exchange\": \"NYSE\",\n      \"impact\": \"negative\", \n      \"relevance\": \"Government procurement delays\"\n    },\n    {\n      \"ticker\": \"ACN\",\n      \"company\": \"Accenture\",\n      \"exchange\": \"NYSE\",\n      \"impact\": \"negative\",\n      \"relevance\": \"Federal government consulting work paused\"\n    },\n    {\n      \"ticker\": \"CACI\",\n      \"company\": \"CACI International\",\n      \"exchange\": \"NYSE\",\n      \"impact\": \"negative\",\n      \"relevance\": \"Government IT services interrupted\"\n    }\n  ]\n}",
+    "raw_response": "{\n  \"market_title\": \"When will the Government shutdown end?\",\n  \"stocks\": [\n    {\n      \"ticker\": \"BA\",\n      \"company\": \"Boeing\",\n      \"exchange\": \"NYSE\",\n      \"impact\": \"negative\", \n      \"relevance\": \"Major defense contractor dependent on government contracts\"\n    },\n    {\n      \"ticker\": \"LMT\", \n      \"company\": \"Lockheed Martin\",\n      \"exchange\": \"NYSE\",\n      \"impact\": \"negative\",\n      \"relevance\": \"Government defense spending disrupted during shutdown\"\n    },\n    {\n      \"ticker\": \"RTX\",\n      \"company\": \"Raytheon Technologies\", \n      \"exchange\": \"NYSE\", \n      \"impact\": \"negative\",\n      \"relevance\": \"Government aerospace and defense contracts at risk\"\n    },\n    {\n      \"ticker\": \"AMZN\",\n      \"company\": \"Amazon\",\n      \"exchange\": \"NASDAQ\", \n      \"impact\": \"negative\",\n      \"relevance\": \"Government cloud services and federal procurement affected\"\n    },\n    {\n      \"ticker\": \"GD\",\n      \"company\": \"General Dynamics\",\n      \"exchange\": \"NYSE\",\n      \"impact\": \"negative\", \n      \"relevance\": \"Military and government technology contracts disrupted\"\n    }\n  ]\n}",
     "parsed_data": {
       "market_title": "When will the Government shutdown end?",
       "stocks": [
@@ -18,35 +18,35 @@
           "company": "Boeing",
           "exchange": "NYSE",
           "impact": "negative",
-          "relevance": "Government defense contracts suspended"
+          "relevance": "Major defense contractor dependent on government contracts"
         },
         {
           "ticker": "LMT",
           "company": "Lockheed Martin",
           "exchange": "NYSE",
           "impact": "negative",
-          "relevance": "Defense and aerospace contracts disrupted"
+          "relevance": "Government defense spending disrupted during shutdown"
         },
         {
           "ticker": "RTX",
           "company": "Raytheon Technologies",
           "exchange": "NYSE",
           "impact": "negative",
-          "relevance": "Government procurement delays"
+          "relevance": "Government aerospace and defense contracts at risk"
         },
         {
-          "ticker": "ACN",
-          "company": "Accenture",
-          "exchange": "NYSE",
+          "ticker": "AMZN",
+          "company": "Amazon",
+          "exchange": "NASDAQ",
           "impact": "negative",
-          "relevance": "Federal government consulting work paused"
+          "relevance": "Government cloud services and federal procurement affected"
         },
         {
-          "ticker": "CACI",
-          "company": "CACI International",
+          "ticker": "GD",
+          "company": "General Dynamics",
           "exchange": "NYSE",
           "impact": "negative",
-          "relevance": "Government IT services interrupted"
+          "relevance": "Military and government technology contracts disrupted"
         }
       ]
     },
@@ -56,35 +56,35 @@
         "company": "Boeing",
         "exchange": "NYSE",
         "impact": "negative",
-        "relevance": "Government defense contracts suspended"
+        "relevance": "Major defense contractor dependent on government contracts"
       },
       {
         "ticker": "LMT",
         "company": "Lockheed Martin",
         "exchange": "NYSE",
         "impact": "negative",
-        "relevance": "Defense and aerospace contracts disrupted"
+        "relevance": "Government defense spending disrupted during shutdown"
       },
       {
         "ticker": "RTX",
         "company": "Raytheon Technologies",
         "exchange": "NYSE",
         "impact": "negative",
-        "relevance": "Government procurement delays"
+        "relevance": "Government aerospace and defense contracts at risk"
       },
       {
-        "ticker": "ACN",
-        "company": "Accenture",
-        "exchange": "NYSE",
+        "ticker": "AMZN",
+        "company": "Amazon",
+        "exchange": "NASDAQ",
         "impact": "negative",
-        "relevance": "Federal government consulting work paused"
+        "relevance": "Government cloud services and federal procurement affected"
       },
       {
-        "ticker": "CACI",
-        "company": "CACI International",
+        "ticker": "GD",
+        "company": "General Dynamics",
         "exchange": "NYSE",
         "impact": "negative",
-        "relevance": "Government IT services interrupted"
+        "relevance": "Military and government technology contracts disrupted"
       }
     ]
   },
@@ -96,7 +96,7 @@
           "company": "Boeing",
           "exchange": "NYSE",
           "impact": "negative",
-          "relevance": "Government defense contracts suspended"
+          "relevance": "Major defense contractor dependent on government contracts"
         },
         "finnhub_data": {
           "ticker": "BA",
@@ -110,43 +110,44 @@
             "low": 191.49,
             "open": 195.5,
             "previous_close": 196.5,
-            "timestamp": "2025-11-08T16:35:56.008469"
+            "volume": 7821166,
+            "avg_volume": 7741906,
+            "fifty_two_week_low": 128.88,
+            "fifty_two_week_high": 242.69,
+            "fifty_two_week_change_percent": 30.645812,
+            "timestamp": "2025-11-08T16:41:53.950220"
           },
           "profile": {
             "ticker": "BA",
             "name": "The Boeing Company",
             "industry": "Aerospace & Defense",
             "sector": "Industrials",
-            "market_cap": 147922190336,
             "exchange": "NYQ",
             "country": "United States",
-            "currency": "USD",
-            "website": "https://www.boeing.com",
-            "description": "The Boeing Company, together with its subsidiaries, designs, develops, manufactures, sells, services, and supports commercial jetliners, military aircraft, satellites, missile defense, human space fli"
-          },
-          "news": [
-            {
-              "headline": "",
-              "summary": "",
-              "source": "",
-              "url": "",
-              "datetime": "1969-12-31T17:00:00"
-            },
-            {
-              "headline": "",
-              "summary": "",
-              "source": "",
-              "url": "",
-              "datetime": "1969-12-31T17:00:00"
-            },
-            {
-              "headline": "",
-              "summary": "",
-              "source": "",
-              "url": "",
-              "datetime": "1969-12-31T17:00:00"
-            }
-          ]
+            "employees": 172000,
+            "market_cap": 147922190336,
+            "market_cap_formatted": "$147.92B",
+            "enterprise_value": 181353185280,
+            "enterprise_value_formatted": "$181.35B",
+            "pe_ratio": null,
+            "forward_pe": 414.06,
+            "price_to_book": -17.91,
+            "price_to_sales": 1.83,
+            "revenue": 80756998144,
+            "revenue_formatted": "$80.76B",
+            "profit_margin": -12.2,
+            "operating_margin": -20.4,
+            "roe": null,
+            "roa": -3.51,
+            "debt_to_equity": null,
+            "current_ratio": 1.18,
+            "revenue_growth": 30.4,
+            "earnings_growth": null,
+            "beta": 1.17,
+            "analyst_rating": "1.5 - Buy",
+            "target_price": 250.91,
+            "recommendation": "BUY"
+          }
         },
         "success": true
       },
@@ -156,7 +157,7 @@
           "company": "Lockheed Martin",
           "exchange": "NYSE",
           "impact": "negative",
-          "relevance": "Defense and aerospace contracts disrupted"
+          "relevance": "Government defense spending disrupted during shutdown"
         },
         "finnhub_data": {
           "ticker": "LMT",
@@ -170,43 +171,44 @@
             "low": 456.2,
             "open": 468.9,
             "previous_close": 468.92,
-            "timestamp": "2025-11-08T16:35:56.466704"
+            "volume": 2016488,
+            "avg_volume": 1369303,
+            "fifty_two_week_low": 410.11,
+            "fifty_two_week_high": 576.43,
+            "fifty_two_week_change_percent": -19.669461,
+            "timestamp": "2025-11-08T16:41:54.202245"
           },
           "profile": {
             "ticker": "LMT",
             "name": "Lockheed Martin Corporation",
             "industry": "Aerospace & Defense",
             "sector": "Industrials",
-            "market_cap": 106061176832,
             "exchange": "NYQ",
             "country": "United States",
-            "currency": "USD",
-            "website": "https://www.lockheedmartin.com",
-            "description": "Lockheed Martin Corporation, an aerospace and defense company, engages in the research, design, development, manufacture, integration, and sustainment of technology systems, products, and services wor"
-          },
-          "news": [
-            {
-              "headline": "",
-              "summary": "",
-              "source": "",
-              "url": "",
-              "datetime": "1969-12-31T17:00:00"
-            },
-            {
-              "headline": "",
-              "summary": "",
-              "source": "",
-              "url": "",
-              "datetime": "1969-12-31T17:00:00"
-            },
-            {
-              "headline": "",
-              "summary": "",
-              "source": "",
-              "url": "",
-              "datetime": "1969-12-31T17:00:00"
-            }
-          ]
+            "employees": 121000,
+            "market_cap": 106061176832,
+            "market_cap_formatted": "$106.06B",
+            "enterprise_value": 124780183552,
+            "enterprise_value_formatted": "$124.78B",
+            "pe_ratio": 25.51,
+            "forward_pe": 16.31,
+            "price_to_book": 17.06,
+            "price_to_sales": 1.45,
+            "revenue": 73348997120,
+            "revenue_formatted": "$73.35B",
+            "profit_margin": 5.73,
+            "operating_margin": 11.69,
+            "roe": 62.78,
+            "roa": 6.39,
+            "debt_to_equity": 358.99,
+            "current_ratio": 1.13,
+            "revenue_growth": 8.8,
+            "earnings_growth": 2.2,
+            "beta": 0.23,
+            "analyst_rating": "2.6 - Hold",
+            "target_price": 526.88,
+            "recommendation": "HOLD"
+          }
         },
         "success": true
       },
@@ -216,7 +218,7 @@
           "company": "Raytheon Technologies",
           "exchange": "NYSE",
           "impact": "negative",
-          "relevance": "Government procurement delays"
+          "relevance": "Government aerospace and defense contracts at risk"
         },
         "finnhub_data": {
           "ticker": "RTX",
@@ -230,163 +232,166 @@
             "low": 173.77,
             "open": 175.26,
             "previous_close": 175.1,
-            "timestamp": "2025-11-08T16:35:56.839083"
+            "volume": 2502779,
+            "avg_volume": 4443012,
+            "fifty_two_week_low": 112.27,
+            "fifty_two_week_high": 181.31,
+            "fifty_two_week_change_percent": 42.07611,
+            "timestamp": "2025-11-08T16:41:54.427220"
           },
           "profile": {
             "ticker": "RTX",
             "name": "RTX Corporation",
             "industry": "Aerospace & Defense",
             "sector": "Industrials",
+            "exchange": "NYQ",
+            "country": "United States",
+            "employees": 186000,
             "market_cap": 237276413952,
-            "exchange": "NYQ",
-            "country": "United States",
-            "currency": "USD",
-            "website": "https://www.rtx.com",
-            "description": "RTX Corporation, an aerospace and defense company, provides systems and services for the commercial, military, and government customers in the United States and internationally. It operates through th"
-          },
-          "news": [
-            {
-              "headline": "",
-              "summary": "",
-              "source": "",
-              "url": "",
-              "datetime": "1969-12-31T17:00:00"
-            },
-            {
-              "headline": "",
-              "summary": "",
-              "source": "",
-              "url": "",
-              "datetime": "1969-12-31T17:00:00"
-            },
-            {
-              "headline": "",
-              "summary": "",
-              "source": "",
-              "url": "",
-              "datetime": "1969-12-31T17:00:00"
-            }
-          ]
+            "market_cap_formatted": "$237.28B",
+            "enterprise_value": 273898405888,
+            "enterprise_value_formatted": "$273.90B",
+            "pe_ratio": 36.34,
+            "forward_pe": 28.96,
+            "price_to_book": 3.68,
+            "price_to_sales": 2.76,
+            "revenue": 85987999744,
+            "revenue_formatted": "$85.99B",
+            "profit_margin": 7.67,
+            "operating_margin": 12.4,
+            "roe": 10.7,
+            "roa": 3.79,
+            "debt_to_equity": 61.31,
+            "current_ratio": 1.07,
+            "revenue_growth": 11.9,
+            "earnings_growth": 29.4,
+            "beta": 0.43,
+            "analyst_rating": "2.0 - Buy",
+            "target_price": 192.06,
+            "recommendation": "BUY"
+          }
         },
         "success": true
       },
       {
         "stock_info": {
-          "ticker": "ACN",
-          "company": "Accenture",
-          "exchange": "NYSE",
+          "ticker": "AMZN",
+          "company": "Amazon",
+          "exchange": "NASDAQ",
           "impact": "negative",
-          "relevance": "Federal government consulting work paused"
+          "relevance": "Government cloud services and federal procurement affected"
         },
         "finnhub_data": {
-          "ticker": "ACN",
+          "ticker": "AMZN",
           "success": true,
           "quote": {
-            "ticker": "ACN",
-            "current_price": 245.76,
-            "change": 4.4199999999999875,
-            "percent_change": 1.8314411204110332,
-            "high": 246.554,
-            "low": 239.44,
-            "open": 240.0,
-            "previous_close": 241.34,
-            "timestamp": "2025-11-08T16:35:57.267262"
+            "ticker": "AMZN",
+            "current_price": 244.41,
+            "change": 1.3699900000000014,
+            "percent_change": 0.5636890814808645,
+            "high": 244.9,
+            "low": 238.49,
+            "open": 242.9,
+            "previous_close": 243.04001,
+            "volume": 46374294,
+            "avg_volume": 45938100,
+            "fifty_two_week_low": 161.38,
+            "fifty_two_week_high": 258.6,
+            "fifty_two_week_change_percent": 18.1638,
+            "timestamp": "2025-11-08T16:41:54.638575"
           },
           "profile": {
-            "ticker": "ACN",
-            "name": "Accenture plc",
-            "industry": "Information Technology Services",
-            "sector": "Technology",
-            "market_cap": 152405327872,
-            "exchange": "NYQ",
-            "country": "Ireland",
-            "currency": "USD",
-            "website": "https://www.accenture.com",
-            "description": "Accenture plc provides strategy and consulting, industry X, song, and technology and operation services in the Americas, Europe, the Middle East, Africa, and the Asia Pacific. It offers systems integr"
-          },
-          "news": [
-            {
-              "headline": "",
-              "summary": "",
-              "source": "",
-              "url": "",
-              "datetime": "1969-12-31T17:00:00"
-            },
-            {
-              "headline": "",
-              "summary": "",
-              "source": "",
-              "url": "",
-              "datetime": "1969-12-31T17:00:00"
-            },
-            {
-              "headline": "",
-              "summary": "",
-              "source": "",
-              "url": "",
-              "datetime": "1969-12-31T17:00:00"
-            }
-          ]
+            "ticker": "AMZN",
+            "name": "Amazon.com, Inc.",
+            "industry": "Internet Retail",
+            "sector": "Consumer Cyclical",
+            "exchange": "NMS",
+            "country": "United States",
+            "employees": 1578000,
+            "market_cap": 2612795801600,
+            "market_cap_formatted": "$2.61T",
+            "enterprise_value": 2679036706816,
+            "enterprise_value_formatted": "$2.68T",
+            "pe_ratio": 34.47,
+            "forward_pe": 39.74,
+            "price_to_book": 7.07,
+            "price_to_sales": 3.78,
+            "revenue": 691330023424,
+            "revenue_formatted": "$691.33B",
+            "profit_margin": 11.06,
+            "operating_margin": 11.06,
+            "roe": 24.33,
+            "roa": 7.5,
+            "debt_to_equity": 43.41,
+            "current_ratio": 1.01,
+            "revenue_growth": 13.4,
+            "earnings_growth": 36.4,
+            "beta": 1.37,
+            "analyst_rating": "1.3 - Strong Buy",
+            "target_price": 292.28,
+            "recommendation": "STRONG_BUY"
+          }
         },
         "success": true
       },
       {
         "stock_info": {
-          "ticker": "CACI",
-          "company": "CACI International",
+          "ticker": "GD",
+          "company": "General Dynamics",
           "exchange": "NYSE",
           "impact": "negative",
-          "relevance": "Government IT services interrupted"
+          "relevance": "Military and government technology contracts disrupted"
         },
         "finnhub_data": {
-          "ticker": "CACI",
+          "ticker": "GD",
           "success": true,
           "quote": {
-            "ticker": "CACI",
-            "current_price": 589.25,
-            "change": 4.850000000000023,
-            "percent_change": 0.8299110198494222,
-            "high": 590.98,
-            "low": 577.62,
-            "open": 580.65,
-            "previous_close": 584.4,
-            "timestamp": "2025-11-08T16:35:57.971755"
+            "ticker": "GD",
+            "current_price": 346.34,
+            "change": 6.039999999999964,
+            "percent_change": 1.7749044960329012,
+            "high": 347.15,
+            "low": 338.815,
+            "open": 341.81,
+            "previous_close": 340.3,
+            "volume": 1207341,
+            "avg_volume": 1044470,
+            "fifty_two_week_low": 239.2,
+            "fifty_two_week_high": 360.5,
+            "fifty_two_week_change_percent": 10.330987,
+            "timestamp": "2025-11-08T16:41:54.851565"
           },
           "profile": {
-            "ticker": "CACI",
-            "name": "CACI International Inc",
-            "industry": "Information Technology Services",
-            "sector": "Technology",
-            "market_cap": 13010468864,
+            "ticker": "GD",
+            "name": "General Dynamics Corporation",
+            "industry": "Aerospace & Defense",
+            "sector": "Industrials",
             "exchange": "NYQ",
             "country": "United States",
-            "currency": "USD",
-            "website": "https://www.caci.com",
-            "description": "CACI International Inc, through its subsidiaries, provides expertise and technology solutions in the United States, the United Kingdom, rest of Europe, and internationally. The company offers control,"
-          },
-          "news": [
-            {
-              "headline": "",
-              "summary": "",
-              "source": "",
-              "url": "",
-              "datetime": "1969-12-31T17:00:00"
-            },
-            {
-              "headline": "",
-              "summary": "",
-              "source": "",
-              "url": "",
-              "datetime": "1969-12-31T17:00:00"
-            },
-            {
-              "headline": "",
-              "summary": "",
-              "source": "",
-              "url": "",
-              "datetime": "1969-12-31T17:00:00"
-            }
-          ]
+            "employees": 117000,
+            "market_cap": 93553516544,
+            "market_cap_formatted": "$93.55B",
+            "enterprise_value": 100769456128,
+            "enterprise_value_formatted": "$100.77B",
+            "pe_ratio": 22.42,
+            "forward_pe": 21.54,
+            "price_to_book": 3.82,
+            "price_to_sales": 1.82,
+            "revenue": 51508998144,
+            "revenue_formatted": "$51.51B",
+            "profit_margin": 8.18,
+            "operating_margin": 10.46,
+            "roe": 17.78,
+            "roa": 5.8,
+            "debt_to_equity": 40.42,
+            "current_ratio": 1.4,
+            "revenue_growth": 10.6,
+            "earnings_growth": 15.8,
+            "beta": 0.4,
+            "analyst_rating": "2.1 - Buy",
+            "target_price": 379.17,
+            "recommendation": "BUY"
+          }
         },
         "success": true
       }

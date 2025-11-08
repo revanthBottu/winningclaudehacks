@@ -23,13 +23,13 @@ class StockDataService:
     
     def get_stock_quote(self, ticker: str) -> Optional[Dict]:
         """
-        Get current stock quote for a ticker
+        Get current stock quote for a ticker with extended metrics
         
         Args:
             ticker: Stock ticker symbol (e.g., 'AAPL', 'TSLA')
             
         Returns:
-            Dict with current price, change, percent change, etc.
+            Dict with current price, change, volume, and technical indicators
         """
         try:
             stock = yf.Ticker(ticker.upper())
@@ -46,6 +46,7 @@ class StockDataService:
                 open_price = hist['Open'].iloc[-1]
                 high_price = hist['High'].iloc[-1]
                 low_price = hist['Low'].iloc[-1]
+                volume = hist['Volume'].iloc[-1]
                 prev_close = info.get('previousClose', open_price)
                 
                 change = current_price - prev_close
@@ -58,6 +59,11 @@ class StockDataService:
                 high_price = info.get('dayHigh', 0)
                 low_price = info.get('dayLow', 0)
                 open_price = info.get('open', 0)
+                volume = info.get('volume', 0)
+            
+            # Get 52-week range
+            fifty_two_week_low = info.get('fiftyTwoWeekLow', 0)
+            fifty_two_week_high = info.get('fiftyTwoWeekHigh', 0)
             
             return {
                 'ticker': ticker.upper(),
@@ -68,6 +74,11 @@ class StockDataService:
                 'low': float(low_price),
                 'open': float(open_price),
                 'previous_close': float(prev_close),
+                'volume': int(volume),
+                'avg_volume': int(info.get('averageVolume', 0)),
+                'fifty_two_week_low': float(fifty_two_week_low),
+                'fifty_two_week_high': float(fifty_two_week_high),
+                'fifty_two_week_change_percent': float(info.get('52WeekChange', 0) * 100),
                 'timestamp': datetime.now().isoformat()
             }
         
@@ -77,13 +88,13 @@ class StockDataService:
     
     def get_company_profile(self, ticker: str) -> Optional[Dict]:
         """
-        Get company profile information
+        Get comprehensive company profile and financial metrics
         
         Args:
             ticker: Stock ticker symbol
             
         Returns:
-            Dict with company name, industry, market cap, etc.
+            Dict with company details, valuation metrics, and financial health indicators
         """
         try:
             stock = yf.Ticker(ticker.upper())
@@ -92,59 +103,68 @@ class StockDataService:
             if not info:
                 return None
             
+            # Helper to safely format large numbers
+            def format_large_num(num):
+                if num is None or num == 0:
+                    return "N/A"
+                if num >= 1e12:
+                    return f"${num/1e12:.2f}T"
+                elif num >= 1e9:
+                    return f"${num/1e9:.2f}B"
+                elif num >= 1e6:
+                    return f"${num/1e6:.2f}M"
+                else:
+                    return f"${num:,.0f}"
+            
+            market_cap = info.get('marketCap', 0)
+            enterprise_value = info.get('enterpriseValue', 0)
+            
             return {
                 'ticker': ticker.upper(),
                 'name': info.get('longName', info.get('shortName', 'Unknown')),
                 'industry': info.get('industry', 'Unknown'),
                 'sector': info.get('sector', 'Unknown'),
-                'market_cap': info.get('marketCap', 0),
                 'exchange': info.get('exchange', 'Unknown'),
                 'country': info.get('country', 'Unknown'),
-                'currency': info.get('currency', 'USD'),
-                'website': info.get('website', ''),
-                'description': info.get('longBusinessSummary', '')[:200]  # First 200 chars
+                'employees': info.get('fullTimeEmployees', 0),
+                
+                # Valuation metrics
+                'market_cap': market_cap,
+                'market_cap_formatted': format_large_num(market_cap),
+                'enterprise_value': enterprise_value,
+                'enterprise_value_formatted': format_large_num(enterprise_value),
+                'pe_ratio': round(info.get('trailingPE', 0), 2) if info.get('trailingPE') else None,
+                'forward_pe': round(info.get('forwardPE', 0), 2) if info.get('forwardPE') else None,
+                'price_to_book': round(info.get('priceToBook', 0), 2) if info.get('priceToBook') else None,
+                'price_to_sales': round(info.get('priceToSalesTrailing12Months', 0), 2) if info.get('priceToSalesTrailing12Months') else None,
+                
+                # Financial health
+                'revenue': info.get('totalRevenue', 0),
+                'revenue_formatted': format_large_num(info.get('totalRevenue', 0)),
+                'profit_margin': round(info.get('profitMargins', 0) * 100, 2) if info.get('profitMargins') else None,
+                'operating_margin': round(info.get('operatingMargins', 0) * 100, 2) if info.get('operatingMargins') else None,
+                'roe': round(info.get('returnOnEquity', 0) * 100, 2) if info.get('returnOnEquity') else None,
+                'roa': round(info.get('returnOnAssets', 0) * 100, 2) if info.get('returnOnAssets') else None,
+                'debt_to_equity': round(info.get('debtToEquity', 0), 2) if info.get('debtToEquity') else None,
+                'current_ratio': round(info.get('currentRatio', 0), 2) if info.get('currentRatio') else None,
+                
+                # Growth & Performance
+                'revenue_growth': round(info.get('revenueGrowth', 0) * 100, 2) if info.get('revenueGrowth') else None,
+                'earnings_growth': round(info.get('earningsGrowth', 0) * 100, 2) if info.get('earningsGrowth') else None,
+                'beta': round(info.get('beta', 0), 2) if info.get('beta') else None,
+                
+                # Analyst metrics
+                'analyst_rating': info.get('averageAnalystRating', 'N/A'),
+                'target_price': round(info.get('targetMeanPrice', 0), 2) if info.get('targetMeanPrice') else None,
+                'recommendation': info.get('recommendationKey', 'none').upper(),
             }
         
         except Exception:
             return None
     
-    def get_stock_news(self, ticker: str, limit: int = 5) -> List[Dict]:
-        """
-        Get recent news for a stock
-        
-        Args:
-            ticker: Stock ticker symbol
-            limit: Number of news items to return
-            
-        Returns:
-            List of news articles
-        """
-        try:
-            stock = yf.Ticker(ticker.upper())
-            news = stock.news
-            
-            if not news:
-                return []
-            
-            # Return limited number of articles
-            articles = []
-            for item in news[:limit]:
-                articles.append({
-                    'headline': item.get('title', ''),
-                    'summary': item.get('summary', '')[:200],  # First 200 chars
-                    'source': item.get('publisher', ''),
-                    'url': item.get('link', ''),
-                    'datetime': datetime.fromtimestamp(item.get('providerPublishTime', 0)).isoformat()
-                })
-            
-            return articles
-        
-        except Exception:
-            return []
-    
     def get_stock_data_full(self, ticker: str) -> Dict:
         """
-        Get comprehensive stock data: quote + profile + news
+        Get comprehensive stock data: quote + profile (no news articles)
         
         Args:
             ticker: Stock ticker symbol
@@ -158,8 +178,7 @@ class StockDataService:
             'ticker': ticker.upper(),
             'success': False,
             'quote': None,
-            'profile': None,
-            'news': []
+            'profile': None
         }
         
         # Get quote
@@ -177,12 +196,6 @@ class StockDataService:
         if profile:
             result['profile'] = profile
             print(f"    ✓ Profile: {profile['name']}")
-        
-        # Get news
-        news = self.get_stock_news(ticker, limit=3)
-        if news:
-            result['news'] = news
-            print(f"    ✓ News: {len(news)} articles")
         
         return result
     

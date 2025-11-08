@@ -28,7 +28,7 @@ def test_article_analysis():
     Test the complete article analysis pipeline
     """
     # Test market
-    market_title = "When will the Government shutdown end?"
+    market_title = "# of views of next MrBeast video on day 1?"
     
     print("=" * 80)
     print(f"TESTING ARTICLE ANALYSIS PIPELINE")

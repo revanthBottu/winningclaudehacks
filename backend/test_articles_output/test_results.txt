@@ -2,55 +2,55 @@
 ARTICLE ANALYSIS PIPELINE TEST RESULTS
 ================================================================================
 
-Market Title: When will the Government shutdown end?
-Test Date: 2025-11-08 16:26:56
+Market Title: # of views of next MrBeast video on day 1?
+Test Date: 2025-11-08 16:52:00
 
 ================================================================================
 
 STEP 1: WEB SEARCH RESULTS
 --------------------------------------------------------------------------------
-Query: When will the Government shutdown end?
+Query: # of views of next MrBeast video on day 1?
 Articles found: 10
 
-1. When will the 2025 government shutdown end? When was longest shutdown?
-   Source: Usatoday
-   URL: https://www.usatoday.com/story/news/2025/11/04/when-will-the-2025-government-shutdown-end-when-was-longest-shutdown/87085371007/
-
-2. Talks to end government shutdown intensify | AP News
-   Source: Associated Press
-   URL: https://apnews.com/article/longest-government-shutdown-trump-schumer-elections-183a80e0bb9ab6a2ee6ddd5e8367f100
-
-3. Senate holds rare Saturday session aimed at ending shutdown
-   Source: Cbsnews
-   URL: https://www.cbsnews.com/live-updates/government-shutdown-latest-senate-weekend-session/
-
-4. Four ways the US government shutdown could end - BBC
+1. MrBeast reveals he made $250,000 from X video - BBC News
    Source: BBC
-   URL: https://www.bbc.com/news/articles/cdr6pnky7vyo
+   URL: https://www.bbc.com/news/technology-68061020.amp
 
-5. US government shutdown likely to end this week, White House adviser ...
-   Source: Reuters
-   URL: https://www.reuters.com/world/us/us-government-shutdown-likely-end-this-week-white-house-adviser-hassett-says-2025-10-20/
-
-6. When will the government shutdown end? Here's how it works.
-   Source: Usatoday
-   URL: https://www.usatoday.com/story/news/politics/2025/11/07/government-shutdown-end-when-how/87143467007/
-
-7. Government shutdown prompts FAA to float flight cancellations as Senate ...
+2. Election Day 2025 live updates as voters weigh in on key state and ...
    Source: Cbsnews
-   URL: https://www.cbsnews.com/live-updates/government-shutdown-latest-trump-senate-republicans-longest-impasse-in-history/
+   URL: https://www.cbsnews.com/live-updates/election-day-2025-voting-results/
 
-8. When will the government reopen? Deal to end shutdown emerges; latest
-   Source: Usatoday
-   URL: https://www.usatoday.com/story/news/2025/11/06/when-will-the-government-reopen-end-government-shutdown-2025-latest-updates-vote-to-reopen-shutdown/87128730007/
+3. What's Next for MrBeast? Class Consciousness.
+   Source: New York Times
+   URL: https://www.nytimes.com/2025/02/06/arts/television/mrbeast-beast-games-reality-tv-youtube.html
 
-9. 2025 government shutdown update: Flight cuts coming, next Senate vote
+4. MrBeast burning house YouTube competition video draws backlash
    Source: Usatoday
-   URL: https://www.usatoday.com/story/news/politics/2025/11/06/2025-government-shutdown-update-flight-cuts-coming-next-senate-vote/87121165007/
+   URL: https://www.usatoday.com/story/entertainment/celebrities/2025/09/30/mrbeast-burning-house-video-controversy/86435344007/
 
-10. When will government shutdown end? Latest updates, odds on next Senate ...
+5. Video Behind the staggering success of YouTube superstar MrBeast
+   Source: Abcnews.Go
+   URL: https://abcnews.go.com/Nightline/video/staggering-success-youtube-superstar-mrbeast-118726481
+
+6. YouTube Star MrBeast Is Building an Entertainment Empire - Bloomberg
+   Source: Bloomberg
+   URL: https://www.bloomberg.com/news/features/2025-09-22/youtube-star-mrbeast-is-building-an-entertainment-empire
+
+7. MrBeast's Amazon competition show, 'Beast Games,' is here. What to know.
+   Source: Nbcnews
+   URL: https://www.nbcnews.com/pop-culture/beast-games-amazon-prime-mrbeast-reality-show-premieres-rcna184009
+
+8. YouTuber MrBeast sparks controversy by filming at Mexico's ...
+   Source: CNN
+   URL: https://www.cnn.com/2025/05/14/americas/youtuber-mrbeast-controversy-mexico-archaeological-sites-intl-latam
+
+9. MrBeast buzz risks being new media's old story | Reuters
+   Source: Reuters
+   URL: https://www.reuters.com/breakingviews/mrbeast-buzz-risks-being-new-medias-old-story-2025-02-28/
+
+10. Disneyland says MrBeast's viral date video was after-hours experience
    Source: Usatoday
-   URL: https://www.usatoday.com/story/news/2025/11/05/when-will-government-shutdown-end-2025-live-updates-will-next-senate-vote-today-to-reopen-polymarket/87102336007/
+   URL: https://www.usatoday.com/story/entertainment/celebrities/2025/06/12/mrbeast-disneyland-disney-date/84150017007/
 
 
 ================================================================================
@@ -58,37 +58,36 @@ Articles found: 10
 STEP 2: ARTICLE EXTRACTION RESULTS
 --------------------------------------------------------------------------------
 
-Article 1: When will the 2025 government shutdown end? When was longest shutdown?
-  Source: Usatoday
-  URL: https://www.usatoday.com/story/news/2025/11/04/when-will-the-2025-government-shutdown-end-when-was-longest-shutdown/87085371007/
-  Date: N/A
-  ✓ Successfully extracted 1272 words
-  ✓ Saved to: test_articles_output/articles\When will the 2025 government shutdown end_ When was longest shutdown.txt
-
-Article 2: Talks to end government shutdown intensify | AP News
-  Source: Associated Press
-  URL: https://apnews.com/article/longest-government-shutdown-trump-schumer-elections-183a80e0bb9ab6a2ee6ddd5e8367f100
-  Date: N/A
-  ✓ Successfully extracted 1237 words
-  ✓ Saved to: test_articles_output/articles\Talks to end government shutdown intensify _ AP News.txt
-
-Article 3: Senate holds rare Saturday session aimed at ending shutdown
-  Source: Cbsnews
-  URL: https://www.cbsnews.com/live-updates/government-shutdown-latest-senate-weekend-session/
-  Date: N/A
-  ✓ Successfully extracted 2798 words
-  ✓ Saved to: test_articles_output/articles\Senate holds rare Saturday session aimed at ending shutdown.txt
-
-Article 4: Four ways the US government shutdown could end - BBC
+Article 1: MrBeast reveals he made $250,000 from X video - BBC News
   Source: BBC
-  URL: https://www.bbc.com/news/articles/cdr6pnky7vyo
+  URL: https://www.bbc.com/news/technology-68061020.amp
   Date: N/A
-  ✓ Successfully extracted 1165 words
-  ✓ Saved to: test_articles_output/articles\Four ways the US government shutdown could end - BBC.txt
+  ✓ Successfully extracted 900 words
+  ✓ Saved to: test_articles_output/articles\MrBeast reveals he made $250,000 from X video - BBC News.txt
 
-Article 5: US government shutdown likely to end this week, White House adviser ...
-  Source: Reuters
-  URL: https://www.reuters.com/world/us/us-government-shutdown-likely-end-this-week-white-house-adviser-hassett-says-2025-10-20/
+Article 2: Election Day 2025 live updates as voters weigh in on key state and ...
+  Source: Cbsnews
+  URL: https://www.cbsnews.com/live-updates/election-day-2025-voting-results/
+  Date: N/A
+  ✓ Successfully extracted 10311 words
+  ✓ Saved to: test_articles_output/articles\Election Day 2025 live updates as voters weigh in on key state and ....txt
+
+Article 3: What's Next for MrBeast? Class Consciousness.
+  Source: New York Times
+  URL: https://www.nytimes.com/2025/02/06/arts/television/mrbeast-beast-games-reality-tv-youtube.html
+  Date: N/A
+  ✗ Error: Could not extract article content
+
+Article 4: MrBeast burning house YouTube competition video draws backlash
+  Source: Usatoday
+  URL: https://www.usatoday.com/story/entertainment/celebrities/2025/09/30/mrbeast-burning-house-video-controversy/86435344007/
+  Date: N/A
+  ✓ Successfully extracted 649 words
+  ✓ Saved to: test_articles_output/articles\MrBeast burning house YouTube competition video draws backlash.txt
+
+Article 5: Video Behind the staggering success of YouTube superstar MrBeast
+  Source: Abcnews.Go
+  URL: https://abcnews.go.com/Nightline/video/staggering-success-youtube-superstar-mrbeast-118726481
   Date: N/A
   ✗ Error: Could not extract article content
 

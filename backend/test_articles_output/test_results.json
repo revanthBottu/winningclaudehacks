@@ -1,71 +1,71 @@
 {
   "test_info": {
-    "market_title": "When will the Government shutdown end?",
-    "timestamp": "2025-11-08T16:26:56.379374",
+    "market_title": "# of views of next MrBeast video on day 1?",
+    "timestamp": "2025-11-08T16:52:00.397649",
     "test_purpose": "Test complete pipeline: Web Search -> Article Extraction"
   },
   "step_1_search": {
-    "query": "When will the Government shutdown end?",
+    "query": "# of views of next MrBeast video on day 1?",
     "articles_found": [
       {
-        "title": "When will the 2025 government shutdown end? When was longest shutdown?",
-        "url": "https://www.usatoday.com/story/news/2025/11/04/when-will-the-2025-government-shutdown-end-when-was-longest-shutdown/87085371007/",
-        "source": "Usatoday",
-        "snippet": "Here's a look at the ongoing shutdown and the nation's history of shutdowns. When did the 2025 government shutdown start? The 2025 federal government shutdown began on Oct. 1."
-      },
-      {
-        "title": "Talks to end government shutdown intensify | AP News",
-        "url": "https://apnews.com/article/longest-government-shutdown-trump-schumer-elections-183a80e0bb9ab6a2ee6ddd5e8367f100",
-        "source": "Associated Press",
-        "snippet": "Signs of a potential end to the government shutdown are intensifying with behind-the-scenes talks. They come as the federal closure, now in its 35th day, is on track to become the longest ever, disrup"
-      },
-      {
-        "title": "Senate holds rare Saturday session aimed at ending shutdown",
-        "url": "https://www.cbsnews.com/live-updates/government-shutdown-latest-senate-weekend-session/",
-        "source": "Cbsnews",
-        "snippet": "Senators convened for a rare Saturday session aimed at ending the government shutdown, with no signs of an imminent breakthrough."
-      },
-      {
-        "title": "Four ways the US government shutdown could end - BBC",
-        "url": "https://www.bbc.com/news/articles/cdr6pnky7vyo",
+        "title": "MrBeast reveals he made $250,000 from X video - BBC News",
+        "url": "https://www.bbc.com/news/technology-68061020.amp",
         "source": "BBC",
-        "snippet": "Welcome to the shutdown, 2025 edition. On Tuesday evening, the US Senate was unable to pass a spending bill that would have kept the US government funded, and for the first time in nearly seven ..."
+        "snippet": "The world's most popular YouTuber, MrBeast, has revealed he made more than $250,000 (£197,000) from posting a video on X, formerly known as Twitter."
       },
       {
-        "title": "US government shutdown likely to end this week, White House adviser ...",
-        "url": "https://www.reuters.com/world/us/us-government-shutdown-likely-end-this-week-white-house-adviser-hassett-says-2025-10-20/",
-        "source": "Reuters",
-        "snippet": "The 20-day U.S. federal government shutdown is likely to end this week, White House economic adviser Kevin Hassett said on Monday."
-      },
-      {
-        "title": "When will the government shutdown end? Here's how it works.",
-        "url": "https://www.usatoday.com/story/news/politics/2025/11/07/government-shutdown-end-when-how/87143467007/",
-        "source": "Usatoday",
-        "snippet": "The Senate is expected to vote on legislation that could potentially end the government shutdown when it reconvenes on Friday, Nov. 7."
-      },
-      {
-        "title": "Government shutdown prompts FAA to float flight cancellations as Senate ...",
-        "url": "https://www.cbsnews.com/live-updates/government-shutdown-latest-trump-senate-republicans-longest-impasse-in-history/",
+        "title": "Election Day 2025 live updates as voters weigh in on key state and ...",
+        "url": "https://www.cbsnews.com/live-updates/election-day-2025-voting-results/",
         "source": "Cbsnews",
-        "snippet": "Bipartisan Senate talks aimed at ending the government shutdown continued as both parties grappled with the fallout from Tuesday's elections, and the FAA said it would cut airline capacity in ..."
+        "snippet": "Candidates from different wings of the Democratic Party won key races on Election Day 2025 in the biggest test since President Trump's victory last year."
       },
       {
-        "title": "When will the government reopen? Deal to end shutdown emerges; latest",
-        "url": "https://www.usatoday.com/story/news/2025/11/06/when-will-the-government-reopen-end-government-shutdown-2025-latest-updates-vote-to-reopen-shutdown/87128730007/",
-        "source": "Usatoday",
-        "snippet": "The Senate returned today but did not vote on a House-backed bill to end the shutdown and reopen the government. The bill has failed 14 times in the Senate, last voted on Nov. 4, 2025."
+        "title": "What's Next for MrBeast? Class Consciousness.",
+        "url": "https://www.nytimes.com/2025/02/06/arts/television/mrbeast-beast-games-reality-tv-youtube.html",
+        "source": "New York Times",
+        "snippet": "On YouTube, he's long prompted people to do extreme tasks for money. But on his new reality show and in social media posts, MrBeast is showing a new motivation."
       },
       {
-        "title": "2025 government shutdown update: Flight cuts coming, next Senate vote",
-        "url": "https://www.usatoday.com/story/news/politics/2025/11/06/2025-government-shutdown-update-flight-cuts-coming-next-senate-vote/87121165007/",
+        "title": "MrBeast burning house YouTube competition video draws backlash",
+        "url": "https://www.usatoday.com/story/entertainment/celebrities/2025/09/30/mrbeast-burning-house-video-controversy/86435344007/",
         "source": "Usatoday",
-        "snippet": "An end date for the government shutdown is still unclear as it enters its 37th day on Thursday, Nov. 6."
+        "snippet": "MrBeast is one of the most-watched creators on the website, garnering millions of views on each video. Saturday's video currently stands at nearly 53 million views."
       },
       {
-        "title": "When will government shutdown end? Latest updates, odds on next Senate ...",
-        "url": "https://www.usatoday.com/story/news/2025/11/05/when-will-government-shutdown-end-2025-live-updates-will-next-senate-vote-today-to-reopen-polymarket/87102336007/",
+        "title": "Video Behind the staggering success of YouTube superstar MrBeast",
+        "url": "https://abcnews.go.com/Nightline/video/staggering-success-youtube-superstar-mrbeast-118726481",
+        "source": "Abcnews.Go",
+        "snippet": "Behind the staggering success of YouTube superstar MrBeast At 26, Mr. Beast, whose real name is Jimmy Donaldson, is the most-watched person on YouTube, with over 360 million subscribers."
+      },
+      {
+        "title": "YouTube Star MrBeast Is Building an Entertainment Empire - Bloomberg",
+        "url": "https://www.bloomberg.com/news/features/2025-09-22/youtube-star-mrbeast-is-building-an-entertainment-empire",
+        "source": "Bloomberg",
+        "snippet": "MrBeast on His Quest to Turn YouTube Fame Into an Entertainment Empire The master of viral videos now has a CEO to rein in spending on Lambos—and give his \"banger content\" an even wider reach."
+      },
+      {
+        "title": "MrBeast's Amazon competition show, 'Beast Games,' is here. What to know.",
+        "url": "https://www.nbcnews.com/pop-culture/beast-games-amazon-prime-mrbeast-reality-show-premieres-rcna184009",
+        "source": "Nbcnews",
+        "snippet": "Amazon's big bet on one of YouTube's most popular — and increasingly contentious — personalities is here. Jimmy \"MrBeast\" Donaldson's reality series, \"Beast Games,\" debuted ..."
+      },
+      {
+        "title": "YouTuber MrBeast sparks controversy by filming at Mexico's ...",
+        "url": "https://www.cnn.com/2025/05/14/americas/youtuber-mrbeast-controversy-mexico-archaeological-sites-intl-latam",
+        "source": "CNN",
+        "snippet": "American YouTuber Jimmy Donaldson, better known as MrBeast, has ignited a firestorm in Mexico after filming a video at several of the country's most protected archaeological sites, sparking ..."
+      },
+      {
+        "title": "MrBeast buzz risks being new media's old story | Reuters",
+        "url": "https://www.reuters.com/breakingviews/mrbeast-buzz-risks-being-new-medias-old-story-2025-02-28/",
+        "source": "Reuters",
+        "snippet": "YouTube sensation MrBeast, best known for beloved-by-kids viral videos in which he gives away bundles of cash, now wants some for himself. His business is seeking to raise maybe $200 million ..."
+      },
+      {
+        "title": "Disneyland says MrBeast's viral date video was after-hours experience",
+        "url": "https://www.usatoday.com/story/entertainment/celebrities/2025/06/12/mrbeast-disneyland-disney-date/84150017007/",
         "source": "Usatoday",
-        "snippet": "How much longer will government shutdown 2025 last? See live updates, Polymarket odds on when it will end and the next Senate vote today to reopen"
+        "snippet": "MrBeast's viral date at the theme park was held as part of an after-hours experience. Variations of the experience are available to the public."
       }
     ]
   },
@@ -73,54 +73,53 @@
     "results": [
       {
         "article": {
-          "title": "When will the 2025 government shutdown end? When was longest shutdown?",
-          "url": "https://www.usatoday.com/story/news/2025/11/04/when-will-the-2025-government-shutdown-end-when-was-longest-shutdown/87085371007/",
-          "source": "Usatoday",
-          "snippet": "Here's a look at the ongoing shutdown and the nation's history of shutdowns. When did the 2025 government shutdown start? The 2025 federal government shutdown began on Oct. 1."
-        },
-        "success": true,
-        "word_count": 1272,
-        "saved_to": "test_articles_output/articles\\When will the 2025 government shutdown end_ When was longest shutdown.txt"
-      },
-      {
-        "article": {
-          "title": "Talks to end government shutdown intensify | AP News",
-          "url": "https://apnews.com/article/longest-government-shutdown-trump-schumer-elections-183a80e0bb9ab6a2ee6ddd5e8367f100",
-          "source": "Associated Press",
-          "snippet": "Signs of a potential end to the government shutdown are intensifying with behind-the-scenes talks. They come as the federal closure, now in its 35th day, is on track to become the longest ever, disrup"
-        },
-        "success": true,
-        "word_count": 1237,
-        "saved_to": "test_articles_output/articles\\Talks to end government shutdown intensify _ AP News.txt"
-      },
-      {
-        "article": {
-          "title": "Senate holds rare Saturday session aimed at ending shutdown",
-          "url": "https://www.cbsnews.com/live-updates/government-shutdown-latest-senate-weekend-session/",
-          "source": "Cbsnews",
-          "snippet": "Senators convened for a rare Saturday session aimed at ending the government shutdown, with no signs of an imminent breakthrough."
-        },
-        "success": true,
-        "word_count": 2798,
-        "saved_to": "test_articles_output/articles\\Senate holds rare Saturday session aimed at ending shutdown.txt"
-      },
-      {
-        "article": {
-          "title": "Four ways the US government shutdown could end - BBC",
-          "url": "https://www.bbc.com/news/articles/cdr6pnky7vyo",
+          "title": "MrBeast reveals he made $250,000 from X video - BBC News",
+          "url": "https://www.bbc.com/news/technology-68061020.amp",
           "source": "BBC",
-          "snippet": "Welcome to the shutdown, 2025 edition. On Tuesday evening, the US Senate was unable to pass a spending bill that would have kept the US government funded, and for the first time in nearly seven ..."
+          "snippet": "The world's most popular YouTuber, MrBeast, has revealed he made more than $250,000 (£197,000) from posting a video on X, formerly known as Twitter."
         },
         "success": true,
-        "word_count": 1165,
-        "saved_to": "test_articles_output/articles\\Four ways the US government shutdown could end - BBC.txt"
+        "word_count": 900,
+        "saved_to": "test_articles_output/articles\\MrBeast reveals he made $250,000 from X video - BBC News.txt"
       },
       {
         "article": {
-          "title": "US government shutdown likely to end this week, White House adviser ...",
-          "url": "https://www.reuters.com/world/us/us-government-shutdown-likely-end-this-week-white-house-adviser-hassett-says-2025-10-20/",
-          "source": "Reuters",
-          "snippet": "The 20-day U.S. federal government shutdown is likely to end this week, White House economic adviser Kevin Hassett said on Monday."
+          "title": "Election Day 2025 live updates as voters weigh in on key state and ...",
+          "url": "https://www.cbsnews.com/live-updates/election-day-2025-voting-results/",
+          "source": "Cbsnews",
+          "snippet": "Candidates from different wings of the Democratic Party won key races on Election Day 2025 in the biggest test since President Trump's victory last year."
+        },
+        "success": true,
+        "word_count": 10311,
+        "saved_to": "test_articles_output/articles\\Election Day 2025 live updates as voters weigh in on key state and ....txt"
+      },
+      {
+        "article": {
+          "title": "What's Next for MrBeast? Class Consciousness.",
+          "url": "https://www.nytimes.com/2025/02/06/arts/television/mrbeast-beast-games-reality-tv-youtube.html",
+          "source": "New York Times",
+          "snippet": "On YouTube, he's long prompted people to do extreme tasks for money. But on his new reality show and in social media posts, MrBeast is showing a new motivation."
+        },
+        "success": false,
+        "error": "Could not extract article content"
+      },
+      {
+        "article": {
+          "title": "MrBeast burning house YouTube competition video draws backlash",
+          "url": "https://www.usatoday.com/story/entertainment/celebrities/2025/09/30/mrbeast-burning-house-video-controversy/86435344007/",
+          "source": "Usatoday",
+          "snippet": "MrBeast is one of the most-watched creators on the website, garnering millions of views on each video. Saturday's video currently stands at nearly 53 million views."
+        },
+        "success": true,
+        "word_count": 649,
+        "saved_to": "test_articles_output/articles\\MrBeast burning house YouTube competition video draws backlash.txt"
+      },
+      {
+        "article": {
+          "title": "Video Behind the staggering success of YouTube superstar MrBeast",
+          "url": "https://abcnews.go.com/Nightline/video/staggering-success-youtube-superstar-mrbeast-118726481",
+          "source": "Abcnews.Go",
+          "snippet": "Behind the staggering success of YouTube superstar MrBeast At 26, Mr. Beast, whose real name is Jimmy Donaldson, is the most-watched person on YouTube, with over 360 million subscribers."
         },
         "success": false,
         "error": "Could not extract article content"

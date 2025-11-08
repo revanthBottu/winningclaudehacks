@@ -1,90 +1,76 @@
 {
   "test_info": {
-    "market_title": "When will the Government shutdown end?",
-    "timestamp": "2025-11-08T16:41:54.995218",
+    "market_title": "# of views of next MrBeast video on day 1?",
+    "timestamp": "2025-11-08T16:52:19.383042",
     "test_purpose": "Test complete pipeline: Claude -> Finnhub API"
   },
   "step_1_prompt": {
-    "prompt": "You are a financial research assistant with web search capabilities. Given a Polymarket title, identify publicly traded stocks affected by this prediction.\n\nPolymarket Title: \"When will the Government shutdown end?\"\n\nCRITICAL REQUIREMENTS:\n1. Only publicly traded companies (real tickers)\n2. Verify tickers are currently trading\n3. Direct impact on stock price (not tangential)\n4. Major companies (market cap >$1B preferred)\n\nProvide JSON in this exact format (MINIMAL fields only):\n\n{\n  \"market_title\": \"When will the Government shutdown end?\",\n  \"stocks\": [\n    {\n      \"ticker\": \"SYMBOL\",\n      \"company\": \"Company Name\",\n      \"exchange\": \"NYSE/NASDAQ\",\n      \"impact\": \"positive/negative/neutral\",\n      \"relevance\": \"brief 1-line reason\"\n    }\n  ]\n}\n\nFind 5-10 most impacted stocks. NO detailed analysis, NO market caps - just ticker/company/impact/brief relevance.\nReturn ONLY valid JSON.",
-    "length": 895
+    "prompt": "You are a financial research assistant with web search capabilities. Given a Polymarket title, identify publicly traded stocks affected by this prediction.\\n\\nPolymarket Title: \"# of views of next MrBeast video on day 1?\"\\n\\nCRITICAL REQUIREMENTS:\\n1. Only publicly traded companies (real tickers)\\n2. Verify tickers are currently trading\\n3. Direct impact on stock price (not tangential)\\n4. Major companies (market cap >$1B preferred)\\n\\nProvide JSON in this exact format (MINIMAL fields only):\\n\\n{\\n  \"market_title\": \"# of views of next MrBeast video on day 1?\",\\n  \"stocks\": [\\n    {\\n      \"ticker\": \"SYMBOL\",\\n      \"company\": \"Company Name\",\\n      \"exchange\": \"NYSE/NASDAQ\",\\n      \"impact\": \"positive/negative/neutral\",\\n      \"relevance\": \"brief 1-line reason\"\\n    }\\n  ]\\n}\\n\\nFind 5-10 most impacted stocks. NO detailed analysis, NO market caps - just ticker/company/impact/brief relevance.\\nReturn ONLY valid JSON.",
+    "length": 929
   },
   "step_2_claude": {
-    "raw_response": "{\n  \"market_title\": \"When will the Government shutdown end?\",\n  \"stocks\": [\n    {\n      \"ticker\": \"BA\",\n      \"company\": \"Boeing\",\n      \"exchange\": \"NYSE\",\n      \"impact\": \"negative\", \n      \"relevance\": \"Major defense contractor dependent on government contracts\"\n    },\n    {\n      \"ticker\": \"LMT\", \n      \"company\": \"Lockheed Martin\",\n      \"exchange\": \"NYSE\",\n      \"impact\": \"negative\",\n      \"relevance\": \"Government defense spending disrupted during shutdown\"\n    },\n    {\n      \"ticker\": \"RTX\",\n      \"company\": \"Raytheon Technologies\", \n      \"exchange\": \"NYSE\", \n      \"impact\": \"negative\",\n      \"relevance\": \"Government aerospace and defense contracts at risk\"\n    },\n    {\n      \"ticker\": \"AMZN\",\n      \"company\": \"Amazon\",\n      \"exchange\": \"NASDAQ\", \n      \"impact\": \"negative\",\n      \"relevance\": \"Government cloud services and federal procurement affected\"\n    },\n    {\n      \"ticker\": \"GD\",\n      \"company\": \"General Dynamics\",\n      \"exchange\": \"NYSE\",\n      \"impact\": \"negative\", \n      \"relevance\": \"Military and government technology contracts disrupted\"\n    }\n  ]\n}",
+    "raw_response": "{\n  \"market_title\": \"# of views of next MrBeast video on day 1?\",\n  \"stocks\": [\n    {\n      \"ticker\": \"GOOG\",\n      \"company\": \"Alphabet Inc\",\n      \"exchange\": \"NASDAQ\",\n      \"impact\": \"positive\",\n      \"relevance\": \"YouTube platform hosting viral content\"\n    },\n    {\n      \"ticker\": \"META\",\n      \"company\": \"Meta Platforms\",\n      \"exchange\": \"NASDAQ\", \n      \"impact\": \"neutral\",\n      \"relevance\": \"Social media sharing platform\"\n    },\n    {\n      \"ticker\": \"SNAP\",\n      \"company\": \"Snap Inc\",\n      \"exchange\": \"NYSE\",\n      \"impact\": \"neutral\", \n      \"relevance\": \"Social media content distribution\"\n    },\n    {\n      \"ticker\": \"DISCA\",\n      \"company\": \"Discovery Inc\",\n      \"exchange\": \"NASDAQ\",\n      \"impact\": \"neutral\",\n      \"relevance\": \"Digital media and content platforms\"\n    }\n  ]\n}",
     "parsed_data": {
-      "market_title": "When will the Government shutdown end?",
+      "market_title": "# of views of next MrBeast video on day 1?",
       "stocks": [
         {
-          "ticker": "BA",
-          "company": "Boeing",
-          "exchange": "NYSE",
-          "impact": "negative",
-          "relevance": "Major defense contractor dependent on government contracts"
-        },
-        {
-          "ticker": "LMT",
-          "company": "Lockheed Martin",
-          "exchange": "NYSE",
-          "impact": "negative",
-          "relevance": "Government defense spending disrupted during shutdown"
-        },
-        {
-          "ticker": "RTX",
-          "company": "Raytheon Technologies",
-          "exchange": "NYSE",
-          "impact": "negative",
-          "relevance": "Government aerospace and defense contracts at risk"
-        },
-        {
-          "ticker": "AMZN",
-          "company": "Amazon",
+          "ticker": "GOOG",
+          "company": "Alphabet Inc",
           "exchange": "NASDAQ",
-          "impact": "negative",
-          "relevance": "Government cloud services and federal procurement affected"
+          "impact": "positive",
+          "relevance": "YouTube platform hosting viral content"
         },
         {
-          "ticker": "GD",
-          "company": "General Dynamics",
+          "ticker": "META",
+          "company": "Meta Platforms",
+          "exchange": "NASDAQ",
+          "impact": "neutral",
+          "relevance": "Social media sharing platform"
+        },
+        {
+          "ticker": "SNAP",
+          "company": "Snap Inc",
           "exchange": "NYSE",
-          "impact": "negative",
-          "relevance": "Military and government technology contracts disrupted"
+          "impact": "neutral",
+          "relevance": "Social media content distribution"
+        },
+        {
+          "ticker": "DISCA",
+          "company": "Discovery Inc",
+          "exchange": "NASDAQ",
+          "impact": "neutral",
+          "relevance": "Digital media and content platforms"
         }
       ]
     },
     "stocks_found": [
       {
-        "ticker": "BA",
-        "company": "Boeing",
-        "exchange": "NYSE",
-        "impact": "negative",
-        "relevance": "Major defense contractor dependent on government contracts"
-      },
-      {
-        "ticker": "LMT",
-        "company": "Lockheed Martin",
-        "exchange": "NYSE",
-        "impact": "negative",
-        "relevance": "Government defense spending disrupted during shutdown"
-      },
-      {
-        "ticker": "RTX",
-        "company": "Raytheon Technologies",
-        "exchange": "NYSE",
-        "impact": "negative",
-        "relevance": "Government aerospace and defense contracts at risk"
-      },
-      {
-        "ticker": "AMZN",
-        "company": "Amazon",
+        "ticker": "GOOG",
+        "company": "Alphabet Inc",
         "exchange": "NASDAQ",
-        "impact": "negative",
-        "relevance": "Government cloud services and federal procurement affected"
+        "impact": "positive",
+        "relevance": "YouTube platform hosting viral content"
       },
       {
-        "ticker": "GD",
-        "company": "General Dynamics",
+        "ticker": "META",
+        "company": "Meta Platforms",
+        "exchange": "NASDAQ",
+        "impact": "neutral",
+        "relevance": "Social media sharing platform"
+      },
+      {
+        "ticker": "SNAP",
+        "company": "Snap Inc",
         "exchange": "NYSE",
-        "impact": "negative",
-        "relevance": "Military and government technology contracts disrupted"
+        "impact": "neutral",
+        "relevance": "Social media content distribution"
+      },
+      {
+        "ticker": "DISCA",
+        "company": "Discovery Inc",
+        "exchange": "NASDAQ",
+        "impact": "neutral",
+        "relevance": "Digital media and content platforms"
       }
     ]
   },
@@ -92,243 +78,60 @@
     "results": [
       {
         "stock_info": {
-          "ticker": "BA",
-          "company": "Boeing",
-          "exchange": "NYSE",
-          "impact": "negative",
-          "relevance": "Major defense contractor dependent on government contracts"
-        },
-        "finnhub_data": {
-          "ticker": "BA",
-          "success": true,
-          "quote": {
-            "ticker": "BA",
-            "current_price": 194.61,
-            "change": -1.8899999999999864,
-            "percent_change": -0.9618320610686953,
-            "high": 195.8454,
-            "low": 191.49,
-            "open": 195.5,
-            "previous_close": 196.5,
-            "volume": 7821166,
-            "avg_volume": 7741906,
-            "fifty_two_week_low": 128.88,
-            "fifty_two_week_high": 242.69,
-            "fifty_two_week_change_percent": 30.645812,
-            "timestamp": "2025-11-08T16:41:53.950220"
-          },
-          "profile": {
-            "ticker": "BA",
-            "name": "The Boeing Company",
-            "industry": "Aerospace & Defense",
-            "sector": "Industrials",
-            "exchange": "NYQ",
-            "country": "United States",
-            "employees": 172000,
-            "market_cap": 147922190336,
-            "market_cap_formatted": "$147.92B",
-            "enterprise_value": 181353185280,
-            "enterprise_value_formatted": "$181.35B",
-            "pe_ratio": null,
-            "forward_pe": 414.06,
-            "price_to_book": -17.91,
-            "price_to_sales": 1.83,
-            "revenue": 80756998144,
-            "revenue_formatted": "$80.76B",
-            "profit_margin": -12.2,
-            "operating_margin": -20.4,
-            "roe": null,
-            "roa": -3.51,
-            "debt_to_equity": null,
-            "current_ratio": 1.18,
-            "revenue_growth": 30.4,
-            "earnings_growth": null,
-            "beta": 1.17,
-            "analyst_rating": "1.5 - Buy",
-            "target_price": 250.91,
-            "recommendation": "BUY"
-          }
-        },
-        "success": true
-      },
-      {
-        "stock_info": {
-          "ticker": "LMT",
-          "company": "Lockheed Martin",
-          "exchange": "NYSE",
-          "impact": "negative",
-          "relevance": "Government defense spending disrupted during shutdown"
-        },
-        "finnhub_data": {
-          "ticker": "LMT",
-          "success": true,
-          "quote": {
-            "ticker": "LMT",
-            "current_price": 458.35,
-            "change": -10.569999999999993,
-            "percent_change": -2.2541158406551207,
-            "high": 469.405,
-            "low": 456.2,
-            "open": 468.9,
-            "previous_close": 468.92,
-            "volume": 2016488,
-            "avg_volume": 1369303,
-            "fifty_two_week_low": 410.11,
-            "fifty_two_week_high": 576.43,
-            "fifty_two_week_change_percent": -19.669461,
-            "timestamp": "2025-11-08T16:41:54.202245"
-          },
-          "profile": {
-            "ticker": "LMT",
-            "name": "Lockheed Martin Corporation",
-            "industry": "Aerospace & Defense",
-            "sector": "Industrials",
-            "exchange": "NYQ",
-            "country": "United States",
-            "employees": 121000,
-            "market_cap": 106061176832,
-            "market_cap_formatted": "$106.06B",
-            "enterprise_value": 124780183552,
-            "enterprise_value_formatted": "$124.78B",
-            "pe_ratio": 25.51,
-            "forward_pe": 16.31,
-            "price_to_book": 17.06,
-            "price_to_sales": 1.45,
-            "revenue": 73348997120,
-            "revenue_formatted": "$73.35B",
-            "profit_margin": 5.73,
-            "operating_margin": 11.69,
-            "roe": 62.78,
-            "roa": 6.39,
-            "debt_to_equity": 358.99,
-            "current_ratio": 1.13,
-            "revenue_growth": 8.8,
-            "earnings_growth": 2.2,
-            "beta": 0.23,
-            "analyst_rating": "2.6 - Hold",
-            "target_price": 526.88,
-            "recommendation": "HOLD"
-          }
-        },
-        "success": true
-      },
-      {
-        "stock_info": {
-          "ticker": "RTX",
-          "company": "Raytheon Technologies",
-          "exchange": "NYSE",
-          "impact": "negative",
-          "relevance": "Government aerospace and defense contracts at risk"
-        },
-        "finnhub_data": {
-          "ticker": "RTX",
-          "success": true,
-          "quote": {
-            "ticker": "RTX",
-            "current_price": 176.97,
-            "change": 1.8700000000000045,
-            "percent_change": 1.0679611650485463,
-            "high": 177.69,
-            "low": 173.77,
-            "open": 175.26,
-            "previous_close": 175.1,
-            "volume": 2502779,
-            "avg_volume": 4443012,
-            "fifty_two_week_low": 112.27,
-            "fifty_two_week_high": 181.31,
-            "fifty_two_week_change_percent": 42.07611,
-            "timestamp": "2025-11-08T16:41:54.427220"
-          },
-          "profile": {
-            "ticker": "RTX",
-            "name": "RTX Corporation",
-            "industry": "Aerospace & Defense",
-            "sector": "Industrials",
-            "exchange": "NYQ",
-            "country": "United States",
-            "employees": 186000,
-            "market_cap": 237276413952,
-            "market_cap_formatted": "$237.28B",
-            "enterprise_value": 273898405888,
-            "enterprise_value_formatted": "$273.90B",
-            "pe_ratio": 36.34,
-            "forward_pe": 28.96,
-            "price_to_book": 3.68,
-            "price_to_sales": 2.76,
-            "revenue": 85987999744,
-            "revenue_formatted": "$85.99B",
-            "profit_margin": 7.67,
-            "operating_margin": 12.4,
-            "roe": 10.7,
-            "roa": 3.79,
-            "debt_to_equity": 61.31,
-            "current_ratio": 1.07,
-            "revenue_growth": 11.9,
-            "earnings_growth": 29.4,
-            "beta": 0.43,
-            "analyst_rating": "2.0 - Buy",
-            "target_price": 192.06,
-            "recommendation": "BUY"
-          }
-        },
-        "success": true
-      },
-      {
-        "stock_info": {
-          "ticker": "AMZN",
-          "company": "Amazon",
+          "ticker": "GOOG",
+          "company": "Alphabet Inc",
           "exchange": "NASDAQ",
-          "impact": "negative",
-          "relevance": "Government cloud services and federal procurement affected"
+          "impact": "positive",
+          "relevance": "YouTube platform hosting viral content"
         },
         "finnhub_data": {
-          "ticker": "AMZN",
+          "ticker": "GOOG",
           "success": true,
           "quote": {
-            "ticker": "AMZN",
-            "current_price": 244.41,
-            "change": 1.3699900000000014,
-            "percent_change": 0.5636890814808645,
-            "high": 244.9,
-            "low": 238.49,
-            "open": 242.9,
-            "previous_close": 243.04001,
-            "volume": 46374294,
-            "avg_volume": 45938100,
-            "fifty_two_week_low": 161.38,
-            "fifty_two_week_high": 258.6,
-            "fifty_two_week_change_percent": 18.1638,
-            "timestamp": "2025-11-08T16:41:54.638575"
+            "ticker": "GOOG",
+            "current_price": 279.7,
+            "change": -5.640030000000024,
+            "percent_change": -1.9765996379828037,
+            "high": 284.5,
+            "low": 275.74,
+            "open": 284.18,
+            "previous_close": 285.34003,
+            "volume": 21991128,
+            "avg_volume": 21749959,
+            "fifty_two_week_low": 142.66,
+            "fifty_two_week_high": 291.93,
+            "fifty_two_week_change_percent": 53.70665999999999,
+            "timestamp": "2025-11-08T16:52:18.090254"
           },
           "profile": {
-            "ticker": "AMZN",
-            "name": "Amazon.com, Inc.",
-            "industry": "Internet Retail",
-            "sector": "Consumer Cyclical",
+            "ticker": "GOOG",
+            "name": "Alphabet Inc.",
+            "industry": "Internet Content & Information",
+            "sector": "Communication Services",
             "exchange": "NMS",
             "country": "United States",
-            "employees": 1578000,
-            "market_cap": 2612795801600,
-            "market_cap_formatted": "$2.61T",
-            "enterprise_value": 2679036706816,
-            "enterprise_value_formatted": "$2.68T",
-            "pe_ratio": 34.47,
-            "forward_pe": 39.74,
-            "price_to_book": 7.07,
-            "price_to_sales": 3.78,
-            "revenue": 691330023424,
-            "revenue_formatted": "$691.33B",
-            "profit_margin": 11.06,
-            "operating_margin": 11.06,
-            "roe": 24.33,
-            "roa": 7.5,
-            "debt_to_equity": 43.41,
-            "current_ratio": 1.01,
-            "revenue_growth": 13.4,
-            "earnings_growth": 36.4,
-            "beta": 1.37,
-            "analyst_rating": "1.3 - Strong Buy",
-            "target_price": 292.28,
+            "employees": 190167,
+            "market_cap": 3369345744896,
+            "market_cap_formatted": "$3.37T",
+            "enterprise_value": 3320838881280,
+            "enterprise_value_formatted": "$3.32T",
+            "pe_ratio": 27.61,
+            "forward_pe": 31.25,
+            "price_to_book": 8.73,
+            "price_to_sales": 8.74,
+            "revenue": 385476001792,
+            "revenue_formatted": "$385.48B",
+            "profit_margin": 32.23,
+            "operating_margin": 30.51,
+            "roe": 35.45,
+            "roa": 16.28,
+            "debt_to_equity": 11.42,
+            "current_ratio": 1.75,
+            "revenue_growth": 15.9,
+            "earnings_growth": 35.3,
+            "beta": 1.08,
+            "analyst_rating": "1.5 - Strong Buy",
+            "target_price": 309.92,
             "recommendation": "STRONG_BUY"
           }
         },
@@ -336,66 +139,143 @@
       },
       {
         "stock_info": {
-          "ticker": "GD",
-          "company": "General Dynamics",
-          "exchange": "NYSE",
-          "impact": "negative",
-          "relevance": "Military and government technology contracts disrupted"
+          "ticker": "META",
+          "company": "Meta Platforms",
+          "exchange": "NASDAQ",
+          "impact": "neutral",
+          "relevance": "Social media sharing platform"
         },
         "finnhub_data": {
-          "ticker": "GD",
+          "ticker": "META",
           "success": true,
           "quote": {
-            "ticker": "GD",
-            "current_price": 346.34,
-            "change": 6.039999999999964,
-            "percent_change": 1.7749044960329012,
-            "high": 347.15,
-            "low": 338.815,
-            "open": 341.81,
-            "previous_close": 340.3,
-            "volume": 1207341,
-            "avg_volume": 1044470,
-            "fifty_two_week_low": 239.2,
-            "fifty_two_week_high": 360.5,
-            "fifty_two_week_change_percent": 10.330987,
-            "timestamp": "2025-11-08T16:41:54.851565"
+            "ticker": "META",
+            "current_price": 621.71,
+            "change": 2.769999999999982,
+            "percent_change": 0.4475393414547423,
+            "high": 622.1348,
+            "low": 601.2,
+            "open": 616.485,
+            "previous_close": 618.94,
+            "volume": 29946826,
+            "avg_volume": 14566814,
+            "fifty_two_week_low": 479.8,
+            "fifty_two_week_high": 796.25,
+            "fifty_two_week_change_percent": 6.608713,
+            "timestamp": "2025-11-08T16:52:18.322152"
           },
           "profile": {
-            "ticker": "GD",
-            "name": "General Dynamics Corporation",
-            "industry": "Aerospace & Defense",
-            "sector": "Industrials",
-            "exchange": "NYQ",
+            "ticker": "META",
+            "name": "Meta Platforms, Inc.",
+            "industry": "Internet Content & Information",
+            "sector": "Communication Services",
+            "exchange": "NMS",
             "country": "United States",
-            "employees": 117000,
-            "market_cap": 93553516544,
-            "market_cap_formatted": "$93.55B",
-            "enterprise_value": 100769456128,
-            "enterprise_value_formatted": "$100.77B",
-            "pe_ratio": 22.42,
-            "forward_pe": 21.54,
-            "price_to_book": 3.82,
-            "price_to_sales": 1.82,
-            "revenue": 51508998144,
-            "revenue_formatted": "$51.51B",
-            "profit_margin": 8.18,
-            "operating_margin": 10.46,
-            "roe": 17.78,
-            "roa": 5.8,
-            "debt_to_equity": 40.42,
-            "current_ratio": 1.4,
-            "revenue_growth": 10.6,
-            "earnings_growth": 15.8,
-            "beta": 0.4,
-            "analyst_rating": "2.1 - Buy",
-            "target_price": 379.17,
-            "recommendation": "BUY"
+            "employees": 78450,
+            "market_cap": 1567037325312,
+            "market_cap_formatted": "$1.57T",
+            "enterprise_value": 1573649252352,
+            "enterprise_value_formatted": "$1.57T",
+            "pe_ratio": 27.47,
+            "forward_pe": 24.57,
+            "price_to_book": 8.08,
+            "price_to_sales": 8.27,
+            "revenue": 189458006016,
+            "revenue_formatted": "$189.46B",
+            "profit_margin": 30.89,
+            "operating_margin": 40.08,
+            "roe": 32.64,
+            "roa": 18.01,
+            "debt_to_equity": 26.31,
+            "current_ratio": 1.98,
+            "revenue_growth": 26.2,
+            "earnings_growth": -82.6,
+            "beta": 1.27,
+            "analyst_rating": "1.4 - Strong Buy",
+            "target_price": 843.08,
+            "recommendation": "STRONG_BUY"
           }
         },
         "success": true
+      },
+      {
+        "stock_info": {
+          "ticker": "SNAP",
+          "company": "Snap Inc",
+          "exchange": "NYSE",
+          "impact": "neutral",
+          "relevance": "Social media content distribution"
+        },
+        "finnhub_data": {
+          "ticker": "SNAP",
+          "success": true,
+          "quote": {
+            "ticker": "SNAP",
+            "current_price": 8.21,
+            "change": 0.20000000000000107,
+            "percent_change": 2.4968789013732966,
+            "high": 8.24,
+            "low": 7.93,
+            "open": 7.905,
+            "previous_close": 8.01,
+            "volume": 62124931,
+            "avg_volume": 92191843,
+            "fifty_two_week_low": 6.9,
+            "fifty_two_week_high": 13.281,
+            "fifty_two_week_change_percent": -31.354516999999998,
+            "timestamp": "2025-11-08T16:52:18.630418"
+          },
+          "profile": {
+            "ticker": "SNAP",
+            "name": "Snap Inc.",
+            "industry": "Internet Content & Information",
+            "sector": "Communication Services",
+            "exchange": "NYQ",
+            "country": "United States",
+            "employees": 5194,
+            "market_cap": 14115934208,
+            "market_cap_formatted": "$14.12B",
+            "enterprise_value": 15276153856,
+            "enterprise_value_formatted": "$15.28B",
+            "pe_ratio": null,
+            "forward_pe": 20.02,
+            "price_to_book": 6.31,
+            "price_to_sales": 2.45,
+            "revenue": 5772269056,
+            "revenue_formatted": "$5.77B",
+            "profit_margin": -8.6,
+            "operating_margin": -8.52,
+            "roe": -22.38,
+            "roa": -5.02,
+            "debt_to_equity": 186.48,
+            "current_ratio": 3.67,
+            "revenue_growth": 9.8,
+            "earnings_growth": null,
+            "beta": 0.85,
+            "analyst_rating": "2.9 - Hold",
+            "target_price": 9.67,
+            "recommendation": "HOLD"
+          }
+        },
+        "success": true
+      },
+      {
+        "stock_info": {
+          "ticker": "DISCA",
+          "company": "Discovery Inc",
+          "exchange": "NASDAQ",
+          "impact": "neutral",
+          "relevance": "Digital media and content platforms"
+        },
+        "finnhub_data": {
+          "ticker": "DISCA",
+          "success": false,
+          "quote": null,
+          "profile": null
+        },
+        "success": false
       }
     ],
-    "total_stocks_tested": 5
+    "total_stocks_tested": 4
   }
 }

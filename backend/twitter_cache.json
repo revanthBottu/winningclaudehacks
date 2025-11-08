@@ -1,0 +1,4918 @@
+{
+  "elonmusk_tweets": {
+    "timestamp": "2025-11-08T14:44:24.332320",
+    "username": "elonmusk",
+    "tweets": [
+      {
+        "tweet_id": "1987274359824916731",
+        "bookmarks": 0,
+        "created_at": "Sat Nov 08 21:41:43 +0000 2025",
+        "favorites": 0,
+        "text": "RT @veggie_eric: hold on tight https://t.co/8Worw9nfPz",
+        "lang": "en",
+        "source": "<a href=\"http://twitter.com/download/iphone\" rel=\"nofollow\">Twitter for iPhone</a>",
+        "views": null,
+        "quotes": 0,
+        "entities": {
+          "hashtags": [],
+          "symbols": [],
+          "timestamps": [],
+          "urls": [],
+          "user_mentions": [
+            {
+              "id_str": "1219282049070063617",
+              "name": "Eric Jiang",
+              "screen_name": "veggie_eric"
+            }
+          ]
+        },
+        "replies": 0,
+        "retweets": 89,
+        "conversation_id": "1987274359824916731",
+        "media": {
+          "photo": [
+            {
+              "media_url_https": "https://pbs.twimg.com/media/G5QgI85bIAI0x8p.jpg",
+              "id": "1987248673735254018",
+              "sizes": {
+                "h": 1168,
+                "w": 784
+              }
+            }
+          ]
+        },
+        "author": {
+          "rest_id": "44196397",
+          "name": "Elon Musk",
+          "screen_name": "elonmusk",
+          "avatar": "https://pbs.twimg.com/profile_images/1983681414370619392/oTT3nm5Z_normal.jpg",
+          "blue_verified": true
+        },
+        "retweeted": {
+          "id": "1987248915394273379"
+        },
+        "retweeted_tweet": {
+          "tweet_id": "1987248915394273379",
+          "bookmarks": 46,
+          "created_at": "Sat Nov 08 20:00:37 +0000 2025",
+          "favorites": 794,
+          "text": "hold on tight https://t.co/8Worw9nfPz",
+          "lang": "en",
+          "views": "36745",
+          "quotes": 10,
+          "entities": {
+            "hashtags": [],
+            "media": [
+              {
+                "display_url": "pic.x.com/8Worw9nfPz",
+                "expanded_url": "https://x.com/veggie_eric/status/1987248915394273379/photo/1",
+                "id_str": "1987248673735254018",
+                "indices": [
+                  14,
+                  37
+                ],
+                "media_key": "3_1987248673735254018",
+                "media_url_https": "https://pbs.twimg.com/media/G5QgI85bIAI0x8p.jpg",
+                "type": "photo",
+                "url": "https://t.co/8Worw9nfPz",
+                "ext_media_availability": {
+                  "status": "Available"
+                },
+                "features": {
+                  "large": {
+                    "faces": []
+                  },
+                  "medium": {
+                    "faces": []
+                  },
+                  "small": {
+                    "faces": []
+                  },
+                  "orig": {
+                    "faces": []
+                  }
+                },
+                "sizes": {
+                  "large": {
+                    "h": 1168,
+                    "w": 784,
+                    "resize": "fit"
+                  },
+                  "medium": {
+                    "h": 1168,
+                    "w": 784,
+                    "resize": "fit"
+                  },
+                  "small": {
+                    "h": 680,
+                    "w": 456,
+                    "resize": "fit"
+                  },
+                  "thumb": {
+                    "h": 150,
+                    "w": 150,
+                    "resize": "crop"
+                  }
+                },
+                "original_info": {
+                  "height": 1168,
+                  "width": 784,
+                  "focus_rects": [
+                    {
+                      "x": 0,
+                      "y": 0,
+                      "w": 784,
+                      "h": 439
+                    },
+                    {
+                      "x": 0,
+                      "y": 0,
+                      "w": 784,
+                      "h": 784
+                    },
+                    {
+                      "x": 0,
+                      "y": 0,
+                      "w": 784,
+                      "h": 894
+                    },
+                    {
+                      "x": 200,
+                      "y": 0,
+                      "w": 584,
+                      "h": 1168
+                    },
+                    {
+                      "x": 0,
+                      "y": 0,
+                      "w": 784,
+                      "h": 1168
+                    }
+                  ]
+                },
+                "allow_download_status": {
+                  "allow_download": true
+                },
+                "media_results": {
+                  "result": {
+                    "media_key": "3_1987248673735254018"
+                  }
+                }
+              }
+            ],
+            "symbols": [],
+            "timestamps": [],
+            "urls": [],
+            "user_mentions": []
+          },
+          "replies": 121,
+          "retweets": 89,
+          "conversation_id": "1987248915394273379",
+          "author": {
+            "rest_id": "1219282049070063617",
+            "name": "Eric Jiang",
+            "screen_name": "veggie_eric",
+            "avatar": "https://pbs.twimg.com/profile_images/1863076230775373824/BysAhNNK_normal.jpg",
+            "blue_verified": true
+          },
+          "media": {
+            "photo": [
+              {
+                "media_url_https": "https://pbs.twimg.com/media/G5QgI85bIAI0x8p.jpg",
+                "id": "1987248673735254018",
+                "sizes": {
+                  "h": 1168,
+                  "w": 784
+                }
+              }
+            ]
+          }
+        }
+      },
+      {
+        "tweet_id": "1987274254703030387",
+        "bookmarks": 20,
+        "created_at": "Sat Nov 08 21:41:18 +0000 2025",
+        "favorites": 495,
+        "text": "Update your @Grok app for the latest capabilities \n\nhttps://t.co/u2y4RZSsOD",
+        "lang": "en",
+        "source": "<a href=\"http://twitter.com/download/iphone\" rel=\"nofollow\">Twitter for iPhone</a>",
+        "views": "78477",
+        "quotes": 5,
+        "entities": {
+          "hashtags": [],
+          "symbols": [],
+          "timestamps": [],
+          "urls": [
+            {
+              "display_url": "apps.apple.com/app/id66703248…",
+              "expanded_url": "https://apps.apple.com/app/id6670324846",
+              "url": "https://t.co/u2y4RZSsOD"
+            }
+          ],
+          "user_mentions": [
+            {
+              "id_str": "1720665183188922368",
+              "name": "Grok",
+              "screen_name": "grok"
+            }
+          ]
+        },
+        "replies": 258,
+        "retweets": 81,
+        "conversation_id": "1987274254703030387",
+        "media": [],
+        "author": {
+          "rest_id": "44196397",
+          "name": "Elon Musk",
+          "screen_name": "elonmusk",
+          "avatar": "https://pbs.twimg.com/profile_images/1983681414370619392/oTT3nm5Z_normal.jpg",
+          "blue_verified": true
+        },
+        "quoted": {
+          "tweet_id": "1987165716772954487",
+          "bookmarks": 35,
+          "created_at": "Sat Nov 08 14:30:01 +0000 2025",
+          "favorites": 610,
+          "text": "Another upgrade for Grok Imagine. It’s now at the point where it’s almost impossible to tell what’s real and what’s AI.\n\nUpdate your Grok app! https://t.co/ZIqtDZJkiN",
+          "lang": "en",
+          "views": "114767",
+          "quotes": 21,
+          "replies": 262,
+          "retweets": 108,
+          "conversation_id": "1987165716772954487",
+          "author": {
+            "rest_id": "1389913567671975937",
+            "name": "DogeDesigner",
+            "screen_name": "cb_doge",
+            "avatar": "https://pbs.twimg.com/profile_images/1498070100393754625/C2V-fbll_normal.jpg",
+            "blue_verified": true
+          },
+          "media": {
+            "video": [
+              {
+                "media_url_https": "https://pbs.twimg.com/amplify_video_thumb/1987129146057568256/img/LtYFxYYHLJWsyHfp.jpg",
+                "variants": [
+                  {
+                    "content_type": "application/x-mpegURL",
+                    "url": "https://video.twimg.com/amplify_video/1987129146057568256/pl/gRI6grlNTk1n3Nxh.m3u8?tag=23"
+                  },
+                  {
+                    "bitrate": 5184000,
+                    "content_type": "video/mp4",
+                    "url": "https://video.twimg.com/amplify_video/1987129146057568256/vid/avc1/472x856/3ae5gdEBJxi_BjPa.mp4?tag=23"
+                  }
+                ],
+                "aspect_ratio": [
+                  26,
+                  47
+                ],
+                "duration": 6041,
+                "original_info": {
+                  "height": 1504,
+                  "width": 832,
+                  "focus_rects": []
+                },
+                "id": "1987129146057568256"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "tweet_id": "1987273893380563133",
+        "bookmarks": 0,
+        "created_at": "Sat Nov 08 21:39:52 +0000 2025",
+        "favorites": 0,
+        "text": "RT @JamesLucasIT: @elonmusk Aeneas fleeing Troy \n\nMade with Grok Imagine https://t.co/UpVDDwPKIa",
+        "lang": "en",
+        "source": "<a href=\"http://twitter.com/download/iphone\" rel=\"nofollow\">Twitter for iPhone</a>",
+        "views": null,
+        "quotes": 0,
+        "entities": {
+          "hashtags": [],
+          "symbols": [],
+          "timestamps": [],
+          "urls": [],
+          "user_mentions": [
+            {
+              "id_str": "1027214104661028864",
+              "name": "James Lucas",
+              "screen_name": "JamesLucasIT"
+            },
+            {
+              "id_str": "44196397",
+              "name": "Elon Musk",
+              "screen_name": "elonmusk"
+            }
+          ]
+        },
+        "replies": 0,
+        "retweets": 52,
+        "conversation_id": "1987273893380563133",
+        "media": {
+          "video": [
+            {
+              "media_url_https": "https://pbs.twimg.com/amplify_video_thumb/1987235930491453440/img/P7xHMwiP_Q6ObLYV.jpg",
+              "variants": [
+                {
+                  "content_type": "application/x-mpegURL",
+                  "url": "https://video.twimg.com/amplify_video/1987235930491453440/pl/IssVhjw8aREHe3XY.m3u8?tag=23"
+                },
+                {
+                  "bitrate": 5184000,
+                  "content_type": "video/mp4",
+                  "url": "https://video.twimg.com/amplify_video/1987235930491453440/vid/avc1/540x540/uyjBZKPVyojOx-Qz.mp4?tag=23"
+                }
+              ],
+              "aspect_ratio": [
+                1,
+                1
+              ],
+              "duration": 6041,
+              "original_info": {
+                "height": 560,
+                "width": 560,
+                "focus_rects": []
+              },
+              "id": "1987235930491453440"
+            }
+          ]
+        },
+        "author": {
+          "rest_id": "44196397",
+          "name": "Elon Musk",
+          "screen_name": "elonmusk",
+          "avatar": "https://pbs.twimg.com/profile_images/1983681414370619392/oTT3nm5Z_normal.jpg",
+          "blue_verified": true
+        },
+        "retweeted": {
+          "id": "1987235986502271094"
+        },
+        "retweeted_tweet": {
+          "tweet_id": "1987235986502271094",
+          "bookmarks": 20,
+          "created_at": "Sat Nov 08 19:09:14 +0000 2025",
+          "favorites": 377,
+          "text": "@elonmusk Aeneas fleeing Troy \n\nMade with Grok Imagine https://t.co/UpVDDwPKIa",
+          "lang": "en",
+          "views": "51866",
+          "quotes": 5,
+          "entities": {
+            "hashtags": [],
+            "media": [
+              {
+                "display_url": "pic.x.com/UpVDDwPKIa",
+                "expanded_url": "https://x.com/JamesLucasIT/status/1987235986502271094/video/1",
+                "id_str": "1987235930491453440",
+                "indices": [
+                  55,
+                  78
+                ],
+                "media_key": "13_1987235930491453440",
+                "media_url_https": "https://pbs.twimg.com/amplify_video_thumb/1987235930491453440/img/P7xHMwiP_Q6ObLYV.jpg",
+                "type": "video",
+                "url": "https://t.co/UpVDDwPKIa",
+                "additional_media_info": {
+                  "monetizable": false
+                },
+                "ext_media_availability": {
+                  "status": "Available"
+                },
+                "sizes": {
+                  "large": {
+                    "h": 560,
+                    "w": 560,
+                    "resize": "fit"
+                  },
+                  "medium": {
+                    "h": 560,
+                    "w": 560,
+                    "resize": "fit"
+                  },
+                  "small": {
+                    "h": 560,
+                    "w": 560,
+                    "resize": "fit"
+                  },
+                  "thumb": {
+                    "h": 150,
+                    "w": 150,
+                    "resize": "crop"
+                  }
+                },
+                "original_info": {
+                  "height": 560,
+                  "width": 560,
+                  "focus_rects": []
+                },
+                "allow_download_status": {
+                  "allow_download": true
+                },
+                "video_info": {
+                  "aspect_ratio": [
+                    1,
+                    1
+                  ],
+                  "duration_millis": 6041,
+                  "variants": [
+                    {
+                      "content_type": "application/x-mpegURL",
+                      "url": "https://video.twimg.com/amplify_video/1987235930491453440/pl/IssVhjw8aREHe3XY.m3u8?tag=23"
+                    },
+                    {
+                      "bitrate": 5184000,
+                      "content_type": "video/mp4",
+                      "url": "https://video.twimg.com/amplify_video/1987235930491453440/vid/avc1/540x540/uyjBZKPVyojOx-Qz.mp4?tag=23"
+                    }
+                  ]
+                },
+                "media_results": {
+                  "result": {
+                    "media_key": "13_1987235930491453440"
+                  }
+                },
+                "grok_post_id": "92cbb3fe-6dd9-4952-839b-c33c0448df0f"
+              }
+            ],
+            "symbols": [],
+            "timestamps": [],
+            "urls": [],
+            "user_mentions": [
+              {
+                "id_str": "44196397",
+                "name": "Elon Musk",
+                "screen_name": "elonmusk",
+                "indices": [
+                  0,
+                  9
+                ]
+              }
+            ]
+          },
+          "replies": 65,
+          "retweets": 52,
+          "conversation_id": "1987233644449271896",
+          "author": {
+            "rest_id": "1027214104661028864",
+            "name": "James Lucas",
+            "screen_name": "JamesLucasIT",
+            "avatar": "https://pbs.twimg.com/profile_images/1139462117474615296/KmYifXsI_normal.png",
+            "blue_verified": true
+          },
+          "media": {
+            "video": [
+              {
+                "media_url_https": "https://pbs.twimg.com/amplify_video_thumb/1987235930491453440/img/P7xHMwiP_Q6ObLYV.jpg",
+                "variants": [
+                  {
+                    "content_type": "application/x-mpegURL",
+                    "url": "https://video.twimg.com/amplify_video/1987235930491453440/pl/IssVhjw8aREHe3XY.m3u8?tag=23"
+                  },
+                  {
+                    "bitrate": 5184000,
+                    "content_type": "video/mp4",
+                    "url": "https://video.twimg.com/amplify_video/1987235930491453440/vid/avc1/540x540/uyjBZKPVyojOx-Qz.mp4?tag=23"
+                  }
+                ],
+                "aspect_ratio": [
+                  1,
+                  1
+                ],
+                "duration": 6041,
+                "original_info": {
+                  "height": 560,
+                  "width": 560,
+                  "focus_rects": []
+                },
+                "id": "1987235930491453440"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "tweet_id": "1987273588257529914",
+        "bookmarks": 30,
+        "created_at": "Sat Nov 08 21:38:39 +0000 2025",
+        "favorites": 810,
+        "text": "Haha exactly 😂",
+        "lang": "en",
+        "source": "<a href=\"http://twitter.com/download/iphone\" rel=\"nofollow\">Twitter for iPhone</a>",
+        "views": "157435",
+        "quotes": 7,
+        "entities": {
+          "hashtags": [],
+          "symbols": [],
+          "timestamps": [],
+          "urls": [],
+          "user_mentions": []
+        },
+        "replies": 313,
+        "retweets": 106,
+        "conversation_id": "1987273588257529914",
+        "media": [],
+        "author": {
+          "rest_id": "44196397",
+          "name": "Elon Musk",
+          "screen_name": "elonmusk",
+          "avatar": "https://pbs.twimg.com/profile_images/1983681414370619392/oTT3nm5Z_normal.jpg",
+          "blue_verified": true
+        },
+        "quoted": {
+          "tweet_id": "1987200430938456068",
+          "bookmarks": 92,
+          "created_at": "Sat Nov 08 16:47:57 +0000 2025",
+          "favorites": 801,
+          "text": "Designing an inference chip for robots is actually very difficult.\n\nIn data centers each chip is bathed in jacuzzi and babysat by nannies. If they died it would be hot swapped by one of their clones.\n\nThe fault rate of GPUs in datacenter is actually quite high. Industrial average",
+          "lang": "en",
+          "views": "190851",
+          "quotes": 8,
+          "replies": 50,
+          "retweets": 65,
+          "conversation_id": "1987200430938456068",
+          "author": {
+            "rest_id": "1577705091737432070",
+            "name": "Yun-Ta Tsai",
+            "screen_name": "YunTaTsai1",
+            "avatar": "https://pbs.twimg.com/profile_images/1905482630818349056/xXQHU-VJ_normal.jpg",
+            "blue_verified": true
+          },
+          "media": []
+        }
+      },
+      {
+        "tweet_id": "1987273367389708518",
+        "bookmarks": 51,
+        "created_at": "Sat Nov 08 21:37:47 +0000 2025",
+        "favorites": 1532,
+        "text": "Grok 4 (Blazing) Fast with 2M window context",
+        "lang": "en",
+        "source": "<a href=\"http://twitter.com/download/iphone\" rel=\"nofollow\">Twitter for iPhone</a>",
+        "views": "253765",
+        "quotes": 15,
+        "entities": {
+          "hashtags": [],
+          "symbols": [],
+          "timestamps": [],
+          "urls": [],
+          "user_mentions": []
+        },
+        "replies": 508,
+        "retweets": 220,
+        "conversation_id": "1987273367389708518",
+        "media": [],
+        "author": {
+          "rest_id": "44196397",
+          "name": "Elon Musk",
+          "screen_name": "elonmusk",
+          "avatar": "https://pbs.twimg.com/profile_images/1983681414370619392/oTT3nm5Z_normal.jpg",
+          "blue_verified": true
+        },
+        "quoted": {
+          "tweet_id": "1987222897174380719",
+          "bookmarks": 10,
+          "created_at": "Sat Nov 08 18:17:14 +0000 2025",
+          "favorites": 142,
+          "text": "Boom!\n\nGrok 4 Fast now has a huge 2M token context window!\n\nWhy is this important? \n\nThis context window can allow substantially documents or code bases to be loaded  as a single prompt for interrogation and consideration.\n\nWith the added bonus of being insanely fast with almost https://t.co/555eSPbZVs",
+          "lang": "en",
+          "views": "269669",
+          "quotes": 5,
+          "replies": 26,
+          "retweets": 16,
+          "conversation_id": "1987222897174380719",
+          "author": {
+            "rest_id": "101584084",
+            "name": "Brian Roemmele",
+            "screen_name": "BrianRoemmele",
+            "avatar": "https://pbs.twimg.com/profile_images/1492616506/Brian-Med-Green-Fin_normal.png",
+            "blue_verified": true
+          },
+          "media": {
+            "photo": [
+              {
+                "media_url_https": "https://pbs.twimg.com/media/G5QIsXNbUAAklGZ.jpg",
+                "id": "1987222893814829056",
+                "sizes": {
+                  "h": 796,
+                  "w": 1061
+                }
+              }
+            ]
+          }
+        }
+      },
+      {
+        "tweet_id": "1987233730822594573",
+        "bookmarks": 0,
+        "created_at": "Sat Nov 08 19:00:17 +0000 2025",
+        "favorites": 0,
+        "text": "RT @tetsuoai: xAI quietly dropped a massive update for Grok-4-Fast today.\n\nUse Grok4-Heavy + Grok-4-Fast + Grok-Code-Fast-1 for code. Grok4…",
+        "lang": "en",
+        "source": "<a href=\"http://twitter.com/download/iphone\" rel=\"nofollow\">Twitter for iPhone</a>",
+        "views": "3",
+        "quotes": 0,
+        "entities": {
+          "hashtags": [],
+          "symbols": [],
+          "timestamps": [],
+          "urls": [],
+          "user_mentions": [
+            {
+              "id_str": "1587601034339561472",
+              "name": "tetsuo",
+              "screen_name": "tetsuoai"
+            }
+          ]
+        },
+        "replies": 0,
+        "retweets": 457,
+        "conversation_id": "1987233730822594573",
+        "media": [],
+        "author": {
+          "rest_id": "44196397",
+          "name": "Elon Musk",
+          "screen_name": "elonmusk",
+          "avatar": "https://pbs.twimg.com/profile_images/1983681414370619392/oTT3nm5Z_normal.jpg",
+          "blue_verified": true
+        },
+        "retweeted": {
+          "id": "1987128602211864980"
+        },
+        "retweeted_tweet": {
+          "tweet_id": "1987128602211864980",
+          "bookmarks": 138,
+          "created_at": "Sat Nov 08 12:02:32 +0000 2025",
+          "favorites": 2615,
+          "text": "xAI quietly dropped a massive update for Grok-4-Fast today.\n\nUse Grok4-Heavy + Grok-4-Fast + Grok-Code-Fast-1 for code. Grok4 is the best model in the world right now.\n\nReasoning Mode:\nJumped from 77.5% to 94.1% completion rate.\n\nNon-Reasoning Mode:\nJumped from 77.9% to 97.9%.\n\n2M context, unified modes, and SOTA.\n\nAPI: $0.20/M input tokens, $0.50/M output. SuperGrok/Premium+ for unlimited.\n\nMultimodal (text + images) with built-in web/X search.",
+          "lang": "en",
+          "views": "618014",
+          "quotes": 27,
+          "entities": {
+            "hashtags": [],
+            "media": [
+              {
+                "display_url": "pic.x.com/a6WuTNsezH",
+                "expanded_url": "https://x.com/tetsuoai/status/1987128602211864980/photo/1",
+                "id_str": "1987127427043381248",
+                "indices": [
+                  278,
+                  301
+                ],
+                "media_key": "3_1987127427043381248",
+                "media_url_https": "https://pbs.twimg.com/media/G5Ox3dxbUAALNmL.jpg",
+                "type": "photo",
+                "url": "https://t.co/a6WuTNsezH",
+                "ext_media_availability": {
+                  "status": "Available"
+                },
+                "features": {
+                  "large": {
+                    "faces": []
+                  },
+                  "medium": {
+                    "faces": []
+                  },
+                  "small": {
+                    "faces": []
+                  },
+                  "orig": {
+                    "faces": []
+                  }
+                },
+                "sizes": {
+                  "large": {
+                    "h": 836,
+                    "w": 1486,
+                    "resize": "fit"
+                  },
+                  "medium": {
+                    "h": 675,
+                    "w": 1200,
+                    "resize": "fit"
+                  },
+                  "small": {
+                    "h": 383,
+                    "w": 680,
+                    "resize": "fit"
+                  },
+                  "thumb": {
+                    "h": 150,
+                    "w": 150,
+                    "resize": "crop"
+                  }
+                },
+                "original_info": {
+                  "height": 836,
+                  "width": 1486,
+                  "focus_rects": [
+                    {
+                      "x": 0,
+                      "y": 4,
+                      "w": 1486,
+                      "h": 832
+                    },
+                    {
+                      "x": 213,
+                      "y": 0,
+                      "w": 836,
+                      "h": 836
+                    },
+                    {
+                      "x": 265,
+                      "y": 0,
+                      "w": 733,
+                      "h": 836
+                    },
+                    {
+                      "x": 422,
+                      "y": 0,
+                      "w": 418,
+                      "h": 836
+                    },
+                    {
+                      "x": 0,
+                      "y": 0,
+                      "w": 1486,
+                      "h": 836
+                    }
+                  ]
+                },
+                "allow_download_status": {
+                  "allow_download": true
+                },
+                "media_results": {
+                  "result": {
+                    "media_key": "3_1987127427043381248"
+                  }
+                }
+              }
+            ],
+            "symbols": [],
+            "timestamps": [],
+            "urls": [],
+            "user_mentions": []
+          },
+          "replies": 363,
+          "retweets": 457,
+          "conversation_id": "1987128602211864980",
+          "author": {
+            "rest_id": "1587601034339561472",
+            "name": "tetsuo",
+            "screen_name": "tetsuoai",
+            "avatar": "https://pbs.twimg.com/profile_images/1986304030424121344/e3RxeRNy_normal.jpg",
+            "blue_verified": true
+          },
+          "media": {
+            "photo": [
+              {
+                "media_url_https": "https://pbs.twimg.com/media/G5Ox3dxbUAALNmL.jpg",
+                "id": "1987127427043381248",
+                "sizes": {
+                  "h": 675,
+                  "w": 1200
+                }
+              }
+            ]
+          }
+        }
+      },
+      {
+        "tweet_id": "1987233644449271896",
+        "bookmarks": 487,
+        "created_at": "Sat Nov 08 18:59:56 +0000 2025",
+        "favorites": 16252,
+        "text": "Getting there",
+        "lang": "en",
+        "source": "<a href=\"http://twitter.com/download/iphone\" rel=\"nofollow\">Twitter for iPhone</a>",
+        "views": "3057088",
+        "quotes": 103,
+        "entities": {
+          "hashtags": [],
+          "symbols": [],
+          "timestamps": [],
+          "urls": [],
+          "user_mentions": []
+        },
+        "replies": 2222,
+        "retweets": 1738,
+        "conversation_id": "1987233644449271896",
+        "media": [],
+        "author": {
+          "rest_id": "44196397",
+          "name": "Elon Musk",
+          "screen_name": "elonmusk",
+          "avatar": "https://pbs.twimg.com/profile_images/1983681414370619392/oTT3nm5Z_normal.jpg",
+          "blue_verified": true
+        },
+        "quoted": {
+          "tweet_id": "1987101326443225255",
+          "bookmarks": 98,
+          "created_at": "Sat Nov 08 10:14:09 +0000 2025",
+          "favorites": 967,
+          "text": "I never thought I’d say this, but…\n\nGrok might have reached Midjourney-level aesthetics\n\nJust try it and tell me what you think https://t.co/n7bnvvF4ww",
+          "lang": "en",
+          "views": "3145111",
+          "quotes": 21,
+          "replies": 233,
+          "retweets": 85,
+          "conversation_id": "1987101326443225255",
+          "author": {
+            "rest_id": "1553043003496960000",
+            "name": "Dogan Ural",
+            "screen_name": "doganuraldesign",
+            "avatar": "https://pbs.twimg.com/profile_images/1840794096291442688/JrhE7vnL_normal.jpg",
+            "blue_verified": true
+          },
+          "media": {
+            "photo": [
+              {
+                "media_url_https": "https://pbs.twimg.com/media/G5OaIAsb0AA8zV6.jpg",
+                "id": "1987101323016523776",
+                "sizes": {
+                  "h": 893,
+                  "w": 1200
+                }
+              }
+            ]
+          }
+        }
+      },
+      {
+        "tweet_id": "1987100116080337324",
+        "bookmarks": 1154,
+        "created_at": "Sat Nov 08 10:09:20 +0000 2025",
+        "favorites": 25377,
+        "text": "Made with Grok Imagine",
+        "lang": "en",
+        "source": "<a href=\"http://twitter.com/download/iphone\" rel=\"nofollow\">Twitter for iPhone</a>",
+        "views": "5597221",
+        "quotes": 221,
+        "entities": {
+          "hashtags": [],
+          "symbols": [],
+          "timestamps": [],
+          "urls": [],
+          "user_mentions": []
+        },
+        "replies": 4351,
+        "retweets": 3649,
+        "conversation_id": "1987100116080337324",
+        "media": [],
+        "author": {
+          "rest_id": "44196397",
+          "name": "Elon Musk",
+          "screen_name": "elonmusk",
+          "avatar": "https://pbs.twimg.com/profile_images/1983681414370619392/oTT3nm5Z_normal.jpg",
+          "blue_verified": true
+        },
+        "quoted": {
+          "tweet_id": "1987094841223008332",
+          "bookmarks": 406,
+          "created_at": "Sat Nov 08 09:48:23 +0000 2025",
+          "favorites": 1877,
+          "text": "𝕲𝖗𝖔k 𝕴𝖒𝖆𝖌𝖎𝖓𝖊·˚ ༘ ☾ ⋆｡˚ ☄︎ https://t.co/G03wa2JqJU",
+          "lang": "en",
+          "views": "5595413",
+          "quotes": 97,
+          "replies": 317,
+          "retweets": 287,
+          "conversation_id": "1987094841223008332",
+          "author": {
+            "rest_id": "1587601034339561472",
+            "name": "tetsuo",
+            "screen_name": "tetsuoai",
+            "avatar": "https://pbs.twimg.com/profile_images/1986304030424121344/e3RxeRNy_normal.jpg",
+            "blue_verified": true
+          },
+          "media": {
+            "video": [
+              {
+                "media_url_https": "https://pbs.twimg.com/amplify_video_thumb/1987091603098640388/img/glKc4lIjzREa2h2y.jpg",
+                "variants": [
+                  {
+                    "content_type": "application/x-mpegURL",
+                    "url": "https://video.twimg.com/amplify_video/1987091603098640388/pl/d9PTauTohSdNWy_t.m3u8?tag=21"
+                  },
+                  {
+                    "bitrate": 432000,
+                    "content_type": "video/mp4",
+                    "url": "https://video.twimg.com/amplify_video/1987091603098640388/vid/avc1/320x320/M0MVQpChs9uMy4Pk.mp4?tag=21"
+                  },
+                  {
+                    "bitrate": 832000,
+                    "content_type": "video/mp4",
+                    "url": "https://video.twimg.com/amplify_video/1987091603098640388/vid/avc1/540x540/WrOy4TrtPcL014XK.mp4?tag=21"
+                  },
+                  {
+                    "bitrate": 1280000,
+                    "content_type": "video/mp4",
+                    "url": "https://video.twimg.com/amplify_video/1987091603098640388/vid/avc1/720x720/2DqycKWzgRAJs8nz.mp4?tag=21"
+                  },
+                  {
+                    "bitrate": 8768000,
+                    "content_type": "video/mp4",
+                    "url": "https://video.twimg.com/amplify_video/1987091603098640388/vid/avc1/1080x1080/7AdCL1NtXcQgm_PD.mp4?tag=21"
+                  }
+                ],
+                "aspect_ratio": [
+                  1,
+                  1
+                ],
+                "duration": 285304,
+                "original_info": {
+                  "height": 1440,
+                  "width": 1440,
+                  "focus_rects": []
+                },
+                "id": "1987091603098640388"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "tweet_id": "1987095584923394268",
+        "bookmarks": 1019,
+        "created_at": "Sat Nov 08 09:51:20 +0000 2025",
+        "favorites": 29136,
+        "text": "Grok",
+        "lang": "en",
+        "source": "<a href=\"http://twitter.com/download/iphone\" rel=\"nofollow\">Twitter for iPhone</a>",
+        "views": "4192594",
+        "quotes": 143,
+        "entities": {
+          "hashtags": [],
+          "symbols": [],
+          "timestamps": [],
+          "urls": [],
+          "user_mentions": []
+        },
+        "replies": 3725,
+        "retweets": 5774,
+        "conversation_id": "1987095584923394268",
+        "media": [],
+        "author": {
+          "rest_id": "44196397",
+          "name": "Elon Musk",
+          "screen_name": "elonmusk",
+          "avatar": "https://pbs.twimg.com/profile_images/1983681414370619392/oTT3nm5Z_normal.jpg",
+          "blue_verified": true
+        },
+        "quoted": {
+          "tweet_id": "1987088612115067291",
+          "bookmarks": 161,
+          "created_at": "Sat Nov 08 09:23:38 +0000 2025",
+          "favorites": 2139,
+          "text": "BREAKING: Grok just got a major upgrade. Grok-4-Fast got a big boost.\n\nMassive jump in reasoning quality and completion rate.\n\n• Reasoning mode: 77.5% → 94.1% \n• Non-reasoning: 77.9% → 97.9%\n\nGrok just got a whole lot smarter. \n\nGreat work xAI team. https://t.co/yQAgry2JDd",
+          "lang": "en",
+          "views": "4295474",
+          "quotes": 89,
+          "replies": 578,
+          "retweets": 468,
+          "conversation_id": "1987088612115067291",
+          "author": {
+            "rest_id": "1389913567671975937",
+            "name": "DogeDesigner",
+            "screen_name": "cb_doge",
+            "avatar": "https://pbs.twimg.com/profile_images/1498070100393754625/C2V-fbll_normal.jpg",
+            "blue_verified": true
+          },
+          "media": {
+            "photo": [
+              {
+                "media_url_https": "https://pbs.twimg.com/media/G5OOj8qXYAAt0tB.jpg",
+                "id": "1987088608830906368",
+                "sizes": {
+                  "h": 987,
+                  "w": 705
+                }
+              }
+            ]
+          }
+        }
+      },
+      {
+        "tweet_id": "1987095332707311843",
+        "bookmarks": 0,
+        "created_at": "Sat Nov 08 09:50:20 +0000 2025",
+        "favorites": 0,
+        "text": "RT @VOLDEMORT2X: @elonmusk Created by Grok.\n\nGrok Imagine 💫 https://t.co/1zfTAJqEOe",
+        "lang": "en",
+        "source": "<a href=\"http://twitter.com/download/iphone\" rel=\"nofollow\">Twitter for iPhone</a>",
+        "views": "2",
+        "quotes": 0,
+        "entities": {
+          "hashtags": [],
+          "symbols": [],
+          "timestamps": [],
+          "urls": [],
+          "user_mentions": [
+            {
+              "id_str": "1721704151615197184",
+              "name": "SPACELESS",
+              "screen_name": "VOLDEMORT2X"
+            },
+            {
+              "id_str": "44196397",
+              "name": "Elon Musk",
+              "screen_name": "elonmusk"
+            }
+          ]
+        },
+        "replies": 0,
+        "retweets": 656,
+        "conversation_id": "1987095332707311843",
+        "media": {
+          "video": [
+            {
+              "media_url_https": "https://pbs.twimg.com/amplify_video_thumb/1987094916653056000/img/UO5KuRNkzobzK78R.jpg",
+              "variants": [
+                {
+                  "content_type": "application/x-mpegURL",
+                  "url": "https://video.twimg.com/amplify_video/1987094916653056000/pl/6L6jjsG-rjp2dVS0.m3u8?tag=23"
+                },
+                {
+                  "bitrate": 5184000,
+                  "content_type": "video/mp4",
+                  "url": "https://video.twimg.com/amplify_video/1987094916653056000/vid/avc1/576x856/aORW1vq9gYUke0ho.mp4?tag=23"
+                }
+              ],
+              "aspect_ratio": [
+                29,
+                43
+              ],
+              "duration": 6041,
+              "original_info": {
+                "height": 1376,
+                "width": 928,
+                "focus_rects": []
+              },
+              "id": "1987094916653056000"
+            }
+          ]
+        },
+        "author": {
+          "rest_id": "44196397",
+          "name": "Elon Musk",
+          "screen_name": "elonmusk",
+          "avatar": "https://pbs.twimg.com/profile_images/1983681414370619392/oTT3nm5Z_normal.jpg",
+          "blue_verified": true
+        },
+        "retweeted": {
+          "id": "1987094976707055946"
+        },
+        "retweeted_tweet": {
+          "tweet_id": "1987094976707055946",
+          "bookmarks": 122,
+          "created_at": "Sat Nov 08 09:48:55 +0000 2025",
+          "favorites": 3142,
+          "text": "@elonmusk Created by Grok.\n\nGrok Imagine 💫 https://t.co/1zfTAJqEOe",
+          "lang": "en",
+          "views": "759733",
+          "quotes": 35,
+          "entities": {
+            "hashtags": [],
+            "media": [
+              {
+                "display_url": "pic.x.com/1zfTAJqEOe",
+                "expanded_url": "https://x.com/VOLDEMORT2X/status/1987094976707055946/video/1",
+                "id_str": "1987094916653056000",
+                "indices": [
+                  43,
+                  66
+                ],
+                "media_key": "13_1987094916653056000",
+                "media_url_https": "https://pbs.twimg.com/amplify_video_thumb/1987094916653056000/img/UO5KuRNkzobzK78R.jpg",
+                "type": "video",
+                "url": "https://t.co/1zfTAJqEOe",
+                "additional_media_info": {
+                  "monetizable": false
+                },
+                "ext_media_availability": {
+                  "status": "Available"
+                },
+                "sizes": {
+                  "large": {
+                    "h": 1376,
+                    "w": 928,
+                    "resize": "fit"
+                  },
+                  "medium": {
+                    "h": 1200,
+                    "w": 809,
+                    "resize": "fit"
+                  },
+                  "small": {
+                    "h": 680,
+                    "w": 459,
+                    "resize": "fit"
+                  },
+                  "thumb": {
+                    "h": 150,
+                    "w": 150,
+                    "resize": "crop"
+                  }
+                },
+                "original_info": {
+                  "height": 1376,
+                  "width": 928,
+                  "focus_rects": []
+                },
+                "allow_download_status": {
+                  "allow_download": true
+                },
+                "video_info": {
+                  "aspect_ratio": [
+                    29,
+                    43
+                  ],
+                  "duration_millis": 6041,
+                  "variants": [
+                    {
+                      "content_type": "application/x-mpegURL",
+                      "url": "https://video.twimg.com/amplify_video/1987094916653056000/pl/6L6jjsG-rjp2dVS0.m3u8?tag=23"
+                    },
+                    {
+                      "bitrate": 5184000,
+                      "content_type": "video/mp4",
+                      "url": "https://video.twimg.com/amplify_video/1987094916653056000/vid/avc1/576x856/aORW1vq9gYUke0ho.mp4?tag=23"
+                    }
+                  ]
+                },
+                "media_results": {
+                  "result": {
+                    "media_key": "13_1987094916653056000"
+                  }
+                },
+                "grok_post_id": "fbebefa8-bbed-4a2d-84b7-1cab3eee2923"
+              }
+            ],
+            "symbols": [],
+            "timestamps": [],
+            "urls": [],
+            "user_mentions": [
+              {
+                "id_str": "44196397",
+                "name": "Elon Musk",
+                "screen_name": "elonmusk",
+                "indices": [
+                  0,
+                  9
+                ]
+              }
+            ]
+          },
+          "replies": 1005,
+          "retweets": 656,
+          "conversation_id": "1987091684765929633",
+          "author": {
+            "rest_id": "1721704151615197184",
+            "name": "SPACELESS",
+            "screen_name": "VOLDEMORT2X",
+            "avatar": "https://pbs.twimg.com/profile_images/1814271798168412160/3t6Eiiu__normal.jpg",
+            "blue_verified": true
+          },
+          "media": {
+            "video": [
+              {
+                "media_url_https": "https://pbs.twimg.com/amplify_video_thumb/1987094916653056000/img/UO5KuRNkzobzK78R.jpg",
+                "variants": [
+                  {
+                    "content_type": "application/x-mpegURL",
+                    "url": "https://video.twimg.com/amplify_video/1987094916653056000/pl/6L6jjsG-rjp2dVS0.m3u8?tag=23"
+                  },
+                  {
+                    "bitrate": 5184000,
+                    "content_type": "video/mp4",
+                    "url": "https://video.twimg.com/amplify_video/1987094916653056000/vid/avc1/576x856/aORW1vq9gYUke0ho.mp4?tag=23"
+                  }
+                ],
+                "aspect_ratio": [
+                  29,
+                  43
+                ],
+                "duration": 6041,
+                "original_info": {
+                  "height": 1376,
+                  "width": 928,
+                  "focus_rects": []
+                },
+                "id": "1987094916653056000"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "tweet_id": "1987092558632395121",
+        "bookmarks": 0,
+        "created_at": "Sat Nov 08 09:39:19 +0000 2025",
+        "favorites": 0,
+        "text": "RT @icreatelife: Grok Imagine got an upgrade. How it supports TEXT to VIDEO. \n\nHere’s JRPG video game prompt you can try out. Handles crowd…",
+        "lang": "en",
+        "source": "<a href=\"http://twitter.com/download/iphone\" rel=\"nofollow\">Twitter for iPhone</a>",
+        "views": "18",
+        "quotes": 0,
+        "entities": {
+          "hashtags": [],
+          "symbols": [],
+          "timestamps": [],
+          "urls": [],
+          "user_mentions": [
+            {
+              "id_str": "2433741582",
+              "name": "Kris Kashtanova",
+              "screen_name": "icreatelife"
+            }
+          ]
+        },
+        "replies": 0,
+        "retweets": 1374,
+        "conversation_id": "1987092558632395121",
+        "media": [],
+        "author": {
+          "rest_id": "44196397",
+          "name": "Elon Musk",
+          "screen_name": "elonmusk",
+          "avatar": "https://pbs.twimg.com/profile_images/1983681414370619392/oTT3nm5Z_normal.jpg",
+          "blue_verified": true
+        },
+        "retweeted": {
+          "id": "1987063774449430763"
+        },
+        "retweeted_tweet": {
+          "tweet_id": "1987063774449430763",
+          "bookmarks": 442,
+          "created_at": "Sat Nov 08 07:44:56 +0000 2025",
+          "favorites": 3735,
+          "text": "Grok Imagine got an upgrade. How it supports TEXT to VIDEO. \n\nHere’s JRPG video game prompt you can try out. Handles crowds and anime pretty well too.  \n\npromot: Cinematic gameplay footage from a modern JRPG video gane, bustling marketplace with NPCs and vendors, warm lantern lighting , third-person camera angle, dynamic lighting with volumetric god rays, particle effects, detailed character models with cloth physics, game engine graphics, photorealistic textures, depth of field, motion blur, 4K resolution, anime-inspired art direction, atmospheric environmental storytelling, UI elements visible including HP/MP bars and minimap, smooth 60fps camera movement",
+          "lang": "en",
+          "views": "868676",
+          "quotes": 38,
+          "entities": {
+            "hashtags": [],
+            "media": [
+              {
+                "display_url": "pic.x.com/UxFDz0tN0k",
+                "expanded_url": "https://x.com/icreatelife/status/1987063774449430763/video/1",
+                "id_str": "1987063720108040194",
+                "indices": [
+                  277,
+                  300
+                ],
+                "media_key": "13_1987063720108040194",
+                "media_url_https": "https://pbs.twimg.com/amplify_video_thumb/1987063720108040194/img/VuuPeYmBCr09uM7y.jpg",
+                "type": "video",
+                "url": "https://t.co/UxFDz0tN0k",
+                "additional_media_info": {
+                  "monetizable": false
+                },
+                "ext_media_availability": {
+                  "status": "Available"
+                },
+                "sizes": {
+                  "large": {
+                    "h": 688,
+                    "w": 464,
+                    "resize": "fit"
+                  },
+                  "medium": {
+                    "h": 688,
+                    "w": 464,
+                    "resize": "fit"
+                  },
+                  "small": {
+                    "h": 680,
+                    "w": 459,
+                    "resize": "fit"
+                  },
+                  "thumb": {
+                    "h": 150,
+                    "w": 150,
+                    "resize": "crop"
+                  }
+                },
+                "original_info": {
+                  "height": 688,
+                  "width": 464,
+                  "focus_rects": []
+                },
+                "allow_download_status": {
+                  "allow_download": true
+                },
+                "video_info": {
+                  "aspect_ratio": [
+                    29,
+                    43
+                  ],
+                  "duration_millis": 6041,
+                  "variants": [
+                    {
+                      "content_type": "application/x-mpegURL",
+                      "url": "https://video.twimg.com/amplify_video/1987063720108040194/pl/jcnx4hUEDNEAI0ug.m3u8?tag=23"
+                    },
+                    {
+                      "bitrate": 5184000,
+                      "content_type": "video/mp4",
+                      "url": "https://video.twimg.com/amplify_video/1987063720108040194/vid/avc1/464x688/pa6Bp_3lB7jCXuMF.mp4?tag=23"
+                    }
+                  ]
+                },
+                "media_results": {
+                  "result": {
+                    "media_key": "13_1987063720108040194"
+                  }
+                },
+                "grok_post_id": "de060ce9-2493-40f3-8acc-5520d4f8077e"
+              }
+            ],
+            "symbols": [],
+            "timestamps": [],
+            "urls": [],
+            "user_mentions": []
+          },
+          "replies": 1076,
+          "retweets": 1374,
+          "conversation_id": "1987063774449430763",
+          "author": {
+            "rest_id": "2433741582",
+            "name": "Kris Kashtanova",
+            "screen_name": "icreatelife",
+            "avatar": "https://pbs.twimg.com/profile_images/1716038944981504000/veXq0uCL_normal.jpg",
+            "blue_verified": true
+          },
+          "media": {
+            "video": [
+              {
+                "media_url_https": "https://pbs.twimg.com/amplify_video_thumb/1987063720108040194/img/VuuPeYmBCr09uM7y.jpg",
+                "variants": [
+                  {
+                    "content_type": "application/x-mpegURL",
+                    "url": "https://video.twimg.com/amplify_video/1987063720108040194/pl/jcnx4hUEDNEAI0ug.m3u8?tag=23"
+                  },
+                  {
+                    "bitrate": 5184000,
+                    "content_type": "video/mp4",
+                    "url": "https://video.twimg.com/amplify_video/1987063720108040194/vid/avc1/464x688/pa6Bp_3lB7jCXuMF.mp4?tag=23"
+                  }
+                ],
+                "aspect_ratio": [
+                  29,
+                  43
+                ],
+                "duration": 6041,
+                "original_info": {
+                  "height": 688,
+                  "width": 464,
+                  "focus_rects": []
+                },
+                "id": "1987063720108040194"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "tweet_id": "1987092061200539873",
+        "bookmarks": 0,
+        "created_at": "Sat Nov 08 09:37:20 +0000 2025",
+        "favorites": 0,
+        "text": "RT @tunguz: LOL imagine still reading Forbes https://t.co/etyrTP37Qn",
+        "lang": "en",
+        "source": "<a href=\"http://twitter.com/download/iphone\" rel=\"nofollow\">Twitter for iPhone</a>",
+        "views": "11",
+        "quotes": 0,
+        "entities": {
+          "hashtags": [],
+          "symbols": [],
+          "timestamps": [],
+          "urls": [],
+          "user_mentions": [
+            {
+              "id_str": "23511272",
+              "name": "Bojan Tunguz",
+              "screen_name": "tunguz"
+            }
+          ]
+        },
+        "replies": 0,
+        "retweets": 1458,
+        "conversation_id": "1987092061200539873",
+        "media": {
+          "photo": [
+            {
+              "media_url_https": "https://pbs.twimg.com/media/G5L_wOpXQAAejeX.jpg",
+              "id": "1986931589654200320",
+              "sizes": {
+                "h": 1075,
+                "w": 1200
+              }
+            }
+          ]
+        },
+        "author": {
+          "rest_id": "44196397",
+          "name": "Elon Musk",
+          "screen_name": "elonmusk",
+          "avatar": "https://pbs.twimg.com/profile_images/1983681414370619392/oTT3nm5Z_normal.jpg",
+          "blue_verified": true
+        },
+        "retweeted": {
+          "id": "1986931610038501397"
+        },
+        "retweeted_tweet": {
+          "tweet_id": "1986931610038501397",
+          "bookmarks": 336,
+          "created_at": "Fri Nov 07 22:59:45 +0000 2025",
+          "favorites": 5722,
+          "text": "LOL imagine still reading Forbes https://t.co/etyrTP37Qn",
+          "lang": "en",
+          "views": "864289",
+          "quotes": 67,
+          "entities": {
+            "hashtags": [],
+            "media": [
+              {
+                "display_url": "pic.x.com/etyrTP37Qn",
+                "expanded_url": "https://x.com/tunguz/status/1986931610038501397/photo/1",
+                "id_str": "1986931589654200320",
+                "indices": [
+                  33,
+                  56
+                ],
+                "media_key": "3_1986931589654200320",
+                "media_url_https": "https://pbs.twimg.com/media/G5L_wOpXQAAejeX.jpg",
+                "type": "photo",
+                "url": "https://t.co/etyrTP37Qn",
+                "ext_media_availability": {
+                  "status": "Available"
+                },
+                "features": {
+                  "large": {
+                    "faces": []
+                  },
+                  "medium": {
+                    "faces": []
+                  },
+                  "small": {
+                    "faces": []
+                  },
+                  "orig": {
+                    "faces": []
+                  }
+                },
+                "sizes": {
+                  "large": {
+                    "h": 1234,
+                    "w": 1377,
+                    "resize": "fit"
+                  },
+                  "medium": {
+                    "h": 1075,
+                    "w": 1200,
+                    "resize": "fit"
+                  },
+                  "small": {
+                    "h": 609,
+                    "w": 680,
+                    "resize": "fit"
+                  },
+                  "thumb": {
+                    "h": 150,
+                    "w": 150,
+                    "resize": "crop"
+                  }
+                },
+                "original_info": {
+                  "height": 1234,
+                  "width": 1377,
+                  "focus_rects": [
+                    {
+                      "x": 0,
+                      "y": 0,
+                      "w": 1377,
+                      "h": 771
+                    },
+                    {
+                      "x": 143,
+                      "y": 0,
+                      "w": 1234,
+                      "h": 1234
+                    },
+                    {
+                      "x": 295,
+                      "y": 0,
+                      "w": 1082,
+                      "h": 1234
+                    },
+                    {
+                      "x": 689,
+                      "y": 0,
+                      "w": 617,
+                      "h": 1234
+                    },
+                    {
+                      "x": 0,
+                      "y": 0,
+                      "w": 1377,
+                      "h": 1234
+                    }
+                  ]
+                },
+                "allow_download_status": {
+                  "allow_download": true
+                },
+                "media_results": {
+                  "result": {
+                    "media_key": "3_1986931589654200320"
+                  }
+                }
+              }
+            ],
+            "symbols": [],
+            "timestamps": [],
+            "urls": [],
+            "user_mentions": []
+          },
+          "replies": 1048,
+          "retweets": 1458,
+          "conversation_id": "1986931610038501397",
+          "author": {
+            "rest_id": "23511272",
+            "name": "Bojan Tunguz",
+            "screen_name": "tunguz",
+            "avatar": "https://pbs.twimg.com/profile_images/1876996209421742080/RostTdnj_normal.jpg",
+            "blue_verified": true
+          },
+          "media": {
+            "photo": [
+              {
+                "media_url_https": "https://pbs.twimg.com/media/G5L_wOpXQAAejeX.jpg",
+                "id": "1986931589654200320",
+                "sizes": {
+                  "h": 1075,
+                  "w": 1200
+                }
+              }
+            ]
+          }
+        }
+      },
+      {
+        "tweet_id": "1987091684765929633",
+        "bookmarks": 1016,
+        "created_at": "Sat Nov 08 09:35:50 +0000 2025",
+        "favorites": 17067,
+        "text": "Grok Imagine prompt:\n\nAdd a sexy vampire boyfriend with big teeth, pointy elf ears and a big mustache. https://t.co/kV1IX6JBXb",
+        "lang": "en",
+        "source": "<a href=\"http://twitter.com/download/iphone\" rel=\"nofollow\">Twitter for iPhone</a>",
+        "views": "2863320",
+        "quotes": 273,
+        "entities": {
+          "hashtags": [],
+          "symbols": [],
+          "timestamps": [],
+          "urls": [],
+          "user_mentions": []
+        },
+        "replies": 4026,
+        "retweets": 4276,
+        "conversation_id": "1987091684765929633",
+        "media": {
+          "video": [
+            {
+              "media_url_https": "https://pbs.twimg.com/amplify_video_thumb/1987091627010367488/img/B6qIYUyErBHqFW_n.jpg",
+              "variants": [
+                {
+                  "content_type": "application/x-mpegURL",
+                  "url": "https://video.twimg.com/amplify_video/1987091627010367488/pl/ctmqkOLXk4IpxBHA.m3u8?tag=23"
+                },
+                {
+                  "bitrate": 5184000,
+                  "content_type": "video/mp4",
+                  "url": "https://video.twimg.com/amplify_video/1987091627010367488/vid/avc1/464x688/zNrPbUovkRkEdQKf.mp4?tag=23"
+                }
+              ],
+              "aspect_ratio": [
+                29,
+                43
+              ],
+              "duration": 6041,
+              "original_info": {
+                "height": 688,
+                "width": 464,
+                "focus_rects": []
+              },
+              "id": "1987091627010367488"
+            }
+          ]
+        },
+        "author": {
+          "rest_id": "44196397",
+          "name": "Elon Musk",
+          "screen_name": "elonmusk",
+          "avatar": "https://pbs.twimg.com/profile_images/1983681414370619392/oTT3nm5Z_normal.jpg",
+          "blue_verified": true
+        }
+      },
+      {
+        "tweet_id": "1987087713204641988",
+        "bookmarks": 2863,
+        "created_at": "Sat Nov 08 09:20:03 +0000 2025",
+        "favorites": 31309,
+        "text": "Grok Imagine prompt:\n\nShe smiles and says “I will always love you” https://t.co/cjDu3MuDCZ",
+        "lang": "en",
+        "views": "5780824",
+        "quotes": 1001,
+        "replies": 6175,
+        "retweets": 5017,
+        "conversation_id": "1987087713204641988",
+        "media": {
+          "video": [
+            {
+              "media_url_https": "https://pbs.twimg.com/amplify_video_thumb/1987087652471119876/img/IEOTIGermP8z43ZY.jpg",
+              "variants": [
+                {
+                  "content_type": "application/x-mpegURL",
+                  "url": "https://video.twimg.com/amplify_video/1987087652471119876/pl/SRv7OG0NugddqUfv.m3u8?tag=23"
+                },
+                {
+                  "bitrate": 5184000,
+                  "content_type": "video/mp4",
+                  "url": "https://video.twimg.com/amplify_video/1987087652471119876/vid/avc1/464x688/b_O-i8BLzG5e4wDO.mp4?tag=23"
+                }
+              ],
+              "aspect_ratio": [
+                29,
+                43
+              ],
+              "duration": 6041,
+              "original_info": {
+                "height": 688,
+                "width": 464,
+                "focus_rects": []
+              },
+              "id": "1987087652471119876"
+            }
+          ]
+        },
+        "entities": {
+          "hashtags": [],
+          "symbols": [],
+          "timestamps": [],
+          "urls": [],
+          "user_mentions": []
+        },
+        "author": {
+          "rest_id": "44196397",
+          "name": "Elon Musk",
+          "screen_name": "elonmusk",
+          "avatar": null,
+          "blue_verified": true
+        }
+      },
+      {
+        "tweet_id": "1987088112888299597",
+        "bookmarks": 104,
+        "created_at": "Sat Nov 08 09:21:39 +0000 2025",
+        "favorites": 2205,
+        "text": "I just used the above prompt on the Grok image below:",
+        "lang": "en",
+        "views": "1196112",
+        "quotes": 16,
+        "replies": 987,
+        "retweets": 506,
+        "conversation_id": "1987087713204641988",
+        "media": [],
+        "reply_to": "1987087713204641988",
+        "entities": {
+          "hashtags": [],
+          "symbols": [],
+          "timestamps": [],
+          "urls": [],
+          "user_mentions": []
+        },
+        "author": {
+          "rest_id": "44196397",
+          "name": "Elon Musk",
+          "screen_name": "elonmusk",
+          "avatar": null,
+          "blue_verified": true
+        },
+        "quoted": {
+          "tweet_id": "1986831867216285947",
+          "bookmarks": 84,
+          "created_at": "Fri Nov 07 16:23:25 +0000 2025",
+          "favorites": 445,
+          "text": "Holy moly Grok Imagine's image generation is getting so good 🤯 https://t.co/bcA8xjQlWa",
+          "lang": "en",
+          "views": "1226184",
+          "quotes": 11,
+          "replies": 109,
+          "retweets": 28,
+          "conversation_id": "1986831867216285947",
+          "author": {
+            "rest_id": "1547623016238002179",
+            "name": "Heisenberg",
+            "screen_name": "rovvmut_",
+            "avatar": "https://pbs.twimg.com/profile_images/1966145942400516096/s0to9Zvx_normal.jpg",
+            "blue_verified": true
+          },
+          "media": {
+            "photo": [
+              {
+                "media_url_https": "https://pbs.twimg.com/media/G5KlDHMbsAAQXhp.jpg",
+                "id": "1986831858513195008"
+              },
+              {
+                "media_url_https": "https://pbs.twimg.com/media/G5KlDJZbcAEUfDr.jpg",
+                "id": "1986831859104575489"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "tweet_id": "1987083588052066588",
+        "bookmarks": 1818,
+        "created_at": "Sat Nov 08 09:03:40 +0000 2025",
+        "favorites": 47169,
+        "text": "This is actually a major Grok upgrade, but we decided to release it quietly this time. \n\nGave us time to smooth out the rough edges.",
+        "lang": "en",
+        "source": "<a href=\"http://twitter.com/download/iphone\" rel=\"nofollow\">Twitter for iPhone</a>",
+        "views": "6576513",
+        "quotes": 237,
+        "entities": {
+          "hashtags": [],
+          "symbols": [],
+          "timestamps": [],
+          "urls": [],
+          "user_mentions": []
+        },
+        "replies": 4243,
+        "retweets": 6586,
+        "conversation_id": "1987083588052066588",
+        "media": [],
+        "author": {
+          "rest_id": "44196397",
+          "name": "Elon Musk",
+          "screen_name": "elonmusk",
+          "avatar": "https://pbs.twimg.com/profile_images/1983681414370619392/oTT3nm5Z_normal.jpg",
+          "blue_verified": true
+        },
+        "quoted": {
+          "tweet_id": "1986888888322040055",
+          "bookmarks": 357,
+          "created_at": "Fri Nov 07 20:10:00 +0000 2025",
+          "favorites": 4420,
+          "text": "GROK JUST GOT A WHOLE LOT SMARTER\n\nxAI quietly patched Grok-4-Fast... and the before/after is wild.\n\n“Reasoning” mode jumped from 77.5% to 94.1% complete responses. \n\n“Non-reasoning”? Up to a staggering 97.9%.\n\nAll thanks to one thing: better injected system prompts.\n\nNo press https://t.co/cx92CiWFqn",
+          "lang": "en",
+          "views": "6810057",
+          "quotes": 54,
+          "replies": 359,
+          "retweets": 569,
+          "conversation_id": "1986888888322040055",
+          "author": {
+            "rest_id": "1319287761048723458",
+            "name": "Mario Nawfal",
+            "screen_name": "MarioNawfal",
+            "avatar": "https://pbs.twimg.com/profile_images/1938244629071015936/UwtzYY-R_normal.jpg",
+            "blue_verified": true
+          },
+          "media": {
+            "photo": [
+              {
+                "media_url_https": "https://pbs.twimg.com/media/G5LY2bFWIAA_vp5.jpg",
+                "id": "1986888815118524416",
+                "sizes": {
+                  "h": 800,
+                  "w": 1200
+                }
+              }
+            ]
+          }
+        }
+      },
+      {
+        "tweet_id": "1987082820087652467",
+        "bookmarks": 1234,
+        "created_at": "Sat Nov 08 09:00:37 +0000 2025",
+        "favorites": 21298,
+        "text": "Dogan has good taste",
+        "lang": "en",
+        "source": "<a href=\"http://twitter.com/download/iphone\" rel=\"nofollow\">Twitter for iPhone</a>",
+        "views": "4916174",
+        "quotes": 109,
+        "entities": {
+          "hashtags": [],
+          "symbols": [],
+          "timestamps": [],
+          "urls": [],
+          "user_mentions": []
+        },
+        "replies": 2465,
+        "retweets": 3259,
+        "conversation_id": "1987082820087652467",
+        "media": [],
+        "author": {
+          "rest_id": "44196397",
+          "name": "Elon Musk",
+          "screen_name": "elonmusk",
+          "avatar": "https://pbs.twimg.com/profile_images/1983681414370619392/oTT3nm5Z_normal.jpg",
+          "blue_verified": true
+        },
+        "quoted": {
+          "tweet_id": "1987071068482511286",
+          "bookmarks": 395,
+          "created_at": "Sat Nov 08 08:13:55 +0000 2025",
+          "favorites": 1465,
+          "text": "Grok is beautiful\n\nText-to-image just got a massive upgrade!\n\nGo check it out, you'll be surprised\n\nGrok image + Grok video https://t.co/vUtNaDU18W",
+          "lang": "en",
+          "views": "5018355",
+          "quotes": 21,
+          "replies": 213,
+          "retweets": 127,
+          "conversation_id": "1987071068482511286",
+          "author": {
+            "rest_id": "1553043003496960000",
+            "name": "Dogan Ural",
+            "screen_name": "doganuraldesign",
+            "avatar": "https://pbs.twimg.com/profile_images/1840794096291442688/JrhE7vnL_normal.jpg",
+            "blue_verified": true
+          },
+          "media": {
+            "video": [
+              {
+                "media_url_https": "https://pbs.twimg.com/amplify_video_thumb/1987070847664730112/img/QSA5jvk4DpzEKRZ2.jpg",
+                "variants": [
+                  {
+                    "content_type": "application/x-mpegURL",
+                    "url": "https://video.twimg.com/amplify_video/1987070847664730112/pl/P0hHlv7KPEWo-VWZ.m3u8?tag=21"
+                  },
+                  {
+                    "bitrate": 432000,
+                    "content_type": "video/mp4",
+                    "url": "https://video.twimg.com/amplify_video/1987070847664730112/vid/avc1/320x320/BK-Oa3FNicpE6kYw.mp4?tag=21"
+                  },
+                  {
+                    "bitrate": 832000,
+                    "content_type": "video/mp4",
+                    "url": "https://video.twimg.com/amplify_video/1987070847664730112/vid/avc1/540x540/X1ellNE8J_82vPSW.mp4?tag=21"
+                  },
+                  {
+                    "bitrate": 1280000,
+                    "content_type": "video/mp4",
+                    "url": "https://video.twimg.com/amplify_video/1987070847664730112/vid/avc1/720x720/yzVbU6cQi9fIfR0Q.mp4?tag=21"
+                  },
+                  {
+                    "bitrate": 8768000,
+                    "content_type": "video/mp4",
+                    "url": "https://video.twimg.com/amplify_video/1987070847664730112/vid/avc1/1080x1080/m66XqRCdM_ql-ZfS.mp4?tag=21"
+                  }
+                ],
+                "aspect_ratio": [
+                  1,
+                  1
+                ],
+                "duration": 12133,
+                "original_info": {
+                  "height": 1080,
+                  "width": 1080,
+                  "focus_rects": []
+                },
+                "id": "1987070847664730112"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "tweet_id": "1987082427454660802",
+        "bookmarks": 0,
+        "created_at": "Sat Nov 08 08:59:03 +0000 2025",
+        "favorites": 0,
+        "text": "RT @cb_doge: You can now access Grok right from your lock screen.\n\nJust add the Grok widget: long tap your home screen, choose customise, t…",
+        "lang": "en",
+        "source": "<a href=\"http://twitter.com/download/iphone\" rel=\"nofollow\">Twitter for iPhone</a>",
+        "views": "14",
+        "quotes": 0,
+        "entities": {
+          "hashtags": [],
+          "symbols": [],
+          "timestamps": [],
+          "urls": [],
+          "user_mentions": [
+            {
+              "id_str": "1389913567671975937",
+              "name": "DogeDesigner",
+              "screen_name": "cb_doge"
+            }
+          ]
+        },
+        "replies": 0,
+        "retweets": 1389,
+        "conversation_id": "1987082427454660802",
+        "media": [],
+        "author": {
+          "rest_id": "44196397",
+          "name": "Elon Musk",
+          "screen_name": "elonmusk",
+          "avatar": "https://pbs.twimg.com/profile_images/1983681414370619392/oTT3nm5Z_normal.jpg",
+          "blue_verified": true
+        },
+        "retweeted": {
+          "id": "1987067471593869535"
+        },
+        "retweeted_tweet": {
+          "tweet_id": "1987067471593869535",
+          "bookmarks": 283,
+          "created_at": "Sat Nov 08 07:59:37 +0000 2025",
+          "favorites": 3736,
+          "text": "You can now access Grok right from your lock screen.\n\nJust add the Grok widget: long tap your home screen, choose customise, tap add widget, and pick Grok.\n\nOne tap access to Grok on your phone. https://t.co/pzOKui6PU7",
+          "lang": "en",
+          "views": "762246",
+          "quotes": 43,
+          "entities": {
+            "hashtags": [],
+            "media": [
+              {
+                "display_url": "pic.x.com/pzOKui6PU7",
+                "expanded_url": "https://x.com/cb_doge/status/1987067471593869535/photo/1",
+                "id_str": "1987066950518792192",
+                "indices": [
+                  195,
+                  218
+                ],
+                "media_key": "3_1987066950518792192",
+                "media_url_https": "https://pbs.twimg.com/media/G5N63RKXYAAX4Aq.jpg",
+                "type": "photo",
+                "url": "https://t.co/pzOKui6PU7",
+                "ext_media_availability": {
+                  "status": "Available"
+                },
+                "features": {
+                  "large": {
+                    "faces": []
+                  },
+                  "medium": {
+                    "faces": []
+                  },
+                  "small": {
+                    "faces": []
+                  },
+                  "orig": {
+                    "faces": []
+                  }
+                },
+                "sizes": {
+                  "large": {
+                    "h": 1080,
+                    "w": 800,
+                    "resize": "fit"
+                  },
+                  "medium": {
+                    "h": 1080,
+                    "w": 800,
+                    "resize": "fit"
+                  },
+                  "small": {
+                    "h": 680,
+                    "w": 504,
+                    "resize": "fit"
+                  },
+                  "thumb": {
+                    "h": 150,
+                    "w": 150,
+                    "resize": "crop"
+                  }
+                },
+                "original_info": {
+                  "height": 1080,
+                  "width": 800,
+                  "focus_rects": [
+                    {
+                      "x": 0,
+                      "y": 0,
+                      "w": 800,
+                      "h": 448
+                    },
+                    {
+                      "x": 0,
+                      "y": 0,
+                      "w": 800,
+                      "h": 800
+                    },
+                    {
+                      "x": 0,
+                      "y": 0,
+                      "w": 800,
+                      "h": 912
+                    },
+                    {
+                      "x": 189,
+                      "y": 0,
+                      "w": 540,
+                      "h": 1080
+                    },
+                    {
+                      "x": 0,
+                      "y": 0,
+                      "w": 800,
+                      "h": 1080
+                    }
+                  ]
+                },
+                "media_results": {
+                  "result": {
+                    "media_key": "3_1987066950518792192"
+                  }
+                }
+              }
+            ],
+            "symbols": [],
+            "timestamps": [],
+            "urls": [],
+            "user_mentions": []
+          },
+          "replies": 1236,
+          "retweets": 1389,
+          "conversation_id": "1987067471593869535",
+          "author": {
+            "rest_id": "1389913567671975937",
+            "name": "DogeDesigner",
+            "screen_name": "cb_doge",
+            "avatar": "https://pbs.twimg.com/profile_images/1498070100393754625/C2V-fbll_normal.jpg",
+            "blue_verified": true
+          },
+          "media": {
+            "photo": [
+              {
+                "media_url_https": "https://pbs.twimg.com/media/G5N63RKXYAAX4Aq.jpg",
+                "id": "1987066950518792192",
+                "sizes": {
+                  "h": 1080,
+                  "w": 800
+                }
+              }
+            ]
+          }
+        }
+      },
+      {
+        "tweet_id": "1987081630352351674",
+        "bookmarks": 0,
+        "created_at": "Sat Nov 08 08:55:53 +0000 2025",
+        "favorites": 0,
+        "text": "RT @Starlink: Starlink will soon be available on British Airways, Aer Lingus, Iberia, Level and Vueling aircraft.\n\nStream, game, work and m…",
+        "lang": "en",
+        "source": "<a href=\"http://twitter.com/download/iphone\" rel=\"nofollow\">Twitter for iPhone</a>",
+        "views": "72",
+        "quotes": 0,
+        "entities": {
+          "hashtags": [],
+          "symbols": [],
+          "timestamps": [],
+          "urls": [],
+          "user_mentions": [
+            {
+              "id_str": "1330170106501079041",
+              "name": "Starlink",
+              "screen_name": "Starlink"
+            }
+          ]
+        },
+        "replies": 0,
+        "retweets": 1480,
+        "conversation_id": "1987081630352351674",
+        "media": [],
+        "author": {
+          "rest_id": "44196397",
+          "name": "Elon Musk",
+          "screen_name": "elonmusk",
+          "avatar": "https://pbs.twimg.com/profile_images/1983681414370619392/oTT3nm5Z_normal.jpg",
+          "blue_verified": true
+        },
+        "retweeted": {
+          "id": "1986925249355784274"
+        },
+        "retweeted_tweet": {
+          "tweet_id": "1986925249355784274",
+          "bookmarks": 162,
+          "created_at": "Fri Nov 07 22:34:29 +0000 2025",
+          "favorites": 5656,
+          "text": "Starlink will soon be available on British Airways, Aer Lingus, Iberia, Level and Vueling aircraft.\n\nStream, game, work and more with reliable high-speed in-flight connectivity 🛰️✈️",
+          "lang": "en",
+          "views": "1324009",
+          "quotes": 27,
+          "entities": {
+            "hashtags": [],
+            "symbols": [],
+            "timestamps": [],
+            "urls": [],
+            "user_mentions": []
+          },
+          "replies": 939,
+          "retweets": 1480,
+          "conversation_id": "1986925249355784274",
+          "quoted": {
+            "tweet_id": "1986453681542238260",
+            "bookmarks": 21,
+            "created_at": "Thu Nov 06 15:20:38 +0000 2025",
+            "favorites": 441,
+            "text": "STARLINK: The International Airlines Group (IAG) announced a partnership with SpaceX to deploy Starlink across its member airlines including British Airways, Aer Lingus, Iberia, Vueling, and Iberia Express.\n\nInstallation will start in 2026 on 500 of its 600 jets, with the https://t.co/d6OGRlyWRa",
+            "lang": "en",
+            "views": "1330976",
+            "quotes": 6,
+            "replies": 19,
+            "retweets": 56,
+            "conversation_id": "1986453681542238260",
+            "author": {
+              "rest_id": "1234183597583740929",
+              "name": "S.E. Robinson, Jr.",
+              "screen_name": "SERobinsonJr",
+              "avatar": "https://pbs.twimg.com/profile_images/1927447708777721856/xapfzlBL_normal.jpg",
+              "blue_verified": true
+            },
+            "media": {
+              "photo": [
+                {
+                  "media_url_https": "https://pbs.twimg.com/media/G5FNCChWEAAjeBI.jpg",
+                  "id": "1986453608078905344",
+                  "sizes": {
+                    "h": 676,
+                    "w": 1200
+                  }
+                }
+              ]
+            }
+          },
+          "author": {
+            "rest_id": "1330170106501079041",
+            "name": "Starlink",
+            "screen_name": "Starlink",
+            "avatar": "https://pbs.twimg.com/profile_images/1720501511271383040/FXz_jiJu_normal.jpg",
+            "blue_verified": true
+          },
+          "media": []
+        }
+      },
+      {
+        "tweet_id": "1987065437117686101",
+        "bookmarks": 604,
+        "created_at": "Sat Nov 08 07:51:32 +0000 2025",
+        "favorites": 20834,
+        "text": "Grok upgrades",
+        "lang": "en",
+        "source": "<a href=\"http://twitter.com/download/iphone\" rel=\"nofollow\">Twitter for iPhone</a>",
+        "views": "4581959",
+        "quotes": 107,
+        "entities": {
+          "hashtags": [],
+          "symbols": [],
+          "timestamps": [],
+          "urls": [],
+          "user_mentions": []
+        },
+        "replies": 2908,
+        "retweets": 3165,
+        "conversation_id": "1987065437117686101",
+        "media": [],
+        "author": {
+          "rest_id": "44196397",
+          "name": "Elon Musk",
+          "screen_name": "elonmusk",
+          "avatar": "https://pbs.twimg.com/profile_images/1983681414370619392/oTT3nm5Z_normal.jpg",
+          "blue_verified": true
+        },
+        "quoted": {
+          "tweet_id": "1986949680278937736",
+          "bookmarks": 105,
+          "created_at": "Sat Nov 08 00:11:34 +0000 2025",
+          "favorites": 1018,
+          "text": "New Grok upgrade:\n\n-grok-4-fast-reasoning: 77.5% -&gt; 94.1%\n\n-grok-4-fast-non-reasoning: 77.9 -&gt; 97.9%\n\nMy tests show significant ability increases in reasoning for potential agentic work.\n\nThe fastest improving AI model in history…\n\n   (Via @xlr8harder) https://t.co/My63UVWNEn",
+          "lang": "en",
+          "views": "4638138",
+          "quotes": 25,
+          "replies": 119,
+          "retweets": 117,
+          "conversation_id": "1986949680278937736",
+          "author": {
+            "rest_id": "101584084",
+            "name": "Brian Roemmele",
+            "screen_name": "BrianRoemmele",
+            "avatar": "https://pbs.twimg.com/profile_images/1492616506/Brian-Med-Green-Fin_normal.png",
+            "blue_verified": true
+          },
+          "media": {
+            "photo": [
+              {
+                "media_url_https": "https://pbs.twimg.com/media/G5MQNA2bIAU6EYB.jpg",
+                "id": "1986949676353134597",
+                "sizes": {
+                  "h": 304,
+                  "w": 1200
+                }
+              }
+            ]
+          }
+        }
+      }
+    ],
+    "count": 20
+  },
+  "sama_tweets": {
+    "timestamp": "2025-11-08T14:44:29.178231",
+    "username": "sama",
+    "tweets": [
+      {
+        "tweet_id": "1987232631680053745",
+        "bookmarks": 1074,
+        "created_at": "Sat Nov 08 18:55:55 +0000 2025",
+        "favorites": 2051,
+        "text": "This is an important one, I think. AI progress and recommendations:\n\nhttps://t.co/Zy6J6bxYBI",
+        "lang": "en",
+        "source": "<a href=\"https://mobile.twitter.com\" rel=\"nofollow\">Twitter Web App</a>",
+        "views": "318721",
+        "quotes": 93,
+        "entities": {
+          "hashtags": [],
+          "symbols": [],
+          "timestamps": [],
+          "urls": [
+            {
+              "display_url": "openai.com/index/ai-progr…",
+              "expanded_url": "https://openai.com/index/ai-progress-and-recommendations/",
+              "url": "https://t.co/Zy6J6bxYBI"
+            }
+          ],
+          "user_mentions": []
+        },
+        "replies": 575,
+        "retweets": 205,
+        "conversation_id": "1987232631680053745",
+        "media": [],
+        "author": {
+          "rest_id": "1605",
+          "name": "Sam Altman",
+          "screen_name": "sama",
+          "avatar": "https://pbs.twimg.com/profile_images/1904933748015255552/k43GMz63_normal.jpg",
+          "blue_verified": true
+        }
+      },
+      {
+        "tweet_id": "1986917979343495650",
+        "bookmarks": 632,
+        "created_at": "Fri Nov 07 22:05:36 +0000 2025",
+        "favorites": 2071,
+        "text": "The government has played a role in critical infrastructure builds. Our public submission (posted on our blog) shares our thinking and suggests ideas for how the US government can support domestic supply chain/manufacturing.\n\nThis is very in line with everything we have heard from the government about their priorities. We think US reindustrialization across the entire stack--fabs, turbines, transformers, steel, and much more--will help everyone in our industry, and other industries (including us).\n\nTo the degree the government wants to do something to help ensure a domestic supply chain, great. This is part of a national policy that makes sense to me.\n\nBut that's super different than loan guarantees to OpenAI, and we hope that's clear. It would be good for the whole country, many industries, and all players in those industries.",
+        "lang": "en",
+        "source": "<a href=\"https://mobile.twitter.com\" rel=\"nofollow\">Twitter Web App</a>",
+        "views": "1157828",
+        "quotes": 171,
+        "entities": {
+          "hashtags": [],
+          "symbols": [],
+          "timestamps": [],
+          "urls": [],
+          "user_mentions": []
+        },
+        "replies": 1180,
+        "retweets": 196,
+        "conversation_id": "1986917979343495650",
+        "media": [],
+        "author": {
+          "rest_id": "1605",
+          "name": "Sam Altman",
+          "screen_name": "sama",
+          "avatar": "https://pbs.twimg.com/profile_images/1904933748015255552/k43GMz63_normal.jpg",
+          "blue_verified": true
+        },
+        "quoted": {
+          "tweet_id": "1986822108895191154",
+          "bookmarks": 198,
+          "created_at": "Fri Nov 07 15:44:38 +0000 2025",
+          "favorites": 386,
+          "text": "Some thoughts on the whole 'OpenAI loan guarantee\" situation. \n\n1. First, for context: this issue began a few days ago when openai CFO Sarah Friar publicly floated the idea of the federal government providing a loan guarantee for the development of ai data centers. \n\n2. I, and",
+          "lang": "en",
+          "views": "844630",
+          "quotes": 17,
+          "replies": 74,
+          "retweets": 50,
+          "conversation_id": "1986822108895191154",
+          "author": {
+            "rest_id": "30557408",
+            "name": "Dean W. Ball",
+            "screen_name": "deanwball",
+            "avatar": "https://pbs.twimg.com/profile_images/1911600994175090688/01TRZejz_normal.jpg",
+            "blue_verified": true
+          },
+          "media": []
+        }
+      },
+      {
+        "tweet_id": "1986514377470845007",
+        "bookmarks": 7340,
+        "created_at": "Thu Nov 06 19:21:49 +0000 2025",
+        "favorites": 12596,
+        "text": "I would like to clarify a few things.\n\nFirst, the obvious one: we do not have or want government guarantees for OpenAI datacenters. We believe that governments should not pick winners or losers, and that taxpayers should not bail out companies that make bad business decisions or otherwise lose in the market.  If one company fails, other companies will do good work.\n\nWhat we do think might make sense is governments building (and owning) their own AI infrastructure, but then the upside of that should flow to the government as well. We can imagine a world where governments decide to offtake a lot of computing power and get to decide how to use it, and it may make sense to provide lower cost of capital to do so. Building a strategic national reserve of computing power makes a lot of sense. But this should be for the government’s benefit, not the benefit of private companies.\n\nThe one area where we have discussed loan guarantees is as part of supporting the buildout of semiconductor fabs in the US, where we and other companies have responded to the government’s call and where we would be happy to help (though we did not formally apply). The basic idea there has been ensuring that the sourcing of the chip supply chain is as American as possible in order to bring jobs and industrialization back to the US, and to enhance the strategic position of the US with an independent supply chain, for the benefit of all American companies. This is of course different from governments guaranteeing private-benefit datacenter buildouts.\n\nThere are at least 3 “questions behind the question” here that are understandably causing concern.\n\nFirst, “How is OpenAI going to pay for all this infrastructure it is signing up for?” We expect to end this year above $20 billion in annualized revenue run rate and grow to hundreds of billion by 2030. We are looking at commitments of about $1.4 trillion over the next 8 years. Obviously this requires continued revenue growth, and each doubling is a lot of work! But we are feeling good about our prospects there; we are quite excited about our upcoming enterprise offering for example, and there are categories like new consumer devices and robotics that we also expect to be very significant. But there are also new categories we have a hard time putting specifics on like AI that can do scientific discovery, which we will touch on later.\n\nWe are also looking at ways to more directly sell compute capacity to other companies (and people); we are pretty sure the world is going to need a lot of “AI cloud”, and we are excited to offer this. We may also raise more equity or debt capital in the future.\nBut everything we currently see suggests that the world is going to need a great deal more computing power than what we are already planning for.\n\nSecond, “Is OpenAI trying to become too big to fail, and should the government pick winners and losers?” Our answer on this is an unequivocal no. If we screw up and can’t fix it, we should fail, and other companies will continue on doing good work and servicing customers. That’s how capitalism works and the ecosystem and economy would be fine.  We plan to be a wildly successful company, but if we get it wrong, that’s on us.\n\nOur CFO talked about government financing yesterday, and then later clarified her point underscoring that she could have phrased things more clearly. As mentioned above, we think that the US government should have a national strategy for its own AI infrastructure.\n\nTyler Cowen asked me a few weeks ago about the federal government becoming the insurer of last resort for AI, in the sense of risks (like nuclear power) not about overbuild. I said “I do think the government ends up as the insurer of last resort, but I think I mean that in a different way than you mean that, and I don’t expect them to actually be writing the policies in the way that maybe they do for nuclear”. Again, this was in a totally different context than datacenter buildout, and not about bailing out a company. What we were talking about is something going catastrophically wrong—say, a rogue actor using an AI to coordinate a large-scale cyberattack that disrupts critical infrastructure—and how intentional misuse of AI could cause harm at a scale that only the government could deal with. I do not think the government should be writing insurance policies for AI companies.\n\nThird, “Why do you need to spend so much now, instead of growing more slowly?”. We are trying to build the infrastructure for a future economy powered by AI, and given everything we see on the horizon in our research program, this is the time to invest to be really scaling up our technology. Massive infrastructure projects take quite awhile to build, so we have to start now.\n\nBased on the trends we are seeing of how people are using AI and how much of it they would like to use, we believe the risk to OpenAI of not having enough computing power is more significant and more likely than the risk of having too much. Even today, we and others have to rate limit our products and not offer new features and models because we face such a severe compute constraint.\n\nIn a world where AI can make important scientific breakthroughs but at the cost of tremendous amounts of computing power, we want to be ready to meet that moment. And we no longer think it’s in the distant future. Our mission requires us to do what we can to not wait many more years to apply AI to hard problems, like contributing to curing deadly diseases, and to bring the benefits of AGI to people as soon as possible.\n\nAlso, we want a world of abundant and cheap AI. We expect massive demand for this technology, and for it to improve people’s lives in many ways.\n\nIt is a great privilege to get to be in the arena, and to have the conviction to take a run at building infrastructure at such scale for something so important. This is the bet we are making, and given our vantage point, we feel good about it. But we of course could be wrong, and the market—not the government—will deal with it if we are.",
+        "lang": "en",
+        "source": "<a href=\"https://mobile.twitter.com\" rel=\"nofollow\">Twitter Web App</a>",
+        "views": "7547108",
+        "quotes": 1839,
+        "entities": {
+          "hashtags": [],
+          "symbols": [],
+          "timestamps": [],
+          "urls": [],
+          "user_mentions": []
+        },
+        "replies": 6109,
+        "retweets": 1492,
+        "conversation_id": "1986514377470845007",
+        "media": [],
+        "author": {
+          "rest_id": "1605",
+          "name": "Sam Altman",
+          "screen_name": "sama",
+          "avatar": "https://pbs.twimg.com/profile_images/1904933748015255552/k43GMz63_normal.jpg",
+          "blue_verified": true
+        }
+      },
+      {
+        "tweet_id": "1986204243997688184",
+        "bookmarks": 1691,
+        "created_at": "Wed Nov 05 22:49:28 +0000 2025",
+        "favorites": 7237,
+        "text": "A thing often in common among great startup investors, founders, and researchers:\n\nTrading making a lot of small mistakes in exchange for getting a few giant wins.\n\n(Surprisingly many people seem to prefer a few big mistakes in exchange for a lot of small wins.)",
+        "lang": "en",
+        "source": "<a href=\"https://mobile.twitter.com\" rel=\"nofollow\">Twitter Web App</a>",
+        "views": "744981",
+        "quotes": 176,
+        "entities": {
+          "hashtags": [],
+          "symbols": [],
+          "timestamps": [],
+          "urls": [],
+          "user_mentions": []
+        },
+        "replies": 1292,
+        "retweets": 571,
+        "conversation_id": "1986204243997688184",
+        "media": [],
+        "author": {
+          "rest_id": "1605",
+          "name": "Sam Altman",
+          "screen_name": "sama",
+          "avatar": "https://pbs.twimg.com/profile_images/1904933748015255552/k43GMz63_normal.jpg",
+          "blue_verified": true
+        }
+      },
+      {
+        "tweet_id": "1985841697067319510",
+        "bookmarks": 1661,
+        "created_at": "Tue Nov 04 22:48:50 +0000 2025",
+        "favorites": 1991,
+        "text": "interesting post from @boazbaraktcs:\n\nhttps://t.co/3SXF6mvV8h",
+        "lang": "en",
+        "source": "<a href=\"https://mobile.twitter.com\" rel=\"nofollow\">Twitter Web App</a>",
+        "views": "620008",
+        "quotes": 34,
+        "entities": {
+          "hashtags": [],
+          "symbols": [],
+          "timestamps": [],
+          "urls": [
+            {
+              "display_url": "windowsontheory.org/2025/11/04/tho…",
+              "expanded_url": "https://windowsontheory.org/2025/11/04/thoughts-by-a-non-economist-on-ai-and-economics/",
+              "url": "https://t.co/3SXF6mvV8h"
+            }
+          ],
+          "user_mentions": [
+            {
+              "id_str": "1217628182611927040",
+              "name": "Boaz Barak",
+              "screen_name": "boazbaraktcs"
+            }
+          ]
+        },
+        "replies": 302,
+        "retweets": 195,
+        "conversation_id": "1985841697067319510",
+        "media": [],
+        "author": {
+          "rest_id": "1605",
+          "name": "Sam Altman",
+          "screen_name": "sama",
+          "avatar": "https://pbs.twimg.com/profile_images/1904933748015255552/k43GMz63_normal.jpg",
+          "blue_verified": true
+        }
+      },
+      {
+        "tweet_id": "1985814135784042993",
+        "bookmarks": 385,
+        "created_at": "Tue Nov 04 20:59:19 +0000 2025",
+        "favorites": 6944,
+        "text": "Codex has transformed how OpenAI builds over the last few months. Have some great upcoming models too.\n\nAmazing work by the team!",
+        "lang": "en",
+        "source": "<a href=\"https://mobile.twitter.com\" rel=\"nofollow\">Twitter Web App</a>",
+        "views": "1117402",
+        "quotes": 123,
+        "entities": {
+          "hashtags": [],
+          "symbols": [],
+          "timestamps": [],
+          "urls": [],
+          "user_mentions": []
+        },
+        "replies": 954,
+        "retweets": 345,
+        "conversation_id": "1985814135784042993",
+        "media": [],
+        "author": {
+          "rest_id": "1605",
+          "name": "Sam Altman",
+          "screen_name": "sama",
+          "avatar": "https://pbs.twimg.com/profile_images/1904933748015255552/k43GMz63_normal.jpg",
+          "blue_verified": true
+        }
+      },
+      {
+        "tweet_id": "1985431030430646365",
+        "bookmarks": 522,
+        "created_at": "Mon Nov 03 19:36:59 +0000 2025",
+        "favorites": 13886,
+        "text": "Very pleased to be working with Amazon to bring a lot more NVIDIA chips online for OpenAI to keep scaling!",
+        "lang": "en",
+        "source": "<a href=\"https://mobile.twitter.com\" rel=\"nofollow\">Twitter Web App</a>",
+        "views": "1718803",
+        "quotes": 288,
+        "entities": {
+          "hashtags": [],
+          "symbols": [],
+          "timestamps": [],
+          "urls": [],
+          "user_mentions": []
+        },
+        "replies": 1847,
+        "retweets": 747,
+        "conversation_id": "1985431030430646365",
+        "media": [],
+        "author": {
+          "rest_id": "1605",
+          "name": "Sam Altman",
+          "screen_name": "sama",
+          "avatar": "https://pbs.twimg.com/profile_images/1904933748015255552/k43GMz63_normal.jpg",
+          "blue_verified": true
+        }
+      },
+      {
+        "tweet_id": "1985066410859692333",
+        "bookmarks": 2444,
+        "created_at": "Sun Nov 02 19:28:07 +0000 2025",
+        "favorites": 17489,
+        "text": "i helped turn the thing you left for dead into what should be the largest non-profit ever.\n\nyou know as well as anyone a structure like what openai has now is required to make that happen.",
+        "lang": "en",
+        "views": "6205214",
+        "quotes": 684,
+        "replies": 3106,
+        "retweets": 988,
+        "conversation_id": "1985066410859692333",
+        "media": [],
+        "entities": {
+          "hashtags": [],
+          "symbols": [],
+          "timestamps": [],
+          "urls": [],
+          "user_mentions": []
+        },
+        "author": {
+          "rest_id": "1605",
+          "name": "Sam Altman",
+          "screen_name": "sama",
+          "avatar": null,
+          "blue_verified": true
+        },
+        "quoted": {
+          "tweet_id": "1984609637405270387",
+          "bookmarks": 667,
+          "created_at": "Sat Nov 01 13:13:04 +0000 2025",
+          "favorites": 25767,
+          "text": "@sama You stole a non-profit",
+          "lang": "en",
+          "views": "5135334",
+          "quotes": 215,
+          "replies": 910,
+          "retweets": 1064,
+          "conversation_id": "1984023663642087831",
+          "author": {
+            "rest_id": "44196397",
+            "name": "Elon Musk",
+            "screen_name": "elonmusk",
+            "avatar": "https://pbs.twimg.com/profile_images/1983681414370619392/oTT3nm5Z_normal.jpg",
+            "blue_verified": true
+          },
+          "media": []
+        }
+      },
+      {
+        "tweet_id": "1985066412470325339",
+        "bookmarks": 434,
+        "created_at": "Sun Nov 02 19:28:08 +0000 2025",
+        "favorites": 8366,
+        "text": "you also wanted tesla to take openai over, no nonprofit at all.\n\nand you said we had a 0% of success.\n\nnow you have a great AI company and so do we.\n\ncan't we all just move on?",
+        "lang": "en",
+        "views": "1210516",
+        "quotes": 181,
+        "replies": 1119,
+        "retweets": 292,
+        "conversation_id": "1985066410859692333",
+        "media": [],
+        "reply_to": "1985066410859692333",
+        "entities": {
+          "hashtags": [],
+          "symbols": [],
+          "timestamps": [],
+          "urls": [],
+          "user_mentions": []
+        },
+        "author": {
+          "rest_id": "1605",
+          "name": "Sam Altman",
+          "screen_name": "sama",
+          "avatar": null,
+          "blue_verified": true
+        }
+      },
+      {
+        "tweet_id": "1984025727763935585",
+        "bookmarks": 2327,
+        "created_at": "Thu Oct 30 22:32:49 +0000 2025",
+        "favorites": 44424,
+        "text": "GPT-6 will be renamed GPT-6-7, you're welcome",
+        "lang": "en",
+        "source": "<a href=\"https://mobile.twitter.com\" rel=\"nofollow\">Twitter Web App</a>",
+        "views": "13811846",
+        "quotes": 1649,
+        "entities": {
+          "hashtags": [],
+          "symbols": [],
+          "timestamps": [],
+          "urls": [],
+          "user_mentions": []
+        },
+        "replies": 4414,
+        "retweets": 2305,
+        "conversation_id": "1984025727763935585",
+        "media": [],
+        "author": {
+          "rest_id": "1605",
+          "name": "Sam Altman",
+          "screen_name": "sama",
+          "avatar": "https://pbs.twimg.com/profile_images/1904933748015255552/k43GMz63_normal.jpg",
+          "blue_verified": true
+        }
+      },
+      {
+        "tweet_id": "1984023663642087831",
+        "bookmarks": 4463,
+        "created_at": "Thu Oct 30 22:24:37 +0000 2025",
+        "favorites": 45466,
+        "text": "A tale in three acts: https://t.co/ClRZBgT24g",
+        "lang": "en",
+        "views": "16405823",
+        "quotes": 990,
+        "replies": 2638,
+        "retweets": 1996,
+        "conversation_id": "1984023663642087831",
+        "media": {
+          "photo": [
+            {
+              "media_url_https": "https://pbs.twimg.com/media/G4iqnaBa8AE-tr8.jpg",
+              "id": "1984023229833605121"
+            },
+            {
+              "media_url_https": "https://pbs.twimg.com/media/G4iqoyRawAAzu50.jpg",
+              "id": "1984023253523021824"
+            },
+            {
+              "media_url_https": "https://pbs.twimg.com/media/G4iqpmDa8AIKOe1.jpg",
+              "id": "1984023267422957570"
+            }
+          ]
+        },
+        "entities": {
+          "hashtags": [],
+          "symbols": [],
+          "timestamps": [],
+          "urls": [],
+          "user_mentions": []
+        },
+        "author": {
+          "rest_id": "1605",
+          "name": "Sam Altman",
+          "screen_name": "sama",
+          "avatar": null,
+          "blue_verified": true
+        }
+      },
+      {
+        "tweet_id": "1984023891879346592",
+        "bookmarks": 448,
+        "created_at": "Thu Oct 30 22:25:31 +0000 2025",
+        "favorites": 24077,
+        "text": "I really was excited for the car! And I understand delays. But 7.5 years has felt like a long time to wait.",
+        "lang": "en",
+        "views": "2044461",
+        "quotes": 93,
+        "replies": 656,
+        "retweets": 386,
+        "conversation_id": "1984023663642087831",
+        "media": [],
+        "reply_to": "1984023663642087831",
+        "entities": {
+          "hashtags": [],
+          "symbols": [],
+          "timestamps": [],
+          "urls": [],
+          "user_mentions": []
+        },
+        "author": {
+          "rest_id": "1605",
+          "name": "Sam Altman",
+          "screen_name": "sama",
+          "avatar": null,
+          "blue_verified": true
+        }
+      },
+      {
+        "tweet_id": "1984014313926037933",
+        "bookmarks": 0,
+        "created_at": "Thu Oct 30 21:47:28 +0000 2025",
+        "favorites": 0,
+        "text": "RT @billpeeb: we are launching the ability to buy extra gens in sora today. we are doing this for two main reasons:\n\nfirst, we have been qu…",
+        "lang": "en",
+        "source": "<a href=\"https://mobile.twitter.com\" rel=\"nofollow\">Twitter Web App</a>",
+        "views": "287",
+        "quotes": 0,
+        "entities": {
+          "hashtags": [],
+          "symbols": [],
+          "timestamps": [],
+          "urls": [],
+          "user_mentions": [
+            {
+              "id_str": "630587365",
+              "name": "Bill Peebles",
+              "screen_name": "billpeeb"
+            }
+          ]
+        },
+        "replies": 0,
+        "retweets": 159,
+        "conversation_id": "1984014313926037933",
+        "media": [],
+        "author": {
+          "rest_id": "1605",
+          "name": "Sam Altman",
+          "screen_name": "sama",
+          "avatar": "https://pbs.twimg.com/profile_images/1904933748015255552/k43GMz63_normal.jpg",
+          "blue_verified": true
+        },
+        "retweeted": {
+          "id": "1984011952155455596"
+        },
+        "retweeted_tweet": {
+          "tweet_id": "1984011952155455596",
+          "bookmarks": 181,
+          "created_at": "Thu Oct 30 21:38:05 +0000 2025",
+          "favorites": 1017,
+          "text": "we are launching the ability to buy extra gens in sora today. we are doing this for two main reasons:\n\nfirst, we have been quite amazed by how much our power users want to use sora, and the economics are currently completely unsustainable. we thought 30 free gens/day would be more than enough, but clearly we were wrong! this will let our pro creators get as much usage as they want to pay for.\n\nsecond, this is a step towards a new sora economy. we imagine a world where rightsholders have the option to charge extra for cameos of beloved characters and people. we will soon pilot monetization, prioritizing people and companies who got onto the platform early. this will also be a way for a new generation of sora creators to make money.\n\neventually we will need to bring the free gens down to accommodate growth (we won't have enough gpus to do it otherwise!), but we’ll be transparent as it happens. in the meantime, enjoy the crazy usage limits :)",
+          "lang": "en",
+          "views": "606644",
+          "quotes": 66,
+          "entities": {
+            "hashtags": [],
+            "symbols": [],
+            "timestamps": [],
+            "urls": [],
+            "user_mentions": []
+          },
+          "replies": 226,
+          "retweets": 159,
+          "conversation_id": "1984011952155455596",
+          "author": {
+            "rest_id": "630587365",
+            "name": "Bill Peebles",
+            "screen_name": "billpeeb",
+            "avatar": "https://pbs.twimg.com/profile_images/1973120495043354625/sTrUPHov_normal.jpg",
+            "blue_verified": true
+          },
+          "media": []
+        }
+      },
+      {
+        "tweet_id": "1984002552158154905",
+        "bookmarks": 890,
+        "created_at": "Thu Oct 30 21:00:44 +0000 2025",
+        "favorites": 3929,
+        "text": "A new security agent called Aardvark:",
+        "lang": "en",
+        "source": "<a href=\"https://mobile.twitter.com\" rel=\"nofollow\">Twitter Web App</a>",
+        "views": "816296",
+        "quotes": 37,
+        "entities": {
+          "hashtags": [],
+          "symbols": [],
+          "timestamps": [],
+          "urls": [],
+          "user_mentions": []
+        },
+        "replies": 355,
+        "retweets": 386,
+        "conversation_id": "1984002552158154905",
+        "media": [],
+        "author": {
+          "rest_id": "1605",
+          "name": "Sam Altman",
+          "screen_name": "sama",
+          "avatar": "https://pbs.twimg.com/profile_images/1904933748015255552/k43GMz63_normal.jpg",
+          "blue_verified": true
+        },
+        "quoted": {
+          "tweet_id": "1983956431360659467",
+          "bookmarks": 2138,
+          "created_at": "Thu Oct 30 17:57:28 +0000 2025",
+          "favorites": 5309,
+          "text": "Now in private beta: Aardvark, an agent that finds and fixes security bugs using GPT-5.\n\nhttps://t.co/xwtJhfDM3X https://t.co/5m49RwFK3d",
+          "lang": "en",
+          "views": "2492041",
+          "quotes": 317,
+          "replies": 291,
+          "retweets": 717,
+          "conversation_id": "1983956431360659467",
+          "author": {
+            "rest_id": "4398626122",
+            "name": "OpenAI",
+            "screen_name": "OpenAI",
+            "avatar": "https://pbs.twimg.com/profile_images/1885410181409820672/ztsaR0JW_normal.jpg",
+            "blue_verified": true
+          },
+          "media": {
+            "photo": [
+              {
+                "media_url_https": "https://pbs.twimg.com/media/G4htyPJbgAAI5sN.png",
+                "id": "1983956345683673088",
+                "sizes": {
+                  "h": 675,
+                  "w": 1200
+                }
+              }
+            ]
+          }
+        }
+      },
+      {
+        "tweet_id": "1984001525556097507",
+        "bookmarks": 472,
+        "created_at": "Thu Oct 30 20:56:39 +0000 2025",
+        "favorites": 5737,
+        "text": "All palaces are temporary palaces\n\nAll theories are provisional theories",
+        "lang": "en",
+        "source": "<a href=\"https://mobile.twitter.com\" rel=\"nofollow\">Twitter Web App</a>",
+        "views": "589865",
+        "quotes": 133,
+        "entities": {
+          "hashtags": [],
+          "symbols": [],
+          "timestamps": [],
+          "urls": [],
+          "user_mentions": []
+        },
+        "replies": 1020,
+        "retweets": 418,
+        "conversation_id": "1984001525556097507",
+        "media": [],
+        "author": {
+          "rest_id": "1605",
+          "name": "Sam Altman",
+          "screen_name": "sama",
+          "avatar": "https://pbs.twimg.com/profile_images/1904933748015255552/k43GMz63_normal.jpg",
+          "blue_verified": true
+        }
+      },
+      {
+        "tweet_id": "1983998115603734843",
+        "bookmarks": 252,
+        "created_at": "Thu Oct 30 20:43:06 +0000 2025",
+        "favorites": 3012,
+        "text": "If you want to use more Codex after you hit your subscription limits, you can now buy credits as needed.\n\nThis is something we expect to do for compute-intensive features; it will let us keep subscription prices low for most users and let the rest of you go wild.",
+        "lang": "en",
+        "source": "<a href=\"https://mobile.twitter.com\" rel=\"nofollow\">Twitter Web App</a>",
+        "views": "628576",
+        "quotes": 39,
+        "entities": {
+          "hashtags": [],
+          "symbols": [],
+          "timestamps": [],
+          "urls": [],
+          "user_mentions": []
+        },
+        "replies": 355,
+        "retweets": 189,
+        "conversation_id": "1983998115603734843",
+        "media": [],
+        "author": {
+          "rest_id": "1605",
+          "name": "Sam Altman",
+          "screen_name": "sama",
+          "avatar": "https://pbs.twimg.com/profile_images/1904933748015255552/k43GMz63_normal.jpg",
+          "blue_verified": true
+        },
+        "quoted": {
+          "tweet_id": "1983956896852988014",
+          "bookmarks": 280,
+          "created_at": "Thu Oct 30 17:59:19 +0000 2025",
+          "favorites": 1665,
+          "text": "You’ve asked for more flexible ways to get more Codex usage: Introducing credits for Codex on ChatGPT Plus and Pro.\n\nCredits give you more usage beyond what’s included in your plan, kicking in when you hit limits.\n\nAs a bonus, we also reset Codex rate limits for everyone. Enjoy!",
+          "lang": "en",
+          "views": "1099384",
+          "quotes": 86,
+          "replies": 134,
+          "retweets": 142,
+          "conversation_id": "1983956896852988014",
+          "author": {
+            "rest_id": "1633874951508721686",
+            "name": "OpenAI Developers",
+            "screen_name": "OpenAIDevs",
+            "avatar": "https://pbs.twimg.com/profile_images/1885417240146685952/kmZVMGbW_normal.png",
+            "blue_verified": true
+          },
+          "media": []
+        }
+      },
+      {
+        "tweet_id": "1983910416288809046",
+        "bookmarks": 170,
+        "created_at": "Thu Oct 30 14:54:37 +0000 2025",
+        "favorites": 2019,
+        "text": "I love the way Tibo and team are so methodically going through every inch of the system to try to track down user feedback.",
+        "lang": "en",
+        "source": "<a href=\"https://mobile.twitter.com\" rel=\"nofollow\">Twitter Web App</a>",
+        "views": "558142",
+        "quotes": 20,
+        "entities": {
+          "hashtags": [],
+          "symbols": [],
+          "timestamps": [],
+          "urls": [],
+          "user_mentions": []
+        },
+        "replies": 371,
+        "retweets": 88,
+        "conversation_id": "1983910416288809046",
+        "media": [],
+        "author": {
+          "rest_id": "1605",
+          "name": "Sam Altman",
+          "screen_name": "sama",
+          "avatar": "https://pbs.twimg.com/profile_images/1904933748015255552/k43GMz63_normal.jpg",
+          "blue_verified": true
+        },
+        "quoted": {
+          "tweet_id": "1983736559653519459",
+          "bookmarks": 104,
+          "created_at": "Thu Oct 30 03:23:46 +0000 2025",
+          "favorites": 1027,
+          "text": "Codex had its strongest growth in one day yesterday since the launch of gpt-5-codex. Way to motivate the team during a gnarly investigation that's making us go through every piece of infra, hardware and line of code in our system.",
+          "lang": "en",
+          "views": "628710",
+          "quotes": 11,
+          "replies": 108,
+          "retweets": 34,
+          "conversation_id": "1983736559653519459",
+          "author": {
+            "rest_id": "1953337039510003712",
+            "name": "Tibo",
+            "screen_name": "thsottiaux",
+            "avatar": "https://pbs.twimg.com/profile_images/1953339828738899968/WWQlU2RT_normal.jpg",
+            "blue_verified": true
+          },
+          "media": []
+        }
+      },
+      {
+        "tweet_id": "1983584366547829073",
+        "bookmarks": 1897,
+        "created_at": "Wed Oct 29 17:19:00 +0000 2025",
+        "favorites": 5686,
+        "text": "Yesterday we did a livestream. TL;DR:\n\nWe have set internal goals of having an automated AI research intern by September of 2026 running on hundreds of thousands of GPUs, and a true automated AI researcher by March of 2028. We may totally fail at this goal, but given the extraordinary potential impacts we think it is in the public interest to be transparent about this.\n\nWe have a safety strategy that relies on 5 layers: Value alignment, Goal alignment, Reliability, Adversarial robustness, and System safety. Chain-of-thought faithfulness is a tool we are particularly excited about, but it somewhat fragile and requires drawing a boundary and a clear abstraction.\n\nOn the product side, we are trying to move towards a true platform, where people and companies building on top of our offerings will capture most of the value. Today people can build on our API and apps in ChatGPT; eventually, we want to offer an AI cloud that enables huge businesses.\n\nWe have currently committed to about 30 gigawatts of compute, with a total cost of ownership over the years of about $1.4 trillion. We are comfortable with this given what we see on the horizon for model capability growth and revenue growth. We would like to do more—we would like to build an AI factory that can make 1 gigawatt per week of new capacity, at a greatly reduced cost relative to today—but that will require more confidence in future models, revenue, and technological/financial innovation.\n\nOur new structure is much simpler than our old one. We have a non-profit called OpenAI Foundation that governs a Public Benefit Corporation called OpenAI Group. The foundation initially owns 26% of the PBC, but it can increase with warrants over time if the PBC does super well. The PBC can attract the resources needed to achieve the mission.\n\nOur mission, for both our non-profit and PBC, remains the same: to ensure that artificial general intelligence benefits all of humanity.\n\nThe nonprofit is initially committing $25 billion to health and curing disease, and AI resilience (all of the things that could help society have a successful transition to a post-AGI world, including technical safety but also things like economic impact, cyber security, and much more). The nonprofit now has the ability to actually deploy capital relatively quickly, unlike before.\n\nIn 2026 we expect that our AI systems may be able to make small new discoveries; in 2028 we could be looking at big ones. This is a really big deal; we think that science, and the institutions that let us widely distribute the fruits of science, are the most important ways that quality of life improves over time.",
+        "lang": "en",
+        "views": "5184152",
+        "quotes": 478,
+        "replies": 1018,
+        "retweets": 579,
+        "conversation_id": "1983584366547829073",
+        "media": [],
+        "entities": {
+          "hashtags": [],
+          "symbols": [],
+          "timestamps": [],
+          "urls": [],
+          "user_mentions": []
+        },
+        "author": {
+          "rest_id": "1605",
+          "name": "Sam Altman",
+          "screen_name": "sama",
+          "avatar": null,
+          "blue_verified": true
+        }
+      },
+      {
+        "tweet_id": "1983584367613243717",
+        "bookmarks": 106,
+        "created_at": "Wed Oct 29 17:19:01 +0000 2025",
+        "favorites": 526,
+        "text": "Link here: https://t.co/02BksHUpxe",
+        "lang": "en",
+        "views": "440195",
+        "quotes": 4,
+        "replies": 55,
+        "retweets": 54,
+        "conversation_id": "1983584366547829073",
+        "media": [],
+        "reply_to": "1983584366547829073",
+        "entities": {
+          "hashtags": [],
+          "symbols": [],
+          "timestamps": [],
+          "urls": [
+            {
+              "display_url": "youtu.be/ngDCxlZcecw",
+              "expanded_url": "https://youtu.be/ngDCxlZcecw",
+              "url": "https://t.co/02BksHUpxe"
+            }
+          ],
+          "user_mentions": []
+        },
+        "author": {
+          "rest_id": "1605",
+          "name": "Sam Altman",
+          "screen_name": "sama",
+          "avatar": null,
+          "blue_verified": true
+        }
+      },
+      {
+        "tweet_id": "1983223056668746218",
+        "bookmarks": 536,
+        "created_at": "Tue Oct 28 17:23:17 +0000 2025",
+        "favorites": 5291,
+        "text": "California is my home, and I love it here, and when I talked to Attorney General Bonta two weeks ago I made clear that we were not going to do what those other companies do and threaten to leave if sued.\n\nWe really wanted to figure this out and are really happy about where it all landed — and very much appreciate the work of the Attorney General!",
+        "lang": "en",
+        "source": "<a href=\"https://mobile.twitter.com\" rel=\"nofollow\">Twitter Web App</a>",
+        "views": "1445299",
+        "quotes": 76,
+        "entities": {
+          "hashtags": [],
+          "symbols": [],
+          "timestamps": [],
+          "urls": [],
+          "user_mentions": []
+        },
+        "replies": 811,
+        "retweets": 220,
+        "conversation_id": "1983223056668746218",
+        "media": [],
+        "author": {
+          "rest_id": "1605",
+          "name": "Sam Altman",
+          "screen_name": "sama",
+          "avatar": "https://pbs.twimg.com/profile_images/1904933748015255552/k43GMz63_normal.jpg",
+          "blue_verified": true
+        }
+      }
+    ],
+    "count": 20
+  },
+  "VitalikButerin_tweets": {
+    "timestamp": "2025-11-08T14:44:35.271337",
+    "username": "VitalikButerin",
+    "tweets": [
+      {
+        "tweet_id": "1987222615824400582",
+        "bookmarks": 0,
+        "created_at": "Sat Nov 08 18:16:07 +0000 2025",
+        "favorites": 0,
+        "text": "RT @TimBeiko: Fusaka is ready for mainnet 🌃🎉!\n\nIt will activate at slot 13,164,544, on December 3, 2025, 21:49:11 UTC. The fork introduces…",
+        "lang": "en",
+        "source": "<a href=\"https://mobile.twitter.com\" rel=\"nofollow\">Twitter Web App</a>",
+        "views": null,
+        "quotes": 0,
+        "entities": {
+          "hashtags": [],
+          "symbols": [],
+          "timestamps": [],
+          "urls": [],
+          "user_mentions": [
+            {
+              "id_str": "80722677",
+              "name": "timbeiko.eth",
+              "screen_name": "TimBeiko"
+            }
+          ]
+        },
+        "replies": 0,
+        "retweets": 127,
+        "conversation_id": "1987222615824400582",
+        "media": [],
+        "author": {
+          "rest_id": "295218901",
+          "name": "vitalik.eth",
+          "screen_name": "VitalikButerin",
+          "avatar": "https://pbs.twimg.com/profile_images/1895872023944937472/Uoyc5-p8_normal.jpg",
+          "blue_verified": true
+        },
+        "retweeted": {
+          "id": "1986958474941796552"
+        },
+        "retweeted_tweet": {
+          "tweet_id": "1986958474941796552",
+          "bookmarks": 40,
+          "created_at": "Sat Nov 08 00:46:30 +0000 2025",
+          "favorites": 589,
+          "text": "Fusaka is ready for mainnet 🌃🎉!\n\nIt will activate at slot 13,164,544, on December 3, 2025, 21:49:11 UTC. The fork introduces PeerDAS, a significant scaling milestone, as well as a slew of other EIPs. More info below 👇 https://t.co/aGGcu50Cyc",
+          "lang": "en",
+          "views": "89717",
+          "quotes": 16,
+          "entities": {
+            "hashtags": [],
+            "media": [
+              {
+                "display_url": "pic.x.com/aGGcu50Cyc",
+                "expanded_url": "https://x.com/TimBeiko/status/1986958474941796552/photo/1",
+                "id_str": "1986958443945906176",
+                "indices": [
+                  218,
+                  241
+                ],
+                "media_key": "3_1986958443945906176",
+                "media_url_https": "https://pbs.twimg.com/media/G5MYLWrb0AA-tU2.jpg",
+                "type": "photo",
+                "url": "https://t.co/aGGcu50Cyc",
+                "ext_media_availability": {
+                  "status": "Available"
+                },
+                "features": {
+                  "large": {
+                    "faces": [
+                      {
+                        "x": 176,
+                        "y": 418,
+                        "h": 84,
+                        "w": 84
+                      },
+                      {
+                        "x": 1740,
+                        "y": 716,
+                        "h": 104,
+                        "w": 104
+                      }
+                    ]
+                  },
+                  "medium": {
+                    "faces": [
+                      {
+                        "x": 103,
+                        "y": 244,
+                        "h": 49,
+                        "w": 49
+                      },
+                      {
+                        "x": 1019,
+                        "y": 419,
+                        "h": 60,
+                        "w": 60
+                      }
+                    ]
+                  },
+                  "small": {
+                    "faces": [
+                      {
+                        "x": 58,
+                        "y": 138,
+                        "h": 27,
+                        "w": 27
+                      },
+                      {
+                        "x": 577,
+                        "y": 237,
+                        "h": 34,
+                        "w": 34
+                      }
+                    ]
+                  },
+                  "orig": {
+                    "faces": [
+                      {
+                        "x": 176,
+                        "y": 418,
+                        "h": 84,
+                        "w": 84
+                      },
+                      {
+                        "x": 1740,
+                        "y": 716,
+                        "h": 104,
+                        "w": 104
+                      }
+                    ]
+                  }
+                },
+                "sizes": {
+                  "large": {
+                    "h": 878,
+                    "w": 2048,
+                    "resize": "fit"
+                  },
+                  "medium": {
+                    "h": 514,
+                    "w": 1200,
+                    "resize": "fit"
+                  },
+                  "small": {
+                    "h": 292,
+                    "w": 680,
+                    "resize": "fit"
+                  },
+                  "thumb": {
+                    "h": 150,
+                    "w": 150,
+                    "resize": "crop"
+                  }
+                },
+                "original_info": {
+                  "height": 878,
+                  "width": 2048,
+                  "focus_rects": [
+                    {
+                      "x": 480,
+                      "y": 0,
+                      "w": 1568,
+                      "h": 878
+                    },
+                    {
+                      "x": 943,
+                      "y": 0,
+                      "w": 878,
+                      "h": 878
+                    },
+                    {
+                      "x": 997,
+                      "y": 0,
+                      "w": 770,
+                      "h": 878
+                    },
+                    {
+                      "x": 1163,
+                      "y": 0,
+                      "w": 439,
+                      "h": 878
+                    },
+                    {
+                      "x": 0,
+                      "y": 0,
+                      "w": 2048,
+                      "h": 878
+                    }
+                  ]
+                },
+                "allow_download_status": {
+                  "allow_download": true
+                },
+                "media_results": {
+                  "result": {
+                    "media_key": "3_1986958443945906176"
+                  }
+                }
+              }
+            ],
+            "symbols": [],
+            "timestamps": [],
+            "urls": [],
+            "user_mentions": []
+          },
+          "replies": 65,
+          "retweets": 127,
+          "conversation_id": "1986958474941796552",
+          "author": {
+            "rest_id": "80722677",
+            "name": "timbeiko.eth",
+            "screen_name": "TimBeiko",
+            "avatar": "https://pbs.twimg.com/profile_images/1082093593840349184/P2B7Qiyn_normal.jpg",
+            "blue_verified": true
+          },
+          "media": {
+            "photo": [
+              {
+                "media_url_https": "https://pbs.twimg.com/media/G5MYLWrb0AA-tU2.jpg",
+                "id": "1986958443945906176",
+                "sizes": {
+                  "h": 514,
+                  "w": 1200
+                }
+              }
+            ]
+          }
+        }
+      },
+      {
+        "tweet_id": "1986961387021635927",
+        "bookmarks": 0,
+        "created_at": "Sat Nov 08 00:58:05 +0000 2025",
+        "favorites": 0,
+        "text": "RT @ralexstokes: Fusaka is scheduled to activate on mainnet on December 3, 2025 at 21:49:11 UTC.\n\nCheck rest of thread for EF blog post for…",
+        "lang": "en",
+        "source": "<a href=\"https://mobile.twitter.com\" rel=\"nofollow\">Twitter Web App</a>",
+        "views": null,
+        "quotes": 0,
+        "entities": {
+          "hashtags": [],
+          "symbols": [],
+          "timestamps": [],
+          "urls": [],
+          "user_mentions": [
+            {
+              "id_str": "348250505",
+              "name": "stokes",
+              "screen_name": "ralexstokes"
+            }
+          ]
+        },
+        "replies": 0,
+        "retweets": 98,
+        "conversation_id": "1986961387021635927",
+        "media": [],
+        "author": {
+          "rest_id": "295218901",
+          "name": "vitalik.eth",
+          "screen_name": "VitalikButerin",
+          "avatar": "https://pbs.twimg.com/profile_images/1895872023944937472/Uoyc5-p8_normal.jpg",
+          "blue_verified": true
+        },
+        "retweeted": {
+          "id": "1986447984351973781"
+        },
+        "retweeted_tweet": {
+          "tweet_id": "1986447984351973781",
+          "bookmarks": 38,
+          "created_at": "Thu Nov 06 14:58:00 +0000 2025",
+          "favorites": 494,
+          "text": "Fusaka is scheduled to activate on mainnet on December 3, 2025 at 21:49:11 UTC.\n\nCheck rest of thread for EF blog post for further details, and some highlights",
+          "lang": "en",
+          "views": "130789",
+          "quotes": 11,
+          "entities": {
+            "hashtags": [],
+            "symbols": [],
+            "timestamps": [],
+            "urls": [],
+            "user_mentions": []
+          },
+          "replies": 70,
+          "retweets": 98,
+          "conversation_id": "1986447984351973781",
+          "author": {
+            "rest_id": "348250505",
+            "name": "stokes",
+            "screen_name": "ralexstokes",
+            "avatar": "https://pbs.twimg.com/profile_images/1688771944328593408/DlnCvS1Y_normal.jpg",
+            "blue_verified": true
+          },
+          "media": []
+        }
+      },
+      {
+        "tweet_id": "1986906940472238108",
+        "bookmarks": 470,
+        "created_at": "Fri Nov 07 21:21:44 +0000 2025",
+        "favorites": 1258,
+        "text": "Galaxy brain resistance:\n\nhttps://t.co/ebXLNrAeAs",
+        "lang": "en",
+        "source": "<a href=\"https://mobile.twitter.com\" rel=\"nofollow\">Twitter Web App</a>",
+        "views": "323192",
+        "quotes": 54,
+        "entities": {
+          "hashtags": [],
+          "symbols": [],
+          "timestamps": [],
+          "urls": [
+            {
+              "display_url": "vitalik.eth.limo/general/2025/1…",
+              "expanded_url": "https://vitalik.eth.limo/general/2025/11/07/galaxybrain.html",
+              "url": "https://t.co/ebXLNrAeAs"
+            }
+          ],
+          "user_mentions": []
+        },
+        "replies": 311,
+        "retweets": 182,
+        "conversation_id": "1986906940472238108",
+        "media": [],
+        "author": {
+          "rest_id": "295218901",
+          "name": "vitalik.eth",
+          "screen_name": "VitalikButerin",
+          "avatar": "https://pbs.twimg.com/profile_images/1895872023944937472/Uoyc5-p8_normal.jpg",
+          "blue_verified": true
+        }
+      },
+      {
+        "tweet_id": "1986858697507701230",
+        "bookmarks": 0,
+        "created_at": "Fri Nov 07 18:10:02 +0000 2025",
+        "favorites": 0,
+        "text": "RT @Pontifex: Technological innovation can be a form of participation in the divine act of creation. It carries an ethical and spiritual we…",
+        "lang": "en",
+        "source": "<a href=\"https://mobile.twitter.com\" rel=\"nofollow\">Twitter Web App</a>",
+        "views": null,
+        "quotes": 0,
+        "entities": {
+          "hashtags": [],
+          "symbols": [],
+          "timestamps": [],
+          "urls": [],
+          "user_mentions": [
+            {
+              "id_str": "1922567634907791360",
+              "name": "Pope Leo XIV",
+              "screen_name": "Pontifex"
+            }
+          ]
+        },
+        "replies": 0,
+        "retweets": 4645,
+        "conversation_id": "1986858697507701230",
+        "media": [],
+        "author": {
+          "rest_id": "295218901",
+          "name": "vitalik.eth",
+          "screen_name": "VitalikButerin",
+          "avatar": "https://pbs.twimg.com/profile_images/1895872023944937472/Uoyc5-p8_normal.jpg",
+          "blue_verified": true
+        },
+        "retweeted": {
+          "id": "1986776900811837915"
+        },
+        "retweeted_tweet": {
+          "tweet_id": "1986776900811837915",
+          "bookmarks": 3885,
+          "created_at": "Fri Nov 07 12:45:00 +0000 2025",
+          "favorites": 29639,
+          "text": "Technological innovation can be a form of participation in the divine act of creation. It carries an ethical and spiritual weight, for every design choice expresses a vision of humanity. The Church therefore calls all builders of #AI to cultivate moral discernment as a fundamental part of their work—to develop systems that reflect justice, solidarity, and a genuine reverence for life.",
+          "lang": "en",
+          "views": "4120910",
+          "quotes": 1278,
+          "entities": {
+            "hashtags": [
+              {
+                "indices": [
+                  230,
+                  233
+                ],
+                "text": "AI"
+              }
+            ],
+            "symbols": [],
+            "timestamps": [],
+            "urls": [],
+            "user_mentions": []
+          },
+          "replies": 2056,
+          "retweets": 4645,
+          "conversation_id": "1986776900811837915",
+          "author": {
+            "rest_id": "1922567634907791360",
+            "name": "Pope Leo XIV",
+            "screen_name": "Pontifex",
+            "avatar": "https://pbs.twimg.com/profile_images/1922601341576216576/JA1DF-Tv_normal.jpg",
+            "blue_verified": true
+          },
+          "media": []
+        }
+      },
+      {
+        "tweet_id": "1986836814003335679",
+        "bookmarks": 0,
+        "created_at": "Fri Nov 07 16:43:04 +0000 2025",
+        "favorites": 0,
+        "text": "RT @VitalikButerin: Lawful good : Base 10\nNeutral good: Base 12\nChaotic good: Balanced ternary\nLaw. neutral: Base 2\nTrue neutral: Base e\nCh…",
+        "lang": "en",
+        "source": "<a href=\"https://mobile.twitter.com\" rel=\"nofollow\">Twitter Web App</a>",
+        "views": null,
+        "quotes": 0,
+        "entities": {
+          "hashtags": [],
+          "symbols": [],
+          "timestamps": [],
+          "urls": [],
+          "user_mentions": [
+            {
+              "id_str": "295218901",
+              "name": "vitalik.eth",
+              "screen_name": "VitalikButerin"
+            }
+          ]
+        },
+        "replies": 0,
+        "retweets": 100,
+        "conversation_id": "1986836814003335679",
+        "media": [],
+        "author": {
+          "rest_id": "295218901",
+          "name": "vitalik.eth",
+          "screen_name": "VitalikButerin",
+          "avatar": "https://pbs.twimg.com/profile_images/1895872023944937472/Uoyc5-p8_normal.jpg",
+          "blue_verified": true
+        },
+        "retweeted": {
+          "id": "1340737593005129730"
+        },
+        "retweeted_tweet": {
+          "tweet_id": "1340737593005129730",
+          "bookmarks": 31,
+          "created_at": "Sun Dec 20 19:15:26 +0000 2020",
+          "favorites": 464,
+          "text": "Lawful good : Base 10\nNeutral good: Base 12\nChaotic good: Balanced ternary\nLaw. neutral: Base 2\nTrue neutral: Base e\nCha. neutral: Base phi\nLawful evil : Roman numerals\nNeutral evil: 2-adic numbers\nChaotic evil: Base i-1",
+          "lang": "en",
+          "views": null,
+          "quotes": 9,
+          "entities": {
+            "hashtags": [],
+            "symbols": [],
+            "timestamps": [],
+            "urls": [],
+            "user_mentions": []
+          },
+          "replies": 101,
+          "retweets": 100,
+          "conversation_id": "1340737593005129730",
+          "quoted": {
+            "tweet_id": "1339680693123629056",
+            "bookmarks": 3,
+            "created_at": "Thu Dec 17 21:15:41 +0000 2020",
+            "favorites": 76,
+            "text": "Pondering a numerical-base alignment chart.  Slam-dunk obvious entries:\n\nTrue neutral:  Base e\nLawful neutral:  Base 2\nLawful good:  Base 10\n\nMuch more arguable:\n\nNG:  Base 12\nCG:  Base Chaitin's omega\nLE:   Base i\nNE:  Unary notation\nCE:  Base phi\nCN:  Base 0",
+            "lang": "en",
+            "views": null,
+            "quotes": 2,
+            "replies": 19,
+            "retweets": 6,
+            "conversation_id": "1339680693123629056",
+            "author": {
+              "rest_id": "2595244026",
+              "name": "Eliezer Yudkowsky ⏹️",
+              "screen_name": "ESYudkowsky",
+              "avatar": "https://pbs.twimg.com/profile_images/1934759522050166788/xKpgxWW5_normal.jpg",
+              "blue_verified": true
+            },
+            "media": []
+          },
+          "author": {
+            "rest_id": "295218901",
+            "name": "vitalik.eth",
+            "screen_name": "VitalikButerin",
+            "avatar": "https://pbs.twimg.com/profile_images/1895872023944937472/Uoyc5-p8_normal.jpg",
+            "blue_verified": true
+          },
+          "media": []
+        }
+      },
+      {
+        "tweet_id": "1985831025637736613",
+        "bookmarks": 0,
+        "created_at": "Tue Nov 04 22:06:26 +0000 2025",
+        "favorites": 0,
+        "text": "RT @torztomasz: Just in from L2BEAT - 20x growth in rollup UOPS (user operations per second)📈\n\nAll of that because we added @Lighter_xyz. C…",
+        "lang": "en",
+        "source": "<a href=\"https://mobile.twitter.com\" rel=\"nofollow\">Twitter Web App</a>",
+        "views": "2",
+        "quotes": 0,
+        "entities": {
+          "hashtags": [],
+          "symbols": [],
+          "timestamps": [],
+          "urls": [],
+          "user_mentions": [
+            {
+              "id_str": "1427376662711345155",
+              "name": "Tomasz Tórz 💗",
+              "screen_name": "torztomasz"
+            },
+            {
+              "id_str": "1604942990417580032",
+              "name": "Lighter",
+              "screen_name": "Lighter_xyz"
+            }
+          ]
+        },
+        "replies": 0,
+        "retweets": 108,
+        "conversation_id": "1985831025637736613",
+        "media": [],
+        "author": {
+          "rest_id": "295218901",
+          "name": "vitalik.eth",
+          "screen_name": "VitalikButerin",
+          "avatar": "https://pbs.twimg.com/profile_images/1895872023944937472/Uoyc5-p8_normal.jpg",
+          "blue_verified": true
+        },
+        "retweeted": {
+          "id": "1985677789563928970"
+        },
+        "retweeted_tweet": {
+          "tweet_id": "1985677789563928970",
+          "bookmarks": 14,
+          "created_at": "Tue Nov 04 11:57:31 +0000 2025",
+          "favorites": 418,
+          "text": "Just in from L2BEAT - 20x growth in rollup UOPS (user operations per second)📈\n\nAll of that because we added @Lighter_xyz. Congrats @vnovakovski and the whole team 🫡 https://t.co/alobGEt0O1",
+          "lang": "en",
+          "views": "133634",
+          "quotes": 7,
+          "entities": {
+            "hashtags": [],
+            "media": [
+              {
+                "display_url": "pic.x.com/alobGEt0O1",
+                "expanded_url": "https://x.com/torztomasz/status/1985677789563928970/photo/1",
+                "id_str": "1985668389189120000",
+                "indices": [
+                  165,
+                  188
+                ],
+                "media_key": "3_1985668389189120000",
+                "media_url_https": "https://pbs.twimg.com/media/G46C4SNW8AAd0no.png",
+                "type": "photo",
+                "url": "https://t.co/alobGEt0O1",
+                "ext_media_availability": {
+                  "status": "Available"
+                },
+                "features": {
+                  "large": {
+                    "faces": []
+                  },
+                  "medium": {
+                    "faces": []
+                  },
+                  "small": {
+                    "faces": []
+                  },
+                  "orig": {
+                    "faces": []
+                  }
+                },
+                "sizes": {
+                  "large": {
+                    "h": 379,
+                    "w": 597,
+                    "resize": "fit"
+                  },
+                  "medium": {
+                    "h": 379,
+                    "w": 597,
+                    "resize": "fit"
+                  },
+                  "small": {
+                    "h": 379,
+                    "w": 597,
+                    "resize": "fit"
+                  },
+                  "thumb": {
+                    "h": 150,
+                    "w": 150,
+                    "resize": "crop"
+                  }
+                },
+                "original_info": {
+                  "height": 379,
+                  "width": 597,
+                  "focus_rects": [
+                    {
+                      "x": 0,
+                      "y": 0,
+                      "w": 597,
+                      "h": 334
+                    },
+                    {
+                      "x": 0,
+                      "y": 0,
+                      "w": 379,
+                      "h": 379
+                    },
+                    {
+                      "x": 0,
+                      "y": 0,
+                      "w": 332,
+                      "h": 379
+                    },
+                    {
+                      "x": 0,
+                      "y": 0,
+                      "w": 190,
+                      "h": 379
+                    },
+                    {
+                      "x": 0,
+                      "y": 0,
+                      "w": 597,
+                      "h": 379
+                    }
+                  ]
+                },
+                "allow_download_status": {
+                  "allow_download": true
+                },
+                "media_results": {
+                  "result": {
+                    "media_key": "3_1985668389189120000"
+                  }
+                }
+              }
+            ],
+            "symbols": [],
+            "timestamps": [],
+            "urls": [],
+            "user_mentions": [
+              {
+                "id_str": "1604942990417580032",
+                "name": "Lighter",
+                "screen_name": "Lighter_xyz",
+                "indices": [
+                  108,
+                  120
+                ]
+              },
+              {
+                "id_str": "400970023",
+                "name": "Vladimir Novakovski",
+                "screen_name": "vnovakovski",
+                "indices": [
+                  131,
+                  143
+                ]
+              }
+            ]
+          },
+          "replies": 78,
+          "retweets": 108,
+          "conversation_id": "1985677789563928970",
+          "author": {
+            "rest_id": "1427376662711345155",
+            "name": "Tomasz Tórz 💗",
+            "screen_name": "torztomasz",
+            "avatar": "https://pbs.twimg.com/profile_images/1840445726607708160/fL9Pz1t-_normal.jpg",
+            "blue_verified": false
+          },
+          "media": {
+            "photo": [
+              {
+                "media_url_https": "https://pbs.twimg.com/media/G46C4SNW8AAd0no.png",
+                "id": "1985668389189120000",
+                "sizes": {
+                  "h": 379,
+                  "w": 597
+                }
+              }
+            ]
+          }
+        }
+      },
+      {
+        "tweet_id": "1985771059967152569",
+        "bookmarks": 101,
+        "created_at": "Tue Nov 04 18:08:09 +0000 2025",
+        "favorites": 1339,
+        "text": "Some discussion on effects of potentially reducing withdrawal times for stage 1 optimistic rollups:\n\nhttps://t.co/aKDk0n0QRU",
+        "lang": "en",
+        "source": "<a href=\"https://mobile.twitter.com\" rel=\"nofollow\">Twitter Web App</a>",
+        "views": "196932",
+        "quotes": 31,
+        "entities": {
+          "hashtags": [],
+          "symbols": [],
+          "timestamps": [],
+          "urls": [
+            {
+              "display_url": "ethereum-magicians.org/t/i-think-its-…",
+              "expanded_url": "https://ethereum-magicians.org/t/i-think-its-ok-to-allow-stage-1-rollups-shorter-withdrawal-windows-1-2-days-but-we-should-be-more-conservative-on-stage-2/26392",
+              "url": "https://t.co/aKDk0n0QRU"
+            }
+          ],
+          "user_mentions": []
+        },
+        "replies": 438,
+        "retweets": 193,
+        "conversation_id": "1985771059967152569",
+        "media": [],
+        "author": {
+          "rest_id": "295218901",
+          "name": "vitalik.eth",
+          "screen_name": "VitalikButerin",
+          "avatar": "https://pbs.twimg.com/profile_images/1895872023944937472/Uoyc5-p8_normal.jpg",
+          "blue_verified": true
+        }
+      },
+      {
+        "tweet_id": "1985761780421845298",
+        "bookmarks": 132,
+        "created_at": "Tue Nov 04 17:31:16 +0000 2025",
+        "favorites": 5267,
+        "text": "Ethereum is scaling.",
+        "lang": "en",
+        "source": "<a href=\"https://mobile.twitter.com\" rel=\"nofollow\">Twitter Web App</a>",
+        "views": "645391",
+        "quotes": 102,
+        "entities": {
+          "hashtags": [],
+          "symbols": [],
+          "timestamps": [],
+          "urls": [],
+          "user_mentions": []
+        },
+        "replies": 906,
+        "retweets": 717,
+        "conversation_id": "1985761780421845298",
+        "media": [],
+        "author": {
+          "rest_id": "295218901",
+          "name": "vitalik.eth",
+          "screen_name": "VitalikButerin",
+          "avatar": "https://pbs.twimg.com/profile_images/1895872023944937472/Uoyc5-p8_normal.jpg",
+          "blue_verified": true
+        },
+        "quoted": {
+          "tweet_id": "1985720734379901078",
+          "bookmarks": 16,
+          "created_at": "Tue Nov 04 14:48:10 +0000 2025",
+          "favorites": 342,
+          "text": "🚨🥧 We just recorded a new Ethereum Ecosystem TPS record: 3,453 TPS today at 14:37 UTC! https://t.co/J9XFDXjs4y",
+          "lang": "en",
+          "views": "610905",
+          "quotes": 19,
+          "replies": 37,
+          "retweets": 61,
+          "conversation_id": "1985720734379901078",
+          "author": {
+            "rest_id": "1636391104689094656",
+            "name": "growthepie 🥧📏",
+            "screen_name": "growthepie_eth",
+            "avatar": "https://pbs.twimg.com/profile_images/1733218142044758018/58vzNXwy_normal.jpg",
+            "blue_verified": true
+          },
+          "media": {
+            "photo": [
+              {
+                "media_url_https": "https://pbs.twimg.com/media/G46yOy2XEAAn1W-.png",
+                "id": "1985720452954656768",
+                "sizes": {
+                  "h": 329,
+                  "w": 445
+                }
+              }
+            ]
+          }
+        }
+      },
+      {
+        "tweet_id": "1985697943454921136",
+        "bookmarks": 0,
+        "created_at": "Tue Nov 04 13:17:36 +0000 2025",
+        "favorites": 0,
+        "text": "RT @hinkal_protocol: It's time to be private on a public blockchain.\n\nHinkal's Wallet is now open to everyone.\n\nShield your wallet’s assets…",
+        "lang": "en",
+        "source": "<a href=\"https://mobile.twitter.com\" rel=\"nofollow\">Twitter Web App</a>",
+        "views": "3",
+        "quotes": 0,
+        "entities": {
+          "hashtags": [],
+          "symbols": [],
+          "timestamps": [],
+          "urls": [],
+          "user_mentions": [
+            {
+              "id_str": "1574668431990951936",
+              "name": "Hinkal",
+              "screen_name": "hinkal_protocol"
+            }
+          ]
+        },
+        "replies": 0,
+        "retweets": 178,
+        "conversation_id": "1985697943454921136",
+        "media": [],
+        "author": {
+          "rest_id": "295218901",
+          "name": "vitalik.eth",
+          "screen_name": "VitalikButerin",
+          "avatar": "https://pbs.twimg.com/profile_images/1895872023944937472/Uoyc5-p8_normal.jpg",
+          "blue_verified": true
+        },
+        "retweeted": {
+          "id": "1985681828296978745"
+        },
+        "retweeted_tweet": {
+          "tweet_id": "1985681828296978745",
+          "bookmarks": 131,
+          "created_at": "Tue Nov 04 12:13:34 +0000 2025",
+          "favorites": 687,
+          "text": "It's time to be private on a public blockchain.\n\nHinkal's Wallet is now open to everyone.\n\nShield your wallet’s assets, actions, and dApp interactions from the public view.\n\nIt's time to use crypto with confidence. https://t.co/7MUOhe1MLo",
+          "lang": "en",
+          "views": "193789",
+          "quotes": 44,
+          "entities": {
+            "hashtags": [],
+            "media": [
+              {
+                "display_url": "pic.x.com/7MUOhe1MLo",
+                "expanded_url": "https://x.com/hinkal_protocol/status/1985681828296978745/video/1",
+                "id_str": "1985681765453705216",
+                "indices": [
+                  215,
+                  238
+                ],
+                "media_key": "13_1985681765453705216",
+                "media_url_https": "https://pbs.twimg.com/amplify_video_thumb/1985681765453705216/img/geEPir3U895L93U7.jpg",
+                "type": "video",
+                "url": "https://t.co/7MUOhe1MLo",
+                "additional_media_info": {
+                  "monetizable": false
+                },
+                "ext_media_availability": {
+                  "status": "Available"
+                },
+                "sizes": {
+                  "large": {
+                    "h": 1920,
+                    "w": 1080,
+                    "resize": "fit"
+                  },
+                  "medium": {
+                    "h": 1200,
+                    "w": 675,
+                    "resize": "fit"
+                  },
+                  "small": {
+                    "h": 680,
+                    "w": 383,
+                    "resize": "fit"
+                  },
+                  "thumb": {
+                    "h": 150,
+                    "w": 150,
+                    "resize": "crop"
+                  }
+                },
+                "original_info": {
+                  "height": 1920,
+                  "width": 1080,
+                  "focus_rects": []
+                },
+                "video_info": {
+                  "aspect_ratio": [
+                    9,
+                    16
+                  ],
+                  "duration_millis": 28138,
+                  "variants": [
+                    {
+                      "content_type": "application/x-mpegURL",
+                      "url": "https://video.twimg.com/amplify_video/1985681765453705216/pl/T4GTvtWwG-nDbExp.m3u8?tag=21&v=cfc"
+                    },
+                    {
+                      "bitrate": 632000,
+                      "content_type": "video/mp4",
+                      "url": "https://video.twimg.com/amplify_video/1985681765453705216/vid/avc1/320x568/YcLFD4-WNfuX9O6q.mp4?tag=21"
+                    },
+                    {
+                      "bitrate": 950000,
+                      "content_type": "video/mp4",
+                      "url": "https://video.twimg.com/amplify_video/1985681765453705216/vid/avc1/480x852/Y4BMfY0HuvmqHxlB.mp4?tag=21"
+                    },
+                    {
+                      "bitrate": 2176000,
+                      "content_type": "video/mp4",
+                      "url": "https://video.twimg.com/amplify_video/1985681765453705216/vid/avc1/720x1280/kfvkewL1dRYQc_W_.mp4?tag=21"
+                    },
+                    {
+                      "bitrate": 10368000,
+                      "content_type": "video/mp4",
+                      "url": "https://video.twimg.com/amplify_video/1985681765453705216/vid/avc1/1080x1920/H57KZxbfooxXzzTt.mp4?tag=21"
+                    }
+                  ]
+                },
+                "media_results": {
+                  "result": {
+                    "media_key": "13_1985681765453705216"
+                  }
+                }
+              }
+            ],
+            "symbols": [],
+            "timestamps": [],
+            "urls": [],
+            "user_mentions": []
+          },
+          "replies": 173,
+          "retweets": 178,
+          "conversation_id": "1985681828296978745",
+          "author": {
+            "rest_id": "1574668431990951936",
+            "name": "Hinkal",
+            "screen_name": "hinkal_protocol",
+            "avatar": "https://pbs.twimg.com/profile_images/1881499442722832384/m2B4o5yB_normal.png",
+            "blue_verified": true
+          },
+          "media": {
+            "video": [
+              {
+                "media_url_https": "https://pbs.twimg.com/amplify_video_thumb/1985681765453705216/img/geEPir3U895L93U7.jpg",
+                "variants": [
+                  {
+                    "content_type": "application/x-mpegURL",
+                    "url": "https://video.twimg.com/amplify_video/1985681765453705216/pl/T4GTvtWwG-nDbExp.m3u8?tag=21&v=cfc"
+                  },
+                  {
+                    "bitrate": 632000,
+                    "content_type": "video/mp4",
+                    "url": "https://video.twimg.com/amplify_video/1985681765453705216/vid/avc1/320x568/YcLFD4-WNfuX9O6q.mp4?tag=21"
+                  },
+                  {
+                    "bitrate": 950000,
+                    "content_type": "video/mp4",
+                    "url": "https://video.twimg.com/amplify_video/1985681765453705216/vid/avc1/480x852/Y4BMfY0HuvmqHxlB.mp4?tag=21"
+                  },
+                  {
+                    "bitrate": 2176000,
+                    "content_type": "video/mp4",
+                    "url": "https://video.twimg.com/amplify_video/1985681765453705216/vid/avc1/720x1280/kfvkewL1dRYQc_W_.mp4?tag=21"
+                  },
+                  {
+                    "bitrate": 10368000,
+                    "content_type": "video/mp4",
+                    "url": "https://video.twimg.com/amplify_video/1985681765453705216/vid/avc1/1080x1920/H57KZxbfooxXzzTt.mp4?tag=21"
+                  }
+                ],
+                "aspect_ratio": [
+                  9,
+                  16
+                ],
+                "duration": 28138,
+                "original_info": {
+                  "height": 1920,
+                  "width": 1080,
+                  "focus_rects": []
+                },
+                "id": "1985681765453705216"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "tweet_id": "1985663942283128984",
+        "bookmarks": 0,
+        "created_at": "Tue Nov 04 11:02:30 +0000 2025",
+        "favorites": 0,
+        "text": "RT @valkenburgh: https://t.co/7Y0eeWCFGx",
+        "lang": "zxx",
+        "source": "<a href=\"https://mobile.twitter.com\" rel=\"nofollow\">Twitter Web App</a>",
+        "views": "24",
+        "quotes": 0,
+        "entities": {
+          "hashtags": [],
+          "symbols": [],
+          "timestamps": [],
+          "urls": [
+            {
+              "display_url": "x.com/i/article/1985…",
+              "expanded_url": "http://x.com/i/article/1985350764311556096",
+              "url": "https://t.co/7Y0eeWCFGx"
+            }
+          ],
+          "user_mentions": [
+            {
+              "id_str": "54622027",
+              "name": "Peter Van Valkenburgh",
+              "screen_name": "valkenburgh"
+            }
+          ]
+        },
+        "replies": 0,
+        "retweets": 58,
+        "conversation_id": "1985663942283128984",
+        "media": [],
+        "author": {
+          "rest_id": "295218901",
+          "name": "vitalik.eth",
+          "screen_name": "VitalikButerin",
+          "avatar": "https://pbs.twimg.com/profile_images/1895872023944937472/Uoyc5-p8_normal.jpg",
+          "blue_verified": true
+        },
+        "retweeted": {
+          "id": "1985374963201626603"
+        },
+        "retweeted_tweet": {
+          "tweet_id": "1985374963201626603",
+          "bookmarks": 134,
+          "created_at": "Mon Nov 03 15:54:12 +0000 2025",
+          "favorites": 355,
+          "text": "https://t.co/7Y0eeWCFGx",
+          "lang": "zxx",
+          "views": "139030",
+          "quotes": 8,
+          "entities": {
+            "hashtags": [],
+            "symbols": [],
+            "timestamps": [],
+            "urls": [
+              {
+                "display_url": "x.com/i/article/1985…",
+                "expanded_url": "http://x.com/i/article/1985350764311556096",
+                "url": "https://t.co/7Y0eeWCFGx",
+                "indices": [
+                  0,
+                  23
+                ]
+              }
+            ],
+            "user_mentions": []
+          },
+          "replies": 34,
+          "retweets": 58,
+          "conversation_id": "1985374963201626603",
+          "author": {
+            "rest_id": "54622027",
+            "name": "Peter Van Valkenburgh",
+            "screen_name": "valkenburgh",
+            "avatar": "https://pbs.twimg.com/profile_images/1602012347115229184/MDDqkP-t_normal.jpg",
+            "blue_verified": true
+          },
+          "media": []
+        }
+      },
+      {
+        "tweet_id": "1985396529172017156",
+        "bookmarks": 66,
+        "created_at": "Mon Nov 03 17:19:54 +0000 2025",
+        "favorites": 1006,
+        "text": "Modexp seems to be by far the worst offender in terms of ZK-EVM prover-unfriendliness; up to 50x worse than average blocks.\n\nWe really should do an EIP to replace the precompile with computationally equivalent EVM code (which would cost more gas)\n\nVery few apps need modexp (it's basically RSA encryption/signing), and those that do can wrap it in a SNARK.",
+        "lang": "en",
+        "views": "155392",
+        "quotes": 19,
+        "replies": 267,
+        "retweets": 121,
+        "conversation_id": "1985396529172017156",
+        "media": {
+          "photo": [
+            {
+              "media_url_https": "https://pbs.twimg.com/media/G42K6vaWcAA3sZT.png",
+              "id": "1985395752504291328"
+            }
+          ]
+        },
+        "entities": {
+          "hashtags": [],
+          "symbols": [],
+          "timestamps": [],
+          "urls": [],
+          "user_mentions": []
+        },
+        "author": {
+          "rest_id": "295218901",
+          "name": "vitalik.eth",
+          "screen_name": "VitalikButerin",
+          "avatar": null,
+          "blue_verified": true
+        }
+      },
+      {
+        "tweet_id": "1985397255256621339",
+        "bookmarks": 19,
+        "created_at": "Mon Nov 03 17:22:47 +0000 2025",
+        "favorites": 507,
+        "text": "As the original inventor of the modexp precompile I bow my head in shame 😢\n\nBut modexp really does hold Ethereum back so much. Both because of inefficiency, and because its complexity has exposed our ecosystem to huge amounts of consensus failure risk.\n\nWe could do heroic efforts to try to optimize (both raw execution and proving of) something that 0.01% of people use, but IMO it's unwise to, especially when there are much more urgent scaling needs and we have the rest of the protocol to harden.",
+        "lang": "en",
+        "views": "100698",
+        "quotes": 6,
+        "replies": 87,
+        "retweets": 45,
+        "conversation_id": "1985396529172017156",
+        "media": [],
+        "reply_to": "1985396529172017156",
+        "entities": {
+          "hashtags": [],
+          "symbols": [],
+          "timestamps": [],
+          "urls": [],
+          "user_mentions": []
+        },
+        "author": {
+          "rest_id": "295218901",
+          "name": "vitalik.eth",
+          "screen_name": "VitalikButerin",
+          "avatar": null,
+          "blue_verified": true
+        }
+      },
+      {
+        "tweet_id": "1985375876914016767",
+        "bookmarks": 0,
+        "created_at": "Mon Nov 03 15:57:50 +0000 2025",
+        "favorites": 0,
+        "text": "RT @Starknet: 1/ S-two is live on Starknet mainnet.\n\nThe fastest prover ever built now proves every Starknet block, securing all transactio…",
+        "lang": "en",
+        "source": "<a href=\"https://mobile.twitter.com\" rel=\"nofollow\">Twitter Web App</a>",
+        "views": "6",
+        "quotes": 0,
+        "entities": {
+          "hashtags": [],
+          "symbols": [],
+          "timestamps": [],
+          "urls": [],
+          "user_mentions": [
+            {
+              "id_str": "1463071986515599362",
+              "name": "Starknet (BTCFi arc)",
+              "screen_name": "Starknet"
+            }
+          ]
+        },
+        "replies": 0,
+        "retweets": 204,
+        "conversation_id": "1985375876914016767",
+        "media": [],
+        "author": {
+          "rest_id": "295218901",
+          "name": "vitalik.eth",
+          "screen_name": "VitalikButerin",
+          "avatar": "https://pbs.twimg.com/profile_images/1895872023944937472/Uoyc5-p8_normal.jpg",
+          "blue_verified": true
+        },
+        "retweeted": {
+          "id": "1985331381614915971"
+        },
+        "retweeted_tweet": {
+          "tweet_id": "1985331381614915971",
+          "bookmarks": 58,
+          "created_at": "Mon Nov 03 13:01:01 +0000 2025",
+          "favorites": 789,
+          "text": "1/ S-two is live on Starknet mainnet.\n\nThe fastest prover ever built now proves every Starknet block, securing all transactions with the most advanced Circle STARK technology.\n\nMore speed, more privacy, more scalability, more decentralization 🧵 https://t.co/ICMhO3xjEm",
+          "lang": "en",
+          "views": "244592",
+          "quotes": 85,
+          "entities": {
+            "hashtags": [],
+            "media": [
+              {
+                "display_url": "pic.x.com/ICMhO3xjEm",
+                "expanded_url": "https://x.com/Starknet/status/1985331381614915971/video/1",
+                "id_str": "1985331336010223616",
+                "indices": [
+                  245,
+                  268
+                ],
+                "media_key": "13_1985331336010223616",
+                "media_url_https": "https://pbs.twimg.com/amplify_video_thumb/1985331336010223616/img/OMWBtkrOrSiBM3We.jpg",
+                "type": "video",
+                "url": "https://t.co/ICMhO3xjEm",
+                "additional_media_info": {
+                  "monetizable": false
+                },
+                "ext_media_availability": {
+                  "status": "Available"
+                },
+                "sizes": {
+                  "large": {
+                    "h": 1080,
+                    "w": 1920,
+                    "resize": "fit"
+                  },
+                  "medium": {
+                    "h": 675,
+                    "w": 1200,
+                    "resize": "fit"
+                  },
+                  "small": {
+                    "h": 383,
+                    "w": 680,
+                    "resize": "fit"
+                  },
+                  "thumb": {
+                    "h": 150,
+                    "w": 150,
+                    "resize": "crop"
+                  }
+                },
+                "original_info": {
+                  "height": 1080,
+                  "width": 1920,
+                  "focus_rects": []
+                },
+                "video_info": {
+                  "aspect_ratio": [
+                    16,
+                    9
+                  ],
+                  "duration_millis": 32033,
+                  "variants": [
+                    {
+                      "content_type": "application/x-mpegURL",
+                      "url": "https://video.twimg.com/amplify_video/1985331336010223616/pl/uR36Y0rBuJAhxwnY.m3u8?tag=14&v=cfc"
+                    },
+                    {
+                      "bitrate": 288000,
+                      "content_type": "video/mp4",
+                      "url": "https://video.twimg.com/amplify_video/1985331336010223616/vid/avc1/480x270/xJq5oQIyWpSiDz9l.mp4?tag=14"
+                    },
+                    {
+                      "bitrate": 832000,
+                      "content_type": "video/mp4",
+                      "url": "https://video.twimg.com/amplify_video/1985331336010223616/vid/avc1/640x360/Gr-VQ3cLest_nQ5m.mp4?tag=14"
+                    },
+                    {
+                      "bitrate": 2176000,
+                      "content_type": "video/mp4",
+                      "url": "https://video.twimg.com/amplify_video/1985331336010223616/vid/avc1/1280x720/_vFwmbEYCD1wkFtv.mp4?tag=14"
+                    }
+                  ]
+                },
+                "media_results": {
+                  "result": {
+                    "media_key": "13_1985331336010223616"
+                  }
+                }
+              }
+            ],
+            "symbols": [],
+            "timestamps": [],
+            "urls": [],
+            "user_mentions": []
+          },
+          "replies": 173,
+          "retweets": 204,
+          "conversation_id": "1985331381614915971",
+          "author": {
+            "rest_id": "1463071986515599362",
+            "name": "Starknet (BTCFi arc)",
+            "screen_name": "Starknet",
+            "avatar": "https://pbs.twimg.com/profile_images/1965745082080075776/Qp4TZoKl_normal.png",
+            "blue_verified": true
+          },
+          "media": {
+            "video": [
+              {
+                "media_url_https": "https://pbs.twimg.com/amplify_video_thumb/1985331336010223616/img/OMWBtkrOrSiBM3We.jpg",
+                "variants": [
+                  {
+                    "content_type": "application/x-mpegURL",
+                    "url": "https://video.twimg.com/amplify_video/1985331336010223616/pl/uR36Y0rBuJAhxwnY.m3u8?tag=14&v=cfc"
+                  },
+                  {
+                    "bitrate": 288000,
+                    "content_type": "video/mp4",
+                    "url": "https://video.twimg.com/amplify_video/1985331336010223616/vid/avc1/480x270/xJq5oQIyWpSiDz9l.mp4?tag=14"
+                  },
+                  {
+                    "bitrate": 832000,
+                    "content_type": "video/mp4",
+                    "url": "https://video.twimg.com/amplify_video/1985331336010223616/vid/avc1/640x360/Gr-VQ3cLest_nQ5m.mp4?tag=14"
+                  },
+                  {
+                    "bitrate": 2176000,
+                    "content_type": "video/mp4",
+                    "url": "https://video.twimg.com/amplify_video/1985331336010223616/vid/avc1/1280x720/_vFwmbEYCD1wkFtv.mp4?tag=14"
+                  }
+                ],
+                "aspect_ratio": [
+                  16,
+                  9
+                ],
+                "duration": 32033,
+                "original_info": {
+                  "height": 1080,
+                  "width": 1920,
+                  "focus_rects": []
+                },
+                "id": "1985331336010223616"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "tweet_id": "1984986622908326338",
+        "bookmarks": 181,
+        "created_at": "Sun Nov 02 14:11:04 +0000 2025",
+        "favorites": 5426,
+        "text": "We need open source and verifiable self-driving cars",
+        "lang": "en",
+        "source": "<a href=\"https://mobile.twitter.com\" rel=\"nofollow\">Twitter Web App</a>",
+        "views": "642132",
+        "quotes": 202,
+        "entities": {
+          "hashtags": [],
+          "symbols": [],
+          "timestamps": [],
+          "urls": [],
+          "user_mentions": []
+        },
+        "replies": 1360,
+        "retweets": 465,
+        "conversation_id": "1984986622908326338",
+        "media": [],
+        "author": {
+          "rest_id": "295218901",
+          "name": "vitalik.eth",
+          "screen_name": "VitalikButerin",
+          "avatar": "https://pbs.twimg.com/profile_images/1895872023944937472/Uoyc5-p8_normal.jpg",
+          "blue_verified": true
+        }
+      },
+      {
+        "tweet_id": "1984628163415068919",
+        "bookmarks": 0,
+        "created_at": "Sat Nov 01 14:26:41 +0000 2025",
+        "favorites": 0,
+        "text": "RT @sassal0x: Ethereum's next network upgrade, Fusaka, will go live on mainnet on Dec 3rd!\n\nThis upgrade brings more scalability for L2's v…",
+        "lang": "en",
+        "source": "<a href=\"https://mobile.twitter.com\" rel=\"nofollow\">Twitter Web App</a>",
+        "views": "5",
+        "quotes": 0,
+        "entities": {
+          "hashtags": [],
+          "symbols": [],
+          "timestamps": [],
+          "urls": [],
+          "user_mentions": [
+            {
+              "id_str": "313724502",
+              "name": "sassal.eth/acc 🦇🔊",
+              "screen_name": "sassal0x"
+            }
+          ]
+        },
+        "replies": 0,
+        "retweets": 174,
+        "conversation_id": "1984628163415068919",
+        "media": [],
+        "author": {
+          "rest_id": "295218901",
+          "name": "vitalik.eth",
+          "screen_name": "VitalikButerin",
+          "avatar": "https://pbs.twimg.com/profile_images/1895872023944937472/Uoyc5-p8_normal.jpg",
+          "blue_verified": true
+        },
+        "retweeted": {
+          "id": "1984561061341904925"
+        },
+        "retweeted_tweet": {
+          "tweet_id": "1984561061341904925",
+          "bookmarks": 41,
+          "created_at": "Sat Nov 01 10:00:03 +0000 2025",
+          "favorites": 1213,
+          "text": "Ethereum's next network upgrade, Fusaka, will go live on mainnet on Dec 3rd!\n\nThis upgrade brings more scalability for L2's via PeerDAS, introduces a new process called 'Blob Parameter Only' forks and has many other improvements for the network.\n\nBullish Ethereum; bullish ETH!",
+          "lang": "en",
+          "views": "147362",
+          "quotes": 11,
+          "entities": {
+            "hashtags": [],
+            "symbols": [],
+            "timestamps": [],
+            "urls": [],
+            "user_mentions": []
+          },
+          "replies": 155,
+          "retweets": 174,
+          "conversation_id": "1984561061341904925",
+          "author": {
+            "rest_id": "313724502",
+            "name": "sassal.eth/acc 🦇🔊",
+            "screen_name": "sassal0x",
+            "avatar": "https://pbs.twimg.com/profile_images/1880792442510999552/-HQI53Fc_normal.jpg",
+            "blue_verified": true
+          },
+          "media": []
+        }
+      },
+      {
+        "tweet_id": "1984627662380278041",
+        "bookmarks": 179,
+        "created_at": "Sat Nov 01 14:24:41 +0000 2025",
+        "favorites": 4631,
+        "text": "Incorruptibility is Ethereum's most important property.",
+        "lang": "en",
+        "source": "<a href=\"https://mobile.twitter.com\" rel=\"nofollow\">Twitter Web App</a>",
+        "views": "1330860",
+        "quotes": 151,
+        "entities": {
+          "hashtags": [],
+          "symbols": [],
+          "timestamps": [],
+          "urls": [],
+          "user_mentions": []
+        },
+        "replies": 749,
+        "retweets": 608,
+        "conversation_id": "1984627662380278041",
+        "media": [],
+        "author": {
+          "rest_id": "295218901",
+          "name": "vitalik.eth",
+          "screen_name": "VitalikButerin",
+          "avatar": "https://pbs.twimg.com/profile_images/1895872023944937472/Uoyc5-p8_normal.jpg",
+          "blue_verified": true
+        },
+        "quoted": {
+          "tweet_id": "1984626822848659919",
+          "bookmarks": 29,
+          "created_at": "Sat Nov 01 14:21:21 +0000 2025",
+          "favorites": 1228,
+          "text": "Ethereum is incorruptible home",
+          "lang": "en",
+          "views": "776724",
+          "quotes": 13,
+          "replies": 69,
+          "retweets": 164,
+          "conversation_id": "1984626822848659919",
+          "author": {
+            "rest_id": "1191702416971968512",
+            "name": "ZKsync",
+            "screen_name": "zksync",
+            "avatar": "https://pbs.twimg.com/profile_images/1835668010951950336/Aq1Kg1p0_normal.jpg",
+            "blue_verified": false
+          },
+          "media": []
+        }
+      },
+      {
+        "tweet_id": "1984621871267029167",
+        "bookmarks": 0,
+        "created_at": "Sat Nov 01 14:01:41 +0000 2025",
+        "favorites": 0,
+        "text": "RT @zoul404: Grateful to be one of the rewarded builders in Deep Funding.\n\nThanks to @VitalikButerin , @ethereumfndn &amp; @JoinPond for the su…",
+        "lang": "en",
+        "source": "<a href=\"https://mobile.twitter.com\" rel=\"nofollow\">Twitter Web App</a>",
+        "views": "3",
+        "quotes": 0,
+        "entities": {
+          "hashtags": [],
+          "symbols": [],
+          "timestamps": [],
+          "urls": [],
+          "user_mentions": [
+            {
+              "id_str": "1940014760252383232",
+              "name": "Zoul",
+              "screen_name": "zoul404"
+            },
+            {
+              "id_str": "295218901",
+              "name": "vitalik.eth",
+              "screen_name": "VitalikButerin"
+            },
+            {
+              "id_str": "1529875152460193794",
+              "name": "Ethereum Foundation",
+              "screen_name": "ethereumfndn"
+            },
+            {
+              "id_str": "1620455035661320192",
+              "name": "Pond",
+              "screen_name": "JoinPond"
+            }
+          ]
+        },
+        "replies": 0,
+        "retweets": 41,
+        "conversation_id": "1984621871267029167",
+        "media": [],
+        "author": {
+          "rest_id": "295218901",
+          "name": "vitalik.eth",
+          "screen_name": "VitalikButerin",
+          "avatar": "https://pbs.twimg.com/profile_images/1895872023944937472/Uoyc5-p8_normal.jpg",
+          "blue_verified": true
+        },
+        "retweeted": {
+          "id": "1984492329533915231"
+        },
+        "retweeted_tweet": {
+          "tweet_id": "1984492329533915231",
+          "bookmarks": 9,
+          "created_at": "Sat Nov 01 05:26:56 +0000 2025",
+          "favorites": 300,
+          "text": "Grateful to be one of the rewarded builders in Deep Funding.\n\nThanks to @VitalikButerin , @ethereumfndn &amp; @JoinPond for the support and special thanks to @TheDevanshMehta for the constant support and guidance.\n\nWishing continued success to the Deep Funding journey!",
+          "lang": "en",
+          "views": "172122",
+          "quotes": 4,
+          "entities": {
+            "hashtags": [],
+            "symbols": [],
+            "timestamps": [],
+            "urls": [],
+            "user_mentions": [
+              {
+                "id_str": "295218901",
+                "name": "vitalik.eth",
+                "screen_name": "VitalikButerin",
+                "indices": [
+                  72,
+                  87
+                ]
+              },
+              {
+                "id_str": "1529875152460193794",
+                "name": "Ethereum Foundation",
+                "screen_name": "ethereumfndn",
+                "indices": [
+                  90,
+                  103
+                ]
+              },
+              {
+                "id_str": "1620455035661320192",
+                "name": "Pond",
+                "screen_name": "JoinPond",
+                "indices": [
+                  110,
+                  119
+                ]
+              },
+              {
+                "id_str": "2570428314",
+                "name": "Devansh Mehta",
+                "screen_name": "TheDevanshMehta",
+                "indices": [
+                  158,
+                  174
+                ]
+              }
+            ]
+          },
+          "replies": 93,
+          "retweets": 41,
+          "conversation_id": "1984492329533915231",
+          "quoted": {
+            "tweet_id": "1984434086098673841",
+            "bookmarks": 6,
+            "created_at": "Sat Nov 01 01:35:29 +0000 2025",
+            "favorites": 40,
+            "text": "we just finished calculating rewards in the deep funding trial run!\n\n$30k in total to the AI/ML community, many thanks to @ethereumfndn for supporting &amp; @JoinPond for hosting\n\nthink we're finally ready to start distributing money to projects thru these winning models 🔜 https://t.co/bI3AIFProD",
+            "lang": "en",
+            "views": "176174",
+            "quotes": 6,
+            "replies": 4,
+            "retweets": 5,
+            "conversation_id": "1984434086098673841",
+            "author": {
+              "rest_id": "2570428314",
+              "name": "Devansh Mehta",
+              "screen_name": "TheDevanshMehta",
+              "avatar": "https://pbs.twimg.com/profile_images/1889239401089409024/sEDjYDzt_normal.jpg",
+              "blue_verified": true
+            },
+            "media": {
+              "photo": [
+                {
+                  "media_url_https": "https://pbs.twimg.com/media/G4oeQvvXgAA4xzI.png",
+                  "id": "1984431858852003840",
+                  "sizes": {
+                    "h": 500,
+                    "w": 1200
+                  }
+                }
+              ]
+            }
+          },
+          "author": {
+            "rest_id": "1940014760252383232",
+            "name": "Zoul",
+            "screen_name": "zoul404",
+            "avatar": "https://pbs.twimg.com/profile_images/1969687933562335232/jLM0e3nz_normal.jpg",
+            "blue_verified": true
+          },
+          "media": []
+        }
+      },
+      {
+        "tweet_id": "1984523871803056592",
+        "bookmarks": 550,
+        "created_at": "Sat Nov 01 07:32:16 +0000 2025",
+        "favorites": 4917,
+        "text": "ZKsync has been doing a lot of underrated and valuable work in the ethereum ecosystem. Excited to see this come from them!",
+        "lang": "en",
+        "source": "<a href=\"https://mobile.twitter.com\" rel=\"nofollow\">Twitter Web App</a>",
+        "views": "1443668",
+        "quotes": 224,
+        "entities": {
+          "hashtags": [],
+          "symbols": [],
+          "timestamps": [],
+          "urls": [],
+          "user_mentions": []
+        },
+        "replies": 669,
+        "retweets": 913,
+        "conversation_id": "1984523871803056592",
+        "media": [],
+        "author": {
+          "rest_id": "295218901",
+          "name": "vitalik.eth",
+          "screen_name": "VitalikButerin",
+          "avatar": "https://pbs.twimg.com/profile_images/1895872023944937472/Uoyc5-p8_normal.jpg",
+          "blue_verified": true
+        },
+        "quoted": {
+          "tweet_id": "1984046259796148434",
+          "bookmarks": 244,
+          "created_at": "Thu Oct 30 23:54:24 +0000 2025",
+          "favorites": 1190,
+          "text": "https://t.co/mbanFBPMVe",
+          "lang": "zxx",
+          "views": "1111760",
+          "quotes": 105,
+          "replies": 96,
+          "retweets": 248,
+          "conversation_id": "1984046259796148434",
+          "author": {
+            "rest_id": "167801813",
+            "name": "ALEX | ZKsync ∎",
+            "screen_name": "gluk64",
+            "avatar": "https://pbs.twimg.com/profile_images/1955339289169920000/nsOJbjxi_normal.jpg",
+            "blue_verified": true
+          },
+          "media": []
+        }
+      },
+      {
+        "tweet_id": "1983890473413452122",
+        "bookmarks": 0,
+        "created_at": "Thu Oct 30 13:35:22 +0000 2025",
+        "favorites": 0,
+        "text": "RT @secparam: There's no such thing as Fully-Homomorphic Decryption.\n\n Anytime you see a system using FHE to compute on your sensitive data…",
+        "lang": "en",
+        "source": "<a href=\"https://mobile.twitter.com\" rel=\"nofollow\">Twitter Web App</a>",
+        "views": "10",
+        "quotes": 0,
+        "entities": {
+          "hashtags": [],
+          "symbols": [],
+          "timestamps": [],
+          "urls": [],
+          "user_mentions": [
+            {
+              "id_str": "545715221",
+              "name": "Ian Miers",
+              "screen_name": "secparam"
+            }
+          ]
+        },
+        "replies": 0,
+        "retweets": 86,
+        "conversation_id": "1983890473413452122",
+        "media": [],
+        "author": {
+          "rest_id": "295218901",
+          "name": "vitalik.eth",
+          "screen_name": "VitalikButerin",
+          "avatar": "https://pbs.twimg.com/profile_images/1895872023944937472/Uoyc5-p8_normal.jpg",
+          "blue_verified": true
+        },
+        "retweeted": {
+          "id": "1983889550389940435"
+        },
+        "retweeted_tweet": {
+          "tweet_id": "1983889550389940435",
+          "bookmarks": 75,
+          "created_at": "Thu Oct 30 13:31:42 +0000 2025",
+          "favorites": 473,
+          "text": "There's no such thing as Fully-Homomorphic Decryption.\n\n Anytime you see a system using FHE to compute on your sensitive data, remember: someone has the key. If its not you, do you trust them?",
+          "lang": "en",
+          "views": "148199",
+          "quotes": 21,
+          "entities": {
+            "hashtags": [],
+            "symbols": [],
+            "timestamps": [],
+            "urls": [],
+            "user_mentions": []
+          },
+          "replies": 145,
+          "retweets": 86,
+          "conversation_id": "1983889550389940435",
+          "author": {
+            "rest_id": "545715221",
+            "name": "Ian Miers",
+            "screen_name": "secparam",
+            "avatar": "https://pbs.twimg.com/profile_images/1308542753505251334/aZlgYk4W_normal.jpg",
+            "blue_verified": false
+          },
+          "media": []
+        }
+      },
+      {
+        "tweet_id": "1983358384796774857",
+        "bookmarks": 0,
+        "created_at": "Wed Oct 29 02:21:02 +0000 2025",
+        "favorites": 0,
+        "text": "RT @luke_drago_: Wrote a piece on Technocalvinism in @cosmos_inst. \n\nThe thesis: the future of AI is not already written. We can steer this…",
+        "lang": "en",
+        "source": "<a href=\"https://mobile.twitter.com\" rel=\"nofollow\">Twitter Web App</a>",
+        "views": "1",
+        "quotes": 0,
+        "entities": {
+          "hashtags": [],
+          "symbols": [],
+          "timestamps": [],
+          "urls": [],
+          "user_mentions": [
+            {
+              "id_str": "1873849981108637696",
+              "name": "Luke Drago",
+              "screen_name": "luke_drago_"
+            },
+            {
+              "id_str": "1707203116418912256",
+              "name": "Cosmos Institute",
+              "screen_name": "cosmos_inst"
+            }
+          ]
+        },
+        "replies": 0,
+        "retweets": 97,
+        "conversation_id": "1983358384796774857",
+        "media": [],
+        "author": {
+          "rest_id": "295218901",
+          "name": "vitalik.eth",
+          "screen_name": "VitalikButerin",
+          "avatar": "https://pbs.twimg.com/profile_images/1895872023944937472/Uoyc5-p8_normal.jpg",
+          "blue_verified": true
+        },
+        "retweeted": {
+          "id": "1983196922572878207"
+        },
+        "retweeted_tweet": {
+          "tweet_id": "1983196922572878207",
+          "bookmarks": 139,
+          "created_at": "Tue Oct 28 15:39:27 +0000 2025",
+          "favorites": 422,
+          "text": "Wrote a piece on Technocalvinism in @cosmos_inst. \n\nThe thesis: the future of AI is not already written. We can steer this technology to uplift -- rather than replace -- humanity. But to do so, we've got to get building.\n\nLink in the replies. https://t.co/ucXAoW7nzi",
+          "lang": "en",
+          "views": "112840",
+          "quotes": 9,
+          "entities": {
+            "hashtags": [],
+            "media": [
+              {
+                "display_url": "pic.x.com/ucXAoW7nzi",
+                "expanded_url": "https://x.com/luke_drago_/status/1983196922572878207/photo/1",
+                "id_str": "1983196174287802369",
+                "indices": [
+                  243,
+                  266
+                ],
+                "media_key": "3_1983196174287802369",
+                "media_url_https": "https://pbs.twimg.com/media/G4W6acBWkAEk6vp.jpg",
+                "type": "photo",
+                "url": "https://t.co/ucXAoW7nzi",
+                "ext_media_availability": {
+                  "status": "Available"
+                },
+                "features": {
+                  "large": {
+                    "faces": []
+                  },
+                  "medium": {
+                    "faces": []
+                  },
+                  "small": {
+                    "faces": []
+                  },
+                  "orig": {
+                    "faces": []
+                  }
+                },
+                "sizes": {
+                  "large": {
+                    "h": 1444,
+                    "w": 1254,
+                    "resize": "fit"
+                  },
+                  "medium": {
+                    "h": 1200,
+                    "w": 1042,
+                    "resize": "fit"
+                  },
+                  "small": {
+                    "h": 680,
+                    "w": 591,
+                    "resize": "fit"
+                  },
+                  "thumb": {
+                    "h": 150,
+                    "w": 150,
+                    "resize": "crop"
+                  }
+                },
+                "original_info": {
+                  "height": 1444,
+                  "width": 1254,
+                  "focus_rects": [
+                    {
+                      "x": 0,
+                      "y": 742,
+                      "w": 1254,
+                      "h": 702
+                    },
+                    {
+                      "x": 0,
+                      "y": 190,
+                      "w": 1254,
+                      "h": 1254
+                    },
+                    {
+                      "x": 0,
+                      "y": 14,
+                      "w": 1254,
+                      "h": 1430
+                    },
+                    {
+                      "x": 266,
+                      "y": 0,
+                      "w": 722,
+                      "h": 1444
+                    },
+                    {
+                      "x": 0,
+                      "y": 0,
+                      "w": 1254,
+                      "h": 1444
+                    }
+                  ]
+                },
+                "allow_download_status": {
+                  "allow_download": true
+                },
+                "media_results": {
+                  "result": {
+                    "media_key": "3_1983196174287802369"
+                  }
+                }
+              }
+            ],
+            "symbols": [],
+            "timestamps": [],
+            "urls": [],
+            "user_mentions": [
+              {
+                "id_str": "1707203116418912256",
+                "name": "Cosmos Institute",
+                "screen_name": "cosmos_inst",
+                "indices": [
+                  36,
+                  48
+                ]
+              }
+            ]
+          },
+          "replies": 97,
+          "retweets": 97,
+          "conversation_id": "1983196922572878207",
+          "author": {
+            "rest_id": "1873849981108637696",
+            "name": "Luke Drago",
+            "screen_name": "luke_drago_",
+            "avatar": "https://pbs.twimg.com/profile_images/1986773666378465280/yZOQfEDv_normal.jpg",
+            "blue_verified": true
+          },
+          "media": {
+            "photo": [
+              {
+                "media_url_https": "https://pbs.twimg.com/media/G4W6acBWkAEk6vp.jpg",
+                "id": "1983196174287802369",
+                "sizes": {
+                  "h": 1200,
+                  "w": 1042
+                }
+              }
+            ]
+          }
+        }
+      }
+    ],
+    "count": 20
+  }
+}

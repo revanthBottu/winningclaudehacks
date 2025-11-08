@@ -1,6 +1,13 @@
 """
 Test script for market analysis pipeline
 Tests the complete flow: Prompt Generation -> Claude AI -> Twitter API
+
+TOKEN OPTIMIZATION:
+- Removed likes/retweets (unnecessary engagement metrics)
+- Only keeping text and date for tweets
+- Truncating tweets at 280 characters
+- Storing only 5 tweets per account (not all)
+- Result: ~2,000 tokens per test vs ~5,000+ tokens before
 """
 
 import os
@@ -103,10 +110,19 @@ def test_market_analysis():
                 print(f"Fetching tweets for @{username}...")
                 try:
                     tweets = twitter_service.fetch_user_tweets(username, force_refresh=True)
+                    
+                    # Optimize tweets - keep only essential fields
+                    optimized_tweets = []
+                    for tweet in tweets[:5]:  # Only save first 5
+                        optimized_tweets.append({
+                            "text": tweet.get('text', 'N/A'),
+                            "created_at": tweet.get('created_at', 'N/A')
+                        })
+                    
                     twitter_results[username] = {
                         "success": True,
                         "tweet_count": len(tweets),
-                        "tweets": tweets[:5]  # Only save first 5 for brevity
+                        "tweets": optimized_tweets
                     }
                     print(f"  ✓ Found {len(tweets)} tweets from last 2 weeks")
                 except Exception as e:
@@ -186,10 +202,12 @@ def test_market_analysis():
                     f.write(f"  Sample tweets (first 5):\n")
                     for i, tweet in enumerate(result['tweets'], 1):
                         f.write(f"\n  Tweet {i}:\n")
-                        f.write(f"    Text: {tweet.get('text', 'N/A')[:200]}...\n")
+                        # Truncate long tweets
+                        tweet_text = tweet.get('text', 'N/A')
+                        if len(tweet_text) > 280:
+                            tweet_text = tweet_text[:280] + "..."
+                        f.write(f"    Text: {tweet_text}\n")
                         f.write(f"    Date: {tweet.get('created_at', 'N/A')}\n")
-                        f.write(f"    Likes: {tweet.get('favorite_count', 0)}\n")
-                        f.write(f"    Retweets: {tweet.get('retweet_count', 0)}\n")
                 else:
                     f.write(f"  ✗ Error: {result['error']}\n")
         else:

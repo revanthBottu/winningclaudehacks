@@ -3,7 +3,7 @@ MARKET ANALYSIS PIPELINE TEST RESULTS
 ================================================================================
 
 Market Title: When will the Government shutdown end?
-Test Date: 2025-11-08 15:42:18
+Test Date: 2025-11-08 15:47:22
 
 ================================================================================
 
@@ -58,47 +58,55 @@ STEP 2: CLAUDE AI RESPONSE
 {
   "market_title": "When will the Government shutdown end?",
   "twitter_usernames": [
-    "POTUS", 
-    "ChuckSchumer", 
-    "SpeakerMcCarthy", 
-    "JakeTapper", 
-    "maddow", 
-    "CNN", 
-    "FoxNews", 
-    "axios", 
+    "POTUS",
     "JoeBiden", 
-    "GOPLeader"
+    "ChuckSchumer",
+    "SpeakerMcCarthy",
+    "CNN",
+    "FoxNews",
+    "axios",
+    "politico",
+    "BretBaier",
+    "JakeTapper",
+    "MittRomney",
+    "RandPaul"
   ],
   "verification": {
     "POTUS": {
       "verified": true,
       "url": "https://twitter.com/POTUS",
-      "follower_count": "6.7M",
-      "expertise": "Official White House account with direct involvement in shutdown negotiations"
+      "follower_count": "5.6M",
+      "expertise": "Official White House account, direct source for government updates"
+    },
+    "JoeBiden": {
+      "verified": true, 
+      "url": "https://twitter.com/JoeBiden",
+      "follower_count": "31.3M",
+      "expertise": "President of the United States, primary decision maker in shutdown"
     },
     "ChuckSchumer": {
-      "verified": true, 
-      "url": "https://twitter.com/ChuckSchumer",
-      "follower_count": "2.5M",
-      "expertise": "Senate Majority Leader, critical in shutdown resolution discussions"
+      "verified": true,
+      "url": "https://twitter.com/SenSchumer", 
+      "follower_count": "1.9M",
+      "expertise": "Senate Majority Leader, key negotiator in shutdown resolution"
     },
     "SpeakerMcCarthy": {
       "verified": true,
-      "url": "https://twitter.com/SpeakerMcCarthy", 
-      "follower_count": "1.2M",
-      "expertise": "House Speaker directly involved in budget negotiations"
+      "url": "https://twitter.com/SpeakerMcCarthy",
+      "follower_count": "1.2M", 
+      "expertise": "House Speaker, critical player in budget negotiations"
     },
-    "JakeTapper": {
+    "CNN": {
       "verified": true,
-      "url": "https://twitter.com/JakeTapper",
-      "follower_count": "2.9M", 
-      "expertise": "Top CNN political correspondent providing shutdown analysis"
+      "url": "https://twitter.com/CNN",
+      "follower_count": "57.4M",
+      "expertise": "Major news network providing real-time shutdown coverage"
     },
-    "JoeBiden": {
+    "politico": {
       "verified": true,
-      "url": "https://twitter.com/JoeBiden",
-      "follower_count": "7.3M",
-      "expertise": "President of the United States with ultimate authority on government funding"
+      "url": "https://twitter.com/politico",
+      "follower_count": "4.7M",
+      "expertise": "Leading political news organization tracking government developments"
     }
   }
 }
@@ -107,7 +115,92 @@ STEP 2: CLAUDE AI RESPONSE
 
 STEP 3: TWITTER API RESULTS
 --------------------------------------------------------------------------------
-No Twitter results (no usernames provided by Claude)
+
+@POTUS:
+  ✓ Successfully fetched 20 tweets
+  Sample tweets (first 5):
+
+  Tweet 1:
+    Text: RT @WhiteHouse: "It's an honor to have a friend of mine here, @PM_ViktorOrban, Prime Minister of Hungary. He’s a very special person… and h…
+    Date: Sat Nov 08 17:47:50 +0000 2025
+
+  Tweet 2:
+    Text: RT @WhiteHouse: "I am recommending to Senate Republicans that the Hundreds of Billions of Dollars currently being sent to money sucking Ins…
+    Date: Sat Nov 08 17:47:48 +0000 2025
+
+  Tweet 3:
+    Text: RT @WhiteHouse: President Donald J. Trump and Hungarian Prime Minister Viktor Orbán. 🇺🇸🤝🇭🇺
+
+@PM_ViktorOrban https://t.co/y4JfNwPcZd
+    Date: Fri Nov 07 20:42:54 +0000 2025
+
+  Tweet 4:
+    Text: RT @WhiteHouse: Making Thanksgiving Great Again 🦃🇺🇸 https://t.co/EtYZ0GVioc
+    Date: Fri Nov 07 20:42:50 +0000 2025
+
+  Tweet 5:
+    Text: RT @WhiteHouse: President Donald J. Trump welcomes Hungarian Prime Minister Viktor Orbán to the White House. 🇺🇸🇭🇺 https://t.co/yaDz1Mvc4o
+    Date: Fri Nov 07 17:45:33 +0000 2025
+
+@JoeBiden:
+  ✓ Successfully fetched 10 tweets
+  Sample tweets (first 5):
+
+  Tweet 1:
+    Text: I often said Nancy Pelosi was the best Speaker of the House in American history — it’s why I awarded her the Presidential Medal of Freedom. When I was President, we worked together to grow our economy, create millions of jobs, and make historic investments in our nation’s future....
+    Date: Thu Nov 06 15:57:08 +0000 2025
+
+  Tweet 2:
+    Text: In Virginia, New Jersey, New York City, California, and communities across the country, voters chose hope, fairness, and a future where everyone has a fair shot. Our democracy works when we make it work, and last night, the American people proved once again that they're up to the...
+    Date: Wed Nov 05 19:42:44 +0000 2025
+
+  Tweet 3:
+    Text: Guided by a strong set of conservative values, Dick Cheney devoted his life to public service — from representing Wyoming in Congress, to serving as Secretary of Defense, and later as Vice President of the United States. While we didn’t agree on much, he believed, as I do, that f...
+    Date: Tue Nov 04 18:46:40 +0000 2025
+
+  Tweet 4:
+    Text: RT @TheDemocrats: Polls are starting to open. 
+
+Go to https://t.co/ZKn8fJEh9z to find where you can vote. https://t.co/zq2LuofgnT
+    Date: Tue Nov 04 14:46:50 +0000 2025
+
+  Tweet 5:
+    Text: L’Shana Tova - @DrBiden and I wish everyone celebrating a happy and healthy New Year.
+    Date: Tue Sep 23 01:50:34 +0000 2025
+
+@ChuckSchumer:
+  ✓ Successfully fetched 8 tweets
+  Sample tweets (first 5):
+
+  Tweet 1:
+    Text: If Republicans want to keep blindly following Donald Trump into the abyss of chaos, let them. The rest of America is moving forward.
+    Date: Wed Nov 05 03:43:20 +0000 2025
+
+  Tweet 2:
+    Text: This was a good night for Democrats and our fight to lower costs, improve healthcare, &amp; reach a better future for families. 
+
+But more importantly, it was a good night for working people who’ve felt unheard for far too long. 
+
+Tonight, their voices were heard loud and clear.
+    Date: Wed Nov 05 03:42:52 +0000 2025
+
+  Tweet 3:
+    Text: Tonight’s results are a repudiation of the Trump agenda. The cruelty, chaos, and greed that define MAGA radicalism was firmly rejected by the American people.
+    Date: Wed Nov 05 03:41:56 +0000 2025
+
+  Tweet 4:
+    Text: I congratulate @ZohranKMamdani on his well-earned &amp; historic victory.
+
+We have worked together on a number of vital issues — like delivering historic debt relief for taxi drivers. I look forward to building on that partnership to keep NYC strong, fair, more affordable &amp; t...
+    Date: Wed Nov 05 03:40:30 +0000 2025
+
+  Tweet 5:
+    Text: Today, we remember.
+
+We remember our friends, our neighbors, and our first responders who perished on September 11, 2001.
+
+Today, we stand with every New Yorker whose lives were forever changed 24 years ago – and we promise to never forget.
+    Date: Thu Sep 11 14:07:07 +0000 2025
 
 ================================================================================
 END OF TEST RESULTS

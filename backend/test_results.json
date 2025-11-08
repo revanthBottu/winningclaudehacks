@@ -1,7 +1,7 @@
 {
   "test_info": {
     "market_title": "When will the Government shutdown end?",
-    "timestamp": "2025-11-08T15:42:18.905463",
+    "timestamp": "2025-11-08T15:47:22.992928",
     "test_purpose": "Test complete pipeline: Prompt -> Claude -> Twitter API"
   },
   "step_1_prompt": {
@@ -9,69 +9,158 @@
     "length": 1767
   },
   "step_2_claude": {
-    "raw_response": "{\n  \"market_title\": \"When will the Government shutdown end?\",\n  \"twitter_usernames\": [\n    \"POTUS\", \n    \"ChuckSchumer\", \n    \"SpeakerMcCarthy\", \n    \"JakeTapper\", \n    \"maddow\", \n    \"CNN\", \n    \"FoxNews\", \n    \"axios\", \n    \"JoeBiden\", \n    \"GOPLeader\"\n  ],\n  \"verification\": {\n    \"POTUS\": {\n      \"verified\": true,\n      \"url\": \"https://twitter.com/POTUS\",\n      \"follower_count\": \"6.7M\",\n      \"expertise\": \"Official White House account with direct involvement in shutdown negotiations\"\n    },\n    \"ChuckSchumer\": {\n      \"verified\": true, \n      \"url\": \"https://twitter.com/ChuckSchumer\",\n      \"follower_count\": \"2.5M\",\n      \"expertise\": \"Senate Majority Leader, critical in shutdown resolution discussions\"\n    },\n    \"SpeakerMcCarthy\": {\n      \"verified\": true,\n      \"url\": \"https://twitter.com/SpeakerMcCarthy\", \n      \"follower_count\": \"1.2M\",\n      \"expertise\": \"House Speaker directly involved in budget negotiations\"\n    },\n    \"JakeTapper\": {\n      \"verified\": true,\n      \"url\": \"https://twitter.com/JakeTapper\",\n      \"follower_count\": \"2.9M\", \n      \"expertise\": \"Top CNN political correspondent providing shutdown analysis\"\n    },\n    \"JoeBiden\": {\n      \"verified\": true,\n      \"url\": \"https://twitter.com/JoeBiden\",\n      \"follower_count\": \"7.3M\",\n      \"expertise\": \"President of the United States with ultimate authority on government funding\"\n    }\n  }\n}",
+    "raw_response": "{\n  \"market_title\": \"When will the Government shutdown end?\",\n  \"twitter_usernames\": [\n    \"POTUS\",\n    \"JoeBiden\", \n    \"ChuckSchumer\",\n    \"SpeakerMcCarthy\",\n    \"CNN\",\n    \"FoxNews\",\n    \"axios\",\n    \"politico\",\n    \"BretBaier\",\n    \"JakeTapper\",\n    \"MittRomney\",\n    \"RandPaul\"\n  ],\n  \"verification\": {\n    \"POTUS\": {\n      \"verified\": true,\n      \"url\": \"https://twitter.com/POTUS\",\n      \"follower_count\": \"5.6M\",\n      \"expertise\": \"Official White House account, direct source for government updates\"\n    },\n    \"JoeBiden\": {\n      \"verified\": true, \n      \"url\": \"https://twitter.com/JoeBiden\",\n      \"follower_count\": \"31.3M\",\n      \"expertise\": \"President of the United States, primary decision maker in shutdown\"\n    },\n    \"ChuckSchumer\": {\n      \"verified\": true,\n      \"url\": \"https://twitter.com/SenSchumer\", \n      \"follower_count\": \"1.9M\",\n      \"expertise\": \"Senate Majority Leader, key negotiator in shutdown resolution\"\n    },\n    \"SpeakerMcCarthy\": {\n      \"verified\": true,\n      \"url\": \"https://twitter.com/SpeakerMcCarthy\",\n      \"follower_count\": \"1.2M\", \n      \"expertise\": \"House Speaker, critical player in budget negotiations\"\n    },\n    \"CNN\": {\n      \"verified\": true,\n      \"url\": \"https://twitter.com/CNN\",\n      \"follower_count\": \"57.4M\",\n      \"expertise\": \"Major news network providing real-time shutdown coverage\"\n    },\n    \"politico\": {\n      \"verified\": true,\n      \"url\": \"https://twitter.com/politico\",\n      \"follower_count\": \"4.7M\",\n      \"expertise\": \"Leading political news organization tracking government developments\"\n    }\n  }\n}",
     "parsed_data": {
       "market_title": "When will the Government shutdown end?",
       "twitter_usernames": [
         "POTUS",
+        "JoeBiden",
         "ChuckSchumer",
         "SpeakerMcCarthy",
-        "JakeTapper",
-        "maddow",
         "CNN",
         "FoxNews",
         "axios",
-        "JoeBiden",
-        "GOPLeader"
+        "politico",
+        "BretBaier",
+        "JakeTapper",
+        "MittRomney",
+        "RandPaul"
       ],
       "verification": {
         "POTUS": {
           "verified": true,
           "url": "https://twitter.com/POTUS",
-          "follower_count": "6.7M",
-          "expertise": "Official White House account with direct involvement in shutdown negotiations"
+          "follower_count": "5.6M",
+          "expertise": "Official White House account, direct source for government updates"
+        },
+        "JoeBiden": {
+          "verified": true,
+          "url": "https://twitter.com/JoeBiden",
+          "follower_count": "31.3M",
+          "expertise": "President of the United States, primary decision maker in shutdown"
         },
         "ChuckSchumer": {
           "verified": true,
-          "url": "https://twitter.com/ChuckSchumer",
-          "follower_count": "2.5M",
-          "expertise": "Senate Majority Leader, critical in shutdown resolution discussions"
+          "url": "https://twitter.com/SenSchumer",
+          "follower_count": "1.9M",
+          "expertise": "Senate Majority Leader, key negotiator in shutdown resolution"
         },
         "SpeakerMcCarthy": {
           "verified": true,
           "url": "https://twitter.com/SpeakerMcCarthy",
           "follower_count": "1.2M",
-          "expertise": "House Speaker directly involved in budget negotiations"
+          "expertise": "House Speaker, critical player in budget negotiations"
         },
-        "JakeTapper": {
+        "CNN": {
           "verified": true,
-          "url": "https://twitter.com/JakeTapper",
-          "follower_count": "2.9M",
-          "expertise": "Top CNN political correspondent providing shutdown analysis"
+          "url": "https://twitter.com/CNN",
+          "follower_count": "57.4M",
+          "expertise": "Major news network providing real-time shutdown coverage"
         },
-        "JoeBiden": {
+        "politico": {
           "verified": true,
-          "url": "https://twitter.com/JoeBiden",
-          "follower_count": "7.3M",
-          "expertise": "President of the United States with ultimate authority on government funding"
+          "url": "https://twitter.com/politico",
+          "follower_count": "4.7M",
+          "expertise": "Leading political news organization tracking government developments"
         }
       }
     },
     "usernames_found": [
       "POTUS",
+      "JoeBiden",
       "ChuckSchumer",
       "SpeakerMcCarthy",
-      "JakeTapper",
-      "maddow",
       "CNN",
       "FoxNews",
       "axios",
-      "JoeBiden",
-      "GOPLeader"
+      "politico",
+      "BretBaier",
+      "JakeTapper",
+      "MittRomney",
+      "RandPaul"
     ]
   },
   "step_3_twitter": {
-    "results": {},
-    "total_accounts_tested": 0
+    "results": {
+      "POTUS": {
+        "success": true,
+        "tweet_count": 20,
+        "tweets": [
+          {
+            "text": "RT @WhiteHouse: \"It's an honor to have a friend of mine here, @PM_ViktorOrban, Prime Minister of Hungary. He’s a very special person… and h…",
+            "created_at": "Sat Nov 08 17:47:50 +0000 2025"
+          },
+          {
+            "text": "RT @WhiteHouse: \"I am recommending to Senate Republicans that the Hundreds of Billions of Dollars currently being sent to money sucking Ins…",
+            "created_at": "Sat Nov 08 17:47:48 +0000 2025"
+          },
+          {
+            "text": "RT @WhiteHouse: President Donald J. Trump and Hungarian Prime Minister Viktor Orbán. 🇺🇸🤝🇭🇺\n\n@PM_ViktorOrban https://t.co/y4JfNwPcZd",
+            "created_at": "Fri Nov 07 20:42:54 +0000 2025"
+          },
+          {
+            "text": "RT @WhiteHouse: Making Thanksgiving Great Again 🦃🇺🇸 https://t.co/EtYZ0GVioc",
+            "created_at": "Fri Nov 07 20:42:50 +0000 2025"
+          },
+          {
+            "text": "RT @WhiteHouse: President Donald J. Trump welcomes Hungarian Prime Minister Viktor Orbán to the White House. 🇺🇸🇭🇺 https://t.co/yaDz1Mvc4o",
+            "created_at": "Fri Nov 07 17:45:33 +0000 2025"
+          }
+        ]
+      },
+      "JoeBiden": {
+        "success": true,
+        "tweet_count": 10,
+        "tweets": [
+          {
+            "text": "I often said Nancy Pelosi was the best Speaker of the House in American history — it’s why I awarded her the Presidential Medal of Freedom. When I was President, we worked together to grow our economy, create millions of jobs, and make historic investments in our nation’s future. She has devoted much of her life to this country, and America will always be grateful. Jill and I wish Nancy and Paul all the best.",
+            "created_at": "Thu Nov 06 15:57:08 +0000 2025"
+          },
+          {
+            "text": "In Virginia, New Jersey, New York City, California, and communities across the country, voters chose hope, fairness, and a future where everyone has a fair shot. Our democracy works when we make it work, and last night, the American people proved once again that they're up to the task.",
+            "created_at": "Wed Nov 05 19:42:44 +0000 2025"
+          },
+          {
+            "text": "Guided by a strong set of conservative values, Dick Cheney devoted his life to public service — from representing Wyoming in Congress, to serving as Secretary of Defense, and later as Vice President of the United States. While we didn’t agree on much, he believed, as I do, that family is the beginning, middle, and end. Jill and I send our love to his wife Lynne, their daughters Liz and Mary, and all of their grandchildren.",
+            "created_at": "Tue Nov 04 18:46:40 +0000 2025"
+          },
+          {
+            "text": "RT @TheDemocrats: Polls are starting to open. \n\nGo to https://t.co/ZKn8fJEh9z to find where you can vote. https://t.co/zq2LuofgnT",
+            "created_at": "Tue Nov 04 14:46:50 +0000 2025"
+          },
+          {
+            "text": "L’Shana Tova - @DrBiden and I wish everyone celebrating a happy and healthy New Year.",
+            "created_at": "Tue Sep 23 01:50:34 +0000 2025"
+          }
+        ]
+      },
+      "ChuckSchumer": {
+        "success": true,
+        "tweet_count": 8,
+        "tweets": [
+          {
+            "text": "If Republicans want to keep blindly following Donald Trump into the abyss of chaos, let them. The rest of America is moving forward.",
+            "created_at": "Wed Nov 05 03:43:20 +0000 2025"
+          },
+          {
+            "text": "This was a good night for Democrats and our fight to lower costs, improve healthcare, &amp; reach a better future for families. \n\nBut more importantly, it was a good night for working people who’ve felt unheard for far too long. \n\nTonight, their voices were heard loud and clear.",
+            "created_at": "Wed Nov 05 03:42:52 +0000 2025"
+          },
+          {
+            "text": "Tonight’s results are a repudiation of the Trump agenda. The cruelty, chaos, and greed that define MAGA radicalism was firmly rejected by the American people.",
+            "created_at": "Wed Nov 05 03:41:56 +0000 2025"
+          },
+          {
+            "text": "I congratulate @ZohranKMamdani on his well-earned &amp; historic victory.\n\nWe have worked together on a number of vital issues — like delivering historic debt relief for taxi drivers. I look forward to building on that partnership to keep NYC strong, fair, more affordable &amp; thriving.",
+            "created_at": "Wed Nov 05 03:40:30 +0000 2025"
+          },
+          {
+            "text": "Today, we remember.\n\nWe remember our friends, our neighbors, and our first responders who perished on September 11, 2001.\n\nToday, we stand with every New Yorker whose lives were forever changed 24 years ago – and we promise to never forget.",
+            "created_at": "Thu Sep 11 14:07:07 +0000 2025"
+          }
+        ]
+      }
+    },
+    "total_accounts_tested": 3
   }
 }

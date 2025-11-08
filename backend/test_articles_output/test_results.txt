@@ -3,7 +3,7 @@ ARTICLE ANALYSIS PIPELINE TEST RESULTS
 ================================================================================
 
 Market Title: When will the Government shutdown end?
-Test Date: 2025-11-08 16:12:13
+Test Date: 2025-11-08 16:15:21
 
 ================================================================================
 
@@ -44,33 +44,33 @@ STEP 2: CLAUDE AI RESPONSE
   "market_title": "When will the Government shutdown end?",
   "articles": [
     {
-      "title": "House Passes Stopgap Spending Bill to Avert Government Shutdown",
-      "url": "https://www.wsj.com/politics/policy/house-passes-stopgap-spending-bill-to-avert-government-shutdown-1700612385",
-      "source": "Wall Street Journal",
-      "date": "2023-11-21"
-    },
-    {
-      "title": "Congress Races to Prevent Government Shutdown Before Deadline",
-      "url": "https://www.reuters.com/politics/us/congress-races-prevent-government-shutdown-before-deadline-2023-11-15",
+      "title": "Government Shutdown Ends as Biden Signs Stopgap Funding Bill",
+      "url": "https://www.reuters.com/world/us/us-congress-passes-stopgap-funding-bill-avert-government-shutdown-2023-11-16/",
       "source": "Reuters",
-      "date": "2023-11-15"
+      "date": "2023-11-16"
     },
     {
-      "title": "Temporary Funding Bill Passes, Averting Immediate Shutdown Threat",
-      "url": "https://www.apnews.com/government-shutdown-funding-congress-5d2c1ac3f8a4c9b5e0f3e3f3b9b3f9b3",
+      "title": "Congress Passes Short-Term Spending Bill to Avert Government Shutdown",
+      "url": "https://www.wsj.com/politics/policy/congress-passes-short-term-spending-bill-to-avert-government-shutdown-da5d4251",
+      "source": "Wall Street Journal",
+      "date": "2023-11-16"
+    },
+    {
+      "title": "Biden Signs Bill to Fund Government Through Early 2024",
+      "url": "https://www.apnews.com/article/biden-government-shutdown-spending-bill-congress-f4d1e1f248c9f06df8b54d44fa7c1a8a",
       "source": "Associated Press",
-      "date": "2023-11-22"
+      "date": "2023-11-16"
     },
     {
-      "title": "Government Shutdown Looms as Congress Struggles with Spending Bills",
-      "url": "https://www.cnn.com/politics/government-shutdown-spending-bills/index.html",
+      "title": "Last-Minute Spending Bill Prevents Government Shutdown",
+      "url": "https://www.foxnews.com/politics/government-shutdown-averted-spending-bill",
+      "source": "Fox News",
+      "date": "2023-11-16"
+    },
+    {
+      "title": "Temporary Funding Bill Passes, Averting Government Shutdown",
+      "url": "https://www.cnn.com/2023/11/16/politics/government-funding-bill/index.html",
       "source": "CNN",
-      "date": "2023-11-17"
-    },
-    {
-      "title": "Temporary Funding Keeps Government Open, But Challenges Remain",
-      "url": "https://www.bloomberg.com/news/articles/2023-11-16/us-government-shutdown-averted-for-now-with-temporary-funding",
-      "source": "Bloomberg",
       "date": "2023-11-16"
     }
   ]
@@ -81,24 +81,23 @@ STEP 2: CLAUDE AI RESPONSE
 STEP 3: ARTICLE EXTRACTION RESULTS
 --------------------------------------------------------------------------------
 
-Article 1: House Passes Stopgap Spending Bill to Avert Government Shutdown
-  Source: Wall Street Journal
-  URL: https://www.wsj.com/politics/policy/house-passes-stopgap-spending-bill-to-avert-government-shutdown-1700612385
-  Date: N/A
-  ✗ Error: Could not extract article content
-
-Article 2: Congress Races to Prevent Government Shutdown Before Deadline
+Article 1: Government Shutdown Ends as Biden Signs Stopgap Funding Bill
   Source: Reuters
-  URL: https://www.reuters.com/politics/us/congress-races-prevent-government-shutdown-before-deadline-2023-11-15
+  URL: https://www.reuters.com/world/us/us-congress-passes-stopgap-funding-bill-avert-government-shutdown-2023-11-16/
   Date: N/A
   ✗ Error: Could not extract article content
 
-Article 3: Temporary Funding Bill Passes, Averting Immediate Shutdown Threat
-  Source: Associated Press
-  URL: https://www.apnews.com/government-shutdown-funding-congress-5d2c1ac3f8a4c9b5e0f3e3f3b9b3f9b3
+Article 2: Congress Passes Short-Term Spending Bill to Avert Government Shutdown
+  Source: Wall Street Journal
+  URL: https://www.wsj.com/politics/policy/congress-passes-short-term-spending-bill-to-avert-government-shutdown-da5d4251
   Date: N/A
-  ✓ Successfully extracted 8 words
-  ✓ Saved to: test_articles_output/articles\Temporary Funding Bill Passes, Averting Immediate Shutdown Threat.txt
+  ✗ Error: Could not extract article content
+
+Article 3: Biden Signs Bill to Fund Government Through Early 2024
+  Source: Associated Press
+  URL: https://www.apnews.com/article/biden-government-shutdown-spending-bill-congress-f4d1e1f248c9f06df8b54d44fa7c1a8a
+  Date: N/A
+  ✗ Error: Could not extract article content
 
 ================================================================================
 END OF TEST RESULTS

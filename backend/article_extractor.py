@@ -78,40 +78,95 @@ class ArticleExtractor:
                 EC.presence_of_element_located((By.TAG_NAME, "body"))
             )
             
-            # Try common article content selectors in order of priority
+            # Remove common noise elements
+            noise_selectors = [
+                'header', 'nav', 'footer', '.cookie-banner', '.advertisement', 
+                '.ad', '.sidebar', '.related-articles', '.comments', '#comments',
+                '.social-share', '.newsletter-signup', 'aside', '.promo'
+            ]
+            for selector in noise_selectors:
+                try:
+                    elements = self.driver.find_elements(By.CSS_SELECTOR, selector)
+                    for element in elements:
+                        self.driver.execute_script("arguments[0].remove();", element)
+                except:
+                    continue
+            
+            article_text = None
+            
+            # Method 1: Try specific article content selectors
             article_selectors = [
-                'article',
-                '[role="article"]',
+                'article[role="main"]',
+                'article .article-body',
+                'article .article-content',
                 '.article-body',
                 '.article-content',
                 '.post-content',
                 '.entry-content',
-                'main article',
-                'main .content',
+                '[itemprop="articleBody"]',
                 '.story-body',
                 '#article-body',
+                'main article',
+                'article',
+                '[role="article"]',
             ]
             
-            article_text = None
-            
-            # Try each selector
             for selector in article_selectors:
                 try:
                     elements = self.driver.find_elements(By.CSS_SELECTOR, selector)
                     if elements:
-                        # Get text from the first matching element
-                        article_text = elements[0].text
-                        if article_text and len(article_text) > 200:  # Min 200 chars
+                        text = elements[0].text.strip()
+                        if text and len(text) > 200:  # Min 200 chars
+                            article_text = text
                             break
                 except:
                     continue
             
-            # Fallback: get all paragraph text if no article found
+            # Method 2: Find main content area and extract paragraphs
+            if not article_text or len(article_text) < 200:
+                main_selectors = ['main', 'article', '[role="main"]', '.main-content']
+                for selector in main_selectors:
+                    try:
+                        elements = self.driver.find_elements(By.CSS_SELECTOR, selector)
+                        if elements:
+                            paragraphs = elements[0].find_elements(By.TAG_NAME, 'p')
+                            text = '\n\n'.join([p.text.strip() for p in paragraphs if p.text.strip() and len(p.text.strip()) > 20])
+                            if text and len(text) > 200:
+                                article_text = text
+                                break
+                    except:
+                        continue
+            
+            # Method 3: Fallback - get all meaningful paragraphs
             if not article_text or len(article_text) < 200:
                 paragraphs = self.driver.find_elements(By.TAG_NAME, 'p')
-                article_text = '\n\n'.join([p.text for p in paragraphs if p.text])
+                # Filter out short paragraphs (likely navigation/ads)
+                meaningful_paragraphs = [
+                    p.text.strip() for p in paragraphs 
+                    if p.text.strip() and len(p.text.strip()) > 30
+                ]
+                article_text = '\n\n'.join(meaningful_paragraphs)
             
-            return article_text.strip() if article_text else None
+            # Clean up the text
+            if article_text:
+                # Remove common cookie/privacy notice text
+                lines = article_text.split('\n')
+                filtered_lines = []
+                for line in lines:
+                    line = line.strip()
+                    # Skip common noise phrases
+                    if any(phrase in line.lower() for phrase in [
+                        'click "agree"', 'terms of use', 'privacy policy',
+                        'cookie', 'subscribe to our newsletter', 'sign up',
+                        'follow us on', 'share this article'
+                    ]):
+                        continue
+                    if line:
+                        filtered_lines.append(line)
+                
+                article_text = '\n'.join(filtered_lines)
+            
+            return article_text.strip() if article_text and len(article_text) > 100 else None
             
         except TimeoutException:
             print(f"  ⚠ Timeout loading {url}")

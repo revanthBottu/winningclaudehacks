@@ -64,92 +64,84 @@ Return ONLY valid JSON, no additional text."""
 
 Polymarket Title: "{MARKET_TITLE}"
 
-IMPORTANT: You MUST search the web to find and verify:
-1. Real articles from legitimate publications
-2. Working URLs that actually exist
-3. Recent articles (preferably last 30-60 days)
-4. Authoritative sources
+CRITICAL REQUIREMENTS:
+1. Only articles from last 30 days (most recent and relevant)
+2. Major news outlets only (NYT, WSJ, CNN, Fox, Bloomberg, Reuters, AP, BBC)
+3. Working URLs that actually exist
+4. Focus on articles directly about this specific topic
 
-Provide JSON in this exact format:
+Provide JSON in this exact format (MINIMAL fields only):
 
 {
   "market_title": "{MARKET_TITLE}",
-  "top_articles": [
+  "articles": [
     {
-      "title": "actual article title",
-      "url": "verified working URL",
-      "source": "publication name",
-      "published_date": "YYYY-MM-DD",
-      "summary": "2-3 sentence summary",
-      "verified": true
+      "title": "article title",
+      "url": "URL",
+      "source": "publication",
+      "date": "YYYY-MM-DD"
     }
   ]
 }
 
-Find 5-7 articles from major news outlets, industry publications, or academic sources.
-Return ONLY valid JSON with verified URLs."""
+Find 5-10 most relevant articles. NO summaries, NO descriptions - just title/url/source/date.
+Return ONLY valid JSON."""
 
     DEFAULT_REDDIT_PROMPT = """You are a research assistant with web search capabilities. Given a Polymarket title, search the web for relevant Reddit discussions.
 
 Polymarket Title: "{MARKET_TITLE}"
 
-IMPORTANT: You MUST search the web to find and verify:
-1. Real Reddit threads that actually exist
-2. Working Reddit URLs
-3. Active discussions with engagement
+CRITICAL REQUIREMENTS:
+1. Only threads from last 30 days (recent discussions)
+2. Minimum 50+ upvotes (quality filter)
+3. Active discussions with real engagement
+4. Working Reddit URLs
 
-Provide JSON in this exact format:
+Provide JSON in this exact format (MINIMAL fields only):
 
 {
   "market_title": "{MARKET_TITLE}",
-  "reddit_threads": [
+  "threads": [
     {
-      "title": "actual thread title",
-      "url": "verified working Reddit URL",
-      "subreddit": "subreddit name",
-      "upvotes": actual_number,
-      "comment_count": actual_number,
-      "relevance": "why relevant",
-      "verified": true
+      "title": "thread title",
+      "url": "reddit.com/r/.../...",
+      "subreddit": "subreddit",
+      "upvotes": number,
+      "comments": number
     }
   ]
 }
 
-Find 5-7 threads with 10+ upvotes and 5+ comments.
-Return ONLY valid JSON with verified Reddit URLs."""
+Find 5-8 high-quality threads. NO summaries, NO descriptions - just title/url/subreddit/metrics.
+Return ONLY valid JSON."""
 
-    DEFAULT_STOCKS_PROMPT = """You are a financial research assistant with web search capabilities. Given a Polymarket title, search the web to identify publicly traded stocks and businesses affected by this prediction.
+    DEFAULT_STOCKS_PROMPT = """You are a financial research assistant with web search capabilities. Given a Polymarket title, identify publicly traded stocks affected by this prediction.
 
 Polymarket Title: "{MARKET_TITLE}"
 
-IMPORTANT: You MUST search the web to verify:
-1. Real, publicly traded companies
-2. Correct stock tickers currently trading
-3. Current prices and market caps
-4. Accurate exchange information
+CRITICAL REQUIREMENTS:
+1. Only publicly traded companies (real tickers)
+2. Verify tickers are currently trading
+3. Direct impact on stock price (not tangential)
+4. Major companies (market cap >$1B preferred)
 
-Provide JSON in this exact format:
+Provide JSON in this exact format (MINIMAL fields only):
 
 {
   "market_title": "{MARKET_TITLE}",
-  "relevant_stocks": [
+  "stocks": [
     {
-      "company_name": "Full company name",
       "ticker": "SYMBOL",
+      "company": "Company Name",
       "exchange": "NYSE/NASDAQ",
-      "current_price": "price",
-      "market_cap": "market cap",
-      "sector": "sector",
-      "relevance": "how it relates",
-      "impact_direction": "positive/negative/neutral",
-      "impact_magnitude": "high/medium/low",
-      "verified": true
+      "impact": "positive/negative/neutral",
+      "relevance": "brief 1-line reason"
     }
   ]
 }
 
-Find 5-10 stocks including direct players, suppliers, competitors, and affected industries.
-Return ONLY valid JSON with verified ticker symbols."""
+Find 5-10 most impacted stocks. NO detailed analysis, NO market caps - just ticker/company/impact/brief relevance.
+Return ONLY valid JSON."""
 
     @classmethod
     def get_twitter_prompt(cls, market_title: str) -> str:

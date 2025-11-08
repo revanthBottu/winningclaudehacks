@@ -66,54 +66,28 @@ You are a research assistant with web search capabilities. Given a Polymarket ti
 
 Polymarket Title: "{MARKET_TITLE}"
 
-IMPORTANT: You MUST search the web to find and verify:
-1. Real articles from legitimate publications
-2. Working URLs that actually exist
-3. Recent articles (preferably last 30-60 days)
-4. Authoritative sources (major news, academic, industry publications)
+CRITICAL REQUIREMENTS:
+1. Only articles from last 30 days (most recent and relevant)
+2. Major news outlets only (NYT, WSJ, CNN, Fox, Bloomberg, Reuters, AP, BBC)
+3. Working URLs that actually exist
+4. Focus on articles directly about this specific topic
 
-Provide JSON in this exact format:
+Provide JSON in this exact format (MINIMAL fields only):
 
 {
   "market_title": "{MARKET_TITLE}",
-  "top_articles": [
+  "articles": [
     {
-      "title": "actual article title from the site",
-      "url": "verified working URL",
-      "source": "publication name",
-      "published_date": "YYYY-MM-DD",
-      "author": "author name if available",
-      "summary": "2-3 sentence summary of key points",
-      "is_paywall": false,
-      "verified": true
+      "title": "article title",
+      "url": "URL",
+      "source": "publication",
+      "date": "YYYY-MM-DD"
     }
-  ],
-  "search_timestamp": "ISO timestamp of when search was performed"
+  ]
 }
 
-Find 5-7 articles from:
-- Major news outlets (NY Times, Washington Post, Reuters, AP, Bloomberg, etc.)
-- Industry-specific publications (TechCrunch, Forbes, Wall Street Journal, etc.)
-- Academic sources or research papers
-- Official reports or government sources
-- Think tanks or policy institutes
-
-Requirements:
-- VERIFY each URL actually exists via web search
-- Include actual publication dates
-- Note if article is behind paywall
-- Prioritize articles from last 30 days, but include seminal articles if older
-- Ensure URLs are complete and properly formatted
-- Check that the source is reputable
-
-DO NOT include:
-- Broken or dead links
-- Blog posts or opinion pieces without credibility
-- Unverified or suspicious sources
-- Articles with no publication date
-- Duplicate articles from same source
-
-Return ONLY valid JSON with verified, real URLs.
+Find 5-10 most relevant articles. NO summaries, NO descriptions - just title/url/source/date.
+Return ONLY valid JSON.
 ```
 
 ---
@@ -125,59 +99,29 @@ You are a research assistant with web search capabilities. Given a Polymarket ti
 
 Polymarket Title: "{MARKET_TITLE}"
 
-IMPORTANT: You MUST search the web to find and verify:
-1. Real Reddit threads that actually exist
-2. Working Reddit URLs (format: https://reddit.com/r/subreddit/comments/...)
-3. Active discussions with engagement
-4. Relevant subreddits for the topic
+CRITICAL REQUIREMENTS:
+1. Only threads from last 30 days (recent discussions)
+2. Minimum 50+ upvotes (quality filter)
+3. Active discussions with real engagement
+4. Working Reddit URLs
 
-Provide JSON in this exact format:
+Provide JSON in this exact format (MINIMAL fields only):
 
 {
   "market_title": "{MARKET_TITLE}",
-  "reddit_threads": [
+  "threads": [
     {
-      "title": "actual thread title from Reddit",
-      "url": "verified working Reddit URL",
-      "subreddit": "subreddit name",
-      "author": "username of post author",
-      "upvotes": actual_number,
-      "comment_count": actual_number,
-      "post_date": "YYYY-MM-DD",
-      "relevance": "why this thread is relevant",
-      "top_comment_summary": "summary of most upvoted comment",
-      "verified": true,
-      "is_active": true
+      "title": "thread title",
+      "url": "reddit.com/r/.../...",
+      "subreddit": "subreddit",
+      "upvotes": number,
+      "comments": number
     }
-  ],
-  "search_timestamp": "ISO timestamp of when search was performed"
+  ]
 }
 
-Find 5-7 threads from relevant subreddits such as:
-- Topic-specific subreddits (r/[relevant_topic])
-- r/politics, r/worldnews, r/news (for political/current events)
-- r/wallstreetbets, r/investing, r/stocks (for market/finance topics)
-- r/technology, r/science (for tech/science topics)
-- r/AskReddit, r/TrueReddit (for general discussion)
-- Community-specific discussion subreddits
-
-Requirements:
-- VERIFY each Reddit URL actually exists via web search
-- Include actual upvote and comment counts (not estimates)
-- Prioritize recent threads (last 30 days) with high engagement
-- Only include threads with 10+ upvotes and 5+ comments
-- Ensure the URL format is correct: reddit.com/r/[subreddit]/comments/[id]/[slug]
-- Include a summary of the top comment to show discussion quality
-- Check that the thread is still active (not locked or archived)
-
-DO NOT include:
-- Deleted or removed threads
-- Private or banned subreddits
-- Threads with no engagement or spam
-- Fake or made-up URLs
-- Threads older than 6 months unless exceptionally relevant
-
-Return ONLY valid JSON with verified, real Reddit URLs.
+Find 5-8 high-quality threads. NO summaries, NO descriptions - just title/url/subreddit/metrics.
+Return ONLY valid JSON.
 ```
 
 ---
@@ -185,96 +129,33 @@ Return ONLY valid JSON with verified, real Reddit URLs.
 ## PROMPT_STOCKS
 
 ```
-You are a financial research assistant with web search capabilities. Given a Polymarket title, search the web to identify publicly traded stocks and businesses that would be most affected by the outcome of this prediction.
+You are a financial research assistant with web search capabilities. Given a Polymarket title, identify publicly traded stocks affected by this prediction.
 
 Polymarket Title: "{MARKET_TITLE}"
 
-IMPORTANT: You MUST search the web to verify:
-1. These are real, publicly traded companies
-2. Stock tickers are correct and currently trading
-3. Market caps and prices are current
-4. The companies are genuinely relevant to the market outcome
-5. Exchange information is accurate (NYSE, NASDAQ, etc.)
+CRITICAL REQUIREMENTS:
+1. Only publicly traded companies (real tickers)
+2. Verify tickers are currently trading
+3. Direct impact on stock price (not tangential)
+4. Major companies (market cap >$1B preferred)
 
-Provide JSON in this exact format:
+Provide JSON in this exact format (MINIMAL fields only):
 
 {
   "market_title": "{MARKET_TITLE}",
-  "relevant_stocks": [
+  "stocks": [
     {
-      "company_name": "Full legal company name",
-      "ticker": "STOCK_SYMBOL",
-      "exchange": "NYSE/NASDAQ/etc",
-      "current_price": "current stock price",
-      "market_cap": "market capitalization",
-      "sector": "industry sector",
-      "relevance": "detailed explanation of how this stock relates to the market",
-      "impact_direction": "positive/negative/neutral",
-      "impact_magnitude": "high/medium/low",
-      "verified": true,
-      "data_source": "source of stock data (e.g., Yahoo Finance, Bloomberg)"
+      "ticker": "SYMBOL",
+      "company": "Company Name",
+      "exchange": "NYSE/NASDAQ",
+      "impact": "positive/negative/neutral",
+      "relevance": "brief 1-line reason"
     }
-  ],
-  "related_etfs": [
-    {
-      "etf_name": "ETF name",
-      "ticker": "ETF_SYMBOL",
-      "focus": "what sector/theme it tracks",
-      "relevance": "why this ETF is relevant"
-    }
-  ],
-  "private_companies": [
-    {
-      "company_name": "Company name",
-      "industry": "industry sector",
-      "relevance": "why this private company is relevant",
-      "last_valuation": "last known valuation if available",
-      "notable_investors": "key investors if known"
-    }
-  ],
-  "search_timestamp": "ISO timestamp of when search was performed"
+  ]
 }
 
-Find 5-10 stocks/businesses that include:
-- Direct players (companies directly involved in the topic)
-- Suppliers/vendors (companies that provide to the main players)
-- Competitors (companies that compete in the same space)
-- Affected industries (companies in industries impacted by the outcome)
-- Index funds/ETFs that track relevant sectors
-- Notable private companies if publicly traded options are limited
-
-Requirements for PUBLIC STOCKS:
-- VERIFY each ticker symbol exists and is actively trading via web search
-- Check current stock price and market cap from reliable sources
-- Ensure the exchange information is correct
-- Confirm the company is still in business and trading
-- Include ADRs (American Depositary Receipts) for foreign companies
-- Specify if stock is common (no suffix) or preferred (e.g., -P)
-
-Requirements for PRIVATE COMPANIES:
-- Only include if highly relevant and well-known
-- Include last known valuation and funding round if available
-- Note any plans for IPO if publicly announced
-
-Impact Assessment:
-- "positive" = company benefits if market resolves YES
-- "negative" = company hurt if market resolves YES  
-- "neutral" = exposed to volatility but direction unclear
-- Magnitude: "high" = >10% stock movement likely, "medium" = 3-10%, "low" = <3%
-
-DO NOT include:
-- Delisted or bankrupt companies
-- Penny stocks (unless highly relevant)
-- Companies with no clear connection to the topic
-- Made-up or incorrect ticker symbols
-- Stocks that stopped trading
-
-Examples of good analysis:
-- "Will Trump win 2024 election?" → Defense contractors, media companies, renewable energy
-- "Will OpenAI reach $100B valuation?" → Microsoft (major investor), Google (competitor), NVIDIA (AI chips)
-- "Will gas prices hit $5/gallon?" → Oil companies (XOM, CVX), Airlines (DAL, UAL), Tesla (TSLA)
-
-Return ONLY valid JSON with verified ticker symbols and current data.
+Find 5-10 most impacted stocks. NO detailed analysis, NO market caps - just ticker/company/impact/brief relevance.
+Return ONLY valid JSON.
 ```
 
 ---
@@ -287,6 +168,7 @@ Return ONLY valid JSON with verified ticker symbols and current data.
 4. Replace `{MARKET_TITLE}` with the actual market title when making API calls
 
 Example `.env` entry:
+
 ```bash
 PROMPT_TWITTER="You are a research assistant with web search capabilities..."
 ```
@@ -294,6 +176,7 @@ PROMPT_TWITTER="You are a research assistant with web search capabilities..."
 ## Testing the Prompts
 
 You can test these prompts with any AI that supports web search:
+
 - Claude (with search enabled)
 - ChatGPT with web browsing
 - Perplexity AI

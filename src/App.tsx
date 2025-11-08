@@ -10,7 +10,6 @@ import { NarrativeTimeline } from "@/components/NarrativeTimeline";
 import { AISummary } from "@/components/AISummary";
 import { AnalyticsChatbot } from "@/components/AnalyticsChatbot";
 import { PolyMarketIntegration } from "@/components/PolyMarketIntegration";
-import { TwitterIntegration } from "@/components/TwitterIntegration";
 import { demoData, alternativeEvents } from "@/lib/mockData";
 import type { AnalyticsData } from "@/lib/types";
 import { toast } from "sonner";
@@ -77,9 +76,8 @@ function App() {
 
       <main className="container mx-auto px-6 py-8">
         {/* Live Data Section */}
-        <div className="mb-8 grid grid-cols-1 lg:grid-cols-2 gap-6">
+        <div className="mb-8">
           <PolyMarketIntegration />
-          <TwitterIntegration />
         </div>
 
         <Tabs

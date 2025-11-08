@@ -1,7 +1,10 @@
 from fastapi import FastAPI, Query, HTTPException
 from fastapi.middleware.cors import CORSMiddleware
 from reddit_client import search_reddit
+from dotenv import load_dotenv
 import os
+
+load_dotenv()
 
 app = FastAPI(title="Reddit Evidence Analyzer API")
 

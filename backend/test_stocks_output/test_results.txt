@@ -1,0 +1,162 @@
+================================================================================
+STOCK ANALYSIS PIPELINE TEST RESULTS
+================================================================================
+
+Market Title: When will the Government shutdown end?
+Test Date: 2025-11-08 16:35:58
+
+================================================================================
+
+STEP 1: STOCKS ANALYSIS PROMPT
+--------------------------------------------------------------------------------
+You are a financial research assistant with web search capabilities. Given a Polymarket title, identify publicly traded stocks affected by this prediction.
+
+Polymarket Title: "When will the Government shutdown end?"
+
+CRITICAL REQUIREMENTS:
+1. Only publicly traded companies (real tickers)
+2. Verify tickers are currently trading
+3. Direct impact on stock price (not tangential)
+4. Major companies (market cap >$1B preferred)
+
+Provide JSON in this exact format (MINIMAL fields only):
+
+{
+  "market_title": "When will the Government shutdown end?",
+  "stocks": [
+    {
+      "ticker": "SYMBOL",
+      "company": "Company Name",
+      "exchange": "NYSE/NASDAQ",
+      "impact": "positive/negative/neutral",
+      "relevance": "brief 1-line reason"
+    }
+  ]
+}
+
+Find 5-10 most impacted stocks. NO detailed analysis, NO market caps - just ticker/company/impact/brief relevance.
+Return ONLY valid JSON.
+
+================================================================================
+
+STEP 2: CLAUDE AI RESPONSE
+--------------------------------------------------------------------------------
+{
+  "market_title": "When will the Government shutdown end?",
+  "stocks": [
+    {
+      "ticker": "BA",
+      "company": "Boeing",
+      "exchange": "NYSE",
+      "impact": "negative",
+      "relevance": "Government defense contracts suspended"
+    },
+    {
+      "ticker": "LMT",
+      "company": "Lockheed Martin",
+      "exchange": "NYSE", 
+      "impact": "negative",
+      "relevance": "Defense and aerospace contracts disrupted"
+    },
+    {
+      "ticker": "RTX",
+      "company": "Raytheon Technologies",
+      "exchange": "NYSE",
+      "impact": "negative", 
+      "relevance": "Government procurement delays"
+    },
+    {
+      "ticker": "ACN",
+      "company": "Accenture",
+      "exchange": "NYSE",
+      "impact": "negative",
+      "relevance": "Federal government consulting work paused"
+    },
+    {
+      "ticker": "CACI",
+      "company": "CACI International",
+      "exchange": "NYSE",
+      "impact": "negative",
+      "relevance": "Government IT services interrupted"
+    }
+  ]
+}
+
+================================================================================
+
+STEP 3: FINNHUB API RESULTS
+--------------------------------------------------------------------------------
+
+1. BA - Boeing
+   Impact: negative
+   Relevance: Government defense contracts suspended
+   ✓ Current Price: $194.61
+   ✓ Change: -1.89 (-0.96%)
+   ✓ Day Range: $191.49 - $195.85
+   ✓ Company: The Boeing Company
+   ✓ Industry: Aerospace & Defense
+   ✓ Market Cap: $147,922,190,336M
+   ✓ Recent News (3 articles):
+      • 
+      • 
+      • 
+
+2. LMT - Lockheed Martin
+   Impact: negative
+   Relevance: Defense and aerospace contracts disrupted
+   ✓ Current Price: $458.35
+   ✓ Change: -10.57 (-2.25%)
+   ✓ Day Range: $456.20 - $469.40
+   ✓ Company: Lockheed Martin Corporation
+   ✓ Industry: Aerospace & Defense
+   ✓ Market Cap: $106,061,176,832M
+   ✓ Recent News (3 articles):
+      • 
+      • 
+      • 
+
+3. RTX - Raytheon Technologies
+   Impact: negative
+   Relevance: Government procurement delays
+   ✓ Current Price: $176.97
+   ✓ Change: +1.87 (+1.07%)
+   ✓ Day Range: $173.77 - $177.69
+   ✓ Company: RTX Corporation
+   ✓ Industry: Aerospace & Defense
+   ✓ Market Cap: $237,276,413,952M
+   ✓ Recent News (3 articles):
+      • 
+      • 
+      • 
+
+4. ACN - Accenture
+   Impact: negative
+   Relevance: Federal government consulting work paused
+   ✓ Current Price: $245.76
+   ✓ Change: +4.42 (+1.83%)
+   ✓ Day Range: $239.44 - $246.55
+   ✓ Company: Accenture plc
+   ✓ Industry: Information Technology Services
+   ✓ Market Cap: $152,405,327,872M
+   ✓ Recent News (3 articles):
+      • 
+      • 
+      • 
+
+5. CACI - CACI International
+   Impact: negative
+   Relevance: Government IT services interrupted
+   ✓ Current Price: $589.25
+   ✓ Change: +4.85 (+0.83%)
+   ✓ Day Range: $577.62 - $590.98
+   ✓ Company: CACI International Inc
+   ✓ Industry: Information Technology Services
+   ✓ Market Cap: $13,010,468,864M
+   ✓ Recent News (3 articles):
+      • 
+      • 
+      • 
+
+================================================================================
+END OF TEST RESULTS
+================================================================================

@@ -1,0 +1,396 @@
+{
+  "test_info": {
+    "market_title": "When will the Government shutdown end?",
+    "timestamp": "2025-11-08T16:35:58.178152",
+    "test_purpose": "Test complete pipeline: Claude -> Finnhub API"
+  },
+  "step_1_prompt": {
+    "prompt": "You are a financial research assistant with web search capabilities. Given a Polymarket title, identify publicly traded stocks affected by this prediction.\n\nPolymarket Title: \"When will the Government shutdown end?\"\n\nCRITICAL REQUIREMENTS:\n1. Only publicly traded companies (real tickers)\n2. Verify tickers are currently trading\n3. Direct impact on stock price (not tangential)\n4. Major companies (market cap >$1B preferred)\n\nProvide JSON in this exact format (MINIMAL fields only):\n\n{\n  \"market_title\": \"When will the Government shutdown end?\",\n  \"stocks\": [\n    {\n      \"ticker\": \"SYMBOL\",\n      \"company\": \"Company Name\",\n      \"exchange\": \"NYSE/NASDAQ\",\n      \"impact\": \"positive/negative/neutral\",\n      \"relevance\": \"brief 1-line reason\"\n    }\n  ]\n}\n\nFind 5-10 most impacted stocks. NO detailed analysis, NO market caps - just ticker/company/impact/brief relevance.\nReturn ONLY valid JSON.",
+    "length": 895
+  },
+  "step_2_claude": {
+    "raw_response": "{\n  \"market_title\": \"When will the Government shutdown end?\",\n  \"stocks\": [\n    {\n      \"ticker\": \"BA\",\n      \"company\": \"Boeing\",\n      \"exchange\": \"NYSE\",\n      \"impact\": \"negative\",\n      \"relevance\": \"Government defense contracts suspended\"\n    },\n    {\n      \"ticker\": \"LMT\",\n      \"company\": \"Lockheed Martin\",\n      \"exchange\": \"NYSE\", \n      \"impact\": \"negative\",\n      \"relevance\": \"Defense and aerospace contracts disrupted\"\n    },\n    {\n      \"ticker\": \"RTX\",\n      \"company\": \"Raytheon Technologies\",\n      \"exchange\": \"NYSE\",\n      \"impact\": \"negative\", \n      \"relevance\": \"Government procurement delays\"\n    },\n    {\n      \"ticker\": \"ACN\",\n      \"company\": \"Accenture\",\n      \"exchange\": \"NYSE\",\n      \"impact\": \"negative\",\n      \"relevance\": \"Federal government consulting work paused\"\n    },\n    {\n      \"ticker\": \"CACI\",\n      \"company\": \"CACI International\",\n      \"exchange\": \"NYSE\",\n      \"impact\": \"negative\",\n      \"relevance\": \"Government IT services interrupted\"\n    }\n  ]\n}",
+    "parsed_data": {
+      "market_title": "When will the Government shutdown end?",
+      "stocks": [
+        {
+          "ticker": "BA",
+          "company": "Boeing",
+          "exchange": "NYSE",
+          "impact": "negative",
+          "relevance": "Government defense contracts suspended"
+        },
+        {
+          "ticker": "LMT",
+          "company": "Lockheed Martin",
+          "exchange": "NYSE",
+          "impact": "negative",
+          "relevance": "Defense and aerospace contracts disrupted"
+        },
+        {
+          "ticker": "RTX",
+          "company": "Raytheon Technologies",
+          "exchange": "NYSE",
+          "impact": "negative",
+          "relevance": "Government procurement delays"
+        },
+        {
+          "ticker": "ACN",
+          "company": "Accenture",
+          "exchange": "NYSE",
+          "impact": "negative",
+          "relevance": "Federal government consulting work paused"
+        },
+        {
+          "ticker": "CACI",
+          "company": "CACI International",
+          "exchange": "NYSE",
+          "impact": "negative",
+          "relevance": "Government IT services interrupted"
+        }
+      ]
+    },
+    "stocks_found": [
+      {
+        "ticker": "BA",
+        "company": "Boeing",
+        "exchange": "NYSE",
+        "impact": "negative",
+        "relevance": "Government defense contracts suspended"
+      },
+      {
+        "ticker": "LMT",
+        "company": "Lockheed Martin",
+        "exchange": "NYSE",
+        "impact": "negative",
+        "relevance": "Defense and aerospace contracts disrupted"
+      },
+      {
+        "ticker": "RTX",
+        "company": "Raytheon Technologies",
+        "exchange": "NYSE",
+        "impact": "negative",
+        "relevance": "Government procurement delays"
+      },
+      {
+        "ticker": "ACN",
+        "company": "Accenture",
+        "exchange": "NYSE",
+        "impact": "negative",
+        "relevance": "Federal government consulting work paused"
+      },
+      {
+        "ticker": "CACI",
+        "company": "CACI International",
+        "exchange": "NYSE",
+        "impact": "negative",
+        "relevance": "Government IT services interrupted"
+      }
+    ]
+  },
+  "step_3_finnhub": {
+    "results": [
+      {
+        "stock_info": {
+          "ticker": "BA",
+          "company": "Boeing",
+          "exchange": "NYSE",
+          "impact": "negative",
+          "relevance": "Government defense contracts suspended"
+        },
+        "finnhub_data": {
+          "ticker": "BA",
+          "success": true,
+          "quote": {
+            "ticker": "BA",
+            "current_price": 194.61,
+            "change": -1.8899999999999864,
+            "percent_change": -0.9618320610686953,
+            "high": 195.8454,
+            "low": 191.49,
+            "open": 195.5,
+            "previous_close": 196.5,
+            "timestamp": "2025-11-08T16:35:56.008469"
+          },
+          "profile": {
+            "ticker": "BA",
+            "name": "The Boeing Company",
+            "industry": "Aerospace & Defense",
+            "sector": "Industrials",
+            "market_cap": 147922190336,
+            "exchange": "NYQ",
+            "country": "United States",
+            "currency": "USD",
+            "website": "https://www.boeing.com",
+            "description": "The Boeing Company, together with its subsidiaries, designs, develops, manufactures, sells, services, and supports commercial jetliners, military aircraft, satellites, missile defense, human space fli"
+          },
+          "news": [
+            {
+              "headline": "",
+              "summary": "",
+              "source": "",
+              "url": "",
+              "datetime": "1969-12-31T17:00:00"
+            },
+            {
+              "headline": "",
+              "summary": "",
+              "source": "",
+              "url": "",
+              "datetime": "1969-12-31T17:00:00"
+            },
+            {
+              "headline": "",
+              "summary": "",
+              "source": "",
+              "url": "",
+              "datetime": "1969-12-31T17:00:00"
+            }
+          ]
+        },
+        "success": true
+      },
+      {
+        "stock_info": {
+          "ticker": "LMT",
+          "company": "Lockheed Martin",
+          "exchange": "NYSE",
+          "impact": "negative",
+          "relevance": "Defense and aerospace contracts disrupted"
+        },
+        "finnhub_data": {
+          "ticker": "LMT",
+          "success": true,
+          "quote": {
+            "ticker": "LMT",
+            "current_price": 458.35,
+            "change": -10.569999999999993,
+            "percent_change": -2.2541158406551207,
+            "high": 469.405,
+            "low": 456.2,
+            "open": 468.9,
+            "previous_close": 468.92,
+            "timestamp": "2025-11-08T16:35:56.466704"
+          },
+          "profile": {
+            "ticker": "LMT",
+            "name": "Lockheed Martin Corporation",
+            "industry": "Aerospace & Defense",
+            "sector": "Industrials",
+            "market_cap": 106061176832,
+            "exchange": "NYQ",
+            "country": "United States",
+            "currency": "USD",
+            "website": "https://www.lockheedmartin.com",
+            "description": "Lockheed Martin Corporation, an aerospace and defense company, engages in the research, design, development, manufacture, integration, and sustainment of technology systems, products, and services wor"
+          },
+          "news": [
+            {
+              "headline": "",
+              "summary": "",
+              "source": "",
+              "url": "",
+              "datetime": "1969-12-31T17:00:00"
+            },
+            {
+              "headline": "",
+              "summary": "",
+              "source": "",
+              "url": "",
+              "datetime": "1969-12-31T17:00:00"
+            },
+            {
+              "headline": "",
+              "summary": "",
+              "source": "",
+              "url": "",
+              "datetime": "1969-12-31T17:00:00"
+            }
+          ]
+        },
+        "success": true
+      },
+      {
+        "stock_info": {
+          "ticker": "RTX",
+          "company": "Raytheon Technologies",
+          "exchange": "NYSE",
+          "impact": "negative",
+          "relevance": "Government procurement delays"
+        },
+        "finnhub_data": {
+          "ticker": "RTX",
+          "success": true,
+          "quote": {
+            "ticker": "RTX",
+            "current_price": 176.97,
+            "change": 1.8700000000000045,
+            "percent_change": 1.0679611650485463,
+            "high": 177.69,
+            "low": 173.77,
+            "open": 175.26,
+            "previous_close": 175.1,
+            "timestamp": "2025-11-08T16:35:56.839083"
+          },
+          "profile": {
+            "ticker": "RTX",
+            "name": "RTX Corporation",
+            "industry": "Aerospace & Defense",
+            "sector": "Industrials",
+            "market_cap": 237276413952,
+            "exchange": "NYQ",
+            "country": "United States",
+            "currency": "USD",
+            "website": "https://www.rtx.com",
+            "description": "RTX Corporation, an aerospace and defense company, provides systems and services for the commercial, military, and government customers in the United States and internationally. It operates through th"
+          },
+          "news": [
+            {
+              "headline": "",
+              "summary": "",
+              "source": "",
+              "url": "",
+              "datetime": "1969-12-31T17:00:00"
+            },
+            {
+              "headline": "",
+              "summary": "",
+              "source": "",
+              "url": "",
+              "datetime": "1969-12-31T17:00:00"
+            },
+            {
+              "headline": "",
+              "summary": "",
+              "source": "",
+              "url": "",
+              "datetime": "1969-12-31T17:00:00"
+            }
+          ]
+        },
+        "success": true
+      },
+      {
+        "stock_info": {
+          "ticker": "ACN",
+          "company": "Accenture",
+          "exchange": "NYSE",
+          "impact": "negative",
+          "relevance": "Federal government consulting work paused"
+        },
+        "finnhub_data": {
+          "ticker": "ACN",
+          "success": true,
+          "quote": {
+            "ticker": "ACN",
+            "current_price": 245.76,
+            "change": 4.4199999999999875,
+            "percent_change": 1.8314411204110332,
+            "high": 246.554,
+            "low": 239.44,
+            "open": 240.0,
+            "previous_close": 241.34,
+            "timestamp": "2025-11-08T16:35:57.267262"
+          },
+          "profile": {
+            "ticker": "ACN",
+            "name": "Accenture plc",
+            "industry": "Information Technology Services",
+            "sector": "Technology",
+            "market_cap": 152405327872,
+            "exchange": "NYQ",
+            "country": "Ireland",
+            "currency": "USD",
+            "website": "https://www.accenture.com",
+            "description": "Accenture plc provides strategy and consulting, industry X, song, and technology and operation services in the Americas, Europe, the Middle East, Africa, and the Asia Pacific. It offers systems integr"
+          },
+          "news": [
+            {
+              "headline": "",
+              "summary": "",
+              "source": "",
+              "url": "",
+              "datetime": "1969-12-31T17:00:00"
+            },
+            {
+              "headline": "",
+              "summary": "",
+              "source": "",
+              "url": "",
+              "datetime": "1969-12-31T17:00:00"
+            },
+            {
+              "headline": "",
+              "summary": "",
+              "source": "",
+              "url": "",
+              "datetime": "1969-12-31T17:00:00"
+            }
+          ]
+        },
+        "success": true
+      },
+      {
+        "stock_info": {
+          "ticker": "CACI",
+          "company": "CACI International",
+          "exchange": "NYSE",
+          "impact": "negative",
+          "relevance": "Government IT services interrupted"
+        },
+        "finnhub_data": {
+          "ticker": "CACI",
+          "success": true,
+          "quote": {
+            "ticker": "CACI",
+            "current_price": 589.25,
+            "change": 4.850000000000023,
+            "percent_change": 0.8299110198494222,
+            "high": 590.98,
+            "low": 577.62,
+            "open": 580.65,
+            "previous_close": 584.4,
+            "timestamp": "2025-11-08T16:35:57.971755"
+          },
+          "profile": {
+            "ticker": "CACI",
+            "name": "CACI International Inc",
+            "industry": "Information Technology Services",
+            "sector": "Technology",
+            "market_cap": 13010468864,
+            "exchange": "NYQ",
+            "country": "United States",
+            "currency": "USD",
+            "website": "https://www.caci.com",
+            "description": "CACI International Inc, through its subsidiaries, provides expertise and technology solutions in the United States, the United Kingdom, rest of Europe, and internationally. The company offers control,"
+          },
+          "news": [
+            {
+              "headline": "",
+              "summary": "",
+              "source": "",
+              "url": "",
+              "datetime": "1969-12-31T17:00:00"
+            },
+            {
+              "headline": "",
+              "summary": "",
+              "source": "",
+              "url": "",
+              "datetime": "1969-12-31T17:00:00"
+            },
+            {
+              "headline": "",
+              "summary": "",
+              "source": "",
+              "url": "",
+              "datetime": "1969-12-31T17:00:00"
+            }
+          ]
+        },
+        "success": true
+      }
+    ],
+    "total_stocks_tested": 5
+  }
+}

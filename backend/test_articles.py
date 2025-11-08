@@ -1,11 +1,11 @@
 """
 Test script for article extraction pipeline
-Tests the complete flow: Prompt Generation -> Claude AI -> Article Extraction
+Tests the complete flow: Web Search -> Article Extraction
 
 OPTIMIZATION:
-- Minimal fields from Claude: title, url, source, date only
+- Real article URLs from Google Search API
 - Selenium extraction: main article text only (no nav/ads/footers)
-- Token efficient: essential information for analysis
+- No token usage - direct web search
 """
 
 import os
@@ -13,12 +13,11 @@ import sys
 import json
 from datetime import datetime
 from dotenv import load_dotenv
-import anthropic
 
 # Add backend to path
 sys.path.insert(0, os.path.dirname(__file__))
 
-from market_prompts import get_articles_prompt
+from web_search_service import search_articles
 from article_extractor import ArticleExtractor
 
 # Load environment variables
@@ -38,68 +37,33 @@ def test_article_analysis():
     print("=" * 80)
     print()
     
-    # Step 1: Generate Articles prompt
-    print("STEP 1: Generating Articles Analysis Prompt")
+    # Step 1: Search for articles
+    print("STEP 1: Searching for Articles (Google Search API)")
     print("-" * 80)
-    articles_prompt = get_articles_prompt(market_title)
-    print(f"Prompt generated ({len(articles_prompt)} characters)")
-    print()
+    print(f"Query: {market_title}")
     
-    # Step 2: Send prompt to Claude
-    print("STEP 2: Sending Prompt to Claude AI")
-    print("-" * 80)
+    articles = search_articles(market_title, max_results=10)
     
-    api_key = os.getenv('ANTHROPIC_API_KEY')
-    if not api_key:
-        print("ERROR: ANTHROPIC_API_KEY not found in .env file")
-        return
-    
-    try:
-        client = anthropic.Anthropic(api_key=api_key)
-        
-        message = client.messages.create(
-            model="claude-3-5-haiku-20241022",
-            max_tokens=8192,
-            messages=[{
-                "role": "user",
-                "content": articles_prompt
-            }]
-        )
-        
-        claude_response = message.content[0].text
-        print(f"Claude response received ({len(claude_response)} characters)")
+    if articles:
+        print(f"✓ Found {len(articles)} articles:")
+        for i, article in enumerate(articles, 1):
+            print(f"  {i}. {article.get('title', 'Untitled')} ({article.get('source', 'Unknown')})")
         print()
-        
-        # Parse JSON response
-        try:
-            claude_data = json.loads(claude_response)
-            articles = claude_data.get('articles', [])
-            print(f"Found {len(articles)} articles:")
-            for article in articles:
-                print(f"  - {article.get('title', 'Untitled')} ({article.get('source', 'Unknown')})")
-            print()
-        except json.JSONDecodeError:
-            print("WARNING: Could not parse Claude response as JSON")
-            articles = []
-            claude_data = {"error": "Invalid JSON response"}
+    else:
+        print("✗ No articles found")
+        print()
     
-    except Exception as e:
-        print(f"ERROR calling Claude API: {str(e)}")
-        claude_response = f"ERROR: {str(e)}"
-        claude_data = {"error": str(e)}
-        articles = []
-    
-    # Step 3: Extract article content with Selenium
-    print("STEP 3: Extracting Article Content with Selenium")
+    # Step 2: Extract article content with Selenium
+    print("STEP 2: Extracting Article Content with Selenium")
     print("-" * 80)
     
     extraction_results = []
     
     if articles:
         try:
-            # Test with first 3 articles
-            test_articles = articles[:3]
-            print(f"Testing with first {len(test_articles)} articles...")
+            # Test with first 5 articles
+            test_articles = articles[:5]
+            print(f"Extracting first {len(test_articles)} articles...")
             print()
             
             with ArticleExtractor(headless=True) as extractor:
@@ -157,29 +121,24 @@ def test_article_analysis():
             print("Skipping article extraction")
             print()
     else:
-        print("No articles to extract (Claude did not return articles)")
+        print("No articles to extract (no search results)")
         print()
     
-    # Step 4: Save results
-    print("STEP 4: Saving Results")
+    # Step 3: Save results
+    print("STEP 3: Saving Results")
     print("-" * 80)
     
     output = {
         "test_info": {
             "market_title": market_title,
             "timestamp": datetime.now().isoformat(),
-            "test_purpose": "Test complete pipeline: Prompt -> Claude -> Article Extraction"
+            "test_purpose": "Test complete pipeline: Web Search -> Article Extraction"
         },
-        "step_1_prompt": {
-            "prompt": articles_prompt,
-            "length": len(articles_prompt)
-        },
-        "step_2_claude": {
-            "raw_response": claude_response,
-            "parsed_data": claude_data,
+        "step_1_search": {
+            "query": market_title,
             "articles_found": articles
         },
-        "step_3_extraction": {
+        "step_2_extraction": {
             "results": extraction_results,
             "total_articles_tested": len(extraction_results)
         }
@@ -204,17 +163,17 @@ def test_article_analysis():
         f.write(f"Test Date: {datetime.now().strftime('%Y-%m-%d %H:%M:%S')}\n")
         f.write("\n" + "=" * 80 + "\n\n")
         
-        f.write("STEP 1: ARTICLES ANALYSIS PROMPT\n")
+        f.write("STEP 1: WEB SEARCH RESULTS\n")
         f.write("-" * 80 + "\n")
-        f.write(articles_prompt)
-        f.write("\n\n" + "=" * 80 + "\n\n")
+        f.write(f"Query: {market_title}\n")
+        f.write(f"Articles found: {len(articles)}\n\n")
+        for i, article in enumerate(articles, 1):
+            f.write(f"{i}. {article.get('title', 'Untitled')}\n")
+            f.write(f"   Source: {article.get('source', 'Unknown')}\n")
+            f.write(f"   URL: {article.get('url', 'N/A')}\n\n")
+        f.write("\n" + "=" * 80 + "\n\n")
         
-        f.write("STEP 2: CLAUDE AI RESPONSE\n")
-        f.write("-" * 80 + "\n")
-        f.write(claude_response)
-        f.write("\n\n" + "=" * 80 + "\n\n")
-        
-        f.write("STEP 3: ARTICLE EXTRACTION RESULTS\n")
+        f.write("STEP 2: ARTICLE EXTRACTION RESULTS\n")
         f.write("-" * 80 + "\n")
         if extraction_results:
             for i, result in enumerate(extraction_results, 1):
@@ -242,9 +201,8 @@ def test_article_analysis():
     print("=" * 80)
     print("TEST SUMMARY")
     print("=" * 80)
-    print(f"✓ Prompt generated: {len(articles_prompt)} characters")
-    print(f"✓ Claude API called: {len(claude_response)} characters response")
-    print(f"✓ Articles identified: {len(articles)}")
+    print(f"✓ Web search query: {market_title}")
+    print(f"✓ Articles found: {len(articles)}")
     print(f"✓ Articles tested: {len(extraction_results)}")
     successful_extractions = sum(1 for r in extraction_results if r.get('success'))
     print(f"✓ Successful extractions: {successful_extractions}/{len(extraction_results)}")

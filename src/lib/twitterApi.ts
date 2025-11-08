@@ -38,12 +38,9 @@ export async function getCommunityMembers(communityId: string) {
 }
 
 export async function getUserProfile(username: string) {
-  const response = await fetch(
-    `${API_BASE}/twitter/user/${username}`,
-    {
-      method: "GET",
-    }
-  );
+  const response = await fetch(`${API_BASE}/twitter/user/${username}`, {
+    method: "GET",
+  });
 
   if (!response.ok) {
     throw new Error(`Twitter API error: ${response.statusText}`);
@@ -54,7 +51,7 @@ export async function getUserProfile(username: string) {
 
 export async function getTweets(userId: string, count: number = 10) {
   const response = await fetch(
-    `${API_BASE}/twitter/timeline/${userId}?count=${count}`,
+    `${API_BASE}/twitter/tweets/${userId}?count=${count}`,
     {
       method: "GET",
     }

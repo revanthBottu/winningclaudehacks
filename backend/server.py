@@ -6,13 +6,15 @@ Serves as a proxy between your React frontend and Twitter RapidAPI
 from flask import Flask, jsonify, request
 from flask_cors import CORS
 from twitter_api import TwitterAPI
+from twitter_service import TwitterService
 import os
 
 app = Flask(__name__)
 CORS(app)  # Enable CORS for all routes
 
-# Initialize Twitter API client
+# Initialize Twitter API client and service
 twitter = TwitterAPI()
+twitter_service = TwitterService()
 
 @app.route('/', methods=['GET'])
 def index():
@@ -104,6 +106,40 @@ def get_trending():
     except Exception as e:
         return jsonify({'error': str(e)}), 500
 
+@app.route('/api/twitter/user/<username>/tweets/recent', methods=['GET'])
+def get_user_recent_tweets(username):
+    """
+    Get user's tweets from the last 2 weeks (with caching)
+    This endpoint runs in the background and caches results
+    """
+    force_refresh = request.args.get('refresh', 'false').lower() == 'true'
+    
+    try:
+        # Fetch tweets (uses cache if available)
+        tweets = twitter_service.fetch_user_tweets(username, force_refresh=force_refresh)
+        cached_data = twitter_service.get_cached_tweets(username)
+        
+        return jsonify({
+            'username': username,
+            'tweets': tweets,
+            'count': len(tweets),
+            'cached_at': cached_data.get('timestamp'),
+            'from_cache': not force_refresh
+        })
+    except Exception as e:
+        return jsonify({'error': str(e)}), 500
+
+@app.route('/api/twitter/cache/<username>', methods=['GET'])
+def get_cached_user_tweets(username):
+    """
+    Get cached tweets for a user without making API calls
+    """
+    try:
+        cached_data = twitter_service.get_cached_tweets(username)
+        return jsonify(cached_data)
+    except Exception as e:
+        return jsonify({'error': str(e)}), 500
+
 if __name__ == '__main__':
     port = int(os.getenv('PORT', 5000))
     debug = os.getenv('DEBUG', 'False').lower() == 'true'
@@ -121,6 +157,8 @@ if __name__ == '__main__':
     print("  GET  /api/twitter/timeline/<screenname>?count=<count>")
     print("  GET  /api/twitter/tweet/<tweet_id>")
     print("  GET  /api/twitter/trending")
+    print("  GET  /api/twitter/user/<username>/tweets/recent?refresh=<true|false>")
+    print("  GET  /api/twitter/cache/<username>")
     print("=" * 60)
     
     app.run(debug=debug, port=port, host='0.0.0.0')

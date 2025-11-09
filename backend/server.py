@@ -13,6 +13,10 @@ import subprocess
 import os
 import sys
 import json
+from dotenv import load_dotenv
+
+# Load environment variables from .env file
+load_dotenv()
 
 app = Flask(__name__)
 CORS(app)  # Enable CORS for all routes
@@ -242,14 +246,14 @@ def run_full_analysis_endpoint():
             capture_output=False,  # Let output stream to console
             text=True,
             check=True,
-            timeout=300,  # 5 minute timeout (was 120)
+            timeout=600,  # 10 minute timeout for complex analysis
         )
         print(f"[server] === Analysis Pipeline Completed ===")
         print(f"[server] Analysis completed successfully")
     except subprocess.TimeoutExpired:
         return jsonify({
             'error': 'Analysis timed out',
-            'message': 'The analysis took longer than 5 minutes'
+            'message': 'The analysis took longer than 10 minutes'
         }), 504
     except subprocess.CalledProcessError as exc:
         print(f"[server] === Analysis Pipeline Failed ===")
@@ -275,6 +279,87 @@ def run_full_analysis_endpoint():
         'message': 'Analysis completed successfully'
     })
 
+@app.route('/api/chat', methods=['POST'])
+def chat_with_claude():
+    """
+    Chat endpoint that uses Claude API for analytics assistant
+    POST body: {
+        "message": "user's question",
+        "context": {
+            "entities": [...],
+            "summary": {...},
+            "timeline": [...]
+        }
+    }
+    """
+    try:
+        from anthropic import Anthropic
+        
+        # Get API key from environment
+        api_key = os.getenv('ANTHROPIC_API_KEY')
+        if not api_key:
+            return jsonify({'error': 'ANTHROPIC_API_KEY not configured'}), 500
+        
+        # Initialize Anthropic client
+        client = Anthropic(api_key=api_key)
+        
+        # Get request data
+        data = request.get_json()
+        user_message = data.get('message', '')
+        context = data.get('context', {})
+        
+        if not user_message:
+            return jsonify({'error': 'Message is required'}), 400
+        
+        # Build the system prompt with context
+        system_prompt = f"""You are a helpful analytics assistant for a prediction market dashboard. 
+
+You have access to the following market analysis data:
+
+ENTITIES (Key figures and their sentiment):
+{json.dumps(context.get('entities', []), indent=2)}
+
+SUMMARY:
+{json.dumps(context.get('summary', {}), indent=2)}
+
+RECENT TIMELINE:
+{json.dumps(context.get('timeline', []), indent=2)}
+
+Your role is to:
+- Answer questions about the market data clearly and concisely
+- Explain market terminology and insights in an accessible way
+- Reference specific data from the context when relevant
+- Be conversational and helpful
+- If asked about specific numbers, entities, or trends, cite the exact data provided
+
+Keep responses focused and under 200 words unless more detail is specifically requested."""
+
+        # Call Claude API
+        message = client.messages.create(
+              model="claude-3-haiku-20240307",
+            max_tokens=1024,
+            system=system_prompt,
+            messages=[
+                {
+                    "role": "user",
+                    "content": user_message
+                }
+            ]
+        )
+        
+        # Extract the response text
+        response_text = message.content[0].text
+        
+        return jsonify({
+            'response': response_text,
+            'success': True
+        })
+        
+    except Exception as e:
+        print(f"[Chat API] Error: {e}")
+        return jsonify({'error': str(e)}), 500
+
+
 if __name__ == '__main__':
     port = int(os.getenv('PORT', 5001))  # Changed from 5000 to 5001
     debug = os.getenv('DEBUG', 'False').lower() == 'true'
@@ -289,11 +374,13 @@ if __name__ == '__main__':
     print("  GET  /api/twitter/user/<username>/tweets/recent?refresh=<true|false>")
     print("  GET  /api/twitter/cache/<username>")
     print("  POST /api/polymarket/scrape (body: {\"url\": \"...\"})")
+    print("  POST /api/chat (body: {\"message\": \"...\", \"context\": {...}})")
     print("\nFeatures:")
     print("  • Fetches tweets from last 2 weeks")
     print("  • Automatic caching (15-minute TTL)")
     print("  • No API keys exposed to frontend")
     print("  • Polymarket web scraping (bypasses CORS)")
+    print("  • Claude AI-powered chatbot")
     print("=" * 60)
     
     app.run(debug=debug, port=port, host='0.0.0.0')

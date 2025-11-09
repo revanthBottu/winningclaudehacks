@@ -275,13 +275,16 @@ function addTestButton() {
 
   button.addEventListener("click", async () => {
     console.log("[Summarize Button] Starting analysis...");
-    button.textContent = "Analyzing...";
+    button.textContent = "Analyzing market...";
     button.disabled = true;
 
     try {
       // Get current page URL
       const marketUrl = window.location.href;
       console.log("[Summarize Button] Market URL:", marketUrl);
+      
+      // Update button to show progress
+      button.textContent = "Fetching data sources...";
 
       // Call Flask /api/analyze endpoint to generate fresh analysis
       const analyzeResponse = await fetch("http://localhost:5001/api/analyze", {
@@ -298,6 +301,9 @@ function addTestButton() {
 
       const analyzeResult = await analyzeResponse.json();
       console.log("[Summarize Button] Analysis complete:", analyzeResult);
+      
+      // Update button to show we're processing
+      button.textContent = "Processing insights...";
 
       // Fetch the generated data
       const dataResponse = await fetch("http://localhost:5001/api/data");
@@ -305,22 +311,22 @@ function addTestButton() {
       console.log("[Summarize Button] Data received:", data);
 
       injectAnalysis(data);
-      button.textContent = "✓ Done!";
+      button.textContent = "✓ Analysis Complete!";
 
       setTimeout(() => {
         button.textContent = "Summarize";
         button.disabled = false;
-      }, 2000);
+      }, 3000);
     } catch (error) {
       console.error("[Summarize Button] Error:", error);
-      button.textContent = "✗ Error";
+      button.textContent = `✗ Error: ${error.message}`;
       button.style.background = "#ef4444";
 
       setTimeout(() => {
         button.textContent = "Summarize";
         button.style.background = "#3b82f6";
         button.disabled = false;
-      }, 2000);
+      }, 4000);
     }
   });
 

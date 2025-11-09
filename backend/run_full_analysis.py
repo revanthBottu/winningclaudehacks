@@ -126,10 +126,10 @@ def strip_json_block(text: str) -> str:
     return stripped.strip()
 
 
-def call_claude_json(client: anthropic.Anthropic, prompt: str, *, max_tokens: int = 1536) -> Dict[str, Any]:
+def call_claude_json(client: anthropic.Anthropic, prompt: str, *, max_tokens: int = 1536, model: str = "claude-sonnet-4-5") -> Dict[str, Any]:
     """Call Claude and parse the JSON response, returning {} on failure."""
     message = client.messages.create(
-        model="claude-sonnet-4-5",
+        model=model,
         max_tokens=max_tokens,
         temperature=0,
         messages=[{"role": "user", "content": prompt}],
@@ -223,7 +223,7 @@ def detect_domain_and_entity_types(client: anthropic.Anthropic, market_title: st
 def summarize_twitter_content(client: anthropic.Anthropic, username: str, tweets: List[Dict[str, Any]], market_title: str) -> str:
     """Generate a one-sentence summary of what this Twitter user has been saying about the market."""
     if not tweets:
-        return f"No recent tweets about {market_title}"
+        return ""  # Return empty string if no tweets
     
     # Combine tweet texts
     tweet_texts = []
@@ -233,36 +233,41 @@ def summarize_twitter_content(client: anthropic.Anthropic, username: str, tweets
             tweet_texts.append(text[:280])  # Truncate if needed
     
     if not tweet_texts:
-        return f"{len(tweets)} relevant tweets in last 14 days"
+        return ""  # Return empty string if no tweet text
     
     prompt = dedent(f"""
-        Summarize what @{username} has been saying about this topic in ONE concise sentence (max 100 chars).
+        Summarize @{username}'s perspective on: {market_title}
         
-        Topic: {market_title}
-        
-        Recent tweets:
+        Tweets:
         {chr(10).join(f"- {text}" for text in tweet_texts)}
         
-        Create a brief summary that captures their main perspective or key points. Start with an action verb.
-        Examples: "Arguing that...", "Highlighting concerns about...", "Tracking developments in...", "Predicting that..."
+        CRITICAL: If the tweets don't discuss this topic, return exactly: "NO_RELEVANT_CONTENT"
         
-        Return ONLY the summary sentence, no quotes or extra text.
+        Otherwise, return ONE sentence (max 100 chars) starting with a verb.
+        Examples: "Arguing that...", "Highlighting...", "Tracking...", "Predicting..."
+        
+        Return ONLY the sentence or "NO_RELEVANT_CONTENT", no quotes or extra text.
     """).strip()
     
     try:
         message = client.messages.create(
             model="claude-3-5-haiku-20241022",  # Use Haiku for speed
-            max_tokens=150,
+            max_tokens=100,
             temperature=0,
             messages=[{"role": "user", "content": prompt}],
         )
         summary = "".join(chunk.text for chunk in message.content if hasattr(chunk, "text")).strip()
         # Remove quotes if Claude added them
-        summary = summary.strip('"').strip("'")
-        return summary[:150]  # Ensure it's not too long
+        summary = summary.strip('"').strip("'").strip()
+        
+        # Handle cases where Claude couldn't find relevant content
+        if "NO_RELEVANT_CONTENT" in summary or "cannot find" in summary.lower() or "apologize" in summary.lower():
+            return ""
+        
+        return summary[:150] if summary else ""
     except Exception as e:
         print(f"  ⚠ Failed to summarize tweets from @{username}: {str(e)[:50]}")
-        return f"{len(tweets)} relevant tweets in last 14 days"
+        return ""
 
 
 def filter_articles_with_ai(
@@ -364,7 +369,7 @@ def filter_tweets_with_ai(
             """
         )
 
-        response = call_claude_json(client, prompt)
+        response = call_claude_json(client, prompt, model="claude-3-5-haiku-20241022")  # Use Haiku for speed
         for decision in response.get("decisions", []):
             if isinstance(decision, dict) and decision.get("keep") is True:
                 tweet_id = decision.get("id")
@@ -935,9 +940,17 @@ for username, data in filtered_twitter_results.items():
 
     # Generate a quick summary of what this user has been saying
     tweet_summary = summarize_twitter_content(client, username, tweets, MARKET_TITLE)
-    print(f"  @{username}: {tweet_summary}")
+    
+    # Only show non-empty summaries
+    if tweet_summary:
+        print(f"  @{username}: {tweet_summary}")
+    else:
+        print(f"  @{username}: {len(tweets)} relevant tweets")
 
     # Use domain-specific label for social media entities
+    # Use fallback text if summary is empty
+    highlight = tweet_summary if tweet_summary else f"{len(tweets)} relevant tweets in last 14 days"
+    
     frontend_data["entities"].append(
         {
             "id": entity_id,
@@ -947,7 +960,7 @@ for username, data in filtered_twitter_results.items():
             "mentionTrend": 5 if len(tweets) >= 3 else 0,
             "sentiment": "neutral",
             "sentimentScore": 0.0,
-            "recentHighlight": tweet_summary,
+            "recentHighlight": highlight,
         }
     )
 

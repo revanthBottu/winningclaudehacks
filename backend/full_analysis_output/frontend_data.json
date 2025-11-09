@@ -1,231 +1,264 @@
 {
   "event": {
-    "id": "event-when-will-the-government-shutdown-end-545",
-    "question": "When Will The Government Shutdown End 545",
+    "id": "event-gemini-3pt0-released-by",
+    "question": "Gemini 3Pt0 Released By",
     "category": "Trade & Legal",
     "resolutionDate": "2026-04-08",
-    "currentProbability": 25,
+    "currentProbability": 45,
     "probabilityChange24h": 0.0,
     "volume": 800000,
     "trend": [
-      22,
-      23,
-      24,
-      25,
-      26,
-      27,
-      28
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48
     ],
-    "lastUpdated": "2025-11-09T15:40:14.799160"
+    "lastUpdated": "2025-11-09T17:24:47.658354"
   },
   "domain": {
-    "primary": "Politics/Government",
+    "primary": "Technology",
     "secondary": [
-      "Economy/Policy",
-      "Legal/Courts"
+      "Finance/Markets"
     ],
     "recommendedFocus": [
-      "politicians",
-      "congressional_leaders",
-      "political_parties",
-      "government_agencies",
-      "legislative_bodies",
-      "political_negotiators"
+      "tech companies (Google/Alphabet, DeepMind)",
+      "AI products and models",
+      "tech executives and AI researchers",
+      "tech stocks (Alphabet)",
+      "competitor AI organizations (OpenAI, Anthropic, Meta AI)"
     ],
     "entityPriorities": {
       "stocks": {
-        "priority": 2,
-        "rationale": "Government contractors and federal employee-dependent businesses may be affected, but not the primary focus of shutdown resolution"
+        "priority": 4,
+        "rationale": "Tech company stocks are highly relevant as Gemini is Google's AI product, making Alphabet/Google stock directly exposed to this release timeline"
       },
       "people": {
-        "priority": 5,
-        "rationale": "Key politicians (President, Congressional leaders, party negotiators) are critical decision-makers who directly determine when the shutdown ends"
+        "priority": 4,
+        "rationale": "Key executives like Sundar Pichai, Demis Hassabis, and AI research leaders are critical as they announce and influence product release decisions"
       },
       "organizations": {
-        "priority": 4,
-        "rationale": "Political parties, Congressional committees, federal agencies, and government institutions are central to shutdown negotiations and resolution"
+        "priority": 5,
+        "rationale": "Google/Alphabet and DeepMind are the primary organizations responsible for Gemini development and release; competitor AI labs are also relevant for context"
       },
       "teams": {
-        "priority": 1,
-        "rationale": "Sports teams are not relevant to government shutdown predictions"
+        "priority": 3,
+        "rationale": "Specific product teams like Google DeepMind and Google AI divisions are moderately relevant for understanding development progress"
       },
       "countries": {
-        "priority": 3,
-        "rationale": "The U.S. is the primary country involved; international reactions may have minor influence on resolution timeline"
+        "priority": 2,
+        "rationale": "Countries may be somewhat relevant for regulatory considerations affecting AI model releases, but not primary factors"
       },
       "products": {
-        "priority": 1,
-        "rationale": "Products are not relevant to government shutdown resolution"
+        "priority": 5,
+        "rationale": "The Gemini AI model itself and related Google products (Bard, Google AI services) are critical to track for release announcements and version updates"
       }
     }
   },
   "entities": [
     {
       "id": "entity-1",
-      "name": "@POLITICOPro",
-      "role": "Political Analyst",
-      "mentionCount": 3,
-      "mentionTrend": 5,
-      "sentiment": "neutral",
-      "sentimentScore": 0.0,
-      "recentHighlight": "Highlighting ongoing disruptions to federal services and travel caused by the government shutdown."
+      "name": "Alphabet Inc. (GOOGL)",
+      "role": "Internet Content & Information",
+      "mentionCount": 189,
+      "mentionTrend": -2,
+      "sentiment": "negative",
+      "sentimentScore": -0.0208,
+      "recentHighlight": "Stock price: $278.83 (-2.08%)"
     },
     {
       "id": "entity-2",
-      "name": "@burgessev",
-      "role": "Political Analyst",
-      "mentionCount": 4,
+      "name": "Microsoft Corporation (MSFT)",
+      "role": "Software - Infrastructure",
+      "mentionCount": 68,
+      "mentionTrend": 0,
+      "sentiment": "neutral",
+      "sentimentScore": -0.0006,
+      "recentHighlight": "Stock price: $496.82 (-0.06%)"
+    },
+    {
+      "id": "entity-3",
+      "name": "Meta Platforms Inc. (META)",
+      "role": "Internet Content & Information",
+      "mentionCount": 91,
+      "mentionTrend": 0,
+      "sentiment": "neutral",
+      "sentimentScore": 0.0045,
+      "recentHighlight": "Stock price: $621.71 (+0.45%)"
+    },
+    {
+      "id": "entity-4",
+      "name": "Amazon.com Inc. (AMZN)",
+      "role": "Internet Retail",
+      "mentionCount": 98,
+      "mentionTrend": 1,
+      "sentiment": "positive",
+      "sentimentScore": 0.0056,
+      "recentHighlight": "Stock price: $244.41 (+0.56%)"
+    },
+    {
+      "id": "entity-5",
+      "name": "NVIDIA Corporation (NVDA)",
+      "role": "Semiconductors",
+      "mentionCount": 67,
+      "mentionTrend": 0,
+      "sentiment": "neutral",
+      "sentimentScore": 0.0004,
+      "recentHighlight": "Stock price: $188.15 (+0.04%)"
+    },
+    {
+      "id": "entity-6",
+      "name": "Oracle Corporation (ORCL)",
+      "role": "Software - Infrastructure",
+      "mentionCount": 176,
+      "mentionTrend": -2,
+      "sentiment": "negative",
+      "sentimentScore": -0.0186,
+      "recentHighlight": "Stock price: $239.26 (-1.86%)"
+    },
+    {
+      "id": "entity-7",
+      "name": "@sama",
+      "role": "AI Industry Analyst",
+      "mentionCount": 5,
       "mentionTrend": 5,
       "sentiment": "neutral",
       "sentimentScore": 0.0,
-      "recentHighlight": "Tracking ongoing bipartisan talks and potential compromise to end the government shutdown."
+      "recentHighlight": "5 relevant tweets in last 14 days"
+    },
+    {
+      "id": "entity-8",
+      "name": "@Google",
+      "role": "AI Industry Analyst",
+      "mentionCount": 1,
+      "mentionTrend": 0,
+      "sentiment": "neutral",
+      "sentimentScore": 0.0,
+      "recentHighlight": "1 relevant tweets in last 14 days"
     }
   ],
   "timeline": [
     {
-      "id": "timeline-7",
-      "timestamp": "2025-11-09T15:40:14.799160",
+      "id": "timeline-5",
+      "timestamp": "2025-11-09T17:24:47.658354",
       "type": "reddit_search",
       "source": "Reddit Search Suggestion #1",
-      "title": "Search: \"government shutdown end date\"",
-      "content": "Captures discussions about when the shutdown will conclude, including predictions and analysis of timeline Suggested subreddits: politics, news, neutralpolitics, politicaldiscussion",
+      "title": "Search: \"Gemini 3.0 release\"",
+      "content": "Direct search for Gemini 3.0 release announcements and discussions in AI-focused communities where Google's AI model launches are actively discussed Suggested subreddits: artificial, MachineLearning, singularity, technology",
       "entityIds": [],
       "engagement": null,
-      "url": "https://www.reddit.com/search?q=government+shutdown+end+date"
-    },
-    {
-      "id": "timeline-8",
-      "timestamp": "2025-11-09T15:40:14.799160",
-      "type": "reddit_search",
-      "source": "Reddit Search Suggestion #2",
-      "title": "Search: \"government shutdown deal agreement\"",
-      "content": "Finds threads discussing negotiations and potential agreements that would end the shutdown Suggested subreddits: politics, news, moderatepolitics, ask_politics",
-      "entityIds": [],
-      "engagement": null,
-      "url": "https://www.reddit.com/search?q=government+shutdown+deal+agreement"
-    },
-    {
-      "id": "timeline-9",
-      "timestamp": "2025-11-09T15:40:14.799160",
-      "type": "reddit_search",
-      "source": "Reddit Search Suggestion #3",
-      "title": "Search: \"government shutdown 2025 OR shutdown continues\"",
-      "content": "Identifies current shutdown discussions with temporal context and ongoing status updates Suggested subreddits: politics, news, uspolitics, politicaldiscussion",
-      "entityIds": [],
-      "engagement": null,
-      "url": "https://www.reddit.com/search?q=government+shutdown+2025+OR+shutdown+continues"
-    },
-    {
-      "id": "timeline-10",
-      "timestamp": "2025-11-09T15:40:14.799160",
-      "type": "reddit_search",
-      "source": "Reddit Search Suggestion #4",
-      "title": "Search: \"federal shutdown resolution congress\"",
-      "content": "Targets discussions about Congressional action and legislative paths to ending the shutdown Suggested subreddits: politics, neutralpolitics, news, moderatepolitics",
-      "entityIds": [],
-      "engagement": null,
-      "url": "https://www.reddit.com/search?q=federal+shutdown+resolution+congress"
-    },
-    {
-      "id": "timeline-1",
-      "timestamp": "2025-11-09T12:15:03+00:00",
-      "type": "social",
-      "source": "Twitter/@POLITICOPro",
-      "title": "Tweet from @POLITICOPro",
-      "content": "College students, stressed about federal food aid uncertainty, look to campuses for support https://t.co/sqFlpXvaVk",
-      "entityIds": [
-        "entity-1"
-      ],
-      "engagement": 0,
-      "url": "https://twitter.com/POLITICOPro"
-    },
-    {
-      "id": "timeline-2",
-      "timestamp": "2025-11-08T22:46:21+00:00",
-      "type": "social",
-      "source": "Twitter/@POLITICOPro",
-      "title": "Tweet from @POLITICOPro",
-      "content": "US airlines cancel more than 1,000 flights for a second straight day largely due to shutdown https://t.co/5caBunVUBx",
-      "entityIds": [
-        "entity-1"
-      ],
-      "engagement": 0,
-      "url": "https://twitter.com/POLITICOPro"
-    },
-    {
-      "id": "timeline-5",
-      "timestamp": "2025-11-08T19:49:40+00:00",
-      "type": "social",
-      "source": "Twitter/@burgessev",
-      "title": "Tweet from @burgessev",
-      "content": "The Senate is not going to vote on anything today. There's a smattering of shutdown activity though\n\n- Bipartisan talks from Shaheen Crew continue. These are more positive than they've been for a few days\n\n- Appropriators are trying to clos",
-      "entityIds": [
-        "entity-2"
-      ],
-      "engagement": 25,
-      "url": "https://twitter.com/burgessev"
+      "url": "https://www.reddit.com/search?q=Gemini+3.0+release"
     },
     {
       "id": "timeline-6",
-      "timestamp": "2025-11-08T18:46:30+00:00",
-      "type": "social",
-      "source": "Twitter/@burgessev",
-      "title": "Tweet from @burgessev",
-      "content": "Moreno is asking Schumer questions on the floor. Asks if there is a bill he can read\n\nSchumer: \"There is a proposal that is very simple\" (1 year ACA subsidies + minibus + CR)\n\nMoreno: \"Does it still have no income caps?\"\n\nSchumer says they ",
-      "entityIds": [
-        "entity-2"
-      ],
-      "engagement": 20,
-      "url": "https://twitter.com/burgessev"
+      "timestamp": "2025-11-09T17:24:47.658354",
+      "type": "reddit_search",
+      "source": "Reddit Search Suggestion #2",
+      "title": "Search: \"Gemini 3.0 Google DeepMind\"",
+      "content": "Targets discussions linking Gemini 3.0 to its likely developer (Google/DeepMind), capturing speculation and announcements about the release entity Suggested subreddits: GooglePixel, google, artificial, ChatGPT",
+      "entityIds": [],
+      "engagement": null,
+      "url": "https://www.reddit.com/search?q=Gemini+3.0+Google+DeepMind"
     },
     {
-      "id": "timeline-4",
-      "timestamp": "2025-11-08T18:43:51+00:00",
-      "type": "social",
-      "source": "Twitter/@burgessev",
-      "title": "Tweet from @burgessev",
-      "content": "Schumer says GOP's rejection of Dems' ACA offer to reopen the government is a \"terrible mistake\"",
-      "entityIds": [
-        "entity-2"
-      ],
-      "engagement": 34,
-      "url": "https://twitter.com/burgessev"
+      "id": "timeline-7",
+      "timestamp": "2025-11-09T17:24:47.658354",
+      "type": "reddit_search",
+      "source": "Reddit Search Suggestion #3",
+      "title": "Search: \"Gemini next version announcement\"",
+      "content": "Broader search capturing discussions about upcoming Gemini versions and release timelines, including speculation about who will release it Suggested subreddits: singularity, ArtificialIntelligence, technology, Futurology",
+      "entityIds": [],
+      "engagement": null,
+      "url": "https://www.reddit.com/search?q=Gemini+next+version+announcement"
+    },
+    {
+      "id": "timeline-8",
+      "timestamp": "2025-11-09T17:24:47.658354",
+      "type": "reddit_search",
+      "source": "Reddit Search Suggestion #4",
+      "title": "Search: \"Gemini 3 launch date\"",
+      "content": "Finds discussions about Gemini 3.0 launch timing and release details, which often include information about the releasing organization Suggested subreddits: artificial, LocalLLaMA, OpenAI, MachineLearning",
+      "entityIds": [],
+      "engagement": null,
+      "url": "https://www.reddit.com/search?q=Gemini+3+launch+date"
     },
     {
       "id": "timeline-3",
-      "timestamp": "2025-11-08T02:54:17+00:00",
+      "timestamp": "2025-11-08T18:55:55+00:00",
       "type": "social",
-      "source": "Twitter/@POLITICOPro",
-      "title": "Tweet from @POLITICOPro",
-      "content": "Jackson lets Trump hold back full SNAP funding for now https://t.co/AJN1l0UD29",
+      "source": "Twitter/@sama",
+      "title": "Tweet from @sama",
+      "content": "This is an important one, I think. AI progress and recommendations:\n\nhttps://t.co/Zy6J6bxYBI",
       "entityIds": [
-        "entity-1"
+        "entity-7"
       ],
-      "engagement": 0,
-      "url": "https://twitter.com/POLITICOPro"
+      "engagement": 463,
+      "url": "https://twitter.com/sama"
+    },
+    {
+      "id": "timeline-4",
+      "timestamp": "2025-11-07T23:17:32+00:00",
+      "type": "social",
+      "source": "Twitter/@Google",
+      "title": "Tweet from @Google",
+      "content": "In October, we celebrated major AI breakthroughs, and added our helpful AI into even more of our products and services. Catch up on all of our AI updates from last month:\n-In a historic first, we announced Quantum Echoes, the first-ever alg",
+      "entityIds": [
+        "entity-8"
+      ],
+      "engagement": 86,
+      "url": "https://twitter.com/Google"
+    },
+    {
+      "id": "timeline-1",
+      "timestamp": "2025-11-06T19:21:49+00:00",
+      "type": "social",
+      "source": "Twitter/@sama",
+      "title": "Tweet from @sama",
+      "content": "I would like to clarify a few things.\n\nFirst, the obvious one: we do not have or want government guarantees for OpenAI datacenters. We believe that governments should not pick winners or losers, and that taxpayers should not bail out compan",
+      "entityIds": [
+        "entity-7"
+      ],
+      "engagement": 1504,
+      "url": "https://twitter.com/sama"
+    },
+    {
+      "id": "timeline-2",
+      "timestamp": "2025-11-05T22:49:28+00:00",
+      "type": "social",
+      "source": "Twitter/@sama",
+      "title": "Tweet from @sama",
+      "content": "A thing often in common among great startup investors, founders, and researchers:\n\nTrading making a lot of small mistakes in exchange for getting a few giant wins.\n\n(Surprisingly many people seem to prefer a few big mistakes in exchange for",
+      "entityIds": [
+        "entity-7"
+      ],
+      "engagement": 568,
+      "url": "https://twitter.com/sama"
     }
   ],
   "summary": {
-    "eventId": "event-when-will-the-government-shutdown-end-545",
-    "headline": "When Will The Government Shutdown End 545",
-    "marketSnapshot": "Analysis covers 7 tweets from 2 accounts, 5 defense contractor stocks, and 1 Reddit thread. Sources focus on shutdown impacts including flight cancellations, food aid uncertainty, and ongoing Senate negotiations with no clear timeline for resolution.",
-    "keyFiguresNarrative": "@burgessev reported that bipartisan talks from the Shaheen Crew are more positive than recent days, though it remains unclear how the ACA issue will be settled for Democrats. Senator Marshall told @ChrisStirewalt he leans toward nuking the filibuster as the shutdown continues. @POLITICOPro noted US airlines canceled over 1,000 flights for a second straight day due to the shutdown.",
-    "newsNarrative": "No authoritative news articles passed the relevance filter for this analysis. Social media coverage from political reporters dominates available data. The limited news presence suggests either narrow search parameters or early-stage market activity before major outlets published comprehensive coverage.",
-    "inference": "Sources indicate negotiations are progressing with bipartisan talks showing improvement according to @burgessev. However, the ACA issue remains unresolved for Democrats and no Senate votes are scheduled. Flight cancellations and food aid disruptions show real-world impacts mounting. Only 7 tweets from 2 accounts provide limited signal on actual shutdown end timing.",
+    "eventId": "event-gemini-3pt0-released-by",
+    "headline": "Gemini 3Pt0 Released By",
+    "marketSnapshot": "Analysis covers 6 tweets from 2 accounts, 0 articles, 6 stocks, and 1 Reddit thread. Discussion centers on Google's AI developments and competitive positioning, with limited direct mention of Gemini 3.0 release timing or entity.",
+    "keyFiguresNarrative": "@sama posted about AI progress recommendations with 463 engagements, focusing on infrastructure and domestic supply chain priorities. @Google highlighted October AI updates including Gemini 2.5 Computer Use model release and Gemini Enterprise launch, but made no mention of Gemini 3.0. No authoritative news sources provided direct coverage of Gemini 3.0 release plans.",
+    "newsNarrative": "No authoritative news articles passed the relevance filter for this market. Media coverage gaps leave the Gemini 3.0 release timeline and responsible entity unconfirmed by traditional outlets. Available data comes exclusively from social media sources with limited specificity.",
+    "inference": "Sources provide minimal direct evidence about Gemini 3.0 release timing or entity. Google's official account discussed Gemini 2.5 and Enterprise versions but omitted 3.0 details. Stock analysis assumes Google/DeepMind as the releasing entity based on ownership of the Gemini brand. Only 6 tweets from 2 accounts were deemed relevant, indicating sparse public discussion. No sources explicitly confirm or deny specific release plans for version 3.0.",
     "confidence": "low",
     "caveats": [
-      "Data coverage: Only 2 Twitter accounts and zero news articles analyzed",
-      "Time window: Unclear timeframe for tweet collection limits temporal context",
-      "Source diversity: No official government sources, think tanks, or major media outlets included"
+      "Data coverage: Only 6 tweets deemed relevant by AI filter, suggesting minimal public discussion",
+      "Time window: No temporal range specified for data collection",
+      "Source diversity: Zero news articles and limited social media accounts reduce reliability"
     ],
-    "generatedAt": "2025-11-09T15:40:14.799160",
-    "marketMovers": "Senate appropriators are working to close out a minibus spending bill and post text, which would be a key piece of any deal to reopen government. No specific dates for votes or resolution milestones were identified in available sources.",
-    "stockExposure": "$LMT fell 2.25% and $NOC dropped 0.59% as defense contractors face contract payment delays during the shutdown. $CACI rose 0.83% and $SAIC gained 1.43% despite deriving most revenue from federal contracts that are disrupted.",
+    "generatedAt": "2025-11-09T17:24:47.658354",
+    "marketMovers": "No specific release dates or events for Gemini 3.0 were identified in the analyzed sources. Google's October updates mentioned Gemini 2.5 and Gemini Enterprise launches, but provided no forward-looking timeline for version 3.0.",
+    "stockExposure": "$GOOGL shows direct exposure as Gemini's developer, down 2.08% despite positive long-term impact expectations. $NVDA and $MSFT face competitive implications, with NVIDIA positioned to benefit from increased AI chip demand while Microsoft faces intensified competition against its OpenAI partnership.",
     "riskWarnings": [
-      "Sample limited to 7 tweets from only 2 accounts",
-      "Coverage gaps in official government statements and major news outlets",
-      "Data may not reflect behind-the-scenes negotiations or leadership discussions"
+      "Sample limited to 6 tweets from only 2 accounts",
+      "Zero authoritative news articles identified",
+      "No direct mentions of Gemini 3.0 release timeline found",
+      "Reddit threads require manual verification"
     ],
-    "confidenceReasoning": "Analysis based on only 7 tweets from 2 accounts with no news articles passing filters. Primary limitation: extremely narrow data sample provides insufficient signal for predicting shutdown end date."
+    "confidenceReasoning": "Analysis based on only 6 social media posts with zero news articles providing direct information. Primary limitation: no sources explicitly discuss Gemini 3.0 release plans or responsible entity."
   }
 }

@@ -1,0 +1,30 @@
+{
+  "manifest_version": 3,
+  "name": "Prediction Market Analytics - Polymarket Helper",
+  "version": "0.1.0",
+  "description": "Show Prediction Market Analytics popup when clicking bets on polymarket.com",
+  "permissions": ["activeTab", "scripting"],
+  "host_permissions": [
+    "*://*.polymarket.com/*"
+  ],
+  "background": {
+    "service_worker": "extension/background.js"
+  },
+  "action": {
+    "default_title": "Prediction Market Analytics",
+    "default_popup": "extension/app/index.html"
+  },
+  "content_scripts": [
+    {
+      "matches": ["*://*.polymarket.com/*"],
+      "js": ["extension/contentScript.js"],
+      "run_at": "document_idle"
+    }
+  ],
+  "web_accessible_resources": [
+    {
+      "resources": ["extension/panel.html", "extension/panel.js", "extension/panel.css", "extension/app/*"],
+      "matches": ["*://*/*"]
+    }
+  ]
+}

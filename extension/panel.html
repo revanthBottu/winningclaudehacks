@@ -1,0 +1,32 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Prediction Market Analytics</title>
+    <link rel="stylesheet" href="extension/panel.css">
+  </head>
+  <body>
+    <div id="root" class="panel-root">
+      <div class="panel-header">
+        <div class="title">Prediction Market Analytics</div>
+        <button id="closeBtn" class="close-btn">✕</button>
+      </div>
+      <div id="content" class="panel-content">
+        <div id="status">Loading market data…</div>
+        <div id="marketInfo" style="display:none;"></div>
+
+        <!-- Embedded app iframe (shows dev server or production app if copied into extension) -->
+        <div class="app-embed">
+          <iframe id="appFrame" title="analytics-app" frameborder="0"></iframe>
+        </div>
+
+        <div class="actions">
+          <a id="openApp" target="_blank" rel="noopener">Open full analytics</a>
+        </div>
+      </div>
+    </div>
+
+    <script src="extension/panel.js"></script>
+  </body>
+</html>

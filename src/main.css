@@ -182,5 +182,12 @@
 
   body {
     @apply bg-background text-foreground;
+    min-width: 360px;
+    min-height: 520px;
+  }
+
+  #root {
+    min-width: 360px;
+    min-height: 520px;
   }
 }

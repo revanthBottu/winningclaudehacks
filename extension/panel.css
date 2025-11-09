@@ -1,0 +1,22 @@
+.panel-root{
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  width:100%;
+  height:100%;
+  display:flex;
+  flex-direction:column;
+}
+.panel-header{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  padding:10px 12px;
+  background:linear-gradient(180deg, #fff, #fafafa);
+  border-bottom:1px solid rgba(0,0,0,0.06);
+}
+.title{font-weight:600}
+.close-btn{background:none;border:0;padding:6px 8px;border-radius:6px;cursor:pointer}
+.panel-content{padding:12px;overflow:auto;flex:1}
+.app-embed{height:calc(100% - 120px); /* leave space for header/status/actions */}
+.app-embed iframe{width:100%;height:100%;border:0;border-radius:6px}
+.actions{margin-top:12px}
+.actions a{display:inline-block;padding:8px 12px;border-radius:6px;background:#0ea5a4;color:white;text-decoration:none}

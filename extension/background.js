@@ -169,4 +169,8 @@ chrome.runtime.onInstalled.addListener((details) => {
   } else if (details.reason === 'update') {
     console.log('[Background] Extension updated');
   }
+// background.js - simple service worker placeholder for manifest v3
+// Currently unused but required by manifest. Keeps the extension alive for potential messaging.
+chrome.runtime.onInstalled.addListener(() => {
+  console.log('PMA extension installed');
 });

@@ -188,6 +188,18 @@ function App() {
         console.log(
           "[App] Received analytics data directly from background script"
         );
+
+        // Send data to background script to inject into Polymarket page
+        chrome.runtime.sendMessage(
+          {
+            type: "INJECT_ANALYSIS",
+            analyticsData: result.analyticsData,
+          },
+          (response) => {
+            console.log("[App] Content script injection response:", response);
+          }
+        );
+
         // Import the data into the app
         setImportedEvents((prev) => {
           const analyticsData = result.analyticsData;
@@ -330,7 +342,7 @@ function App() {
 
         {/* Main Analysis Content */}
         <div className="space-y-6">
-          <MarketSnapshot event={currentData.event} />
+          {/* <MarketSnapshot event={currentData.event} /> */}
 
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
             <EntityMonitor entities={currentData.entities} />

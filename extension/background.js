@@ -80,6 +80,97 @@ chrome.runtime.onMessage.addListener((request, sender, sendResponse) => {
         });
       });
     return true;
+  } else if (request.type === "INJECT_ANALYSIS") {
+    // Forward analytics data to content script for injection
+    console.log("[Background] Forwarding INJECT_ANALYSIS to content script");
+
+    // Get the tab ID from the sender (the iframe is in a tab)
+    const tabId = sender.tab?.id;
+
+    if (tabId) {
+      console.log("[Background] Sending to tab ID:", tabId);
+      chrome.tabs.sendMessage(
+        tabId,
+        {
+          type: "INJECT_ANALYSIS",
+          analyticsData: request.analyticsData,
+        },
+        (response) => {
+          if (chrome.runtime.lastError) {
+            console.error(
+              "[Background] Error sending to content script:",
+              chrome.runtime.lastError
+            );
+            sendResponse({
+              success: false,
+              error: chrome.runtime.lastError.message,
+            });
+          } else {
+            console.log("[Background] Content script responded:", response);
+            sendResponse(response || { success: true });
+          }
+        }
+      );
+    } else {
+      console.error("[Background] No tab ID found in sender:", sender);
+      sendResponse({ success: false, error: "No tab ID found" });
+    }
+    return true; // Keep channel open for async response
+  } else if (request.type === "TEST_INJECT_REQUEST") {
+    // Test injection - fetch data and send to content script
+    console.log("[Background] TEST_INJECT_REQUEST received");
+
+    // Get the tab ID from the sender
+    const tabId = sender.tab?.id;
+
+    if (!tabId) {
+      console.error("[Background] No tab ID for test inject");
+      sendResponse({ success: false, error: "No tab ID found" });
+      return true;
+    }
+
+    // Fetch the data from Flask
+    fetch("http://localhost:5001/api/data")
+      .then((response) => response.json())
+      .then((analyticsData) => {
+        console.log(
+          "[Background] Fetched data for test inject, sending to tab:",
+          tabId
+        );
+
+        // Send to content script
+        chrome.tabs.sendMessage(
+          tabId,
+          {
+            type: "INJECT_ANALYSIS",
+            analyticsData: analyticsData,
+          },
+          (response) => {
+            if (chrome.runtime.lastError) {
+              console.error(
+                "[Background] Error in test inject:",
+                chrome.runtime.lastError
+              );
+              sendResponse({
+                success: false,
+                error: chrome.runtime.lastError.message,
+              });
+            } else {
+              console.log("[Background] Test inject succeeded:", response);
+              sendResponse(response || { success: true });
+            }
+          }
+        );
+      })
+      .catch((error) => {
+        console.error(
+          "[Background] Error fetching data for test inject:",
+          error
+        );
+        sendResponse({ success: false, error: error.message });
+      });
+
+    return true; // Keep channel open for async response
   }
 
   return true;

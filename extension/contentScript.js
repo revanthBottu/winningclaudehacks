@@ -1,128 +1,338 @@
-// contentScript.js
-// Listens for clicks on Polymarket market elements and injects an overlay iframe
-(function () {
-  const OVERLAY_ID = "__pma_extension_overlay__";
+console.log("[ContentScript] Loaded on Polymarket page");
 
-  function extractMarketIdFromUrl(rawUrl) {
-    if (!rawUrl) return null;
-    try {
-      const url = new URL(rawUrl, location.href);
-      const segments = url.pathname.split("/").filter(Boolean);
-      if (!segments.length) return null;
+// Listen for messages from background script
+chrome.runtime.onMessage.addListener((request, sender, sendResponse) => {
+  console.log("[ContentScript] Received message:", request);
 
-      const keywords = ["markets", "market", "event"];
-      const keywordIdx = segments.findIndex((segment) =>
-        keywords.includes(segment)
-      );
-      if (keywordIdx >= 0 && segments.length > keywordIdx + 1) {
-        return segments[keywordIdx + 1];
-      }
-
-      return segments[segments.length - 1];
-    } catch (error) {
-      console.warn(
-        "[PMA ext] Failed to parse market id from url",
-        rawUrl,
-        error
-      );
-      return null;
-    }
+  if (request.action === "INJECT_ANALYSIS") {
+    console.log("[ContentScript] Injecting analysis data...");
+    injectAnalysis(request.data);
+    sendResponse({ success: true });
   }
 
-  function findMarketMetadata(el) {
-    let marketUrl;
-    let marketId = null;
+  return true;
+});
 
-    const anchor = el.closest && el.closest("a");
-    if (anchor && anchor.href) {
-      marketUrl = anchor.href;
-      marketId = extractMarketIdFromUrl(marketUrl);
-    }
+function injectAnalysis(data) {
+  console.log("[ContentScript] Starting injection with data:", data);
 
-    if (!marketUrl) {
-      marketUrl = window.location.href;
-      marketId = extractMarketIdFromUrl(marketUrl);
-    }
-
-    // Try data attributes for id if we still do not have one
-    if (!marketId) {
-      for (let node = el; node; node = node.parentElement) {
-        if (!node || node === document.body) break;
-        if (node.dataset && (node.dataset.marketId || node.dataset.id)) {
-          marketId = node.dataset.marketId || node.dataset.id;
-          break;
-        }
-      }
-    }
-
-    if (!marketUrl) return null;
-
-    return { marketId, marketUrl };
+  // Remove existing container if present
+  const existing = document.getElementById("polymarket-analysis-container");
+  if (existing) {
+    console.log("[ContentScript] Removing existing container");
+    existing.remove();
   }
 
-  function removeOverlay() {
-    const existing = document.getElementById(OVERLAY_ID);
-    if (existing) existing.remove();
-  }
-
-  function createOverlay(metadata) {
-    const { marketId, marketUrl } = metadata;
-    removeOverlay();
-
-    const iframe = document.createElement("iframe");
-    iframe.id = OVERLAY_ID;
-    const params = new URLSearchParams();
-    if (marketId) params.set("market", marketId);
-    if (marketUrl) params.set("marketUrl", marketUrl);
-    iframe.src = chrome.runtime.getURL("panel.html") + "?" + params.toString();
-    iframe.style.position = "fixed";
-    iframe.style.right = "20px";
-    iframe.style.bottom = "20px";
-    iframe.style.width = "420px";
-    iframe.style.height = "640px";
-    iframe.style.zIndex = 2147483647; // very top
-    iframe.style.border = "1px solid rgba(0,0,0,0.12)";
-    iframe.style.borderRadius = "8px";
-    iframe.style.boxShadow = "0 10px 30px rgba(0,0,0,0.25)";
-    iframe.style.background = "white";
-
-    // Small close handler via postMessage
-    window.addEventListener("message", (ev) => {
-      if (ev && ev.data === "pma-close-panel") removeOverlay();
-    });
-
-    document.body.appendChild(iframe);
-  }
-
-  document.addEventListener(
-    "click",
-    function (ev) {
-      try {
-        const target = ev.target;
-        console.debug("[PMA ext] click detected on page", target);
-        const metadata = findMarketMetadata(target);
-        console.debug("[PMA ext] market metadata:", metadata);
-        if (metadata && metadata.marketUrl) {
-          ev.preventDefault();
-          ev.stopPropagation();
-          createOverlay(metadata);
-        }
-      } catch (e) {
-        // ignore
-        console.error("contentScript error", e);
-      }
-    },
-    true
+  // Create and inject the analysis container
+  const container = createAnalysisContainer(data);
+  console.log("[ContentScript] Container created:", container);
+  console.log(
+    "[ContentScript] Container innerHTML length:",
+    container.innerHTML.length
   );
 
-  // Remove overlay when navigating SPA-style and on route changes
-  window.addEventListener("popstate", removeOverlay);
-  window.addEventListener("hashchange", removeOverlay);
+  // Find the main content area and insert AFTER it (not inside it)
+  const mainContent = document.querySelector("main");
 
-  // Listen for messages from iframe to get page URL
-  chrome.runtime.onMessage.addListener((message, sender, sendResponse) => {
-    if (message.type === "GET_PAGE_URL") {
-      sendResponse({ url: window.location.href });
+  console.log("[ContentScript] Target element:", mainContent);
+  console.log("[ContentScript] Target element tag:", mainContent?.tagName);
+
+  if (mainContent && mainContent.parentNode) {
+    // Insert after the main element as a sibling
+    mainContent.parentNode.insertBefore(container, mainContent.nextSibling);
+    console.log("[ContentScript] Container inserted after main element");
+  } else {
+    // Fallback: append to body
+    document.body.appendChild(container);
+    console.log("[ContentScript] Container appended to body (fallback)");
+  }
+
+  console.log("[ContentScript] Container appended. Checking if in DOM...");
+  const checkInDom = document.getElementById("polymarket-analysis-container");
+  console.log("[ContentScript] Container in DOM:", !!checkInDom);
+  if (checkInDom) {
+    console.log(
+      "[ContentScript] Container offsetHeight:",
+      checkInDom.offsetHeight
+    );
+    console.log(
+      "[ContentScript] Container offsetWidth:",
+      checkInDom.offsetWidth
+    );
+  }
+}
+
+function createAnalysisContainer(data) {
+  const container = document.createElement("div");
+  container.id = "polymarket-analysis-container";
+  container.style.cssText = `
+    background: #1a1b1f !important;
+    color: #ffffff !important;
+    padding: 24px !important;
+    margin: 24px 0 !important;
+    border-radius: 12px !important;
+    border: 1px solid #2d2e33 !important;
+    max-width: 100% !important;
+    position: relative !important;
+    z-index: 1 !important;
+    display: block !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+  `;
+
+  container.innerHTML = renderAnalysisData(data);
+  return container;
+}
+
+function renderAnalysisData(data) {
+  const { entities = [], timeline = [], summary = {} } = data;
+
+  return `
+    <div style="max-width: 1200px; margin: 0 auto;">
+      <h2 style="font-size: 24px; font-weight: 700; margin-bottom: 24px; color: #ffffff;">
+        AI-Powered Market Analysis
+      </h2>
+      
+      <!-- Entities Section -->
+      <div style="margin-bottom: 32px;">
+        <h3 style="font-size: 18px; font-weight: 600; margin-bottom: 16px; color: #ffffff;">
+          Key Entities (${entities.length})
+        </h3>
+        <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 16px;">
+          ${entities
+            .map(
+              (entity) => `
+            <div style="background: #24252a; border: 1px solid #2d2e33; border-radius: 8px; padding: 16px;">
+              <div style="display: flex; justify-content: space-between; align-items: start; margin-bottom: 8px;">
+                <div style="font-weight: 600; font-size: 16px; color: #ffffff;">
+                  ${entity.name}
+                </div>
+                <span style="background: ${
+                  entity.sentiment === "positive"
+                    ? "#064e3b"
+                    : entity.sentiment === "negative"
+                    ? "#7f1d1d"
+                    : "#374151"
+                }; color: ${
+                entity.sentiment === "positive"
+                  ? "#6ee7b7"
+                  : entity.sentiment === "negative"
+                  ? "#fca5a5"
+                  : "#9ca3af"
+              }; padding: 4px 8px; border-radius: 4px; font-size: 12px; font-weight: 500;">
+                  ${entity.sentiment}
+                </span>
+              </div>
+              <div style="font-size: 13px; color: #9ca3af; margin-bottom: 10px;">
+                ${entity.role}
+              </div>
+              <div style="font-size: 14px; color: #c7c8cc; margin-bottom: 12px;">
+                ${entity.recentHighlight}
+              </div>
+              <div style="font-size: 13px; color: #6b7280;">
+                ${entity.mentionCount} mentions
+                ${
+                  entity.mentionTrend !== 0
+                    ? `
+                  <span style="color: ${
+                    entity.mentionTrend > 0 ? "#22c55e" : "#ef4444"
+                  };">
+                    ${entity.mentionTrend > 0 ? "↑" : "↓"} ${Math.abs(
+                        entity.mentionTrend
+                      )}
+                  </span>
+                `
+                    : ""
+                }
+              </div>
+            </div>
+          `
+            )
+            .join("")}
+        </div>
+      </div>
+      
+      <!-- Timeline Section -->
+      <div style="margin-bottom: 32px;">
+        <h3 style="font-size: 18px; font-weight: 600; margin-bottom: 16px; color: #ffffff;">
+          Event Timeline (${timeline.length} events)
+        </h3>
+        <div style="position: relative; padding-left: 32px;">
+          <div style="position: absolute; left: 7px; top: 0; bottom: 0; width: 2px; background: #2d2e33;"></div>
+          ${timeline
+            .map(
+              (event, index) => `
+            <div style="position: relative; margin-bottom: 24px; ${
+              index === timeline.length - 1 ? "margin-bottom: 0;" : ""
+            }">
+              <div style="position: absolute; left: -28px; top: 4px; width: 12px; height: 12px; border-radius: 50%; background: #3b82f6; border: 2px solid #1a1b1f;"></div>
+              <div style="background: #24252a; border: 1px solid #2d2e33; border-radius: 8px; padding: 16px;">
+                <div style="display: flex; justify-content: space-between; align-items: start; margin-bottom: 8px;">
+                  <div style="font-size: 14px; color: #c7c8cc;">
+                    ${new Date(event.timestamp).toLocaleDateString("en-US", {
+                      month: "short",
+                      day: "numeric",
+                      year: "numeric",
+                    })}
+                  </div>
+                  <span style="background: #3b82f6; color: #ffffff; padding: 4px 8px; border-radius: 4px; font-size: 12px; font-weight: 500;">
+                    ${event.source}
+                  </span>
+                </div>
+                <div style="font-size: 14px; color: #ffffff; line-height: 1.5; margin-bottom: 8px;">
+                  <strong>${event.title || ""}</strong>
+                </div>
+                <div style="font-size: 14px; color: #c7c8cc; line-height: 1.5;">
+                  ${event.content}
+                </div>
+                ${
+                  event.engagement
+                    ? `
+                  <div style="font-size: 13px; color: #6b7280; margin-top: 10px;">
+                    💬 ${event.engagement.toLocaleString()} engagements
+                  </div>
+                `
+                    : ""
+                }
+              </div>
+            </div>
+          `
+            )
+            .join("")}
+        </div>
+      </div>
+      
+      <!-- AI Summary Section -->
+      <div style="background: #24252a; border: 1px solid #2d2e33; border-radius: 8px; padding: 20px;">
+        <h3 style="font-size: 18px; font-weight: 600; margin-bottom: 16px; color: #ffffff;">
+          AI Summary
+        </h3>
+        <div style="font-size: 14px; color: #ffffff; line-height: 1.6; margin-bottom: 16px;">
+          ${summary.inference || summary.headline || "No summary available"}
+        </div>
+        ${
+          summary.caveats && summary.caveats.length > 0
+            ? `
+          <div style="margin-bottom: 16px;">
+            <div style="font-weight: 600; font-size: 14px; margin-bottom: 8px; color: #ffffff;">
+              Important Caveats:
+            </div>
+            <ul style="margin: 0; padding-left: 24px; font-size: 14px; color: #c7c8cc;">
+              ${summary.caveats
+                .map(
+                  (caveat) => `
+                <li style="margin-bottom: 4px;">${caveat}</li>
+              `
+                )
+                .join("")}
+            </ul>
+          </div>
+        `
+            : ""
+        }
+        <div style="margin-top: 16px; padding-top: 16px; border-top: 1px solid #2d2e33; display: flex; gap: 12px; align-items: center;">
+          <span style="font-size: 14px; color: #c7c8cc;">
+            Confidence: <span style="font-weight: 600; color: #3b82f6;">${
+              summary.confidence || "Unknown"
+            }</span>
+          </span>
+        </div>
+      </div>
+    </div>
+  `;
+}
+
+// Add Summarize button for analysis
+function addTestButton() {
+  const button = document.createElement("button");
+  button.id = "polymarket-test-inject-button";
+  button.textContent = "Summarize";
+  button.style.cssText = `
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    z-index: 10000;
+    background: #3b82f6;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    box-shadow: 0 4px 12px rgba(59, 130, 246, 0.3);
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  `;
+
+  button.addEventListener("mouseover", () => {
+    button.style.background = "#2563eb";
+  });
+
+  button.addEventListener("mouseout", () => {
+    button.style.background = "#3b82f6";
+  });
+
+  button.addEventListener("click", async () => {
+    console.log("[Summarize Button] Starting analysis...");
+    button.textContent = "Analyzing...";
+    button.disabled = true;
+
+    try {
+      // Get current page URL
+      const marketUrl = window.location.href;
+      console.log("[Summarize Button] Market URL:", marketUrl);
+
+      // Call Flask /api/analyze endpoint to generate fresh analysis
+      const analyzeResponse = await fetch("http://localhost:5001/api/analyze", {
+        method: "POST",
+        headers: {
+          "Content-Type": "application/json",
+        },
+        body: JSON.stringify({ url: marketUrl }),
+      });
+
+      if (!analyzeResponse.ok) {
+        throw new Error(`Analysis failed: ${analyzeResponse.status}`);
+      }
+
+      const analyzeResult = await analyzeResponse.json();
+      console.log("[Summarize Button] Analysis complete:", analyzeResult);
+
+      // Fetch the generated data
+      const dataResponse = await fetch("http://localhost:5001/api/data");
+      const data = await dataResponse.json();
+      console.log("[Summarize Button] Data received:", data);
+
+      injectAnalysis(data);
+      button.textContent = "✓ Done!";
+
+      setTimeout(() => {
+        button.textContent = "Summarize";
+        button.disabled = false;
+      }, 2000);
+    } catch (error) {
+      console.error("[Summarize Button] Error:", error);
+      button.textContent = "✗ Error";
+      button.style.background = "#ef4444";
+
+      setTimeout(() => {
+        button.textContent = "Summarize";
+        button.style.background = "#3b82f6";
+        button.disabled = false;
+      }, 2000);
     }
   });
-})();
+
+  document.body.appendChild(button);
+  console.log("[ContentScript] Test button added");
+}
+
+// Add test button when page loads
+if (document.readyState === "loading") {
+  document.addEventListener("DOMContentLoaded", addTestButton);
+} else {
+  addTestButton();
+}
+
+console.log("[ContentScript] Setup complete");

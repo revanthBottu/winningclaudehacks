@@ -1,27 +1,37 @@
 {
   "event": {
-    "id": "event-super-bowl-champion-2026-731",
-    "question": "Super Bowl Champion 2026 731",
+    "id": "event-will-israel-allow-independent-journalists-into-gaza-by-december-31",
+    "question": "Will Israel Allow Independent Journalists Into Gaza By December 31",
     "category": "Trade & Legal",
     "resolutionDate": "2026-04-08",
-    "currentProbability": 65,
+    "currentProbability": 55,
     "probabilityChange24h": 0.0,
     "volume": 800000,
     "trend": [
-      62,
-      63,
-      64,
-      65,
-      66,
-      67,
-      68
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58
     ],
-    "lastUpdated": "2025-11-09T08:14:59.258217"
+    "lastUpdated": "2025-11-09T09:41:14.068887"
   },
   "entities": [
     {
       "id": "entity-1",
-      "name": "Comcast Corporation (CMCSA)",
+      "name": "New York Times Company (NYT)",
+      "role": "Publishing",
+      "mentionCount": 202,
+      "mentionTrend": 2,
+      "sentiment": "positive",
+      "sentimentScore": 0.0228,
+      "recentHighlight": "Stock price: $61.35 (+2.28%)"
+    },
+    {
+      "id": "entity-2",
+      "name": "Comcast (CMCSA)",
       "role": "Telecom Services",
       "mentionCount": 73,
       "mentionTrend": 0,
@@ -30,28 +40,8 @@
       "recentHighlight": "Stock price: $27.35 (+0.15%)"
     },
     {
-      "id": "entity-2",
-      "name": "Amazon.com Inc (AMZN)",
-      "role": "Internet Retail",
-      "mentionCount": 98,
-      "mentionTrend": 1,
-      "sentiment": "positive",
-      "sentimentScore": 0.0056,
-      "recentHighlight": "Stock price: $244.41 (+0.56%)"
-    },
-    {
       "id": "entity-3",
-      "name": "Roku Inc (ROKU)",
-      "role": "Entertainment",
-      "mentionCount": 209,
-      "mentionTrend": -2,
-      "sentiment": "negative",
-      "sentimentScore": -0.024,
-      "recentHighlight": "Stock price: $102.30 (-2.40%)"
-    },
-    {
-      "id": "entity-4",
-      "name": "@AdamSchefter",
+      "name": "@IlanBerman",
       "role": "Influential Voice",
       "mentionCount": 5,
       "mentionTrend": 5,
@@ -60,8 +50,8 @@
       "recentHighlight": "5 relevant tweets in last 14 days"
     },
     {
-      "id": "entity-5",
-      "name": "@RapSheet",
+      "id": "entity-4",
+      "name": "@AmbJohnBolton",
       "role": "Influential Voice",
       "mentionCount": 1,
       "mentionTrend": 0,
@@ -73,179 +63,166 @@
   "timeline": [
     {
       "id": "timeline-1",
-      "timestamp": "2025-11-09T08:14:59.258217",
+      "timestamp": "2025-11-09T09:41:14.068887",
       "type": "news",
-      "source": "Usatoday",
-      "title": "Super Bowl 60 odds: Eagles favored to win another championship in 2026",
-      "content": "The dust has settled on the 2024 NFL season, as the Philadelphia Eagles have been crowned league champions. The Eagles beat the Kansas City Chiefs 40-22 in Super Bowl 59 to cap off the NFL ...",
+      "source": "BBC",
+      "title": "UK backs call for Israel to allow foreign media into Gaza",
+      "content": "The UK is among 27 countries backing a statement calling for Israel to allow immediate independent foreign media access to Gaza. France, Germany, Australia, and Japan have also signed the text ...",
       "entityIds": [
         "entity-1"
       ],
       "engagement": null,
-      "url": "https://www.usatoday.com/story/sports/nfl/2025/02/09/super-bowl-60-odds-eagles-chiefs-ravens-2026/78345074007/"
+      "url": "https://www.bbc.com/news/articles/c05ed10zqj8o"
     },
     {
       "id": "timeline-2",
-      "timestamp": "2025-11-09T08:14:59.258217",
+      "timestamp": "2025-11-09T09:41:14.068887",
       "type": "news",
-      "source": "Cbsnews",
-      "title": "Who has won the Super Bowl throughout history? Full list of winners ...",
-      "content": "Here is the full list of every Super Bowl winner by year in NFL history, including the winners of the most recent games in 2025 and 2024.",
+      "source": "Fox News",
+      "title": "AFP 'concerned' for Gaza journalists facing starvation amid conflict ...",
+      "content": "AFP and major news outlets expressed concern for journalists in Gaza facing starvation, urging Israeli authorities to allow movement and ensure food supplies reach the region.",
       "entityIds": [
         "entity-1"
       ],
       "engagement": null,
-      "url": "https://www.cbsnews.com/news/super-bowl-winners-list-history/"
+      "url": "https://www.foxnews.com/media/afp-news-desperately-concerned-journalists-gaza-urge-israeli-authorities-help"
     },
     {
       "id": "timeline-3",
-      "timestamp": "2025-11-09T08:14:59.258217",
+      "timestamp": "2025-11-09T09:41:14.068887",
       "type": "news",
-      "source": "Usatoday",
-      "title": "Who will win Super Bowl 60? Way too early NFL predictions for 2026",
-      "content": "Super Bowl 60 may be a year away, but it's never too early for NFL fans to look at who might win the championship battle.",
+      "source": "BBC",
+      "title": "BBC and news agencies launch film calling on Israel to allow foreign ...",
+      "content": "The BBC and three international news agencies have released a short film calling on Israel to allow foreign journalists into Gaza. The film, launched by the corporation with Agence France-Presse ...",
       "entityIds": [
         "entity-1"
       ],
       "engagement": null,
-      "url": "https://www.usatoday.com/story/sports/nfl/2025/02/09/super-bowl-60-nfl-predictions-2026/78297576007/"
+      "url": "https://www.bbc.com/news/articles/c8d7yrp80m8o"
     },
     {
       "id": "timeline-4",
-      "timestamp": "2025-11-09T08:14:59.258217",
+      "timestamp": "2025-11-09T09:41:14.068887",
       "type": "news",
-      "source": "Usatoday",
-      "title": "When is Super Bowl 60? Date, time for 2026 NFL championship",
-      "content": "The 2025 NFL schedule is available, and plenty of football fans will be looking ahead to Super Bowl 60 because of it.",
+      "source": "Washington Post",
+      "title": "Israel needs to let journalists freely report the news in Gaza",
+      "content": "International reporting teams have been barred from entering Gaza without an escort from the Israel Defense Forces. This restriction must end.",
       "entityIds": [
         "entity-1"
       ],
       "engagement": null,
-      "url": "https://www.usatoday.com/story/sports/nfl/2025/05/14/super-bowl-60-date-time-tv-channel/83633192007/"
-    },
-    {
-      "id": "timeline-5",
-      "timestamp": "2025-11-09T08:14:59.258217",
-      "type": "news",
-      "source": "Usatoday",
-      "title": "Super Bowl winners list: Every single NFL champion since Super Bowl 1",
-      "content": "Super Bowl 59 is set to crown the champion for the 2024 NFL season. Here's a look at the teams that won the previous 58.",
-      "entityIds": [
-        "entity-1"
-      ],
-      "engagement": null,
-      "url": "https://www.usatoday.com/story/sports/nfl/super-bowl/2025/01/27/super-bowl-winners-list-every-nfl-champion/77950605007/"
-    },
-    {
-      "id": "timeline-10",
-      "timestamp": "2025-11-09T08:14:59.258217",
-      "type": "reddit_search",
-      "source": "Reddit Search Suggestion #1",
-      "title": "Search: \"Super Bowl 2026 predictions favorites\"",
-      "content": "Targets early speculation and fan predictions about potential Super Bowl winners Suggested subreddits: r/nfl, r/sports, r/fantasyfootball",
-      "entityIds": [],
-      "engagement": null,
-      "url": "https://www.reddit.com/search?q=Super+Bowl+2026+predictions+favorites"
-    },
-    {
-      "id": "timeline-11",
-      "timestamp": "2025-11-09T08:14:59.258217",
-      "type": "reddit_search",
-      "source": "Reddit Search Suggestion #2",
-      "title": "Search: \"NFL championship contenders 2026 season\"",
-      "content": "Captures broader discussions about top teams likely to compete for the championship Suggested subreddits: r/nfl, r/sports",
-      "entityIds": [],
-      "engagement": null,
-      "url": "https://www.reddit.com/search?q=NFL+championship+contenders+2026+season"
-    },
-    {
-      "id": "timeline-12",
-      "timestamp": "2025-11-09T08:14:59.258217",
-      "type": "reddit_search",
-      "source": "Reddit Search Suggestion #3",
-      "title": "Search: \"Future Super Bowl odds team rankings\"",
-      "content": "Finds discussions about betting odds and team performance projections Suggested subreddits: r/sportsbetting, r/nfl, r/sports",
-      "entityIds": [],
-      "engagement": null,
-      "url": "https://www.reddit.com/search?q=Future+Super+Bowl+odds+team+rankings"
-    },
-    {
-      "id": "timeline-13",
-      "timestamp": "2025-11-09T08:14:59.258217",
-      "type": "reddit_search",
-      "source": "Reddit Search Suggestion #4",
-      "title": "Search: \"NFL team rebuilding 2026 Super Bowl chances\"",
-      "content": "Explores team development and potential dark horse candidates for the championship Suggested subreddits: r/nfl, r/sports",
-      "entityIds": [],
-      "engagement": null,
-      "url": "https://www.reddit.com/search?q=NFL+team+rebuilding+2026+Super+Bowl+chances"
+      "url": "https://www.washingtonpost.com/opinions/2024/01/25/israel-gaza-news-reporters-access/"
     },
     {
       "id": "timeline-9",
-      "timestamp": "2025-11-09T04:17:00+00:00",
-      "type": "social",
-      "source": "Twitter/@RapSheet",
-      "title": "Tweet from @RapSheet",
-      "content": "#Seahawks WR Cooper Kupp, questionable with a hamstring and heel injury, has a better shot of playing this week than last week. It's still up in the air, but he's got a chance.",
-      "entityIds": [
-        "entity-5"
-      ],
-      "engagement": 41,
-      "url": "https://twitter.com/RapSheet"
+      "timestamp": "2025-11-09T09:41:14.068887",
+      "type": "reddit_search",
+      "source": "Reddit Search Suggestion #1",
+      "title": "Search: \"Gaza journalist access Israel media restrictions\"",
+      "content": "Captures discussions about media access and current restrictions in the conflict zone Suggested subreddits: r/worldnews, r/Israel, r/Palestine",
+      "entityIds": [],
+      "engagement": null,
+      "url": "https://www.reddit.com/search?q=Gaza+journalist+access+Israel+media+restrictions"
     },
     {
-      "id": "timeline-7",
-      "timestamp": "2025-11-09T01:59:11+00:00",
-      "type": "social",
-      "source": "Twitter/@AdamSchefter",
-      "title": "Tweet from @AdamSchefter",
-      "content": "Bears RB D’Andre Swift, listed as questionable for Sunday due a groin injury and personal reasons, is expected to play vs. the Giants, per source.",
-      "entityIds": [
-        "entity-4"
-      ],
-      "engagement": 128,
-      "url": "https://twitter.com/AdamSchefter"
+      "id": "timeline-10",
+      "timestamp": "2025-11-09T09:41:14.068887",
+      "type": "reddit_search",
+      "source": "Reddit Search Suggestion #2",
+      "title": "Search: \"Independent media entry Gaza war zone December 2023\"",
+      "content": "Targets specific timeframe and journalistic access challenges Suggested subreddits: r/news, r/geopolitics, r/mediabias",
+      "entityIds": [],
+      "engagement": null,
+      "url": "https://www.reddit.com/search?q=Independent+media+entry+Gaza+war+zone+December+2023"
     },
     {
-      "id": "timeline-8",
-      "timestamp": "2025-11-09T01:58:41+00:00",
-      "type": "social",
-      "source": "Twitter/@AdamSchefter",
-      "title": "Tweet from @AdamSchefter",
-      "content": "Panthers WR Tetairoa McMillan, listed as questionable for Sunday due to a hamstring injury, is expected to play vs. the Saints, per source.",
-      "entityIds": [
-        "entity-4"
-      ],
-      "engagement": 127,
-      "url": "https://twitter.com/AdamSchefter"
+      "id": "timeline-11",
+      "timestamp": "2025-11-09T09:41:14.068887",
+      "type": "reddit_search",
+      "source": "Reddit Search Suggestion #3",
+      "title": "Search: \"Israel press freedom Gaza conflict reporting\"",
+      "content": "Focuses on broader press freedom issues and reporting challenges Suggested subreddits: r/journalism, r/media, r/worldpolitics",
+      "entityIds": [],
+      "engagement": null,
+      "url": "https://www.reddit.com/search?q=Israel+press+freedom+Gaza+conflict+reporting"
+    },
+    {
+      "id": "timeline-12",
+      "timestamp": "2025-11-09T09:41:14.068887",
+      "type": "reddit_search",
+      "source": "Reddit Search Suggestion #4",
+      "title": "Search: \"Gaza humanitarian access international journalists\"",
+      "content": "Explores broader context of media and humanitarian access to conflict zones Suggested subreddits: r/humanitarian, r/warreports, r/internationalnews",
+      "entityIds": [],
+      "engagement": null,
+      "url": "https://www.reddit.com/search?q=Gaza+humanitarian+access+international+journalists"
     },
     {
       "id": "timeline-6",
-      "timestamp": "2025-11-08T21:48:24+00:00",
+      "timestamp": "2025-11-08T16:29:36+00:00",
       "type": "social",
-      "source": "Twitter/@AdamSchefter",
-      "title": "Tweet from @AdamSchefter",
-      "content": "The NFL sent a memo to all teams Friday, asking them to hold a moment of silence Sunday as part of the pre-game ceremonies in memory of the late Cowboys defensive end Marshawn Kneeland.\n\nThe moment of silence will be followed by a message r",
+      "source": "Twitter/@IlanBerman",
+      "title": "Tweet from @IlanBerman",
+      "content": "This. 10,000%",
+      "entityIds": [
+        "entity-3"
+      ],
+      "engagement": 1,
+      "url": "https://twitter.com/IlanBerman"
+    },
+    {
+      "id": "timeline-8",
+      "timestamp": "2025-11-08T13:55:40+00:00",
+      "type": "social",
+      "source": "Twitter/@AmbJohnBolton",
+      "title": "Tweet from @AmbJohnBolton",
+      "content": "Prime Minister Carney’s apology for the Ontario-paid tariff ad showed weakness and it was a mistake. For Canada, it’s imperative that they don’t take steps that can't be walked back after the Supreme Court’s ruling on Trump’s tariffs.\n\nhttp",
       "entityIds": [
         "entity-4"
       ],
-      "engagement": 2064,
-      "url": "https://twitter.com/AdamSchefter"
+      "engagement": 151,
+      "url": "https://twitter.com/AmbJohnBolton"
+    },
+    {
+      "id": "timeline-5",
+      "timestamp": "2025-11-03T11:06:55+00:00",
+      "type": "social",
+      "source": "Twitter/@IlanBerman",
+      "title": "Tweet from @IlanBerman",
+      "content": "RT @PostOpinions: \"If the Trump administration wants to remain competitive on the world stage, it will need to start thinking,\" @ilanberman…",
+      "entityIds": [
+        "entity-3"
+      ],
+      "engagement": 2,
+      "url": "https://twitter.com/IlanBerman"
+    },
+    {
+      "id": "timeline-7",
+      "timestamp": "2025-11-01T18:08:16+00:00",
+      "type": "social",
+      "source": "Twitter/@IlanBerman",
+      "title": "Tweet from @IlanBerman",
+      "content": "This. Precisely.",
+      "entityIds": [
+        "entity-3"
+      ],
+      "engagement": 1,
+      "url": "https://twitter.com/IlanBerman"
     }
   ],
   "summary": {
-    "eventId": "event-super-bowl-champion-2026-731",
-    "headline": "Super Bowl Champion 2026 731",
-    "marketSnapshot": "The Super Bowl 2026 prediction market shows early momentum with 6 relevant tweets, 5 articles, and 3 stock analyses indicating significant interest in the upcoming championship. Preliminary discussions are centering around team favorites and potential outcomes for Super Bowl 60.",
-    "keyFiguresNarrative": "Key media voices like @AdamSchefter and @RapSheet are tracking player injuries and team dynamics that could impact championship prospects. The Philadelphia Eagles emerge as early favorites, with media outlets already speculating about their championship potential.",
-    "newsNarrative": "USA Today has published multiple deep-dive articles exploring Super Bowl 60 predictions, including early odds analysis and comprehensive team evaluations. The coverage suggests a complex landscape with multiple potential contenders for the 2026 championship.",
-    "inference": "Media and market signals suggest a competitive and unpredictable path to the 2026 Super Bowl, with streaming platforms like Amazon and traditional broadcasters positioning themselves to capitalize on the event. Stock movements in media and entertainment sectors indicate significant commercial interest in the upcoming championship.",
+    "eventId": "event-will-israel-allow-independent-journalists-into-gaza-by-december-31",
+    "headline": "Will Israel Allow Independent Journalists Into Gaza By December 31",
+    "marketSnapshot": "The prediction market for Israel allowing independent journalists into Gaza by December 31 has generated significant media attention, with 6 relevant tweets, 4 articles, and multiple stock market implications. Discussion centers on press freedom and humanitarian access during the ongoing conflict.",
+    "keyFiguresNarrative": "Key voices like @IlanBerman and @AmbJohnBolton have been peripherally engaged, with media organizations such as BBC, Fox News, and Washington Post actively tracking journalist access restrictions. The New York Times stock (NYT) shows a 2.28% positive movement, suggesting potential market optimism about independent reporting.",
+    "newsNarrative": "Multiple articles from BBC and Fox News highlight international pressure on Israel to permit foreign media entry into Gaza, with specific calls for journalist safety and comprehensive conflict reporting. The UK has explicitly backed demands for media access, indicating growing diplomatic momentum around the issue.",
+    "inference": "Current evidence suggests a moderate likelihood of Israel permitting independent journalists into Gaza by December 31, with diplomatic and media pressure building incrementally. The multi-source coverage indicates this is a fluid, actively negotiated scenario with potential for rapid shifts.",
     "confidence": "medium",
     "caveats": [
-      "Limited sample of current predictive data",
-      "Early speculation subject to significant change",
-      "Injury dynamics could dramatically shift team prospects"
+      "Limited tweet and article sample size",
+      "Geopolitical dynamics can change rapidly",
+      "Direct Israeli government response not fully captured"
     ],
-    "generatedAt": "2025-11-09T08:14:59.258217"
+    "generatedAt": "2025-11-09T09:41:14.068887"
   }
 }

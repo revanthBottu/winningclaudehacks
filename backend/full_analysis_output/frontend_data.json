@@ -1,47 +1,67 @@
 {
   "event": {
-    "id": "event-will-israel-allow-independent-journalists-into-gaza-by-december-31",
-    "question": "Will Israel Allow Independent Journalists Into Gaza By December 31",
+    "id": "event-nuclear-weapon-detonation-in-2025",
+    "question": "Nuclear Weapon Detonation In 2025",
     "category": "Trade & Legal",
     "resolutionDate": "2026-04-08",
-    "currentProbability": 55,
+    "currentProbability": 45,
     "probabilityChange24h": 0.0,
     "volume": 800000,
     "trend": [
-      52,
-      53,
-      54,
-      55,
-      56,
-      57,
-      58
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48
     ],
-    "lastUpdated": "2025-11-09T09:41:14.068887"
+    "lastUpdated": "2025-11-09T12:40:14.240753"
   },
   "entities": [
     {
       "id": "entity-1",
-      "name": "New York Times Company (NYT)",
-      "role": "Publishing",
-      "mentionCount": 202,
-      "mentionTrend": 2,
-      "sentiment": "positive",
-      "sentimentScore": 0.0228,
-      "recentHighlight": "Stock price: $61.35 (+2.28%)"
+      "name": "Lockheed Martin Corporation (LMT)",
+      "role": "Aerospace & Defense",
+      "mentionCount": 200,
+      "mentionTrend": -2,
+      "sentiment": "negative",
+      "sentimentScore": -0.0225,
+      "recentHighlight": "Stock price: $458.35 (-2.25%)"
     },
     {
       "id": "entity-2",
-      "name": "Comcast (CMCSA)",
-      "role": "Telecom Services",
-      "mentionCount": 73,
-      "mentionTrend": 0,
-      "sentiment": "neutral",
-      "sentimentScore": 0.0015,
-      "recentHighlight": "Stock price: $27.35 (+0.15%)"
+      "name": "Northrop Grumman Corporation (NOC)",
+      "role": "Aerospace & Defense",
+      "mentionCount": 100,
+      "mentionTrend": -1,
+      "sentiment": "negative",
+      "sentimentScore": -0.0059,
+      "recentHighlight": "Stock price: $568.61 (-0.59%)"
     },
     {
       "id": "entity-3",
-      "name": "@IlanBerman",
+      "name": "Boeing Company (BA)",
+      "role": "Aerospace & Defense",
+      "mentionCount": 122,
+      "mentionTrend": -1,
+      "sentiment": "negative",
+      "sentimentScore": -0.0096,
+      "recentHighlight": "Stock price: $194.61 (-0.96%)"
+    },
+    {
+      "id": "entity-4",
+      "name": "Raytheon Technologies Corporation (RTX)",
+      "role": "Aerospace & Defense",
+      "mentionCount": 129,
+      "mentionTrend": 1,
+      "sentiment": "positive",
+      "sentimentScore": 0.0107,
+      "recentHighlight": "Stock price: $176.97 (+1.07%)"
+    },
+    {
+      "id": "entity-5",
+      "name": "@elonmusk",
       "role": "Influential Voice",
       "mentionCount": 5,
       "mentionTrend": 5,
@@ -50,8 +70,8 @@
       "recentHighlight": "5 relevant tweets in last 14 days"
     },
     {
-      "id": "entity-4",
-      "name": "@AmbJohnBolton",
+      "id": "entity-6",
+      "name": "@SecBlinken",
       "role": "Influential Voice",
       "mentionCount": 1,
       "mentionTrend": 0,
@@ -63,166 +83,166 @@
   "timeline": [
     {
       "id": "timeline-1",
-      "timestamp": "2025-11-09T09:41:14.068887",
+      "timestamp": "2025-11-09T12:40:14.240753",
       "type": "news",
-      "source": "BBC",
-      "title": "UK backs call for Israel to allow foreign media into Gaza",
-      "content": "The UK is among 27 countries backing a statement calling for Israel to allow immediate independent foreign media access to Gaza. France, Germany, Australia, and Japan have also signed the text ...",
+      "source": "Associated Press",
+      "title": "Trump's testing plans for US nuclear weapons won't include explosions ...",
+      "content": "Energy Secretary Chris Wright says that new tests of the U.S. nuclear weapons system ordered up by President Donald Trump will not include nuclear explosions.",
       "entityIds": [
         "entity-1"
       ],
       "engagement": null,
-      "url": "https://www.bbc.com/news/articles/c05ed10zqj8o"
+      "url": "https://apnews.com/article/trump-nuclear-weapons-testing-explosions-wright-energy-a920fc10aff85243cb6895fad55b2839"
     },
     {
       "id": "timeline-2",
-      "timestamp": "2025-11-09T09:41:14.068887",
+      "timestamp": "2025-11-09T12:40:14.240753",
       "type": "news",
-      "source": "Fox News",
-      "title": "AFP 'concerned' for Gaza journalists facing starvation amid conflict ...",
-      "content": "AFP and major news outlets expressed concern for journalists in Gaza facing starvation, urging Israeli authorities to allow movement and ensure food supplies reach the region.",
+      "source": "Bloomberg",
+      "title": "Trump official signals no US nuclear test blasts planned for now",
+      "content": "US Energy Secretary Chris Wright said he expects US nuclear-weapons testing sought by President Donald Trump to stop short of actual warhead tests for now.",
       "entityIds": [
         "entity-1"
       ],
       "engagement": null,
-      "url": "https://www.foxnews.com/media/afp-news-desperately-concerned-journalists-gaza-urge-israeli-authorities-help"
+      "url": "https://www.bloomberg.com/news/articles/2025-11-02/trump-official-signals-no-us-nuclear-test-blasts-planned-for-now"
     },
     {
       "id": "timeline-3",
-      "timestamp": "2025-11-09T09:41:14.068887",
+      "timestamp": "2025-11-09T12:40:14.240753",
       "type": "news",
-      "source": "BBC",
-      "title": "BBC and news agencies launch film calling on Israel to allow foreign ...",
-      "content": "The BBC and three international news agencies have released a short film calling on Israel to allow foreign journalists into Gaza. The film, launched by the corporation with Agence France-Presse ...",
+      "source": "Usatoday",
+      "title": "Nuclear explosions won't be part of weapons testing, Chris Wright says",
+      "content": "Energy Secretary Chris Wright says President Donald Trump's call for immediate resumption of nuclear weapons tests will not include explosions.",
       "entityIds": [
         "entity-1"
       ],
       "engagement": null,
-      "url": "https://www.bbc.com/news/articles/c8d7yrp80m8o"
+      "url": "https://www.usatoday.com/story/news/politics/2025/11/03/nuclear-explosions-wont-be-part-of-weapons-testing-chris-wright-says/87068514007/"
     },
     {
       "id": "timeline-4",
-      "timestamp": "2025-11-09T09:41:14.068887",
+      "timestamp": "2025-11-09T12:40:14.240753",
       "type": "news",
       "source": "Washington Post",
-      "title": "Israel needs to let journalists freely report the news in Gaza",
-      "content": "International reporting teams have been barred from entering Gaza without an escort from the Israel Defense Forces. This restriction must end.",
+      "title": "Trump energy secretary says no nuclear explosions for now",
+      "content": "Trump energy secretary says no nuclear explosions for now After the president called for resuming nuclear testing \"immediately,\" the official said the administration is planning only system tests.",
       "entityIds": [
         "entity-1"
       ],
       "engagement": null,
-      "url": "https://www.washingtonpost.com/opinions/2024/01/25/israel-gaza-news-reporters-access/"
+      "url": "https://www.washingtonpost.com/politics/2025/11/02/nuclear-testing-trump-energy-secretary/"
     },
     {
       "id": "timeline-9",
-      "timestamp": "2025-11-09T09:41:14.068887",
+      "timestamp": "2025-11-09T12:40:14.240753",
       "type": "reddit_search",
       "source": "Reddit Search Suggestion #1",
-      "title": "Search: \"Gaza journalist access Israel media restrictions\"",
-      "content": "Captures discussions about media access and current restrictions in the conflict zone Suggested subreddits: r/worldnews, r/Israel, r/Palestine",
+      "title": "Search: \"nuclear conflict probability 2025\"",
+      "content": "Captures expert and informed speculation about potential nuclear escalation scenarios Suggested subreddits: r/geopolitics, r/worldnews, r/nuclear",
       "entityIds": [],
       "engagement": null,
-      "url": "https://www.reddit.com/search?q=Gaza+journalist+access+Israel+media+restrictions"
+      "url": "https://www.reddit.com/search?q=nuclear+conflict+probability+2025"
     },
     {
       "id": "timeline-10",
-      "timestamp": "2025-11-09T09:41:14.068887",
+      "timestamp": "2025-11-09T12:40:14.240753",
       "type": "reddit_search",
       "source": "Reddit Search Suggestion #2",
-      "title": "Search: \"Independent media entry Gaza war zone December 2023\"",
-      "content": "Targets specific timeframe and journalistic access challenges Suggested subreddits: r/news, r/geopolitics, r/mediabias",
+      "title": "Search: \"russia ukraine nuclear threat timeline\"",
+      "content": "Focuses on current geopolitical tensions most likely to trigger potential nuclear event Suggested subreddits: r/politics, r/worldnews, r/ukraine",
       "entityIds": [],
       "engagement": null,
-      "url": "https://www.reddit.com/search?q=Independent+media+entry+Gaza+war+zone+December+2023"
+      "url": "https://www.reddit.com/search?q=russia+ukraine+nuclear+threat+timeline"
     },
     {
       "id": "timeline-11",
-      "timestamp": "2025-11-09T09:41:14.068887",
+      "timestamp": "2025-11-09T12:40:14.240753",
       "type": "reddit_search",
       "source": "Reddit Search Suggestion #3",
-      "title": "Search: \"Israel press freedom Gaza conflict reporting\"",
-      "content": "Focuses on broader press freedom issues and reporting challenges Suggested subreddits: r/journalism, r/media, r/worldpolitics",
+      "title": "Search: \"likelihood of nuclear weapon use in next two years\"",
+      "content": "Targets analytical discussions about strategic nuclear risk assessment Suggested subreddits: r/geopolitics, r/international_relations, r/security",
       "entityIds": [],
       "engagement": null,
-      "url": "https://www.reddit.com/search?q=Israel+press+freedom+Gaza+conflict+reporting"
+      "url": "https://www.reddit.com/search?q=likelihood+of+nuclear+weapon+use+in+next+two+years"
     },
     {
       "id": "timeline-12",
-      "timestamp": "2025-11-09T09:41:14.068887",
+      "timestamp": "2025-11-09T12:40:14.240753",
       "type": "reddit_search",
       "source": "Reddit Search Suggestion #4",
-      "title": "Search: \"Gaza humanitarian access international journalists\"",
-      "content": "Explores broader context of media and humanitarian access to conflict zones Suggested subreddits: r/humanitarian, r/warreports, r/internationalnews",
+      "title": "Search: \"global nuclear conflict risk assessment 2024-2025\"",
+      "content": "Captures broader strategic discussions about potential nuclear escalation risks Suggested subreddits: r/futurology, r/geopolitics, r/worldnews",
       "entityIds": [],
       "engagement": null,
-      "url": "https://www.reddit.com/search?q=Gaza+humanitarian+access+international+journalists"
+      "url": "https://www.reddit.com/search?q=global+nuclear+conflict+risk+assessment+2024-2025"
     },
     {
       "id": "timeline-6",
-      "timestamp": "2025-11-08T16:29:36+00:00",
+      "timestamp": "2025-11-09T06:39:21+00:00",
       "type": "social",
-      "source": "Twitter/@IlanBerman",
-      "title": "Tweet from @IlanBerman",
-      "content": "This. 10,000%",
+      "source": "Twitter/@elonmusk",
+      "title": "Tweet from @elonmusk",
+      "content": "RT @jasondebolt: Moral outrage is, more often than not, envy and jealousy in disguise, especially when directed at successful people. Nobod…",
       "entityIds": [
-        "entity-3"
+        "entity-5"
       ],
-      "engagement": 1,
-      "url": "https://twitter.com/IlanBerman"
-    },
-    {
-      "id": "timeline-8",
-      "timestamp": "2025-11-08T13:55:40+00:00",
-      "type": "social",
-      "source": "Twitter/@AmbJohnBolton",
-      "title": "Tweet from @AmbJohnBolton",
-      "content": "Prime Minister Carney’s apology for the Ontario-paid tariff ad showed weakness and it was a mistake. For Canada, it’s imperative that they don’t take steps that can't be walked back after the Supreme Court’s ruling on Trump’s tariffs.\n\nhttp",
-      "entityIds": [
-        "entity-4"
-      ],
-      "engagement": 151,
-      "url": "https://twitter.com/AmbJohnBolton"
+      "engagement": 691,
+      "url": "https://twitter.com/elonmusk"
     },
     {
       "id": "timeline-5",
-      "timestamp": "2025-11-03T11:06:55+00:00",
+      "timestamp": "2025-11-09T06:13:16+00:00",
       "type": "social",
-      "source": "Twitter/@IlanBerman",
-      "title": "Tweet from @IlanBerman",
-      "content": "RT @PostOpinions: \"If the Trump administration wants to remain competitive on the world stage, it will need to start thinking,\" @ilanberman…",
+      "source": "Twitter/@elonmusk",
+      "title": "Tweet from @elonmusk",
+      "content": "It sure is a tall order 😂\n\nAnyone can buy Tesla stock right now and come along for the ride. \n\nThere will inevitably be some bumps along the way, but, with a truly immense amount of work, I think these goals can be accomplished.",
       "entityIds": [
-        "entity-3"
+        "entity-5"
       ],
-      "engagement": 2,
-      "url": "https://twitter.com/IlanBerman"
+      "engagement": 3554,
+      "url": "https://twitter.com/elonmusk"
     },
     {
       "id": "timeline-7",
-      "timestamp": "2025-11-01T18:08:16+00:00",
+      "timestamp": "2025-11-09T05:58:58+00:00",
       "type": "social",
-      "source": "Twitter/@IlanBerman",
-      "title": "Tweet from @IlanBerman",
-      "content": "This. Precisely.",
+      "source": "Twitter/@elonmusk",
+      "title": "Tweet from @elonmusk",
+      "content": "RT @cb_doge: Download @Grok\n\nIt's a good app. https://t.co/8hA7oFfWMC",
       "entityIds": [
-        "entity-3"
+        "entity-5"
       ],
-      "engagement": 1,
-      "url": "https://twitter.com/IlanBerman"
+      "engagement": 581,
+      "url": "https://twitter.com/elonmusk"
+    },
+    {
+      "id": "timeline-8",
+      "timestamp": "2025-01-16T23:29:01+00:00",
+      "type": "social",
+      "source": "Twitter/@SecBlinken",
+      "title": "Tweet from @SecBlinken",
+      "content": "After 15 months of conflict, we have brokered a deal based on the plan @POTUS proposed in May that will bring hostages home, stop the fighting, surge humanitarian aid to the people of Gaza, and create space to forge a permanent ceasefire. h",
+      "entityIds": [
+        "entity-6"
+      ],
+      "engagement": 522,
+      "url": "https://twitter.com/SecBlinken"
     }
   ],
   "summary": {
-    "eventId": "event-will-israel-allow-independent-journalists-into-gaza-by-december-31",
-    "headline": "Will Israel Allow Independent Journalists Into Gaza By December 31",
-    "marketSnapshot": "The prediction market for Israel allowing independent journalists into Gaza by December 31 has generated significant media attention, with 6 relevant tweets, 4 articles, and multiple stock market implications. Discussion centers on press freedom and humanitarian access during the ongoing conflict.",
-    "keyFiguresNarrative": "Key voices like @IlanBerman and @AmbJohnBolton have been peripherally engaged, with media organizations such as BBC, Fox News, and Washington Post actively tracking journalist access restrictions. The New York Times stock (NYT) shows a 2.28% positive movement, suggesting potential market optimism about independent reporting.",
-    "newsNarrative": "Multiple articles from BBC and Fox News highlight international pressure on Israel to permit foreign media entry into Gaza, with specific calls for journalist safety and comprehensive conflict reporting. The UK has explicitly backed demands for media access, indicating growing diplomatic momentum around the issue.",
-    "inference": "Current evidence suggests a moderate likelihood of Israel permitting independent journalists into Gaza by December 31, with diplomatic and media pressure building incrementally. The multi-source coverage indicates this is a fluid, actively negotiated scenario with potential for rapid shifts.",
+    "eventId": "event-nuclear-weapon-detonation-in-2025",
+    "headline": "Nuclear Weapon Detonation In 2025",
+    "marketSnapshot": "The 'Nuclear Weapon Detonation in 2025' prediction market shows limited but focused discussion across 6 tweets, 4 articles, and 4 defense stock analyses. Market signals suggest heightened geopolitical tension but no immediate nuclear escalation risk.",
+    "keyFiguresNarrative": "Key influencers like Secretary Blinken and Elon Musk are monitoring global tensions, with defense contractors like Lockheed Martin (LMT at $458.35) and Northrop Grumman (NOC at $568.61) potentially positioned to respond to strategic shifts.",
+    "newsNarrative": "Four major news outlets including Associated Press and Washington Post have published articles suggesting no imminent nuclear testing plans, with coverage emphasizing diplomatic restraint and strategic caution around potential nuclear scenarios.",
+    "inference": "Current market indicators suggest a low probability of nuclear weapon detonation in 2025, with geopolitical discussions focused more on prevention and diplomatic resolution than active conflict escalation.",
     "confidence": "medium",
     "caveats": [
       "Limited tweet and article sample size",
       "Geopolitical dynamics can change rapidly",
-      "Direct Israeli government response not fully captured"
+      "Predictive models have inherent uncertainty"
     ],
-    "generatedAt": "2025-11-09T09:41:14.068887"
+    "generatedAt": "2025-11-09T12:40:14.240753"
   }
 }

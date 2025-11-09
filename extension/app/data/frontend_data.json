@@ -1,57 +1,67 @@
 {
   "event": {
-    "id": "event-first-enacted-funding-bill-include-aca-premium-subsidy-extension",
-    "question": "First Enacted Funding Bill Include Aca Premium Subsidy Extension",
+    "id": "event-nuclear-weapon-detonation-in-2025",
+    "question": "Nuclear Weapon Detonation In 2025",
     "category": "Trade & Legal",
     "resolutionDate": "2026-04-08",
-    "currentProbability": 65,
+    "currentProbability": 45,
     "probabilityChange24h": 0.0,
     "volume": 800000,
     "trend": [
-      62,
-      63,
-      64,
-      65,
-      66,
-      67,
-      68
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48
     ],
-    "lastUpdated": "2025-11-09T09:26:42.464476"
+    "lastUpdated": "2025-11-09T12:40:14.240753"
   },
   "entities": [
     {
       "id": "entity-1",
-      "name": "UnitedHealth Group (UNH)",
-      "role": "Healthcare Plans",
-      "mentionCount": 114,
-      "mentionTrend": 1,
-      "sentiment": "positive",
-      "sentimentScore": 0.0082,
-      "recentHighlight": "Stock price: $324.21 (+0.82%)"
+      "name": "Lockheed Martin Corporation (LMT)",
+      "role": "Aerospace & Defense",
+      "mentionCount": 200,
+      "mentionTrend": -2,
+      "sentiment": "negative",
+      "sentimentScore": -0.0225,
+      "recentHighlight": "Stock price: $458.35 (-2.25%)"
     },
     {
       "id": "entity-2",
-      "name": "CVS Health (CVS)",
-      "role": "Healthcare Plans",
-      "mentionCount": 90,
-      "mentionTrend": 0,
-      "sentiment": "neutral",
-      "sentimentScore": 0.0042,
-      "recentHighlight": "Stock price: $78.99 (+0.42%)"
+      "name": "Northrop Grumman Corporation (NOC)",
+      "role": "Aerospace & Defense",
+      "mentionCount": 100,
+      "mentionTrend": -1,
+      "sentiment": "negative",
+      "sentimentScore": -0.0059,
+      "recentHighlight": "Stock price: $568.61 (-0.59%)"
     },
     {
       "id": "entity-3",
-      "name": "Humana Inc (HUM)",
-      "role": "Healthcare Plans",
-      "mentionCount": 87,
-      "mentionTrend": 0,
-      "sentiment": "neutral",
-      "sentimentScore": 0.0037,
-      "recentHighlight": "Stock price: $252.04 (+0.37%)"
+      "name": "Boeing Company (BA)",
+      "role": "Aerospace & Defense",
+      "mentionCount": 122,
+      "mentionTrend": -1,
+      "sentiment": "negative",
+      "sentimentScore": -0.0096,
+      "recentHighlight": "Stock price: $194.61 (-0.96%)"
     },
     {
       "id": "entity-4",
-      "name": "@CenterOnBudget",
+      "name": "Raytheon Technologies Corporation (RTX)",
+      "role": "Aerospace & Defense",
+      "mentionCount": 129,
+      "mentionTrend": 1,
+      "sentiment": "positive",
+      "sentimentScore": 0.0107,
+      "recentHighlight": "Stock price: $176.97 (+1.07%)"
+    },
+    {
+      "id": "entity-5",
+      "name": "@elonmusk",
       "role": "Influential Voice",
       "mentionCount": 5,
       "mentionTrend": 5,
@@ -60,8 +70,8 @@
       "recentHighlight": "5 relevant tweets in last 14 days"
     },
     {
-      "id": "entity-5",
-      "name": "@larry_levitt",
+      "id": "entity-6",
+      "name": "@SecBlinken",
       "role": "Influential Voice",
       "mentionCount": 1,
       "mentionTrend": 0,
@@ -73,179 +83,166 @@
   "timeline": [
     {
       "id": "timeline-1",
-      "timestamp": "2025-11-09T09:26:42.464476",
+      "timestamp": "2025-11-09T12:40:14.240753",
       "type": "news",
-      "source": "Fox News",
-      "title": "Conservative groups blast Biden's 'inflationary' ObamaCare subsidies ...",
-      "content": "The government shutdown enters its second week as Democrats demand an extension of enhanced ObamaCare subsidies set to expire in 2025, while conservatives oppose the measure.",
+      "source": "Associated Press",
+      "title": "Trump's testing plans for US nuclear weapons won't include explosions ...",
+      "content": "Energy Secretary Chris Wright says that new tests of the U.S. nuclear weapons system ordered up by President Donald Trump will not include nuclear explosions.",
       "entityIds": [
         "entity-1"
       ],
       "engagement": null,
-      "url": "https://www.foxnews.com/politics/obamacare-subsidies-center-dem-shutdown-fight-fuel-healthcare-cost-inflation-conservatives-say"
+      "url": "https://apnews.com/article/trump-nuclear-weapons-testing-explosions-wright-energy-a920fc10aff85243cb6895fad55b2839"
     },
     {
       "id": "timeline-2",
-      "timestamp": "2025-11-09T09:26:42.464476",
+      "timestamp": "2025-11-09T12:40:14.240753",
       "type": "news",
-      "source": "CNN",
-      "title": "Who will get hit hardest by ACA premium increases in four charts",
-      "content": "See how much more Americans will have to pay for health insurance on the ACA marketplaces in the absence of the enhanced tax credits at the center of the shutdown.",
+      "source": "Bloomberg",
+      "title": "Trump official signals no US nuclear test blasts planned for now",
+      "content": "US Energy Secretary Chris Wright said he expects US nuclear-weapons testing sought by President Donald Trump to stop short of actual warhead tests for now.",
       "entityIds": [
         "entity-1"
       ],
       "engagement": null,
-      "url": "https://www.cnn.com/2025/11/07/politics/aca-premium-increases-subsidies-charts-vis"
+      "url": "https://www.bloomberg.com/news/articles/2025-11-02/trump-official-signals-no-us-nuclear-test-blasts-planned-for-now"
     },
     {
       "id": "timeline-3",
-      "timestamp": "2025-11-09T09:26:42.464476",
+      "timestamp": "2025-11-09T12:40:14.240753",
       "type": "news",
       "source": "Usatoday",
-      "title": "Republicans must let ACA Obamacare subsidies expire | Opinion",
-      "content": "Republicans must let Obamacare subsidies expire, even if it costs them | Opinion If Republicans won't let these subsidies expire now, when it is most politically convenient for them to do so, they ...",
+      "title": "Nuclear explosions won't be part of weapons testing, Chris Wright says",
+      "content": "Energy Secretary Chris Wright says President Donald Trump's call for immediate resumption of nuclear weapons tests will not include explosions.",
       "entityIds": [
         "entity-1"
       ],
       "engagement": null,
-      "url": "https://www.usatoday.com/story/opinion/columnists/2025/10/21/government-shutdown-republicans-aca-obamacare-subsidies/86800319007/"
+      "url": "https://www.usatoday.com/story/news/politics/2025/11/03/nuclear-explosions-wont-be-part-of-weapons-testing-chris-wright-says/87068514007/"
     },
     {
       "id": "timeline-4",
-      "timestamp": "2025-11-09T09:26:42.464476",
+      "timestamp": "2025-11-09T12:40:14.240753",
       "type": "news",
-      "source": "Abcnews.Go",
-      "title": "How Affordable Care Act subsidies became a sticking point in the ...",
-      "content": "As the federal government shutdown enters its tenth day, one major health care issue has continued to be a sticking point: insurance subsidies. The Affordable Care Act (ACA) subsidies, or premium ...",
+      "source": "Washington Post",
+      "title": "Trump energy secretary says no nuclear explosions for now",
+      "content": "Trump energy secretary says no nuclear explosions for now After the president called for resuming nuclear testing \"immediately,\" the official said the administration is planning only system tests.",
       "entityIds": [
         "entity-1"
       ],
       "engagement": null,
-      "url": "https://abcnews.go.com/Health/affordable-care-act-subsidies-sticking-point-government-shutdown/story?id=126322841"
-    },
-    {
-      "id": "timeline-5",
-      "timestamp": "2025-11-09T09:26:42.464476",
-      "type": "news",
-      "source": "Cbsnews",
-      "title": "ACA tax credits for 22 million are at the center of the shutdown drama",
-      "content": "Known as the enhanced premium tax credit, the subsidy has been used by millions of low- and middle-class households since it was authorized under the American Rescue Plan Act in 2021.",
-      "entityIds": [
-        "entity-1"
-      ],
-      "engagement": null,
-      "url": "https://www.cbsnews.com/news/government-shutdown-affordable-care-act-enhanced-premium-tax-credit/"
-    },
-    {
-      "id": "timeline-10",
-      "timestamp": "2025-11-09T09:26:42.464476",
-      "type": "reddit_search",
-      "source": "Reddit Search Suggestion #1",
-      "title": "Search: \"ACA premium subsidy extension funding bill 2024\"",
-      "content": "Directly targets legislative discussion about ACA premium subsidies and recent funding efforts Suggested subreddits: r/politics, r/healthcare, r/insurance",
-      "entityIds": [],
-      "engagement": null,
-      "url": "https://www.reddit.com/search?q=ACA+premium+subsidy+extension+funding+bill+2024"
-    },
-    {
-      "id": "timeline-11",
-      "timestamp": "2025-11-09T09:26:42.464476",
-      "type": "reddit_search",
-      "source": "Reddit Search Suggestion #2",
-      "title": "Search: \"Affordable Care Act subsidy renewal congressional budget\"",
-      "content": "Captures broader policy discussions about healthcare funding and ACA sustainability Suggested subreddits: r/politics, r/news, r/economy",
-      "entityIds": [],
-      "engagement": null,
-      "url": "https://www.reddit.com/search?q=Affordable+Care+Act+subsidy+renewal+congressional+budget"
-    },
-    {
-      "id": "timeline-12",
-      "timestamp": "2025-11-09T09:26:42.464476",
-      "type": "reddit_search",
-      "source": "Reddit Search Suggestion #3",
-      "title": "Search: \"Biden healthcare subsidy extension legislation\"",
-      "content": "Focuses on current administration's efforts to maintain ACA premium support Suggested subreddits: r/politics, r/healthcare, r/democrats",
-      "entityIds": [],
-      "engagement": null,
-      "url": "https://www.reddit.com/search?q=Biden+healthcare+subsidy+extension+legislation"
-    },
-    {
-      "id": "timeline-13",
-      "timestamp": "2025-11-09T09:26:42.464476",
-      "type": "reddit_search",
-      "source": "Reddit Search Suggestion #4",
-      "title": "Search: \"Healthcare cost relief congressional funding bill\"",
-      "content": "Targets discussions about potential financial relief through healthcare legislation Suggested subreddits: r/personalfinance, r/politics, r/healthcare",
-      "entityIds": [],
-      "engagement": null,
-      "url": "https://www.reddit.com/search?q=Healthcare+cost+relief+congressional+funding+bill"
+      "url": "https://www.washingtonpost.com/politics/2025/11/02/nuclear-testing-trump-energy-secretary/"
     },
     {
       "id": "timeline-9",
-      "timestamp": "2025-11-09T02:36:40+00:00",
-      "type": "social",
-      "source": "Twitter/@larry_levitt",
-      "title": "Tweet from @larry_levitt",
-      "content": "RT @DrewAltman: Trump has now called for replacing the ACA (again) so people can buy skimpier  policies from insurance companies (again)??…",
-      "entityIds": [
-        "entity-5"
-      ],
-      "engagement": 7,
-      "url": "https://twitter.com/larry_levitt"
+      "timestamp": "2025-11-09T12:40:14.240753",
+      "type": "reddit_search",
+      "source": "Reddit Search Suggestion #1",
+      "title": "Search: \"nuclear conflict probability 2025\"",
+      "content": "Captures expert and informed speculation about potential nuclear escalation scenarios Suggested subreddits: r/geopolitics, r/worldnews, r/nuclear",
+      "entityIds": [],
+      "engagement": null,
+      "url": "https://www.reddit.com/search?q=nuclear+conflict+probability+2025"
     },
     {
-      "id": "timeline-8",
-      "timestamp": "2025-11-07T19:37:02+00:00",
-      "type": "social",
-      "source": "Twitter/@CenterOnBudget",
-      "title": "Tweet from @CenterOnBudget",
-      "content": "RT @Katie_Bergh: Low-income families across the country are facing impossible choices without the SNAP benefits they need to afford groceri…",
-      "entityIds": [
-        "entity-4"
-      ],
-      "engagement": 5,
-      "url": "https://twitter.com/CenterOnBudget"
+      "id": "timeline-10",
+      "timestamp": "2025-11-09T12:40:14.240753",
+      "type": "reddit_search",
+      "source": "Reddit Search Suggestion #2",
+      "title": "Search: \"russia ukraine nuclear threat timeline\"",
+      "content": "Focuses on current geopolitical tensions most likely to trigger potential nuclear event Suggested subreddits: r/politics, r/worldnews, r/ukraine",
+      "entityIds": [],
+      "engagement": null,
+      "url": "https://www.reddit.com/search?q=russia+ukraine+nuclear+threat+timeline"
     },
     {
-      "id": "timeline-7",
-      "timestamp": "2025-11-07T19:36:43+00:00",
-      "type": "social",
-      "source": "Twitter/@CenterOnBudget",
-      "title": "Tweet from @CenterOnBudget",
-      "content": "RT @sarahL202: Reminder: When you hear people saying they want to bring back high-risk pools, they are saying  insurance companies should b…",
-      "entityIds": [
-        "entity-4"
-      ],
-      "engagement": 7,
-      "url": "https://twitter.com/CenterOnBudget"
+      "id": "timeline-11",
+      "timestamp": "2025-11-09T12:40:14.240753",
+      "type": "reddit_search",
+      "source": "Reddit Search Suggestion #3",
+      "title": "Search: \"likelihood of nuclear weapon use in next two years\"",
+      "content": "Targets analytical discussions about strategic nuclear risk assessment Suggested subreddits: r/geopolitics, r/international_relations, r/security",
+      "entityIds": [],
+      "engagement": null,
+      "url": "https://www.reddit.com/search?q=likelihood+of+nuclear+weapon+use+in+next+two+years"
+    },
+    {
+      "id": "timeline-12",
+      "timestamp": "2025-11-09T12:40:14.240753",
+      "type": "reddit_search",
+      "source": "Reddit Search Suggestion #4",
+      "title": "Search: \"global nuclear conflict risk assessment 2024-2025\"",
+      "content": "Captures broader strategic discussions about potential nuclear escalation risks Suggested subreddits: r/futurology, r/geopolitics, r/worldnews",
+      "entityIds": [],
+      "engagement": null,
+      "url": "https://www.reddit.com/search?q=global+nuclear+conflict+risk+assessment+2024-2025"
     },
     {
       "id": "timeline-6",
-      "timestamp": "2025-11-07T17:44:12+00:00",
+      "timestamp": "2025-11-09T06:39:21+00:00",
       "type": "social",
-      "source": "Twitter/@CenterOnBudget",
-      "title": "Tweet from @CenterOnBudget",
-      "content": "RT @TyJonesCox: At every opportunity, the Administration has fought tooth and nail to deny low-income families the SNAP benefits they need…",
+      "source": "Twitter/@elonmusk",
+      "title": "Tweet from @elonmusk",
+      "content": "RT @jasondebolt: Moral outrage is, more often than not, envy and jealousy in disguise, especially when directed at successful people. Nobod…",
       "entityIds": [
-        "entity-4"
+        "entity-5"
       ],
-      "engagement": 14,
-      "url": "https://twitter.com/CenterOnBudget"
+      "engagement": 691,
+      "url": "https://twitter.com/elonmusk"
+    },
+    {
+      "id": "timeline-5",
+      "timestamp": "2025-11-09T06:13:16+00:00",
+      "type": "social",
+      "source": "Twitter/@elonmusk",
+      "title": "Tweet from @elonmusk",
+      "content": "It sure is a tall order 😂\n\nAnyone can buy Tesla stock right now and come along for the ride. \n\nThere will inevitably be some bumps along the way, but, with a truly immense amount of work, I think these goals can be accomplished.",
+      "entityIds": [
+        "entity-5"
+      ],
+      "engagement": 3554,
+      "url": "https://twitter.com/elonmusk"
+    },
+    {
+      "id": "timeline-7",
+      "timestamp": "2025-11-09T05:58:58+00:00",
+      "type": "social",
+      "source": "Twitter/@elonmusk",
+      "title": "Tweet from @elonmusk",
+      "content": "RT @cb_doge: Download @Grok\n\nIt's a good app. https://t.co/8hA7oFfWMC",
+      "entityIds": [
+        "entity-5"
+      ],
+      "engagement": 581,
+      "url": "https://twitter.com/elonmusk"
+    },
+    {
+      "id": "timeline-8",
+      "timestamp": "2025-01-16T23:29:01+00:00",
+      "type": "social",
+      "source": "Twitter/@SecBlinken",
+      "title": "Tweet from @SecBlinken",
+      "content": "After 15 months of conflict, we have brokered a deal based on the plan @POTUS proposed in May that will bring hostages home, stop the fighting, surge humanitarian aid to the people of Gaza, and create space to forge a permanent ceasefire. h",
+      "entityIds": [
+        "entity-6"
+      ],
+      "engagement": 522,
+      "url": "https://twitter.com/SecBlinken"
     }
   ],
   "summary": {
-    "eventId": "event-first-enacted-funding-bill-include-aca-premium-subsidy-extension",
-    "headline": "First Enacted Funding Bill Include Aca Premium Subsidy Extension",
-    "marketSnapshot": "The prediction market for ACA premium subsidy extension funding is experiencing moderate engagement, with 6 relevant tweets, 5 articles, and discussions across 3 key healthcare stocks. The market is closely tracking potential legislative action around healthcare subsidies.",
-    "keyFiguresNarrative": "Key influencers like @larry_levitt and @CenterOnBudget are driving narrative discourse, with healthcare stocks like UnitedHealth (UNH at $324.21), CVS (at $78.99), and Humana (HUM at $252.04) showing positive market sentiment around potential subsidy extensions.",
-    "newsNarrative": "Media coverage spans multiple perspectives, with outlets like Fox News, CNN, and CBS highlighting the political tensions around ACA subsidies. Articles range from conservative critiques of 'inflationary' subsidies to analyses of potential impacts on 22 million tax credit recipients.",
-    "inference": "The market appears to be leaning towards a likelihood of subsidy extension, driven by healthcare industry support and ongoing policy discussions. Stakeholders seem to anticipate continued government support for ACA premium subsidies.",
+    "eventId": "event-nuclear-weapon-detonation-in-2025",
+    "headline": "Nuclear Weapon Detonation In 2025",
+    "marketSnapshot": "The 'Nuclear Weapon Detonation in 2025' prediction market shows limited but focused discussion across 6 tweets, 4 articles, and 4 defense stock analyses. Market signals suggest heightened geopolitical tension but no immediate nuclear escalation risk.",
+    "keyFiguresNarrative": "Key influencers like Secretary Blinken and Elon Musk are monitoring global tensions, with defense contractors like Lockheed Martin (LMT at $458.35) and Northrop Grumman (NOC at $568.61) potentially positioned to respond to strategic shifts.",
+    "newsNarrative": "Four major news outlets including Associated Press and Washington Post have published articles suggesting no imminent nuclear testing plans, with coverage emphasizing diplomatic restraint and strategic caution around potential nuclear scenarios.",
+    "inference": "Current market indicators suggest a low probability of nuclear weapon detonation in 2025, with geopolitical discussions focused more on prevention and diplomatic resolution than active conflict escalation.",
     "confidence": "medium",
     "caveats": [
-      "Limited tweet and social media sample size",
-      "Potential bias in media reporting",
-      "Dynamic political landscape could shift quickly"
+      "Limited tweet and article sample size",
+      "Geopolitical dynamics can change rapidly",
+      "Predictive models have inherent uncertainty"
     ],
-    "generatedAt": "2025-11-09T09:26:42.464476"
+    "generatedAt": "2025-11-09T12:40:14.240753"
   }
 }

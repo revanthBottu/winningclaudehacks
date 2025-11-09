@@ -259,7 +259,7 @@ function addTestButton() {
       // Get current page URL
       const marketUrl = window.location.href;
       console.log("[Summarize Button] Market URL:", marketUrl);
-      
+
       // Update button to show progress
       button.textContent = "Fetching data sources...";
 
@@ -278,7 +278,7 @@ function addTestButton() {
 
       const analyzeResult = await analyzeResponse.json();
       console.log("[Summarize Button] Analysis complete:", analyzeResult);
-      
+
       // Update button to show we're processing
       button.textContent = "Processing insights...";
 

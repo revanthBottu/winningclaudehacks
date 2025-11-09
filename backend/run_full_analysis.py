@@ -140,6 +140,85 @@ def call_claude_json(client: anthropic.Anthropic, prompt: str, *, max_tokens: in
         return {}
 
 
+def detect_domain_and_entity_types(client: anthropic.Anthropic, market_title: str) -> Dict[str, Any]:
+    """Use Claude to determine the domain/topic and what entity types are most relevant."""
+    prompt = dedent(f"""
+        You are analyzing a prediction market to determine what types of entities (key figures, organizations, etc.) 
+        are most relevant to track for this topic.
+        
+        Market Title: "{market_title}"
+        
+        Analyze this market and determine:
+        1. The primary domain(s) it belongs to
+        2. What types of entities are most relevant to track
+        3. Prioritization of entity types (stocks, people, teams, etc.)
+        
+        Domain Reference Guide:
+        - Finance/Markets: Companies, stocks, indices, central banks, currencies
+        - Politics/Elections: Politicians, parties, countries, legislation, agencies
+        - Sports: Teams, athletes, leagues, coaches
+        - Technology: Tech companies, products, founders, AI models
+        - Entertainment: Celebrities, studios, films, musicians, platforms
+        - Science/Space: Research institutions, missions, scientists
+        - Health/Medicine: Diseases, vaccines, organizations, researchers
+        - Energy/Climate: Energy companies, environmental groups, resources
+        - Crypto/Blockchain: Coins, exchanges, protocols, influencers
+        - Economy/Policy: Governments, agencies, economists, indicators
+        - Legal/Courts: Judges, lawyers, institutions, cases
+        - Education: Universities, programs, researchers
+        - Military/Conflict: Countries, alliances, weapons systems
+        
+        Return JSON with this structure:
+        {{
+            "primary_domain": "the main domain (e.g., 'Finance', 'Sports', 'Politics')",
+            "secondary_domains": ["any secondary relevant domains"],
+            "entity_priorities": {{
+                "stocks": {{"priority": 1-5, "rationale": "why stocks are relevant"}},
+                "people": {{"priority": 1-5, "rationale": "why individuals are relevant"}},
+                "organizations": {{"priority": 1-5, "rationale": "why orgs are relevant"}},
+                "teams": {{"priority": 1-5, "rationale": "why teams are relevant"}},
+                "countries": {{"priority": 1-5, "rationale": "why countries are relevant"}},
+                "products": {{"priority": 1-5, "rationale": "why products are relevant"}}
+            }},
+            "recommended_focus": ["specific entity types to prioritize, e.g., 'tech stocks', 'athletes', 'politicians'"],
+            "entity_role_labels": {{
+                "stocks": "e.g., 'Exposed Company' or 'Key Stock'",
+                "people": "e.g., 'Key Figure' or 'Influencer' or 'Athlete'",
+                "organizations": "e.g., 'Relevant Institution' or 'League'",
+                "social_media": "e.g., 'Expert Voice' or 'Analyst' or 'Sports Commentator'"
+            }}
+        }}
+        
+        Priority scale: 5=critical, 4=very important, 3=moderately important, 2=somewhat relevant, 1=not relevant
+        
+        Return ONLY valid JSON.
+    """).strip()
+    
+    result = call_claude_json(client, prompt, max_tokens=1024)
+    if not result:
+        # Fallback to generic configuration
+        return {
+            "primary_domain": "General",
+            "secondary_domains": [],
+            "entity_priorities": {
+                "stocks": {"priority": 3, "rationale": "May have market exposure"},
+                "people": {"priority": 3, "rationale": "Key figures may be relevant"},
+                "organizations": {"priority": 3, "rationale": "Organizations may be involved"},
+                "teams": {"priority": 1, "rationale": "Not applicable"},
+                "countries": {"priority": 2, "rationale": "Geographic context"},
+                "products": {"priority": 2, "rationale": "Products may be relevant"}
+            },
+            "recommended_focus": ["stocks", "people", "organizations"],
+            "entity_role_labels": {
+                "stocks": "Exposed Company",
+                "people": "Key Figure",
+                "organizations": "Relevant Institution",
+                "social_media": "Influential Voice"
+            }
+        }
+    return result
+
+
 def filter_articles_with_ai(
     client: anthropic.Anthropic,
     market_title: str,
@@ -422,6 +501,28 @@ if not api_key:
 client = anthropic.Anthropic(api_key=api_key)
 
 # ---------------------------------------------------------------------------
+# STEP 0: Domain Detection & Entity Type Configuration
+# ---------------------------------------------------------------------------
+print("\n[0/5] DOMAIN DETECTION")
+print("-" * 80)
+print("Analyzing market domain to determine relevant entity types...")
+
+domain_config = detect_domain_and_entity_types(client, MARKET_TITLE)
+print(f"Primary Domain: {domain_config.get('primary_domain', 'General')}")
+print(f"Secondary Domains: {', '.join(domain_config.get('secondary_domains', [])) or 'None'}")
+print("\nEntity Type Priorities:")
+entity_priorities = domain_config.get('entity_priorities', {})
+for entity_type, info in entity_priorities.items():
+    priority = info.get('priority', 0)
+    rationale = info.get('rationale', '')
+    if priority >= 3:  # Only show relevant entity types
+        print(f"  • {entity_type.title()}: Priority {priority}/5 - {rationale}")
+
+recommended_focus = domain_config.get('recommended_focus', [])
+print(f"\nRecommended Focus: {', '.join(recommended_focus)}")
+print()
+
+# ---------------------------------------------------------------------------
 # STEP 1: Twitter pipeline
 # ---------------------------------------------------------------------------
 print("\n[1/5] TWITTER PIPELINE")
@@ -685,6 +786,12 @@ frontend_data: Dict[str, Any] = {
         "trend": trend,
         "lastUpdated": analysis_timestamp.isoformat(),
     },
+    "domain": {
+        "primary": domain_config.get('primary_domain', 'General'),
+        "secondary": domain_config.get('secondary_domains', []),
+        "recommendedFocus": domain_config.get('recommended_focus', []),
+        "entityPriorities": domain_config.get('entity_priorities', {}),
+    },
     "entities": [],
     "timeline": [],
     "summary": {
@@ -703,7 +810,23 @@ frontend_data: Dict[str, Any] = {
 entity_map: Dict[str, str] = {}
 entity_counter = 1
 
+# Get domain-specific entity role labels
+entity_role_labels = domain_config.get('entity_role_labels', {})
+stock_label = entity_role_labels.get('stocks', 'Exposed Company')
+people_label = entity_role_labels.get('people', 'Key Figure')
+social_media_label = entity_role_labels.get('social_media', 'Influential Voice')
+organization_label = entity_role_labels.get('organizations', 'Relevant Institution')
+
+# Check entity priorities to determine what to include
+entity_priorities = domain_config.get('entity_priorities', {})
+include_stocks = entity_priorities.get('stocks', {}).get('priority', 3) >= 3
+include_people = entity_priorities.get('people', {}).get('priority', 3) >= 3
+include_social = True  # Always include Twitter since we fetched it
+
 for result in stock_results:
+    if not include_stocks:
+        continue  # Skip stocks if not relevant to this domain
+        
     stock_info = result["stock_info"]
     quote = result["quote"]
     profile = result["profile"]
@@ -718,11 +841,14 @@ for result in stock_results:
     entity_counter += 1
     entity_map[ticker.lower()] = entity_id
 
+    # Use domain-specific role label for stocks
+    role = profile.get("industry", profile.get("sector", stock_label))
+
     frontend_data["entities"].append(
         {
             "id": entity_id,
             "name": f"{stock_info.get('company', ticker)} ({ticker})",
-            "role": profile.get("industry", profile.get("sector", "Company")),
+            "role": role,
             "mentionCount": mention_count,
             "mentionTrend": mention_trend,
             "sentiment": sentiment,
@@ -739,11 +865,12 @@ for username, data in filtered_twitter_results.items():
     entity_counter += 1
     entity_map[username.lower()] = entity_id
 
+    # Use domain-specific label for social media entities
     frontend_data["entities"].append(
         {
             "id": entity_id,
             "name": f"@{username}",
-            "role": "Influential Voice",
+            "role": social_media_label,
             "mentionCount": len(tweets),
             "mentionTrend": 5 if len(tweets) >= 3 else 0,
             "sentiment": "neutral",

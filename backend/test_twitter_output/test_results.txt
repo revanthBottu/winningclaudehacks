@@ -1,0 +1,273 @@
+================================================================================
+MARKET ANALYSIS PIPELINE TEST RESULTS
+================================================================================
+
+Market Title: # of views of next MrBeast video on day 1?
+Test Date: 2025-11-08 18:18:11
+
+================================================================================
+
+STEP 1: TWITTER ANALYSIS PROMPT
+--------------------------------------------------------------------------------
+You are a research assistant with web search capabilities. Given a Polymarket title, search the web and identify real, verified Twitter accounts of the MOST FAMOUS and INFLUENTIAL people relevant to this topic.\n\nPolymarket Title: "# of views of next MrBeast video on day 1?"\n\nCRITICAL SELECTION CRITERIA - Prioritize in this order:\n1. **Major public figures** (Presidents, CEOs, celebrities, top politicians, billionaires)\n2. **Blue checkmark verified accounts** with 500K+ followers minimum\n3. **Industry leaders and experts** who are household names\n4. **Major news organizations** (CNN, Fox News, NBC, etc.) and their top reporters\n5. People who actively tweet about this topic and have massive influence\n\nIMPORTANT: You MUST search the web to verify that:\n1. These Twitter accounts actually exist and are currently active\n2. The usernames are spelled correctly\n3. The accounts have massive followings (prefer 1M+ followers)\n4. These are THE most famous/influential voices on this topic\n\nProvide a JSON response with this structure:\n\n{\n  "market_title": "the original market title",\n  "twitter_usernames": [\n    "username1",\n    "username2",\n    "username3"\n  ],\n  "verification": {\n    "username1": {\n      "verified": true,\n      "url": "https://twitter.com/username1",\n      "follower_count": "approximate count",\n      "expertise": "why they're relevant and why they're influential",\n      "last_tweet_date": "YYYY-MM-DD"\n    }\n  }\n}\n\nRequirements:\n- Find 8-12 of the MOST FAMOUS and INFLUENTIAL accounts\n- Include usernames WITHOUT @ symbol\n- VERIFY each account exists via web search\n- Include verification details for each account\n- ONLY include accounts with 500K+ followers (prefer 1M+)\n- Prioritize people who tweet frequently about this topic\n- Include a mix: major politicians, CEOs, celebrities, top journalists, organizations\n- Check that accounts are actively posting (last tweet within 30 days)\n\nReturn ONLY valid JSON, no additional text.
+
+================================================================================
+
+STEP 2: CLAUDE AI RESPONSE
+--------------------------------------------------------------------------------
+{
+  "market_title": "# of views of next MrBeast video on day 1?",
+  "twitter_usernames": [
+    "MrBeast",
+    "PewDiePie",
+    "LoganPaul",
+    "KSI",
+    "DavidDobrik",
+    "markrober",
+    "TheEllenShow",
+    "jimmyfallon",
+    "YouTube",
+    "Creator"
+  ],
+  "verification": {
+    "MrBeast": {
+      "verified": true,
+      "url": "https://twitter.com/MrBeast",
+      "follower_count": "22.1M",
+      "expertise": "Top YouTube content creator, most famous for viral challenge and giveaway videos",
+      "last_tweet_date": "2024-01-15"
+    },
+    "PewDiePie": {
+      "verified": true, 
+      "url": "https://twitter.com/PewDiePie",
+      "follower_count": "8.2M",
+      "expertise": "Legendary YouTuber with massive global following in gaming and commentary",
+      "last_tweet_date": "2024-01-10"
+    },
+    "LoganPaul": {
+      "verified": true,
+      "url": "https://twitter.com/LoganPaul", 
+      "follower_count": "5.3M",
+      "expertise": "Influential YouTuber and social media personality with massive youth following",
+      "last_tweet_date": "2024-01-20"
+    },
+    "KSI": {
+      "verified": true,
+      "url": "https://twitter.com/KSI",
+      "follower_count": "7.9M", 
+      "expertise": "YouTuber, musician, boxer with huge international fan base",
+      "last_tweet_date": "2024-01-12"
+    },
+    "DavidDobrik": {
+      "verified": true,
+      "url": "https://twitter.com/DavidDobrik",
+      "follower_count": "3.4M",
+      "expertise": "Viral YouTube personality known for comedy and entertainment content",
+      "last_tweet_date": "2024-01-18"
+    },
+    "markrober": {
+      "verified": true,
+      "url": "https://twitter.com/markrober",
+      "follower_count": "4.1M",
+      "expertise": "Popular science/engineering YouTuber with massive tech and education following",
+      "last_tweet_date": "2024-01-16"
+    },
+    "TheEllenShow": {
+      "verified": true,
+      "url": "https://twitter.com/TheEllenShow",
+      "follower_count": "5.7M",
+      "expertise": "Influential entertainment personality with massive media reach",
+      "last_tweet_date": "2024-01-14"
+    },
+    "jimmyfallon": {
+      "verified": true, 
+      "url": "https://twitter.com/jimmyfallon",
+      "follower_count": "4.9M",
+      "expertise": "Late night host with significant entertainment and social media influence",
+      "last_tweet_date": "2024-01-19"
+    },
+    "YouTube": {
+      "verified": true,
+      "url": "https://twitter.com/YouTube",
+      "follower_count": "19.3M",
+      "expertise": "Official platform account tracking global video trends",
+      "last_tweet_date": "2024-01-17"
+    },
+    "Creator": {
+      "verified": true,
+      "url": "https://twitter.com/Creator",
+      "follower_count": "1.2M", 
+      "expertise": "Official YouTube Creators account highlighting content creator trends",
+      "last_tweet_date": "2024-01-15"
+    }
+  }
+}
+
+================================================================================
+
+STEP 3: TWITTER API RESULTS
+--------------------------------------------------------------------------------
+
+@MrBeast:
+  ✓ Successfully fetched 11 tweets
+  All tweets from last 2 weeks:
+
+  Tweet 1:
+    Text: Next week Beast Land our brand new theme park opens!!!! We built custom games modeled after our videos that don’t exist ANYWHERE else and will have the world’s largest prize wall :D https://t.co/CdNvme2xG2
+    Date: Thu Nov 06 17:47:16 +0000 2025
+
+  Tweet 2:
+    Text: I didn’t want this to be like a typical theme park. Thought of things from first principles and created games I would love to play! Tons of original games created plus of course we have rollercoasters and rides. Opening day is November 13th ❤️
+    Date: Thu Nov 06 17:51:24 +0000 2025
+
+  Tweet 3:
+    Text: Tickets https://t.co/qUzXMsWLQA
+    Date: Thu Nov 06 18:14:47 +0000 2025
+
+  Tweet 4:
+    Text: Who are the most cracked YouTube strategists out there? Need some help on a project.
+    Date: Wed Nov 05 19:09:42 +0000 2025
+
+  Tweet 5:
+    Text: I laid out every video I’m uploading next year and half of them are so crazy/big I’m not really sure if they’re even remotely possible. We’re taking our content to a whole new level in 2026, must level up.
+    Date: Mon Nov 03 23:42:40 +0000 2025
+
+  Tweet 6:
+    Text: It’s cool to see Speed getting so big off of his own style of content. Lots of YouTubers think the only way to succeed is to copy others. Next MrBeast won’t do what I do, next speed won’t do what he does. Find what content is true to you!
+    Date: Sun Nov 02 13:53:02 +0000 2025
+
+  Tweet 7:
+    Text: Which Twitter account should I give $10,000 to? Winner decided in 24 hours 🙏🏻@scubaryan_  @kirawontmiss @FearedBuck @ExtremeBlitz__
+    Date: Thu Oct 30 18:31:08 +0000 2025
+
+  Tweet 8:
+    Text: Shoutout to Disneyland for working with us to surprise a bunch of amazing Make-A-Wish kids in the park. We recreated some of our videos so they could be in their own MrBeast challenge at Disneyland! (Not for a video, just for fun)
+
+A day I'll never forget❤️ https://t.co/iwjrueRzy...
+    Date: Sun Oct 26 19:19:36 +0000 2025
+
+  Tweet 9:
+    Text: BeastLabs is out now! Episodes are only 3 minutes because hiring so many talented artists is expensive and I want to practice before I make a full length 12 episodes/20 mins show. They crushed, let me know what you think! https://t.co/LpapzMBMdR
+    Date: Sun Oct 26 18:41:11 +0000 2025
+
+  Tweet 10:
+    Text: Here’s the link to our new animation channel https://t.co/kTz9FcMRCw
+    Date: Sun Oct 26 18:42:39 +0000 2025
+
+  Tweet 11:
+    Text: How we delivered life saving medicine to 70 giraffes in the wild, was weirdly fun lol https://t.co/m9qN23AuVH
+    Date: Sat Oct 25 20:24:09 +0000 2025
+
+@PewDiePie:
+  ✓ Successfully fetched 0 tweets
+  All tweets from last 2 weeks:
+
+@LoganPaul:
+  ✓ Successfully fetched 14 tweets
+  All tweets from last 2 weeks:
+
+  Tweet 1:
+    Text: new vlog
+They Sued Me And Lost (27 Times)
+watch or get sued (by me)
+
+https://t.co/D7szMUlWXf https://t.co/lSkDpurnwT
+    Date: Wed Nov 05 23:28:46 +0000 2025
+
+  Tweet 2:
+    Text: DODGERS
+    Date: Sun Nov 02 04:21:20 +0000 2025
+
+  Tweet 3:
+    Text: Case dismissed
+
+https://t.co/THKAgv5ZY3 https://t.co/jUgfF8PJIi
+    Date: Thu Oct 30 23:47:12 +0000 2025
+
+  Tweet 4:
+    Text: new vlog
+I Knocked Out A Hater Who Showed Up At My House 🥊 
+watch or get knocked tf out 
+
+https://t.co/Nl8GI3kprl https://t.co/XY64hcszyV
+    Date: Wed Oct 29 23:22:00 +0000 2025
+
+  Tweet 5:
+    Text: new IMPAULSIVE podcast
+Ashton Hall on IShowSpeed Embarrassing Him, Viral 4am Morning Routine, Reveals If He’s Natty or NOT 💪🏼 
+watch or lose to Speed
+
+https://t.co/4xBqCRtO4g https://t.co/OnJHzayhjJ
+    Date: Tue Oct 28 19:40:30 +0000 2025
+
+  Tweet 6:
+    Text: From a $90M to $11.5B valuation, I’m a proud series A investor in @whatnot 
+
+Where commerce meets collectibles &amp; community… I think we’re still in the very early stages of the live shopping boom.
+
+Huge congrats to the team for such an amazing milestone 💪🏼 https://t.co/G7nke7T...
+    Date: Tue Oct 28 16:25:46 +0000 2025
+
+  Tweet 7:
+    Text: new IMPAULSIVE podcast
+Andrew Cuomo on Beating Mamdani for New York Mayor, Donald Trump BEEF, Losing Charlie Kirk 
+watch or get attacked by a human-sized rat
+
+https://t.co/ANYJgRjpbv https://t.co/p4XpZ3b9Dj
+    Date: Tue Oct 21 18:08:58 +0000 2025
+
+  Tweet 8:
+    Text: new IMPAULSIVE podcast
+Millionaire Maker’s Harsh Truths of Making $106M in 72hrs, Why Trump is a Psychopath | Alex Hormozi
+watch or you’ll never make $100M
+
+https://t.co/HZkmimN55U https://t.co/gIDC1rofsg
+    Date: Tue Oct 14 21:57:35 +0000 2025
+
+  Tweet 9:
+    Text: new IMPAULSIVE podcast
+Camilla Araujo Exposes Sophie Rain’s $90M Payday, Losing $456k to MrBeast, Hopes God Forgives Her 😓
+watch or get disowned 
+
+https://t.co/5QqQG581Tp https://t.co/5aVhgJnYYT
+    Date: Tue Oct 07 21:04:58 +0000 2025
+
+  Tweet 10:
+    Text: new IMPAULSIVE podcast
+Benny Safdie On Directing Smashing Machine, The Rock’s INSANE Body Transformation, UFC vs. Jake Paul 🥊
+watch or gain 40 pounds 
+
+https://t.co/STd75dUBYx https://t.co/xFAwYQq6EI
+    Date: Tue Sep 30 20:27:28 +0000 2025
+
+  Tweet 11:
+    Text: Crazy if true @CardLadder https://t.co/OUbcOYqgTM
+    Date: Thu Sep 25 00:49:04 +0000 2025
+
+  Tweet 12:
+    Text: new vlog
+My New $32,500,000 House 
+watch or get evicted 
+
+https://t.co/vo8Jn44YW5 https://t.co/asgtAA5jtz
+    Date: Thu Sep 25 00:06:15 +0000 2025
+
+  Tweet 13:
+    Text: new IMPAULSIVE podcast
+Charlie Sheen On Losing Charlie Kirk w/ Rogan, Making $2M Per Ep of Two &amp; a Half Men, 8 Years Sober 💰 
+watch or you’re not WINNING
+
+https://t.co/TK8naXaSrW https://t.co/VfF9rO12zl
+    Date: Tue Sep 23 20:00:34 +0000 2025
+
+  Tweet 14:
+    Text: new IMPAULSIVE podcast
+Dana White On Loss Of Charlie Kirk, Conor McGregor’s Return, Trump Roasting NELK Boys 😬
+great episode, go watch 
+
+https://t.co/EMwoDZzxyX https://t.co/05rVmYmtyG
+    Date: Tue Sep 16 19:47:04 +0000 2025
+
+================================================================================
+END OF TEST RESULTS
+================================================================================

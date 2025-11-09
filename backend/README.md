@@ -1,145 +1,51 @@
-# Twitter RapidAPI Backend
-
-Python backend server for easy Twitter API integration using RapidAPI.
+# Reddit Data Collection Backend
 
 ## Setup
 
-### 1. Install Dependencies
-
-```powershell
-cd backend
+1. Install dependencies:
+```bash
 pip install -r requirements.txt
 ```
 
-### 2. Configure Environment Variables
-
-Make sure your `.env` file in the parent directory contains:
-
-```env
-RAPIDAPI_KEY=b18bc9fcc0mshe822216fccadb8ap1ded64jsn9170834ee03a
-RAPIDAPI_HOST=twitter-api45.p.rapidapi.com
+2. Create a `.env` file in the `backend/` directory with your Reddit credentials:
+```
+REDDIT_CLIENT_ID=your_client_id_here
+REDDIT_CLIENT_SECRET=your_client_secret_here
+REDDIT_USERNAME=your_reddit_username
+REDDIT_PASSWORD=your_reddit_password
+REDDIT_USER_AGENT=python:reddit-evidence-analyzer:v1.0 (by /u/your_username)
 ```
 
-## Usage
-
-### Option 1: Use the Python Client Directly
-
-```python
-from twitter_api import TwitterAPI
-
-# Initialize client
-twitter = TwitterAPI()
-
-# Get community members
-members = twitter.get_community_members("1506779564160258059")
-print(f"Found {len(members['members'])} members")
-
-# Search tweets
-results = twitter.search_tweets("polymarket", count=10)
-
-# Get user profile
-profile = twitter.get_user_profile("elonmusk")
-print(f"Followers: {profile['followers_count']}")
-
-# Get user timeline
-tweets = twitter.get_user_timeline("elonmusk", count=20)
-```
-
-### Option 2: Run the Flask API Server
-
-Start the server:
-
-```powershell
-cd backend
-python server.py
-```
-
-The server will start on `http://localhost:5000`
-
-### API Endpoints
-
-Once the server is running, you can access:
-
-- `GET /api/health` - Health check
-- `GET /api/twitter/community/<id>` - Get community members
-- `GET /api/twitter/search?query=<query>&count=<count>` - Search tweets
-- `GET /api/twitter/user/<screenname>` - Get user profile
-- `GET /api/twitter/timeline/<screenname>?count=<count>` - Get user tweets
-- `GET /api/twitter/tweet/<id>` - Get tweet details
-- `GET /api/twitter/trending` - Get trending topics
-
-### Example Requests
-
+3. Run the server:
 ```bash
-# Search for tweets
-curl "http://localhost:5000/api/twitter/search?query=polymarket&count=10"
-
-# Get user profile
-curl "http://localhost:5000/api/twitter/user/elonmusk"
-
-# Get community members
-curl "http://localhost:5000/api/twitter/community/1506779564160258059"
+uvicorn main:app --reload --port 8000
 ```
 
-## Testing the Client
+## API Endpoint
 
-Run the example script:
+**GET** `/reddit/search?query=your_keywords`
 
-```powershell
-cd backend
-python twitter_api.py
-```
+Returns top 10 relevant Reddit posts with their top 5 comments.
 
-This will demonstrate all available API methods.
-
-## Integration with React Frontend
-
-Update your React app to call the backend API:
-
-```typescript
-// Instead of calling RapidAPI directly
-const response = await fetch('http://localhost:5000/api/twitter/search?query=polymarket');
-const data = await response.json();
-```
-
-## Environment Variables
-
-- `RAPIDAPI_KEY` - Your RapidAPI key (required)
-- `RAPIDAPI_HOST` - RapidAPI host (default: twitter-api45.p.rapidapi.com)
-- `PORT` - Server port (default: 5000)
-- `DEBUG` - Debug mode (default: False)
-
-## Error Handling
-
-All API methods will raise exceptions on errors. The Flask server returns JSON error responses:
-
+### Example Response:
 ```json
 {
-  "error": "Error message here"
+  "posts": [
+    {
+      "title": "Post title",
+      "subreddit": "AskReddit",
+      "score": 1234,
+      "url": "https://reddit.com/...",
+      "created_utc": 1234567890,
+      "comments": ["comment 1", "comment 2"]
+    }
+  ]
 }
 ```
 
-## Available Methods
+## Getting Reddit API Credentials
 
-### TwitterAPI Class
-
-- `get_community_members(community_id)` - Get community members
-- `search_tweets(query, count=20)` - Search for tweets
-- `get_user_profile(screenname)` - Get user profile
-- `get_user_timeline(screenname, count=20)` - Get user tweets
-- `get_tweet_details(tweet_id)` - Get tweet details
-- `get_trending()` - Get trending topics
-
-## Development
-
-To add more endpoints:
-
-1. Add method to `twitter_api.py` TwitterAPI class
-2. Add route to `server.py` Flask app
-3. Test with curl or your frontend
-
-## Notes
-
-- CORS is enabled for all origins (suitable for development)
-- For production, configure CORS properly
-- Rate limits apply based on your RapidAPI subscription
+1. Go to https://www.reddit.com/prefs/apps
+2. Click "create another app..."
+3. Select "script" type
+4. Use the generated client_id and secret

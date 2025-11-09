@@ -6,6 +6,7 @@ Easy-to-use Python interface for Twitter API45 on RapidAPI
 import os
 import requests
 from typing import Optional, Dict, List, Any
+from datetime import datetime, timedelta
 from dotenv import load_dotenv
 
 # Load environment variables
@@ -106,6 +107,53 @@ class TwitterAPI:
             Dictionary with user's tweets
         """
         return self._make_request('timeline.php', {'screenname': screenname, 'count': count})
+    
+    def get_user_tweets_last_two_weeks(self, screenname: str, max_count: int = 100) -> List[Dict[str, Any]]:
+        """
+        Get user's tweets from the last 2 weeks
+        
+        Args:
+            screenname: Twitter username (without @)
+            max_count: Maximum number of tweets to fetch (default 100)
+            
+        Returns:
+            List of tweets from the last 2 weeks
+        """
+        two_weeks_ago = datetime.now() - timedelta(days=14)
+        
+        # Fetch tweets
+        response = self.get_user_timeline(screenname, count=max_count)
+        
+        if not response or 'timeline' not in response:
+            return []
+        
+        tweets = response.get('timeline', [])
+        filtered_tweets = []
+        
+        for tweet in tweets:
+            # Parse tweet creation date
+            # Twitter API usually returns created_at in various formats
+            # Adjust parsing based on actual API response
+            created_at = tweet.get('created_at', '')
+            
+            try:
+                # Try parsing ISO format first
+                if 'T' in created_at:
+                    tweet_date = datetime.fromisoformat(created_at.replace('Z', '+00:00'))
+                else:
+                    # Try other common formats
+                    from datetime import datetime as dt
+                    # Twitter format: "Mon Oct 10 20:30:00 +0000 2022"
+                    tweet_date = dt.strptime(created_at, '%a %b %d %H:%M:%S %z %Y')
+                
+                # Check if tweet is within last 2 weeks
+                if tweet_date.replace(tzinfo=None) >= two_weeks_ago:
+                    filtered_tweets.append(tweet)
+            except (ValueError, AttributeError):
+                # If we can't parse the date, include the tweet anyway
+                filtered_tweets.append(tweet)
+        
+        return filtered_tweets
     
     def get_tweet_details(self, tweet_id: str) -> Dict[str, Any]:
         """

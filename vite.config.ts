@@ -24,15 +24,15 @@ export default defineConfig({
   },
   server: {
     port: 5173,
+    strictPort: true, // Fail if port 5173 is not available
     proxy: {
-      "/api/polymarket": {
-        target: "https://gamma-api.polymarket.com",
+      "/api/twitter": {
+        target: "http://localhost:5001",  // Changed from 5000 to 5001
         changeOrigin: true,
-        rewrite: (path) => path.replace(/^\/api\/polymarket/, ""),
         secure: false,
       },
-      "/api/twitter": {
-        target: "http://localhost:5000",
+      "/api/polymarket": {
+        target: "http://localhost:5001",  // Changed from 5000 to 5001
         changeOrigin: true,
         secure: false,
       },

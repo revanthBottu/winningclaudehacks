@@ -1,0 +1,88 @@
+{
+  "entities": [
+    {
+      "id": "entity-1",
+      "name": "Alphabet Inc (GOOG)",
+      "role": "Internet Content & Information",
+      "mentionCount": 110,
+      "mentionTrend": -1,
+      "sentiment": "negative",
+      "sentimentScore": -0.019765996379828038,
+      "recentHighlight": "Stock price: $279.70 (-1.98%)"
+    },
+    {
+      "id": "entity-2",
+      "name": "Meta Platforms (META)",
+      "role": "Internet Content & Information",
+      "mentionCount": 120,
+      "mentionTrend": 0,
+      "sentiment": "positive",
+      "sentimentScore": 0.004475393414547423,
+      "recentHighlight": "Stock price: $621.71 (+0.45%)"
+    },
+    {
+      "id": "entity-3",
+      "name": "Snap Inc (SNAP)",
+      "role": "Internet Content & Information",
+      "mentionCount": 130,
+      "mentionTrend": 2,
+      "sentiment": "positive",
+      "sentimentScore": 0.024968789013732964,
+      "recentHighlight": "Stock price: $8.21 (+2.50%)"
+    }
+  ],
+  "timeline": [
+    {
+      "id": "timeline-1",
+      "timestamp": "2025-11-08T18:10:42.873192",
+      "type": "news",
+      "source": "BBC",
+      "title": "MrBeast reveals he made $250,000 from X video - BBC News",
+      "content": "Analysis of MrBeast reveals he made $250,000 from X video - BBC News from BBC.",
+      "entityIds": [
+        "entity-1"
+      ],
+      "engagement": null,
+      "url": "https://www.bbc.com/news/technology-68061020.amp"
+    },
+    {
+      "id": "timeline-2",
+      "timestamp": "2025-11-08T18:10:42.873205",
+      "type": "news",
+      "source": "Cbsnews",
+      "title": "Election Day 2025 live updates as voters weigh in on key state and ...",
+      "content": "Analysis of Election Day 2025 live updates as voters weigh in on key state and ... from Cbsnews.",
+      "entityIds": [
+        "entity-1"
+      ],
+      "engagement": null,
+      "url": "https://www.cbsnews.com/live-updates/election-day-2025-voting-results/"
+    },
+    {
+      "id": "timeline-3",
+      "timestamp": "2025-11-08T18:10:42.873210",
+      "type": "news",
+      "source": "Usatoday",
+      "title": "MrBeast burning house YouTube competition video draws backlash",
+      "content": "Analysis of MrBeast burning house YouTube competition video draws backlash from Usatoday.",
+      "entityIds": [
+        "entity-1"
+      ],
+      "engagement": null,
+      "url": "https://www.usatoday.com/story/entertainment/celebrities/2025/09/30/mrbeast-burning-house-video-controversy/86435344007/"
+    }
+  ],
+  "summary": {
+    "headline": "Analysis of # of views of next MrBeast video on day 1?",
+    "marketSnapshot": "Analyzed 0 Twitter accounts, 3 articles, and 3 stocks.",
+    "keyFiguresNarrative": "Key figures include content creators and tech platforms.",
+    "newsNarrative": "Found 10 relevant articles from major news outlets.",
+    "inference": "Market shows interest in content creator metrics and platform performance.",
+    "confidence": "medium",
+    "caveats": [
+      "Limited historical data available",
+      "Prediction markets can be volatile",
+      "External factors may influence outcomes"
+    ]
+  }
+}

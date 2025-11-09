@@ -66,19 +66,20 @@ function createAnalysisContainer(data) {
   const container = document.createElement("div");
   container.id = "polymarket-analysis-container";
   container.style.cssText = `
-    background: #1a1b1f !important;
-    color: #ffffff !important;
+    background: #1d2b3a !important;
+    color: var(--colors-shadeBlack, rgba(255, 255, 255, 0.87)) !important;
     padding: 24px !important;
-    margin: 24px 0 !important;
+    margin: 8px 0 !important;
     border-radius: 12px !important;
-    border: 1px solid #2d2e33 !important;
+    border: 1px solid #425464 !important;
     max-width: 100% !important;
     position: relative !important;
     z-index: 1 !important;
     display: block !important;
     visibility: visible !important;
     opacity: 1 !important;
-    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+    font-family: 'Open Sauce One', sans-serif !important;
+    box-sizing: border-box !important;
   `;
 
   container.innerHTML = renderAnalysisData(data);
@@ -103,40 +104,46 @@ function renderAnalysisData(data) {
           ${entities
             .map(
               (entity) => `
-            <div style="background: #24252a; border: 1px solid #2d2e33; border-radius: 8px; padding: 16px;">
+            <div style="background: #2C3F4F; border: 1px solid #425464; border-radius: 8px; padding: 16px; box-sizing: border-box;">
               <div style="display: flex; justify-content: space-between; align-items: start; margin-bottom: 8px;">
-                <div style="font-weight: 600; font-size: 16px; color: #ffffff;">
+                <div style="font-weight: 600; font-size: 16px; color: rgba(255, 255, 255, 0.87);">
                   ${entity.name}
                 </div>
                 <span style="background: ${
                   entity.sentiment === "positive"
-                    ? "#064e3b"
+                    ? "#237641"
                     : entity.sentiment === "negative"
-                    ? "#7f1d1d"
-                    : "#374151"
+                    ? "#9a3338"
+                    : "#425464"
                 }; color: ${
                 entity.sentiment === "positive"
-                  ? "#6ee7b7"
+                  ? "#a8e5be"
                   : entity.sentiment === "negative"
-                  ? "#fca5a5"
-                  : "#9ca3af"
-              }; padding: 4px 8px; border-radius: 4px; font-size: 12px; font-weight: 500;">
+                  ? "#f2a4a4"
+                  : "#94A3AD"
+              }; padding: 4px 8px; border-radius: 4px; font-size: 12px; font-weight: 500; border: 1px solid ${
+                entity.sentiment === "positive"
+                  ? "#30a159"
+                  : entity.sentiment === "negative"
+                  ? "#be3537"
+                  : "#425464"
+              };">
                   ${entity.sentiment}
                 </span>
               </div>
-              <div style="font-size: 13px; color: #9ca3af; margin-bottom: 10px;">
+              <div style="font-size: 13px; color: #94A3AD; margin-bottom: 10px;">
                 ${entity.role}
               </div>
-              <div style="font-size: 14px; color: #c7c8cc; margin-bottom: 12px;">
+              <div style="font-size: 14px; color: rgba(255, 255, 255, 0.87); margin-bottom: 12px; line-height: 1.5;">
                 ${entity.recentHighlight}
               </div>
-              <div style="font-size: 13px; color: #6b7280;">
+              <div style="font-size: 13px; color: #858D92;">
                 ${entity.mentionCount} mentions
                 ${
                   entity.mentionTrend !== 0
                     ? `
                   <span style="color: ${
-                    entity.mentionTrend > 0 ? "#22c55e" : "#ef4444"
+                    entity.mentionTrend > 0 ? "#42c772" : "#e13737"
                   };">
                     ${entity.mentionTrend > 0 ? "↑" : "↓"} ${Math.abs(
                         entity.mentionTrend
@@ -155,41 +162,62 @@ function renderAnalysisData(data) {
       
       <!-- Timeline Section -->
       <div style="margin-bottom: 32px;">
-        <h3 style="font-size: 18px; font-weight: 600; margin-bottom: 16px; color: #ffffff;">
+        <h3 style="font-size: 18px; font-weight: 600; margin-bottom: 16px; color: rgba(255, 255, 255, 0.87);">
           Event Timeline (${timeline.length} events)
         </h3>
         <div style="position: relative; padding-left: 32px;">
-          <div style="position: absolute; left: 7px; top: 0; bottom: 0; width: 2px; background: #2d2e33;"></div>
+          <div style="position: absolute; left: 7px; top: 0; bottom: 0; width: 2px; background: #425464;"></div>
           ${timeline
             .map(
               (event, index) => `
             <div style="position: relative; margin-bottom: 24px; ${
               index === timeline.length - 1 ? "margin-bottom: 0;" : ""
             }">
-              <div style="position: absolute; left: -28px; top: 4px; width: 12px; height: 12px; border-radius: 50%; background: #3b82f6; border: 2px solid #1a1b1f;"></div>
-              <div style="background: #24252a; border: 1px solid #2d2e33; border-radius: 8px; padding: 16px;">
+              <div style="position: absolute; left: -28px; top: 4px; width: 12px; height: 12px; border-radius: 50%; background: #1652f0; border: 2px solid #1d2b3a;"></div>
+              <div style="background: #2C3F4F; border: 1px solid #425464; border-radius: 8px; padding: 16px; box-sizing: border-box;">
                 <div style="display: flex; justify-content: space-between; align-items: start; margin-bottom: 8px;">
-                  <div style="font-size: 14px; color: #c7c8cc;">
+                  <div style="font-size: 14px; color: #94A3AD;">
                     ${new Date(event.timestamp).toLocaleDateString("en-US", {
                       month: "short",
                       day: "numeric",
                       year: "numeric",
                     })}
                   </div>
-                  <span style="background: #3b82f6; color: #ffffff; padding: 4px 8px; border-radius: 4px; font-size: 12px; font-weight: 500;">
+                  <span style="background: #1652f0; color: #ffffff; padding: 4px 8px; border-radius: 4px; font-size: 12px; font-weight: 500;">
                     ${event.source}
                   </span>
                 </div>
-                <div style="font-size: 14px; color: #ffffff; line-height: 1.5; margin-bottom: 8px;">
+                <div style="font-size: 14px; color: rgba(255, 255, 255, 0.87); line-height: 1.5; margin-bottom: 8px;">
                   <strong>${event.title || ""}</strong>
                 </div>
-                <div style="font-size: 14px; color: #c7c8cc; line-height: 1.5;">
+                <div style="font-size: 14px; color: rgba(255, 255, 255, 0.87); line-height: 1.5;">
                   ${event.content}
                 </div>
                 ${
+                  event.key_insight
+                    ? `
+                  <div style="margin-top: 12px; padding: 10px; background: rgba(22, 82, 240, 0.1); border-left: 3px solid #1652f0; border-radius: 4px;">
+                    <div style="font-size: 12px; color: #1652f0; font-weight: 600; margin-bottom: 4px;">💡 KEY INSIGHT</div>
+                    <div style="font-size: 13px; color: rgba(255, 255, 255, 0.87); line-height: 1.4;">
+                      ${event.key_insight}
+                    </div>
+                  </div>
+                `
+                    : ""
+                }
+                ${
+                  event.url
+                    ? `
+                  <a href="${event.url}" target="_blank" rel="noopener noreferrer" style="display: inline-block; margin-top: 10px; font-size: 13px; color: #1652f0; text-decoration: none; border-bottom: 1px solid transparent; transition: border-color 0.2s;">
+                    Read full article →
+                  </a>
+                `
+                    : ""
+                }
+                ${
                   event.engagement
                     ? `
-                  <div style="font-size: 13px; color: #6b7280; margin-top: 10px;">
+                  <div style="font-size: 13px; color: #858D92; margin-top: 10px;">
                     💬 ${event.engagement.toLocaleString()} engagements
                   </div>
                 `
@@ -204,21 +232,21 @@ function renderAnalysisData(data) {
       </div>
       
       <!-- AI Summary Section -->
-      <div style="background: #24252a; border: 1px solid #2d2e33; border-radius: 8px; padding: 20px;">
-        <h3 style="font-size: 18px; font-weight: 600; margin-bottom: 16px; color: #ffffff;">
+      <div style="background: #2C3F4F; border: 1px solid #425464; border-radius: 8px; padding: 20px; box-sizing: border-box;">
+        <h3 style="font-size: 18px; font-weight: 600; margin-bottom: 16px; color: rgba(255, 255, 255, 0.87);">
           AI Summary
         </h3>
-        <div style="font-size: 14px; color: #ffffff; line-height: 1.6; margin-bottom: 16px;">
+        <div style="font-size: 14px; color: rgba(255, 255, 255, 0.87); line-height: 1.6; margin-bottom: 16px;">
           ${summary.inference || summary.headline || "No summary available"}
         </div>
         ${
           summary.caveats && summary.caveats.length > 0
             ? `
           <div style="margin-bottom: 16px;">
-            <div style="font-weight: 600; font-size: 14px; margin-bottom: 8px; color: #ffffff;">
+            <div style="font-weight: 600; font-size: 14px; margin-bottom: 8px; color: rgba(255, 255, 255, 0.87);">
               Important Caveats:
             </div>
-            <ul style="margin: 0; padding-left: 24px; font-size: 14px; color: #c7c8cc;">
+            <ul style="margin: 0; padding-left: 24px; font-size: 14px; color: #94A3AD; line-height: 1.5;">
               ${summary.caveats
                 .map(
                   (caveat) => `
@@ -231,9 +259,9 @@ function renderAnalysisData(data) {
         `
             : ""
         }
-        <div style="margin-top: 16px; padding-top: 16px; border-top: 1px solid #2d2e33; display: flex; gap: 12px; align-items: center;">
-          <span style="font-size: 14px; color: #c7c8cc;">
-            Confidence: <span style="font-weight: 600; color: #3b82f6;">${
+        <div style="margin-top: 16px; padding-top: 16px; border-top: 1px solid #425464; display: flex; gap: 12px; align-items: center;">
+          <span style="font-size: 14px; color: #94A3AD;">
+            Confidence: <span style="font-weight: 600; color: #1652f0;">${
               summary.confidence || "Unknown"
             }</span>
           </span>

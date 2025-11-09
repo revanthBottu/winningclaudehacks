@@ -38,11 +38,12 @@ for pycache_dir in backend_dir.rglob("__pycache__"):
 # Make backend modules importable
 sys.path.insert(0, os.path.dirname(__file__))
 
-from article_extractor import ArticleExtractor
 from stock_data_service import StockDataService
 from reddit_service import RedditService
 from twitter_service import TwitterService
-from web_search_service import search_articles
+from newsdata_service import get_articles_newsdata
+from scrapingdog_service import get_articles_with_scrapingdog
+from article_summarizer import summarize_articles_for_display
 
 # ---------------------------------------------------------------------------
 # Helper utilities
@@ -452,56 +453,79 @@ print(f"Kept {total_relevant_tweets} relevant tweets across {len(filtered_twitte
 print("\n[2/5] ARTICLES PIPELINE")
 print("-" * 80)
 
-# Allow skipping articles if rate-limited or timing out
+# Use hybrid approach: NewsData.io + ScrapingDog + Claude Haiku
 if os.getenv("SKIP_ARTICLES", "").lower() in ("true", "1", "yes"):
-    print("⚠ SKIP_ARTICLES=true - skipping article extraction to avoid rate limits")
+    print("⚠ SKIP_ARTICLES=true - skipping article extraction")
     extracted_articles: List[Dict[str, Any]] = []
 else:
-    print("Searching DuckDuckGo for recent coverage...")
-    try:
-        raw_articles = search_articles(MARKET_TITLE, max_results=8, headless=True)  # Reduced from 12 to 8
-        print(f"Found {len(raw_articles)} raw articles")
-    except Exception as e:
-        print(f"⚠ Search failed (likely rate-limited): {str(e)[:100]}")
-        raw_articles = []
+    # Check if ScrapingDog is available
+    use_scrapingdog = os.getenv("SCRAPINGDOG_API_KEY") and len(os.getenv("SCRAPINGDOG_API_KEY", "")) > 10
+    
+    if use_scrapingdog:
+        print("Using hybrid approach: NewsData.io → ScrapingDog → Claude Haiku")
+        try:
+            # Hybrid: NewsData finds URLs, ScrapingDog extracts content, Claude filters
+            relevant_articles = get_articles_with_scrapingdog(
+                MARKET_TITLE,
+                target_count=6,
+                days_back=30
+            )
+            print(f"\n✓ Got {len(relevant_articles)} relevant articles with full content\n")
+        except Exception as e:
+            print(f"⚠ ScrapingDog hybrid approach failed: {str(e)[:100]}")
+            print(f"  Falling back to NewsData.io only...")
+            relevant_articles = get_articles_newsdata(MARKET_TITLE, target_count=6, days_back=30)
+    else:
+        print("Using NewsData.io with Claude Haiku filtering (add SCRAPINGDOG_API_KEY for full content extraction)")
+        try:
+            relevant_articles = get_articles_newsdata(
+                MARKET_TITLE,
+                target_count=6,
+                days_back=30
+            )
+            print(f"Got {len(relevant_articles)} relevant articles\n")
+        except Exception as e:
+            print(f"⚠ NewsData fetch failed: {str(e)[:100]}")
+            relevant_articles = []
 
-    relevant_articles = filter_articles_with_ai(client, MARKET_TITLE, focus_terms, raw_articles) if raw_articles else []
-    print(f"AI kept {len(relevant_articles)} highly relevant articles")
-
+    # Format articles for the pipeline and display information
     extracted_articles: List[Dict[str, Any]] = []
     if relevant_articles:
-        print("Extracting article content for kept URLs...")
-        with ArticleExtractor(headless=True) as extractor:
-            for article in relevant_articles:
-                title = article.get("title", "Untitled")
-                url = article.get("url", "")
-                print(f"  {title[:60]}...", end=" ")
-                try:
-                    result = extractor.extract_article(url, title)
-                    if result.get("success"):
-                        extracted_articles.append(
-                            {
-                                "article": article,
-                                "word_count": result.get("word_count", 0),
-                                "success": True,
-                            }
-                        )
-                        print(f"{result.get('word_count', 0)} words")
-                    else:
-                        print("FAILED")
-                    # Add delay between extractions to avoid rate limiting
-                    import time
-                    time.sleep(2)  # 2 second delay between articles
-                except Exception as error:  # noqa: BLE001
-                    print(f"ERROR: {str(error)[:40]}")
+        # Generate clean summaries for UI display using Claude
+        relevant_articles = summarize_articles_for_display(MARKET_TITLE, relevant_articles)
+        
+        print("Article summaries:")
+        for idx, article in enumerate(relevant_articles, 1):
+            # Calculate word count from content/description
+            content = article.get('content') or article.get('description', '')
+            word_count = len(content.split()) if content else 0
+            
+            # Display article information with Claude-generated summary
+            title = article.get('title', 'Untitled')
+            source = article.get('source', 'Unknown')
+            date = article.get('date', 'N/A')
+            display_summary = article.get('display_summary', content[:200] if content else 'No summary available')
+            key_insight = article.get('key_insight', '')
+            
+            print(f"\n  {idx}. {title}")
+            print(f"     Source: {source} | Date: {date} | Words: {word_count}")
+            print(f"     Summary: {display_summary}")
+            if key_insight:
+                print(f"     💡 Key Insight: {key_insight}")
+            
+            extracted_articles.append({
+                "article": article,
+                "word_count": word_count,
+                "success": True,
+            })
+            
+            # Ensure snippet exists for compatibility (use display_summary if available)
+            if "snippet" not in article:
+                article["snippet"] = display_summary[:260] if display_summary else content[:260] if content else ""
+        
+        print(f"\n✓ Extracted {len(extracted_articles)} articles successfully")
     else:
-        print("No relevant articles to extract after filtering")
-
-for article in extracted_articles:
-    if "article" in article and "snippet" not in article["article"]:
-        snippet = article["article"].get("content") or ""
-        if snippet:
-            article["article"]["snippet"] = snippet[:260]
+        print("No relevant articles found")
 
 # ---------------------------------------------------------------------------
 # STEP 3: Reddit pipeline
@@ -714,6 +738,10 @@ for article_data in extracted_articles:
     article = article_data["article"]
     timestamp = analysis_timestamp.isoformat()
     event_entities = [primary_stock_entity] if primary_stock_entity else []
+    
+    # Use display_summary if available (Claude-generated), otherwise fall back to snippet
+    content = article.get("display_summary") or article.get("snippet", article.get("title", ""))
+    
     frontend_data["timeline"].append(
         {
             "id": f"timeline-{len(frontend_data['timeline']) + 1}",
@@ -721,7 +749,8 @@ for article_data in extracted_articles:
             "type": "news",
             "source": article.get("source", "Unknown"),
             "title": article.get("title", "Article"),
-            "content": article.get("snippet", article.get("title", ""))[:220],
+            "content": content[:300],  # Use more characters for display_summary
+            "key_insight": article.get("key_insight", ""),  # Add key insight field
             "entityIds": [eid for eid in event_entities if eid],
             "engagement": None,
             "url": article.get("url", ""),

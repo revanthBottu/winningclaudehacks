@@ -2,13 +2,13 @@
   "entities": [
     {
       "id": "entity-1",
-      "name": "Alphabet Inc (GOOG)",
+      "name": "Alphabet Inc (GOOGL)",
       "role": "Internet Content & Information",
       "mentionCount": 110,
-      "mentionTrend": -1,
+      "mentionTrend": -2,
       "sentiment": "negative",
-      "sentimentScore": -0.019765996379828038,
-      "recentHighlight": "Stock price: $279.70 (-1.98%)"
+      "sentimentScore": -0.020790166812993907,
+      "recentHighlight": "Stock price: $278.83 (-2.08%)"
     },
     {
       "id": "entity-2",
@@ -29,12 +29,42 @@
       "sentiment": "positive",
       "sentimentScore": 0.024968789013732964,
       "recentHighlight": "Stock price: $8.21 (+2.50%)"
+    },
+    {
+      "id": "entity-4",
+      "name": "@MrBeast",
+      "role": "Content Creator",
+      "mentionCount": 11,
+      "mentionTrend": 5,
+      "sentiment": "neutral",
+      "sentimentScore": 0.0,
+      "recentHighlight": "Posted 11 tweets in last 2 weeks"
+    },
+    {
+      "id": "entity-5",
+      "name": "@PewDiePie",
+      "role": "Content Creator",
+      "mentionCount": 0,
+      "mentionTrend": 0,
+      "sentiment": "neutral",
+      "sentimentScore": 0.0,
+      "recentHighlight": "Posted 0 tweets in last 2 weeks"
+    },
+    {
+      "id": "entity-6",
+      "name": "@LoganPaul",
+      "role": "Content Creator",
+      "mentionCount": 14,
+      "mentionTrend": 5,
+      "sentiment": "neutral",
+      "sentimentScore": 0.0,
+      "recentHighlight": "Posted 14 tweets in last 2 weeks"
     }
   ],
   "timeline": [
     {
       "id": "timeline-1",
-      "timestamp": "2025-11-08T18:10:42.873192",
+      "timestamp": "2025-11-08T18:35:34.573509",
       "type": "news",
       "source": "BBC",
       "title": "MrBeast reveals he made $250,000 from X video - BBC News",
@@ -47,7 +77,7 @@
     },
     {
       "id": "timeline-2",
-      "timestamp": "2025-11-08T18:10:42.873205",
+      "timestamp": "2025-11-08T18:35:34.573514",
       "type": "news",
       "source": "Cbsnews",
       "title": "Election Day 2025 live updates as voters weigh in on key state and ...",
@@ -60,7 +90,7 @@
     },
     {
       "id": "timeline-3",
-      "timestamp": "2025-11-08T18:10:42.873210",
+      "timestamp": "2025-11-08T18:35:34.573517",
       "type": "news",
       "source": "Usatoday",
       "title": "MrBeast burning house YouTube competition video draws backlash",
@@ -70,11 +100,37 @@
       ],
       "engagement": null,
       "url": "https://www.usatoday.com/story/entertainment/celebrities/2025/09/30/mrbeast-burning-house-video-controversy/86435344007/"
+    },
+    {
+      "id": "timeline-4",
+      "timestamp": "2025-11-06T17:47:16+00:00",
+      "type": "social",
+      "source": "Twitter/@MrBeast",
+      "title": "Tweet from @MrBeast",
+      "content": "Next week Beast Land our brand new theme park opens!!!! We built custom games modeled after our videos that don’t exist ANYWHERE else and will have the world’s largest prize wall :D https://t.co/CdNvm...",
+      "entityIds": [
+        "entity-1"
+      ],
+      "engagement": 0,
+      "url": "https://twitter.com/MrBeast"
+    },
+    {
+      "id": "timeline-5",
+      "timestamp": "2025-11-05T23:28:46+00:00",
+      "type": "social",
+      "source": "Twitter/@LoganPaul",
+      "title": "Tweet from @LoganPaul",
+      "content": "new vlog\nThey Sued Me And Lost (27 Times)\nwatch or get sued (by me)\n\nhttps://t.co/D7szMUlWXf https://t.co/lSkDpurnwT",
+      "entityIds": [
+        "entity-1"
+      ],
+      "engagement": 0,
+      "url": "https://twitter.com/LoganPaul"
     }
   ],
   "summary": {
     "headline": "Analysis of # of views of next MrBeast video on day 1?",
-    "marketSnapshot": "Analyzed 0 Twitter accounts, 3 articles, and 3 stocks.",
+    "marketSnapshot": "Analyzed 25 tweets from 3 accounts, 3 articles, and 3 stocks.",
     "keyFiguresNarrative": "Key figures include content creators and tech platforms.",
     "newsNarrative": "Found 10 relevant articles from major news outlets.",
     "inference": "Market shows interest in content creator metrics and platform performance.",

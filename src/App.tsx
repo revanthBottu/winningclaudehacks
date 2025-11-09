@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { Toaster } from "@/components/ui/sonner";
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
 import { Button } from "@/components/ui/button";
@@ -9,25 +9,37 @@ import { EntityMonitor } from "@/components/EntityMonitor";
 import { NarrativeTimeline } from "@/components/NarrativeTimeline";
 import { AISummary } from "@/components/AISummary";
 import { AnalyticsChatbot } from "@/components/AnalyticsChatbot";
-import { demoData, alternativeEvents } from "@/lib/mockData";
 import type { AnalyticsData } from "@/lib/types";
 import { toast } from "sonner";
+import { useAnalyticsData } from "@/hooks/useAnalyticsData";
 
 function App() {
   const [selectedEventIndex, setSelectedEventIndex] = useState(0);
   const [isRefreshing, setIsRefreshing] = useState(false);
 
-  const allEvents = [demoData, ...alternativeEvents];
-  const currentData: AnalyticsData = allEvents[selectedEventIndex];
+  const { events, primaryEvent, isLoading, isLive, refresh } =
+    useAnalyticsData();
+  const currentData: AnalyticsData = events[selectedEventIndex] ?? primaryEvent;
 
-  const handleRefresh = () => {
+  useEffect(() => {
+    if (selectedEventIndex >= events.length) {
+      setSelectedEventIndex(0);
+    }
+  }, [events.length, selectedEventIndex]);
+
+  const handleRefresh = async () => {
     setIsRefreshing(true);
     toast.info("Refreshing data...");
 
-    setTimeout(() => {
+    try {
+      await refresh();
+      toast.success("Live data updated");
+    } catch (error) {
+      // Toast already handled by hook
+      console.error(error);
+    } finally {
       setIsRefreshing(false);
-      toast.success("Data updated");
-    }, 1500);
+    }
   };
 
   return (
@@ -53,7 +65,11 @@ function App() {
                 variant="outline"
                 className="bg-accent/10 text-accent border-accent/20 font-data"
               >
-                Demo Mode
+                {isLoading
+                  ? "Loading..."
+                  : isLive
+                  ? "Live Data"
+                  : "Fallback Demo"}
               </Badge>
               <Button
                 variant="ghost"
@@ -79,7 +95,7 @@ function App() {
           onValueChange={(v) => setSelectedEventIndex(parseInt(v))}
         >
           <TabsList className="mb-6">
-            {allEvents.map((event, index) => (
+            {events.map((event, index) => (
               <TabsTrigger
                 key={event.event.id}
                 value={index.toString()}
@@ -90,7 +106,7 @@ function App() {
             ))}
           </TabsList>
 
-          {allEvents.map((data, index) => (
+          {events.map((data, index) => (
             <TabsContent
               key={data.event.id}
               value={index.toString()}

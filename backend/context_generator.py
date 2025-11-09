@@ -8,24 +8,56 @@ import os
 import sys
 import json
 from datetime import datetime
-from typing import Dict, List, Any
+from typing import Any, Dict, List
 from dotenv import load_dotenv
 import anthropic
 
 # Fix Windows encoding issues
 if sys.platform == 'win32':
-    sys.stdout.reconfigure(encoding='utf-8')
+    reconfigure = getattr(sys.stdout, 'reconfigure', None)
+    if callable(reconfigure):
+        reconfigure(encoding='utf-8')
 
 # Add backend to path
 sys.path.insert(0, os.path.dirname(__file__))
 
-from market_prompts import get_twitter_prompt, get_articles_prompt, get_stocks_prompt
+from market_prompts import (
+    get_twitter_prompt,
+    get_articles_prompt,
+    get_stocks_prompt,
+    get_reddit_prompt,
+)
 from twitter_service import TwitterService
 from web_search_service import search_articles
 from article_extractor import ArticleExtractor
 from stock_data_service import StockDataService
+from reddit_service import RedditService
 
 load_dotenv()
+
+
+def _strip_json_block(text: str) -> str:
+    """Remove Markdown fences that occasionally wrap Claude JSON."""
+    stripped = text.strip()
+    if stripped.startswith("```json"):
+        stripped = stripped[7:]
+    if stripped.startswith("```"):
+        stripped = stripped[3:]
+    if stripped.endswith("```"):
+        stripped = stripped[:-3]
+    return stripped.strip()
+
+
+def _message_to_text(message: Any) -> str:
+    """Concatenate text content blocks from an Anthropic response."""
+    parts: List[str] = []
+    for block in getattr(message, "content", []):
+        text = getattr(block, "text", None)
+        if text is None and isinstance(block, dict):
+            text = block.get("text")
+        if text:
+            parts.append(text)
+    return "".join(parts)
 
 
 class ContextGenerator:
@@ -35,9 +67,12 @@ class ContextGenerator:
     
     def __init__(self):
         self.anthropic_key = os.getenv('ANTHROPIC_API_KEY')
+        if not self.anthropic_key:
+            raise RuntimeError('ANTHROPIC_API_KEY not set in environment')
+        self.client = anthropic.Anthropic(api_key=self.anthropic_key)
         self.twitter_service = TwitterService()
         self.stock_service = StockDataService()
-        self.article_extractor = ArticleExtractor()
+        self.reddit_service = RedditService()
         
     def generate_full_context(self, market_title: str) -> Dict[str, Any]:
         """
@@ -61,6 +96,7 @@ class ContextGenerator:
             'generated_at': datetime.now().isoformat(),
             'twitter_data': None,
             'articles_data': None,
+            'reddit_data': None,
             'stocks_data': None
         }
         
@@ -86,8 +122,19 @@ class ContextGenerator:
             print(f"✗ Articles pipeline failed: {str(e)}")
         print()
         
-        # Pipeline 3: Stocks
-        print("PIPELINE 3: STOCKS DATA")
+        # Pipeline 3: Reddit
+        print("PIPELINE 3: REDDIT DATA")
+        print("-" * 80)
+        try:
+            reddit_data = self._generate_reddit_context(market_title)
+            context['reddit_data'] = reddit_data
+            print(f"✓ Reddit: {len(reddit_data.get('threads', []))} threads")
+        except Exception as e:
+            print(f"✗ Reddit pipeline failed: {str(e)}")
+        print()
+
+        # Pipeline 4: Stocks
+        print("PIPELINE 4: STOCKS DATA")
         print("-" * 80)
         try:
             stocks_data = self._generate_stocks_context(market_title)
@@ -103,16 +150,18 @@ class ContextGenerator:
         """Generate Twitter context"""
         # Step 1: Get Claude to identify accounts
         prompt = get_twitter_prompt(market_title)
-        client = anthropic.Anthropic(api_key=self.anthropic_key)
         
-        message = client.messages.create(
+        message = self.client.messages.create(
             model="claude-3-5-haiku-20241022",
             max_tokens=8192,
             messages=[{"role": "user", "content": prompt}]
         )
         
-        response = message.content[0].text
-        data = json.loads(response)
+        response = _message_to_text(message)
+        try:
+            data = json.loads(_strip_json_block(response))
+        except json.JSONDecodeError as exc:
+            raise RuntimeError("Claude returned malformed Twitter JSON") from exc
         usernames = data.get('twitter_usernames', [])
         
         # Step 2: Fetch tweets for ALL accounts (not just 3)
@@ -154,22 +203,23 @@ class ContextGenerator:
         
         # Step 2: Extract ALL articles (not just 5)
         extracted_articles = []
-        
-        for article in article_urls:
-            try:
-                url = article.get('url', '')
-                content = self.article_extractor.extract_article(url)
-                
-                if content and len(content) > 100:
-                    extracted_articles.append({
-                        'title': article.get('title', 'Unknown'),
-                        'source': article.get('source', 'Unknown'),
-                        'url': url,
-                        'content': content,
-                        'word_count': len(content.split())
-                    })
-            except Exception as e:
-                print(f"  Warning: Could not extract article: {str(e)}")
+
+        with ArticleExtractor(headless=True) as extractor:
+            for article in article_urls:
+                try:
+                    url = article.get('url', '')
+                    result = extractor.extract_article(url)
+
+                    if result.get('success') and result.get('content'):
+                        extracted_articles.append({
+                            'title': article.get('title', 'Unknown'),
+                            'source': article.get('source', 'Unknown'),
+                            'url': url,
+                            'content': result.get('content', ''),
+                            'word_count': result.get('word_count', 0)
+                        })
+                except Exception as e:
+                    print(f"  Warning: Could not extract article: {str(e)}")
         
         return {
             'urls_found': len(article_urls),
@@ -181,16 +231,18 @@ class ContextGenerator:
         """Generate Stocks context"""
         # Step 1: Get Claude to identify stocks
         prompt = get_stocks_prompt(market_title)
-        client = anthropic.Anthropic(api_key=self.anthropic_key)
         
-        message = client.messages.create(
+        message = self.client.messages.create(
             model="claude-3-5-haiku-20241022",
             max_tokens=8192,
             messages=[{"role": "user", "content": prompt}]
         )
         
-        response = message.content[0].text
-        data = json.loads(response)
+        response = _message_to_text(message)
+        try:
+            data = json.loads(_strip_json_block(response))
+        except json.JSONDecodeError as exc:
+            raise RuntimeError("Claude returned malformed stocks JSON") from exc
         stocks_identified = data.get('stocks', [])
         
         # Step 2: Fetch stock data for ALL stocks
@@ -236,15 +288,14 @@ class ContextGenerator:
         summary_prompt = self._create_summary_prompt(context)
         
         # Call Claude to generate structured output
-        client = anthropic.Anthropic(api_key=self.anthropic_key)
         
-        message = client.messages.create(
+        message = self.client.messages.create(
             model="claude-3-5-haiku-20241022",  # Use Haiku
             max_tokens=8192,
             messages=[{"role": "user", "content": summary_prompt}]
         )
         
-        response = message.content[0].text
+        response = _message_to_text(message)
         print(f"✓ Claude generated {len(response)} characters")
         print()
         
@@ -257,12 +308,54 @@ class ContextGenerator:
             print("✗ Failed to parse JSON, returning raw response")
             return {"error": "Failed to parse JSON", "raw_response": response}
     
+    def _generate_reddit_context(self, market_title: str) -> Dict:
+        """Generate Reddit context"""
+        prompt = get_reddit_prompt(market_title)
+        message = self.client.messages.create(
+            model="claude-3-5-haiku-20241022",
+            max_tokens=2048,
+            messages=[{"role": "user", "content": prompt}]
+        )
+        
+        response = _message_to_text(message)
+        try:
+            data = json.loads(_strip_json_block(response))
+        except json.JSONDecodeError as exc:
+            raise RuntimeError("Claude returned malformed Reddit JSON") from exc
+        threads = data.get('threads', []) if isinstance(data, dict) else []
+
+        collected_threads = []
+        for thread_info in threads[:2]:
+            url = thread_info.get('url')
+            if not url:
+                continue
+            thread = self.reddit_service.fetch_thread(url)
+            if not thread:
+                continue
+            collected_threads.append({
+                'title': thread.title or thread_info.get('title', ''),
+                'subreddit': thread.subreddit or thread_info.get('subreddit', ''),
+                'url': thread.permalink,
+                'author': thread.author,
+                'upvotes': thread.upvotes or int(thread_info.get('upvotes', 0) or 0),
+                'comments': thread.comments or int(thread_info.get('comments', 0) or 0),
+                'created_at': thread.created_at_iso,
+                'selftext': thread.selftext,
+                'top_comment': thread.top_comment,
+            })
+
+        return {
+            'threads_identified': len(threads),
+            'threads': collected_threads
+        }
+
     def _create_summary_prompt(self, context: Dict[str, Any]) -> str:
         """Create detailed prompt for Claude to generate frontend summary"""
         
         market_title = context['market_title']
         twitter_data = context.get('twitter_data', {})
         articles_data = context.get('articles_data', {})
+        reddit_data = context.get('reddit_data', {})
         stocks_data = context.get('stocks_data', {})
         
         # Trim article content to first 500 words to avoid token limits
@@ -282,6 +375,9 @@ MARKET QUESTION: "{market_title}"
 
 === ARTICLES DATA ===
 {json.dumps(articles_data, indent=2)}
+
+=== REDDIT DATA ===
+{json.dumps(reddit_data, indent=2)}
 
 === STOCKS DATA ===
 {json.dumps(stocks_data, indent=2)}

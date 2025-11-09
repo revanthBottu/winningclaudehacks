@@ -1,0 +1,119 @@
+{
+  "event": {
+    "id": "event-supreme-court-rules-in-favor-of-trump-s-tariffs",
+    "question": "Supreme Court rules in favor of Trump's tariffs?",
+    "category": "Trade & Legal",
+    "resolutionDate": "2026-04-08",
+    "currentProbability": 30,
+    "probabilityChange24h": 0.0,
+    "volume": 750000,
+    "trend": [
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33
+    ],
+    "lastUpdated": "2025-11-09T02:12:15.800720"
+  },
+  "entities": [
+    {
+      "id": "entity-1",
+      "name": "NVIDIA Corporation (NVDA)",
+      "role": "Semiconductors",
+      "mentionCount": 67,
+      "mentionTrend": 0,
+      "sentiment": "neutral",
+      "sentimentScore": 0.0004,
+      "recentHighlight": "Stock price: $188.15 (+0.04%)"
+    },
+    {
+      "id": "entity-2",
+      "name": "Caterpillar Inc. (CAT)",
+      "role": "Farm & Heavy Construction Machinery",
+      "mentionCount": 135,
+      "mentionTrend": -1,
+      "sentiment": "negative",
+      "sentimentScore": -0.0117,
+      "recentHighlight": "Stock price: $563.10 (-1.17%)"
+    },
+    {
+      "id": "entity-3",
+      "name": "Apple Inc. (AAPL)",
+      "role": "Consumer Electronics",
+      "mentionCount": 93,
+      "mentionTrend": 0,
+      "sentiment": "neutral",
+      "sentimentScore": -0.0048,
+      "recentHighlight": "Stock price: $268.47 (-0.48%)"
+    },
+    {
+      "id": "entity-4",
+      "name": "Ford Motor Company (F)",
+      "role": "Auto Manufacturers",
+      "mentionCount": 176,
+      "mentionTrend": 2,
+      "sentiment": "positive",
+      "sentimentScore": 0.0185,
+      "recentHighlight": "Stock price: $13.21 (+1.85%)"
+    }
+  ],
+  "timeline": [
+    {
+      "id": "timeline-1",
+      "timestamp": "2025-11-09T02:12:15.800720",
+      "type": "news",
+      "source": "Usatoday",
+      "title": "What a SCOTUS ruling against Trump's tariffs…",
+      "content": "The Supreme Court is taking up a case challenging the legality of Trump's tariffs. What businesses and consumers can expect if it rules against them.",
+      "entityIds": [
+        "entity-1"
+      ],
+      "engagement": null,
+      "url": "https://www.usatoday.com/story/money/2025/11/05/supreme-court-ruling-trump-tariffs-whats-next/87103634007/"
+    },
+    {
+      "id": "timeline-2",
+      "timestamp": "2025-11-09T02:12:15.800720",
+      "type": "news",
+      "source": "Associated Press",
+      "title": "Here's what to know after Supreme Court case on Trump tariffs | AP News",
+      "content": "The Trump administration got a chilly reception at the Supreme Court, where a majority of the court questioned President Donald Trump's novel use of an emergency powers law to impose worldwide tariffs",
+      "entityIds": [
+        "entity-1"
+      ],
+      "engagement": null,
+      "url": "https://apnews.com/article/supreme-court-trump-tariffs-6de9d1a477ddd59b995e8b87edf86372"
+    },
+    {
+      "id": "timeline-3",
+      "timestamp": "2025-11-09T02:12:15.800720",
+      "type": "news",
+      "source": "Usatoday",
+      "title": "If Supreme Court rules against Trump tariffs, here's what you can expect",
+      "content": "If the Supreme Court strikes down many of the tariffs President Donald Trump issued during his second term in office, businesses could expect refunds and consumers could expect some potential ...",
+      "entityIds": [
+        "entity-1"
+      ],
+      "engagement": null,
+      "url": "https://www.usatoday.com/story/money/2025/09/17/what-to-expect-supreme-court-trump-tariffs/86075784007/"
+    }
+  ],
+  "summary": {
+    "eventId": "event-supreme-court-rules-in-favor-of-trump-s-tariffs",
+    "headline": "Supreme Court rules in favor of Trump's tariffs?",
+    "marketSnapshot": "The Supreme Court tariff ruling prediction market remains in a state of anticipation, with zero relevant tweets but three substantive news articles analyzing potential outcomes. Major technology and manufacturing stocks like NVIDIA, Apple, and Caterpillar show negative sentiment, suggesting market apprehension about potential tariff implications.",
+    "keyFiguresNarrative": "Key stocks in technology and manufacturing sectors are signaling potential market disruption, with NVIDIA, Apple, and Caterpillar experiencing stock price fluctuations between -1.17% and -0.48%. The economic stakes involve global supply chains and international trade barriers that could significantly impact manufacturing input costs.",
+    "newsNarrative": "Three in-depth articles from USA Today and Associated Press are tracking the Supreme Court deliberations, with word counts ranging from 714 to 1,381, indicating substantial journalistic investment in understanding the potential ruling's ramifications. The coverage suggests a complex legal and economic landscape surrounding Trump's tariff policies.",
+    "inference": "The market appears to be pricing in a potential ruling against Trump's tariffs, with technology and manufacturing stocks preemptively adjusting to potential increased trade barriers. The consistent negative stock impact suggests market participants anticipate significant legal and economic repercussions.",
+    "confidence": "medium",
+    "caveats": [
+      "Limited tweet data reduces social sentiment insights",
+      "Stock analysis relies on qualitative impact reasoning",
+      "Ruling prediction depends on complex legal interpretations"
+    ],
+    "generatedAt": "2025-11-09T02:12:15.800720"
+  }
+}

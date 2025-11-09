@@ -3,7 +3,7 @@ STOCK ANALYSIS PIPELINE TEST RESULTS
 ================================================================================
 
 Market Title: # of views of next MrBeast video on day 1?
-Test Date: 2025-11-08 16:52:19
+Test Date: 2025-11-08 18:18:50
 
 ================================================================================
 
@@ -19,32 +19,32 @@ STEP 2: CLAUDE AI RESPONSE
   "market_title": "# of views of next MrBeast video on day 1?",
   "stocks": [
     {
-      "ticker": "GOOG",
+      "ticker": "GOOGL",
       "company": "Alphabet Inc",
       "exchange": "NASDAQ",
       "impact": "positive",
-      "relevance": "YouTube platform hosting viral content"
+      "relevance": "YouTube platform hosting MrBeast content"
     },
     {
       "ticker": "META",
       "company": "Meta Platforms",
       "exchange": "NASDAQ", 
       "impact": "neutral",
-      "relevance": "Social media sharing platform"
+      "relevance": "Social media sharing platform for video content"
     },
     {
       "ticker": "SNAP",
       "company": "Snap Inc",
       "exchange": "NYSE",
       "impact": "neutral", 
-      "relevance": "Social media content distribution"
+      "relevance": "Social media platform for video distribution"
     },
     {
       "ticker": "DISCA",
       "company": "Discovery Inc",
       "exchange": "NASDAQ",
       "impact": "neutral",
-      "relevance": "Digital media and content platforms"
+      "relevance": "Digital media and content platform"
     }
   ]
 }
@@ -54,17 +54,17 @@ STEP 2: CLAUDE AI RESPONSE
 STEP 3: FINNHUB API RESULTS
 --------------------------------------------------------------------------------
 
-1. GOOG - Alphabet Inc
+1. GOOGL - Alphabet Inc
    Impact: positive
-   Relevance: YouTube platform hosting viral content
+   Relevance: YouTube platform hosting MrBeast content
 
    PRICE & TRADING:
-   • Current Price: $279.70
-   • Change: -5.64 (-1.98%)
-   • Day Range: $275.74 - $284.50
-   • Volume: 21,991,128 (Avg: 21,749,959)
-   • 52-Week Range: $142.66 - $291.93
-   • 52-Week Change: +53.71%
+   • Current Price: $278.83
+   • Change: -5.92 (-2.08%)
+   • Day Range: $275.19 - $283.78
+   • Volume: 34,479,588 (Avg: 33,657,387)
+   • 52-Week Range: $140.53 - $291.59
+   • 52-Week Change: +54.60%
 
    COMPANY INFO:
    • Name: Alphabet Inc.
@@ -75,10 +75,10 @@ STEP 3: FINNHUB API RESULTS
 
    VALUATION:
    • Market Cap: $3.37T
-   • Enterprise Value: $3.32T
-   • P/E Ratio: 27.61
-   • Forward P/E: 31.25
-   • Price to Book: 8.73
+   • Enterprise Value: $3.31T
+   • P/E Ratio: 27.55
+   • Forward P/E: 31.12
+   • Price to Book: 8.7
    • Price to Sales: 8.74
 
    FINANCIAL HEALTH:
@@ -97,11 +97,11 @@ STEP 3: FINNHUB API RESULTS
    ANALYST OUTLOOK:
    • Rating: 1.5 - Strong Buy
    • Recommendation: STRONG_BUY
-   • Target Price: $309.92
+   • Target Price: $316.39
 
 2. META - Meta Platforms
    Impact: neutral
-   Relevance: Social media sharing platform
+   Relevance: Social media sharing platform for video content
 
    PRICE & TRADING:
    • Current Price: $621.71
@@ -146,7 +146,7 @@ STEP 3: FINNHUB API RESULTS
 
 3. SNAP - Snap Inc
    Impact: neutral
-   Relevance: Social media content distribution
+   Relevance: Social media platform for video distribution
 
    PRICE & TRADING:
    • Current Price: $8.21
@@ -191,7 +191,7 @@ STEP 3: FINNHUB API RESULTS
 
 4. DISCA - Discovery Inc
    Impact: neutral
-   Relevance: Digital media and content platforms
+   Relevance: Digital media and content platform
    ✗ Error: Unknown error
 
 ================================================================================

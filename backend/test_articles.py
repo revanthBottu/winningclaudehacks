@@ -61,9 +61,9 @@ def test_article_analysis():
     
     if articles:
         try:
-            # Test with first 5 articles
-            test_articles = articles[:5]
-            print(f"Extracting first {len(test_articles)} articles...")
+            # Test with ALL articles (no limit)
+            test_articles = articles
+            print(f"Extracting all {len(test_articles)} articles...")
             print()
             
             with ArticleExtractor(headless=True) as extractor:

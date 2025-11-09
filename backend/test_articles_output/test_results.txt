@@ -3,7 +3,7 @@ ARTICLE ANALYSIS PIPELINE TEST RESULTS
 ================================================================================
 
 Market Title: # of views of next MrBeast video on day 1?
-Test Date: 2025-11-08 16:52:00
+Test Date: 2025-11-08 18:18:39
 
 ================================================================================
 
@@ -82,7 +82,7 @@ Article 4: MrBeast burning house YouTube competition video draws backlash
   Source: Usatoday
   URL: https://www.usatoday.com/story/entertainment/celebrities/2025/09/30/mrbeast-burning-house-video-controversy/86435344007/
   Date: N/A
-  ✓ Successfully extracted 649 words
+  ✓ Successfully extracted 664 words
   ✓ Saved to: test_articles_output/articles\MrBeast burning house YouTube competition video draws backlash.txt
 
 Article 5: Video Behind the staggering success of YouTube superstar MrBeast

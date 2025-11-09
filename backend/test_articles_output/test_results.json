@@ -1,7 +1,7 @@
 {
   "test_info": {
     "market_title": "# of views of next MrBeast video on day 1?",
-    "timestamp": "2025-11-08T16:52:00.397649",
+    "timestamp": "2025-11-08T18:18:39.174262",
     "test_purpose": "Test complete pipeline: Web Search -> Article Extraction"
   },
   "step_1_search": {
@@ -111,7 +111,7 @@
           "snippet": "MrBeast is one of the most-watched creators on the website, garnering millions of views on each video. Saturday's video currently stands at nearly 53 million views."
         },
         "success": true,
-        "word_count": 649,
+        "word_count": 664,
         "saved_to": "test_articles_output/articles\\MrBeast burning house YouTube competition video draws backlash.txt"
       },
       {

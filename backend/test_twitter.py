@@ -101,9 +101,9 @@ def test_market_analysis():
         try:
             twitter_service = TwitterService()
             
-            # Test with first 3 usernames
-            test_usernames = twitter_usernames[:3]
-            print(f"Testing with first {len(test_usernames)} accounts...")
+            # Test with ALL usernames (no limit)
+            test_usernames = twitter_usernames
+            print(f"Testing with all {len(test_usernames)} accounts...")
             print()
             
             for username in test_usernames:

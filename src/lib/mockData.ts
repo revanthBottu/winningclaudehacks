@@ -1,190 +1,305 @@
-import type { AnalyticsData } from './types'
+import type { AnalyticsData } from "./types";
+
+const now = new Date();
 
 export const demoData: AnalyticsData = {
   event: {
-    id: 'event-1',
-    question: '# of views of next MrBeast video on day 1?',
-    category: 'Content Creator',
-    resolutionDate: '2025-12-31',
-    currentProbability: 65,
-    probabilityChange24h: 2.5,
-    volume: 1847593,
-    trend: [60, 61, 62, 63, 64, 65, 65],
-    lastUpdated: new Date(Date.now() - 1000 * 60 * 15).toISOString()
+    id: "event-supreme-court-tariffs",
+    question: "Supreme Court rules in favor of Trump's tariffs?",
+    category: "Trade & Legal",
+    resolutionDate: "2026-03-31",
+    currentProbability: 54,
+    probabilityChange24h: 1.2,
+    volume: 960_000,
+    trend: [50, 51, 52, 53, 54, 54, 55],
+    lastUpdated: new Date(now.getTime() - 1000 * 60 * 20).toISOString(),
   },
   entities: [
     {
-      id: 'entity-1',
-      name: 'Alphabet Inc (GOOG)',
-      role: 'Internet Content & Information',
-      mentionCount: 110,
-      mentionTrend: -1,
-      sentiment: 'negative',
-      sentimentScore: -0.019765996379828038,
-      recentHighlight: 'Stock price: $279.70 (-1.98%)',
-      avatarUrl: undefined
+      id: "entity-1",
+      name: "United States Steel (X)",
+      role: "Steel Manufacturing",
+      mentionCount: 92,
+      mentionTrend: 3,
+      sentiment: "positive",
+      sentimentScore: 0.018,
+      recentHighlight: "Steel producers rally if tariffs are upheld by the Court.",
     },
     {
-      id: 'entity-2',
-      name: 'Meta Platforms (META)',
-      role: 'Internet Content & Information',
-      mentionCount: 120,
-      mentionTrend: 0,
-      sentiment: 'positive',
-      sentimentScore: 0.004475393414547423,
-      recentHighlight: 'Stock price: $621.71 (+0.45%)',
-      avatarUrl: undefined
+      id: "entity-2",
+      name: "Walmart (WMT)",
+      role: "Retail",
+      mentionCount: 78,
+      mentionTrend: -2,
+      sentiment: "negative",
+      sentimentScore: -0.012,
+      recentHighlight: "Retailers warn of higher import costs under Section 301 duties.",
     },
     {
-      id: 'entity-3',
-      name: 'Snap Inc (SNAP)',
-      role: 'Internet Content & Information',
-      mentionCount: 130,
+      id: "entity-3",
+      name: "@USTradeRep",
+      role: "Government",
+      mentionCount: 6,
       mentionTrend: 2,
-      sentiment: 'positive',
-      sentimentScore: 0.024968789013732964,
-      recentHighlight: 'Stock price: $8.21 (+2.50%)',
-      avatarUrl: undefined
-    }
+      sentiment: "neutral",
+      sentimentScore: 0,
+      recentHighlight: "Agency defends legality of Trump-era tariffs in court filings.",
+    },
+    {
+      id: "entity-4",
+      name: "@SCOTUSblog",
+      role: "Legal Analyst",
+      mentionCount: 9,
+      mentionTrend: 4,
+      sentiment: "neutral",
+      sentimentScore: 0,
+      recentHighlight: "Live-tweeting oral arguments focused on trade authority.",
+    },
   ],
   timeline: [
     {
-      id: 'timeline-1',
-      timestamp: new Date('2025-11-08T18:10:42.873192').toISOString(),
-      type: 'news',
-      source: 'BBC',
-      title: 'MrBeast reveals he made $250,000 from X video - BBC News',
-      content: 'MrBeast, one of YouTube\'s biggest stars, revealed the earnings from his first video on X (formerly Twitter). The content creator shared detailed insights into platform monetization and audience engagement across different social media platforms.',
-      entityIds: ['entity-1'],
-      engagement: undefined,
-      url: 'https://www.bbc.com/news/technology-68061020.amp'
+      id: "timeline-1",
+      timestamp: new Date("2025-11-07T13:20:00Z").toISOString(),
+      type: "news",
+      source: "Reuters",
+      title: "Supreme Court signals division over presidential tariff powers",
+      content:
+        "Reuters reports pointed questioning from justices on whether the White House exceeded statutory authority when extending Section 301 tariffs.",
+      entityIds: ["entity-1", "entity-2"],
+      url: "https://www.reuters.com/legal",
     },
     {
-      id: 'timeline-2',
-      timestamp: new Date('2025-11-08T18:10:42.873205').toISOString(),
-      type: 'news',
-      source: 'CBS News',
-      title: 'Election Day 2025 live updates as voters weigh in on key state and local races',
-      content: 'Major tech platforms including YouTube and social media companies face scrutiny over content moderation policies as high-profile creators navigate election coverage guidelines.',
-      entityIds: ['entity-1'],
-      engagement: undefined,
-      url: 'https://www.cbsnews.com/live-updates/election-day-2025-voting-results/'
+      id: "timeline-2",
+      timestamp: new Date("2025-11-06T22:05:00Z").toISOString(),
+      type: "news",
+      source: "Wall Street Journal",
+      title: "Retailers warn of price shock if Trump's China tariffs return",
+      content:
+        "Trade groups filed briefs arguing a pro-tariff ruling would raise import costs on consumer goods within weeks of the decision.",
+      entityIds: ["entity-2"],
+      url: "https://www.wsj.com/economy/trade",
     },
     {
-      id: 'timeline-3',
-      timestamp: new Date('2025-11-08T18:10:42.873210').toISOString(),
-      type: 'news',
-      source: 'USA Today',
-      title: 'MrBeast burning house YouTube competition video draws backlash',
-      content: 'Content creator MrBeast faces criticism over a controversial video featuring a burning house competition. The incident highlights ongoing debates about content creator responsibility and platform policies regarding extreme stunts.',
-      entityIds: ['entity-1'],
-      engagement: undefined,
-      url: 'https://www.usatoday.com/story/entertainment/celebrities/2025/09/30/mrbeast-burning-house-video-controversy/86435344007/'
-    }
+      id: "timeline-3",
+      timestamp: new Date("2025-11-05T15:11:00Z").toISOString(),
+      type: "social",
+      source: "Twitter/@USTradeRep",
+      title: "Tweet from @USTradeRep",
+      content:
+        "Section 301 tariffs remain a vital tool for defending American manufacturers. We argued today that the law grants clear authority for action when foreign abuses persist.",
+      entityIds: ["entity-3"],
+      engagement: 1860,
+      url: "https://twitter.com/USTradeRep",
+    },
+    {
+      id: "timeline-4",
+      timestamp: new Date("2025-11-05T14:45:00Z").toISOString(),
+      type: "social",
+      source: "Twitter/@SCOTUSblog",
+      title: "Tweet from @SCOTUSblog",
+      content:
+        "Live: Several conservative justices question whether courts should second-guess tariffs imposed after a USTR investigation into China's practices.",
+      entityIds: ["entity-4"],
+      engagement: 2410,
+      url: "https://twitter.com/SCOTUSblog",
+    },
   ],
   summary: {
-    eventId: 'event-1',
-    headline: 'Analysis of # of views of next MrBeast video on day 1?',
-    marketSnapshot: 'Analyzed 0 Twitter accounts, 3 articles, and 3 stocks. Tech stocks show mixed sentiment with Alphabet (GOOG) down 1.98%, Meta (META) up 0.45%, and Snap (SNAP) up 2.50%. Content creator news dominated by MrBeast monetization discussions and platform policy debates.',
-    keyFiguresNarrative: 'Alphabet Inc (GOOG) at $279.70 shows negative sentiment (-1.98%) with 110 mentions. Meta Platforms (META) at $621.71 demonstrates slight positive momentum (+0.45%) with 120 mentions. Snap Inc (SNAP) at $8.21 leads with strongest gains (+2.50%) and 130 mentions, suggesting growing interest in content creator platforms.',
-    newsNarrative: 'MrBeast\'s $250,000 earnings from X video reveal platform monetization strategies. Election Day coverage highlights tech platform content moderation challenges. Controversial burning house competition video sparks debate about creator responsibility and platform policies. Three major news outlets (BBC, CBS, USA Today) focus on content creator economy and social media dynamics.',
-    inference: 'Market shows interest in content creator metrics and platform performance. Tech stocks tied to social media and content distribution show mixed but generally positive sentiment. MrBeast viewership predictions likely influenced by recent monetization news and platform engagement data. Content creator economy remains active topic across news and financial markets.',
-    confidence: 'medium',
+    eventId: "event-supreme-court-tariffs",
+    headline: "Supreme Court rules in favor of Trump's tariffs?",
+    marketSnapshot:
+      "Trade watchers assign 54% odds that the Supreme Court sides with the administration, as steel names outperform and retailers lobby heavily against renewed duties.",
+    keyFiguresNarrative:
+      "United States Steel and other producers highlight the upside of tariff protections, while Walmart and retail coalitions warn of higher consumer prices. USTR officials and legal commentators continue shaping the public narrative.",
+    newsNarrative:
+      "Reuters and the Wall Street Journal emphasise sharp questioning on executive authority and the economic stakes for import-heavy industries if Section 301 tariffs return.",
+    inference:
+      "Momentum leans slightly toward the tariffs being upheld, but the breadth of business opposition suggests supply-chain hedging will continue until the decision is announced.",
+    confidence: "medium",
     caveats: [
-      'Limited historical data available',
-      'Prediction markets can be volatile',
-      'External factors may influence outcomes',
-      'Stock data represents single snapshot in time',
-      'News coverage limited to 3 articles from test run'
+      "Fallback scenario; live crawl may surface additional signals.",
+      "Court schedule changes could delay resolution beyond Q1 2026.",
+      "Corporate earnings guidance could shift sentiment materially.",
     ],
-    generatedAt: new Date().toISOString()
-  }
-}
+    generatedAt: now.toISOString(),
+  },
+};
 
 export const alternativeEvents: AnalyticsData[] = [
   {
     event: {
-      id: 'event-2',
-      question: 'Will a major tech company announce AGI breakthrough before June 2025?',
-      category: 'Technology',
-      resolutionDate: '2025-06-30',
-      currentProbability: 23,
-      probabilityChange24h: -3.8,
-      volume: 1543892,
-      trend: [31, 29, 27, 26, 25, 24, 23],
-      lastUpdated: new Date(Date.now() - 1000 * 60 * 45).toISOString()
+      id: "event-fed-rate-cut",
+      question: "Will the Fed cut rates at the March 2026 meeting?",
+      category: "Monetary Policy",
+      resolutionDate: "2026-03-18",
+      currentProbability: 42,
+      probabilityChange24h: -1.5,
+      volume: 1_240_000,
+      trend: [45, 44, 43, 43, 42, 42, 41],
+      lastUpdated: new Date(now.getTime() - 1000 * 60 * 45).toISOString(),
     },
     entities: [
       {
-        id: 'entity-2-1',
-        name: 'Sam Altman',
-        role: 'OpenAI CEO',
-        mentionCount: 12453,
-        mentionTrend: -18,
-        sentiment: 'neutral',
-        sentimentScore: 0.02,
-        recentHighlight: 'Downplayed AGI timeline in recent podcast appearance',
-        avatarUrl: undefined
+        id: "event-2-entity-1",
+        name: "10Y Treasury Yield",
+        role: "Rates Benchmark",
+        mentionCount: 64,
+        mentionTrend: -4,
+        sentiment: "neutral",
+        sentimentScore: 0,
+        recentHighlight: "Yield slipped to 3.65% on softer ISM services print.",
       },
       {
-        id: 'entity-2-2',
-        name: 'Demis Hassabis',
-        role: 'Google DeepMind CEO',
-        mentionCount: 6821,
-        mentionTrend: 12,
-        sentiment: 'positive',
-        sentimentScore: 0.34,
-        recentHighlight: 'Published research paper on advanced reasoning systems',
-        avatarUrl: undefined
+        id: "event-2-entity-2",
+        name: "Core PCE",
+        role: "Inflation Gauge",
+        mentionCount: 88,
+        mentionTrend: -1,
+        sentiment: "neutral",
+        sentimentScore: 0,
+        recentHighlight: "Inflation eased to 2.6% year over year, reinforcing dovish bets.",
       },
       {
-        id: 'entity-2-3',
-        name: 'Yann LeCun',
-        role: 'Meta Chief AI Scientist',
-        mentionCount: 5234,
-        mentionTrend: 52,
-        sentiment: 'negative',
-        sentimentScore: -0.51,
-        recentHighlight: 'Criticized "AGI hype cycle" in viral Twitter thread',
-        avatarUrl: undefined
-      }
+        id: "event-2-entity-3",
+        name: "@federalreserve",
+        role: "Central Bank",
+        mentionCount: 11,
+        mentionTrend: 1,
+        sentiment: "neutral",
+        sentimentScore: 0,
+        recentHighlight: "Fed officials reiterate a data-dependent stance ahead of March.",
+      },
     ],
     timeline: [
       {
-        id: 'timeline-2-1',
-        timestamp: new Date(Date.now() - 1000 * 60 * 60 * 4).toISOString(),
-        type: 'social',
-        source: 'Twitter/X',
-        title: 'Yann LeCun\'s thread on AGI skepticism goes viral',
-        content: 'Meta\'s Chief AI Scientist posted detailed critique of current AGI definitions and timelines, arguing that fundamental architectural breakthroughs are still needed. Thread gained 82k likes.',
-        entityIds: ['entity-2-3'],
-        engagement: 82000
+        id: "event-2-timeline-1",
+        timestamp: new Date("2025-11-01T14:00:00Z").toISOString(),
+        type: "news",
+        source: "Bloomberg",
+        title: "Futures price in 40% chance of March rate cut after soft data",
+        content:
+          "Bloomberg notes traders are leaning toward a March move as growth indicators cool and inflation continues to moderate.",
+        entityIds: ["event-2-entity-1", "event-2-entity-2"],
       },
       {
-        id: 'timeline-2-2',
-        timestamp: new Date(Date.now() - 1000 * 60 * 60 * 8).toISOString(),
-        type: 'news',
-        source: 'The Information',
-        title: 'OpenAI Insiders: AGI Timeline Pushed Back Internally',
-        content: 'Sources familiar with internal planning say OpenAI has quietly extended its AGI development timeline, citing need for additional safety research and computational infrastructure.',
-        entityIds: ['entity-2-1'],
-        engagement: undefined
-      }
+        id: "event-2-timeline-2",
+        timestamp: new Date("2025-10-30T18:30:00Z").toISOString(),
+        type: "social",
+        source: "Twitter/@NickTimiraos",
+        title: "Tweet from @NickTimiraos",
+        content:
+          "Powell signalled patience, but staff projections still pencil in at least one cut during the first half of 2026 if inflation behaves.",
+        entityIds: ["event-2-entity-3"],
+        engagement: 1240,
+        url: "https://twitter.com/NickTimiraos",
+      },
     ],
     summary: {
-      eventId: 'event-2',
-      headline: 'Market probability drops to 23% (-3.8 pts) as AI leaders temper AGI expectations',
-      marketSnapshot: 'Prediction market now assigns 23% probability to major AGI announcement before June 2025, declining from 27% yesterday amid skeptical commentary from industry leaders.',
-      keyFiguresNarrative: 'The discourse is split between optimists and skeptics, with Meta\'s Yann LeCun (+52% mentions) leading the skeptical camp through viral critiques of current approaches.',
-      newsNarrative: 'Recent insider reports suggest longer timelines at leading AI labs, contradicting earlier optimistic projections.',
-      inference: 'Market is responding to reality check from technical leaders who understand the challenges. The hype cycle appears to be cooling.',
-      confidence: 'medium',
+      eventId: "event-fed-rate-cut",
+      headline: "Fed policy path into March meeting",
+      marketSnapshot:
+        "Swap pricing implies a 42% chance of a March rate cut amid cooling inflation and softer services data.",
+      keyFiguresNarrative:
+        "Bond desks flag sliding Treasury yields, while core PCE trends keep traders leaning modestly dovish as the FOMC reaffirms data dependence.",
+      newsNarrative:
+        "Bloomberg coverage and Fed watchers point to growing expectations for one cut in the first half of 2026 if inflation progress holds.",
+      inference:
+        "Traders remain split, but price action in rates markets shows the bar for easing is lowering as growth indicators cool.",
+      confidence: "medium",
       caveats: [
-        'AGI definition remains ambiguous and subjective',
-        'Companies may have strategic incentive to downplay timelines',
-        'Breakthrough could occur unexpectedly from unforeseen research direction'
+        "Labor-market surprises could reprice expectations quickly.",
+        "Energy shocks remain an upside inflation risk.",
+        "Forward guidance from Chair Powell could change tone abruptly.",
       ],
-      generatedAt: new Date().toISOString()
-    }
-  }
-]
+      generatedAt: now.toISOString(),
+    },
+  },
+  {
+    event: {
+      id: "event-eu-ai-act",
+      question: "EU passes AI Act enforcement package by Q2 2026?",
+      category: "Tech Regulation",
+      resolutionDate: "2026-06-30",
+      currentProbability: 63,
+      probabilityChange24h: 2,
+      volume: 540_000,
+      trend: [57, 59, 60, 61, 62, 63, 63],
+      lastUpdated: new Date(now.getTime() - 1000 * 60 * 30).toISOString(),
+    },
+    entities: [
+      {
+        id: "event-3-entity-1",
+        name: "European Commission",
+        role: "Regulator",
+        mentionCount: 52,
+        mentionTrend: 5,
+        sentiment: "neutral",
+        sentimentScore: 0,
+        recentHighlight: "Commission negotiators closed key liability gaps in latest draft.",
+      },
+      {
+        id: "event-3-entity-2",
+        name: "SAP (SAP)",
+        role: "Enterprise Software",
+        mentionCount: 34,
+        mentionTrend: 3,
+        sentiment: "positive",
+        sentimentScore: 0.011,
+        recentHighlight: "European vendors expect certification demand to boost platform revenue.",
+      },
+      {
+        id: "event-3-entity-3",
+        name: "@EUparliament",
+        role: "Legislative Body",
+        mentionCount: 12,
+        mentionTrend: 1,
+        sentiment: "neutral",
+        sentimentScore: 0,
+        recentHighlight: "MEPs outline final compromises on biometric surveillance limits.",
+      },
+    ],
+    timeline: [
+      {
+        id: "event-3-timeline-1",
+        timestamp: new Date("2025-11-03T10:00:00Z").toISOString(),
+        type: "news",
+        source: "Financial Times",
+        title: "EU lawmakers near deal on AI Act enforcement",
+        content:
+          "FT reports negotiators bridged gaps on liability and enforcement, clearing the way for a plenary vote early next year.",
+        entityIds: ["event-3-entity-1", "event-3-entity-2"],
+      },
+      {
+        id: "event-3-timeline-2",
+        timestamp: new Date("2025-11-02T16:12:00Z").toISOString(),
+        type: "social",
+        source: "Twitter/@vestager",
+        title: "Tweet from @vestager",
+        content:
+          "Pleased to see progress on the AI Act enforcement toolbox. Clear guardrails will foster innovation while protecting fundamental rights.",
+        entityIds: ["event-3-entity-1", "event-3-entity-3"],
+        engagement: 860,
+        url: "https://twitter.com/vestager",
+      },
+    ],
+    summary: {
+      eventId: "event-eu-ai-act",
+      headline: "EU AI Act enforcement outlook",
+      marketSnapshot:
+        "Negotiators are close to a deal, leaving markets pricing a 63% chance the enforcement package clears by Q2 2026.",
+      keyFiguresNarrative:
+        "European regulators and enterprise software vendors highlight opportunity from certification requirements, while large platforms prepare for compliance costs.",
+      newsNarrative:
+        "Financial Times coverage and EU officials note that compromises on liability and biometric limits have removed key blockers to passage.",
+      inference:
+        "Momentum favours approval, though late-stage lobbying and upcoming national elections could still alter the timeline.",
+      confidence: "medium",
+      caveats: [
+        "Implementation timelines remain fluid pending committee review.",
+        "Member state elections could delay ratification.",
+        "Industry pressure may soften enforcement language before the final vote.",
+      ],
+      generatedAt: now.toISOString(),
+    },
+  },
+];

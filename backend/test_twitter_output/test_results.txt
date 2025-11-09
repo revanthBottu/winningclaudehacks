@@ -3,7 +3,7 @@ MARKET ANALYSIS PIPELINE TEST RESULTS
 ================================================================================
 
 Market Title: # of views of next MrBeast video on day 1?
-Test Date: 2025-11-08 16:51:12
+Test Date: 2025-11-08 18:18:11
 
 ================================================================================
 
@@ -19,86 +19,86 @@ STEP 2: CLAUDE AI RESPONSE
   "market_title": "# of views of next MrBeast video on day 1?",
   "twitter_usernames": [
     "MrBeast",
-    "YouTube",
     "PewDiePie",
-    "DavidDobrik",
     "LoganPaul",
-    "MarkRober",
+    "KSI",
+    "DavidDobrik",
+    "markrober",
     "TheEllenShow",
-    "KylieJenner",
     "jimmyfallon",
-    "ESPN"
+    "YouTube",
+    "Creator"
   ],
   "verification": {
     "MrBeast": {
       "verified": true,
       "url": "https://twitter.com/MrBeast",
-      "follower_count": "20.3M",
-      "expertise": "YouTuber with most relevant direct connection to topic",
-      "last_tweet_date": "2024-02-15"
-    },
-    "YouTube": {
-      "verified": true, 
-      "url": "https://twitter.com/YouTube",
-      "follower_count": "11.3M",
-      "expertise": "Official platform representing video content creators",
-      "last_tweet_date": "2024-02-16"
+      "follower_count": "22.1M",
+      "expertise": "Top YouTube content creator, most famous for viral challenge and giveaway videos",
+      "last_tweet_date": "2024-01-15"
     },
     "PewDiePie": {
-      "verified": true,
+      "verified": true, 
       "url": "https://twitter.com/PewDiePie",
       "follower_count": "8.2M",
-      "expertise": "Top YouTube influencer who understands viral video dynamics",
-      "last_tweet_date": "2024-02-10"
+      "expertise": "Legendary YouTuber with massive global following in gaming and commentary",
+      "last_tweet_date": "2024-01-10"
+    },
+    "LoganPaul": {
+      "verified": true,
+      "url": "https://twitter.com/LoganPaul", 
+      "follower_count": "5.3M",
+      "expertise": "Influential YouTuber and social media personality with massive youth following",
+      "last_tweet_date": "2024-01-20"
+    },
+    "KSI": {
+      "verified": true,
+      "url": "https://twitter.com/KSI",
+      "follower_count": "7.9M", 
+      "expertise": "YouTuber, musician, boxer with huge international fan base",
+      "last_tweet_date": "2024-01-12"
     },
     "DavidDobrik": {
       "verified": true,
       "url": "https://twitter.com/DavidDobrik",
-      "follower_count": "3.7M",
-      "expertise": "Viral content creator in similar genre to MrBeast",
-      "last_tweet_date": "2024-02-14"
+      "follower_count": "3.4M",
+      "expertise": "Viral YouTube personality known for comedy and entertainment content",
+      "last_tweet_date": "2024-01-18"
     },
-    "LoganPaul": {
+    "markrober": {
       "verified": true,
-      "url": "https://twitter.com/LoganPaul",
+      "url": "https://twitter.com/markrober",
       "follower_count": "4.1M",
-      "expertise": "YouTube personality with experience in viral content",
-      "last_tweet_date": "2024-02-15"
-    },
-    "MarkRober": {
-      "verified": true,
-      "url": "https://twitter.com/MarkRober",
-      "follower_count": "4.5M",
-      "expertise": "Science/engineering YouTuber who understands viral video metrics",
-      "last_tweet_date": "2024-02-12"
+      "expertise": "Popular science/engineering YouTuber with massive tech and education following",
+      "last_tweet_date": "2024-01-16"
     },
     "TheEllenShow": {
       "verified": true,
       "url": "https://twitter.com/TheEllenShow",
-      "follower_count": "5.6M",
-      "expertise": "Influential media personality who discusses viral content",
-      "last_tweet_date": "2024-02-13"
-    },
-    "KylieJenner": {
-      "verified": true,
-      "url": "https://twitter.com/KylieJenner",
-      "follower_count": "39.7M",
-      "expertise": "Massive social media influencer with broad reach",
-      "last_tweet_date": "2024-02-14"
+      "follower_count": "5.7M",
+      "expertise": "Influential entertainment personality with massive media reach",
+      "last_tweet_date": "2024-01-14"
     },
     "jimmyfallon": {
-      "verified": true,
+      "verified": true, 
       "url": "https://twitter.com/jimmyfallon",
       "follower_count": "4.9M",
-      "expertise": "Talk show host who frequently discusses internet trends",
-      "last_tweet_date": "2024-02-15"
+      "expertise": "Late night host with significant entertainment and social media influence",
+      "last_tweet_date": "2024-01-19"
     },
-    "ESPN": {
+    "YouTube": {
       "verified": true,
-      "url": "https://twitter.com/ESPN",
-      "follower_count": "17.3M",
-      "expertise": "Major media platform with broad social media influence",
-      "last_tweet_date": "2024-02-16"
+      "url": "https://twitter.com/YouTube",
+      "follower_count": "19.3M",
+      "expertise": "Official platform account tracking global video trends",
+      "last_tweet_date": "2024-01-17"
+    },
+    "Creator": {
+      "verified": true,
+      "url": "https://twitter.com/Creator",
+      "follower_count": "1.2M", 
+      "expertise": "Official YouTube Creators account highlighting content creator trends",
+      "last_tweet_date": "2024-01-15"
     }
   }
 }
@@ -158,85 +158,115 @@ A day I'll never forget❤️ https://t.co/iwjrueRzy...
     Text: How we delivered life saving medicine to 70 giraffes in the wild, was weirdly fun lol https://t.co/m9qN23AuVH
     Date: Sat Oct 25 20:24:09 +0000 2025
 
-@YouTube:
-  ✓ Successfully fetched 18 tweets
-  All tweets from last 2 weeks:
-
-  Tweet 1:
-    Text: you, me, and a fall cafe ambiance video 🫶
-    Date: Sat Nov 08 15:00:00 +0000 2025
-
-  Tweet 2:
-    Text: hey AUC students, pack up your ex’s old stuff and meet us at the DUMP truck 💐 @IAMSUMMERWALKER https://t.co/t4qwC4sw7H
-    Date: Fri Nov 07 20:00:15 +0000 2025
-
-  Tweet 3:
-    Text: @IAMSUMMERWALKER https://t.co/H5EHfQKmqf
-    Date: Fri Nov 07 20:00:18 +0000 2025
-
-  Tweet 4:
-    Text: don’t blink or you’ll miss it 😂 → https://t.co/CIMfDe49ZR https://t.co/SdUz0bWGfL
-    Date: Fri Nov 07 16:00:00 +0000 2025
-
-  Tweet 5:
-    Text: sipping hot drinks while watching youtube 🧡
-    Date: Thu Nov 06 20:00:00 +0000 2025
-
-  Tweet 6:
-    Text: RT @nealmohan: Our @youtube teams have been hard at work building the best experience for our @youtubecreators, viewers, and partners. In j…
-    Date: Thu Nov 06 01:32:05 +0000 2025
-
-  Tweet 7:
-    Text: every season can be fall if you learn a gazillion pumpkin spice recipes
-    Date: Wed Nov 05 21:00:00 +0000 2025
-
-  Tweet 8:
-    Text: which fall recipe are you learning?
-    Date: Mon Nov 03 15:38:24 +0000 2025
-
-  Tweet 9:
-    Text: if your pet had a youtube account, what would they post?
-    Date: Sun Nov 02 19:00:00 +0000 2025
-
-  Tweet 10:
-    Text: when the video editing is so good it could be on the big screen 🤩
-    Date: Sat Nov 01 14:00:01 +0000 2025
-
-  Tweet 11:
-    Text: BooTube 👻
-    Date: Fri Oct 31 14:00:01 +0000 2025
-
-  Tweet 12:
-    Text: can y'all decode this ancient prophecy for us? --&gt; 👍✍️✅
-    Date: Thu Oct 30 20:00:00 +0000 2025
-
-  Tweet 13:
-    Text: some youtube lore runs deeper than any tv show
-    Date: Wed Oct 29 20:00:00 +0000 2025
-
-  Tweet 14:
-    Text: GRWM for a midnight broom ride
-    Date: Tue Oct 28 17:00:00 +0000 2025
-
-  Tweet 15:
-    Text: which types of videos instantly boost your mood?
-    Date: Mon Oct 27 19:00:01 +0000 2025
-
-  Tweet 16:
-    Text: like, comment, subscribe: spooky, scary, or skeletons
-    Date: Sun Oct 26 20:00:00 +0000 2025
-
-  Tweet 17:
-    Text: learning to make pasta from scratch to feel like an adult
-    Date: Sat Oct 25 17:00:01 +0000 2025
-
-  Tweet 18:
-    Text: which creator has halloween vibes all year?
-    Date: Thu Oct 23 17:00:00 +0000 2025
-
 @PewDiePie:
   ✓ Successfully fetched 0 tweets
   All tweets from last 2 weeks:
+
+@LoganPaul:
+  ✓ Successfully fetched 14 tweets
+  All tweets from last 2 weeks:
+
+  Tweet 1:
+    Text: new vlog
+They Sued Me And Lost (27 Times)
+watch or get sued (by me)
+
+https://t.co/D7szMUlWXf https://t.co/lSkDpurnwT
+    Date: Wed Nov 05 23:28:46 +0000 2025
+
+  Tweet 2:
+    Text: DODGERS
+    Date: Sun Nov 02 04:21:20 +0000 2025
+
+  Tweet 3:
+    Text: Case dismissed
+
+https://t.co/THKAgv5ZY3 https://t.co/jUgfF8PJIi
+    Date: Thu Oct 30 23:47:12 +0000 2025
+
+  Tweet 4:
+    Text: new vlog
+I Knocked Out A Hater Who Showed Up At My House 🥊 
+watch or get knocked tf out 
+
+https://t.co/Nl8GI3kprl https://t.co/XY64hcszyV
+    Date: Wed Oct 29 23:22:00 +0000 2025
+
+  Tweet 5:
+    Text: new IMPAULSIVE podcast
+Ashton Hall on IShowSpeed Embarrassing Him, Viral 4am Morning Routine, Reveals If He’s Natty or NOT 💪🏼 
+watch or lose to Speed
+
+https://t.co/4xBqCRtO4g https://t.co/OnJHzayhjJ
+    Date: Tue Oct 28 19:40:30 +0000 2025
+
+  Tweet 6:
+    Text: From a $90M to $11.5B valuation, I’m a proud series A investor in @whatnot 
+
+Where commerce meets collectibles &amp; community… I think we’re still in the very early stages of the live shopping boom.
+
+Huge congrats to the team for such an amazing milestone 💪🏼 https://t.co/G7nke7T...
+    Date: Tue Oct 28 16:25:46 +0000 2025
+
+  Tweet 7:
+    Text: new IMPAULSIVE podcast
+Andrew Cuomo on Beating Mamdani for New York Mayor, Donald Trump BEEF, Losing Charlie Kirk 
+watch or get attacked by a human-sized rat
+
+https://t.co/ANYJgRjpbv https://t.co/p4XpZ3b9Dj
+    Date: Tue Oct 21 18:08:58 +0000 2025
+
+  Tweet 8:
+    Text: new IMPAULSIVE podcast
+Millionaire Maker’s Harsh Truths of Making $106M in 72hrs, Why Trump is a Psychopath | Alex Hormozi
+watch or you’ll never make $100M
+
+https://t.co/HZkmimN55U https://t.co/gIDC1rofsg
+    Date: Tue Oct 14 21:57:35 +0000 2025
+
+  Tweet 9:
+    Text: new IMPAULSIVE podcast
+Camilla Araujo Exposes Sophie Rain’s $90M Payday, Losing $456k to MrBeast, Hopes God Forgives Her 😓
+watch or get disowned 
+
+https://t.co/5QqQG581Tp https://t.co/5aVhgJnYYT
+    Date: Tue Oct 07 21:04:58 +0000 2025
+
+  Tweet 10:
+    Text: new IMPAULSIVE podcast
+Benny Safdie On Directing Smashing Machine, The Rock’s INSANE Body Transformation, UFC vs. Jake Paul 🥊
+watch or gain 40 pounds 
+
+https://t.co/STd75dUBYx https://t.co/xFAwYQq6EI
+    Date: Tue Sep 30 20:27:28 +0000 2025
+
+  Tweet 11:
+    Text: Crazy if true @CardLadder https://t.co/OUbcOYqgTM
+    Date: Thu Sep 25 00:49:04 +0000 2025
+
+  Tweet 12:
+    Text: new vlog
+My New $32,500,000 House 
+watch or get evicted 
+
+https://t.co/vo8Jn44YW5 https://t.co/asgtAA5jtz
+    Date: Thu Sep 25 00:06:15 +0000 2025
+
+  Tweet 13:
+    Text: new IMPAULSIVE podcast
+Charlie Sheen On Losing Charlie Kirk w/ Rogan, Making $2M Per Ep of Two &amp; a Half Men, 8 Years Sober 💰 
+watch or you’re not WINNING
+
+https://t.co/TK8naXaSrW https://t.co/VfF9rO12zl
+    Date: Tue Sep 23 20:00:34 +0000 2025
+
+  Tweet 14:
+    Text: new IMPAULSIVE podcast
+Dana White On Loss Of Charlie Kirk, Conor McGregor’s Return, Trump Roasting NELK Boys 😬
+great episode, go watch 
+
+https://t.co/EMwoDZzxyX https://t.co/05rVmYmtyG
+    Date: Tue Sep 16 19:47:04 +0000 2025
 
 ================================================================================
 END OF TEST RESULTS

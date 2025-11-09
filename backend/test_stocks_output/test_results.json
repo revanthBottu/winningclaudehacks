@@ -1,7 +1,7 @@
 {
   "test_info": {
     "market_title": "# of views of next MrBeast video on day 1?",
-    "timestamp": "2025-11-08T16:52:19.383042",
+    "timestamp": "2025-11-08T18:18:50.745239",
     "test_purpose": "Test complete pipeline: Claude -> Finnhub API"
   },
   "step_1_prompt": {
@@ -9,68 +9,68 @@
     "length": 929
   },
   "step_2_claude": {
-    "raw_response": "{\n  \"market_title\": \"# of views of next MrBeast video on day 1?\",\n  \"stocks\": [\n    {\n      \"ticker\": \"GOOG\",\n      \"company\": \"Alphabet Inc\",\n      \"exchange\": \"NASDAQ\",\n      \"impact\": \"positive\",\n      \"relevance\": \"YouTube platform hosting viral content\"\n    },\n    {\n      \"ticker\": \"META\",\n      \"company\": \"Meta Platforms\",\n      \"exchange\": \"NASDAQ\", \n      \"impact\": \"neutral\",\n      \"relevance\": \"Social media sharing platform\"\n    },\n    {\n      \"ticker\": \"SNAP\",\n      \"company\": \"Snap Inc\",\n      \"exchange\": \"NYSE\",\n      \"impact\": \"neutral\", \n      \"relevance\": \"Social media content distribution\"\n    },\n    {\n      \"ticker\": \"DISCA\",\n      \"company\": \"Discovery Inc\",\n      \"exchange\": \"NASDAQ\",\n      \"impact\": \"neutral\",\n      \"relevance\": \"Digital media and content platforms\"\n    }\n  ]\n}",
+    "raw_response": "{\n  \"market_title\": \"# of views of next MrBeast video on day 1?\",\n  \"stocks\": [\n    {\n      \"ticker\": \"GOOGL\",\n      \"company\": \"Alphabet Inc\",\n      \"exchange\": \"NASDAQ\",\n      \"impact\": \"positive\",\n      \"relevance\": \"YouTube platform hosting MrBeast content\"\n    },\n    {\n      \"ticker\": \"META\",\n      \"company\": \"Meta Platforms\",\n      \"exchange\": \"NASDAQ\", \n      \"impact\": \"neutral\",\n      \"relevance\": \"Social media sharing platform for video content\"\n    },\n    {\n      \"ticker\": \"SNAP\",\n      \"company\": \"Snap Inc\",\n      \"exchange\": \"NYSE\",\n      \"impact\": \"neutral\", \n      \"relevance\": \"Social media platform for video distribution\"\n    },\n    {\n      \"ticker\": \"DISCA\",\n      \"company\": \"Discovery Inc\",\n      \"exchange\": \"NASDAQ\",\n      \"impact\": \"neutral\",\n      \"relevance\": \"Digital media and content platform\"\n    }\n  ]\n}",
     "parsed_data": {
       "market_title": "# of views of next MrBeast video on day 1?",
       "stocks": [
         {
-          "ticker": "GOOG",
+          "ticker": "GOOGL",
           "company": "Alphabet Inc",
           "exchange": "NASDAQ",
           "impact": "positive",
-          "relevance": "YouTube platform hosting viral content"
+          "relevance": "YouTube platform hosting MrBeast content"
         },
         {
           "ticker": "META",
           "company": "Meta Platforms",
           "exchange": "NASDAQ",
           "impact": "neutral",
-          "relevance": "Social media sharing platform"
+          "relevance": "Social media sharing platform for video content"
         },
         {
           "ticker": "SNAP",
           "company": "Snap Inc",
           "exchange": "NYSE",
           "impact": "neutral",
-          "relevance": "Social media content distribution"
+          "relevance": "Social media platform for video distribution"
         },
         {
           "ticker": "DISCA",
           "company": "Discovery Inc",
           "exchange": "NASDAQ",
           "impact": "neutral",
-          "relevance": "Digital media and content platforms"
+          "relevance": "Digital media and content platform"
         }
       ]
     },
     "stocks_found": [
       {
-        "ticker": "GOOG",
+        "ticker": "GOOGL",
         "company": "Alphabet Inc",
         "exchange": "NASDAQ",
         "impact": "positive",
-        "relevance": "YouTube platform hosting viral content"
+        "relevance": "YouTube platform hosting MrBeast content"
       },
       {
         "ticker": "META",
         "company": "Meta Platforms",
         "exchange": "NASDAQ",
         "impact": "neutral",
-        "relevance": "Social media sharing platform"
+        "relevance": "Social media sharing platform for video content"
       },
       {
         "ticker": "SNAP",
         "company": "Snap Inc",
         "exchange": "NYSE",
         "impact": "neutral",
-        "relevance": "Social media content distribution"
+        "relevance": "Social media platform for video distribution"
       },
       {
         "ticker": "DISCA",
         "company": "Discovery Inc",
         "exchange": "NASDAQ",
         "impact": "neutral",
-        "relevance": "Digital media and content platforms"
+        "relevance": "Digital media and content platform"
       }
     ]
   },
@@ -78,46 +78,46 @@
     "results": [
       {
         "stock_info": {
-          "ticker": "GOOG",
+          "ticker": "GOOGL",
           "company": "Alphabet Inc",
           "exchange": "NASDAQ",
           "impact": "positive",
-          "relevance": "YouTube platform hosting viral content"
+          "relevance": "YouTube platform hosting MrBeast content"
         },
         "finnhub_data": {
-          "ticker": "GOOG",
+          "ticker": "GOOGL",
           "success": true,
           "quote": {
-            "ticker": "GOOG",
-            "current_price": 279.7,
-            "change": -5.640030000000024,
-            "percent_change": -1.9765996379828037,
-            "high": 284.5,
-            "low": 275.74,
-            "open": 284.18,
-            "previous_close": 285.34003,
-            "volume": 21991128,
-            "avg_volume": 21749959,
-            "fifty_two_week_low": 142.66,
-            "fifty_two_week_high": 291.93,
-            "fifty_two_week_change_percent": 53.70665999999999,
-            "timestamp": "2025-11-08T16:52:18.090254"
+            "ticker": "GOOGL",
+            "current_price": 278.83,
+            "change": -5.920000000000016,
+            "percent_change": -2.079016681299391,
+            "high": 283.78,
+            "low": 275.19,
+            "open": 283.13,
+            "previous_close": 284.75,
+            "volume": 34479588,
+            "avg_volume": 33657387,
+            "fifty_two_week_low": 140.53,
+            "fifty_two_week_high": 291.59,
+            "fifty_two_week_change_percent": 54.604936,
+            "timestamp": "2025-11-08T18:18:49.681330"
           },
           "profile": {
-            "ticker": "GOOG",
+            "ticker": "GOOGL",
             "name": "Alphabet Inc.",
             "industry": "Internet Content & Information",
             "sector": "Communication Services",
             "exchange": "NMS",
             "country": "United States",
             "employees": 190167,
-            "market_cap": 3369345744896,
+            "market_cap": 3369345482752,
             "market_cap_formatted": "$3.37T",
-            "enterprise_value": 3320838881280,
-            "enterprise_value_formatted": "$3.32T",
-            "pe_ratio": 27.61,
-            "forward_pe": 31.25,
-            "price_to_book": 8.73,
+            "enterprise_value": 3310340538368,
+            "enterprise_value_formatted": "$3.31T",
+            "pe_ratio": 27.55,
+            "forward_pe": 31.12,
+            "price_to_book": 8.7,
             "price_to_sales": 8.74,
             "revenue": 385476001792,
             "revenue_formatted": "$385.48B",
@@ -131,7 +131,7 @@
             "earnings_growth": 35.3,
             "beta": 1.08,
             "analyst_rating": "1.5 - Strong Buy",
-            "target_price": 309.92,
+            "target_price": 316.39,
             "recommendation": "STRONG_BUY"
           }
         },
@@ -143,7 +143,7 @@
           "company": "Meta Platforms",
           "exchange": "NASDAQ",
           "impact": "neutral",
-          "relevance": "Social media sharing platform"
+          "relevance": "Social media sharing platform for video content"
         },
         "finnhub_data": {
           "ticker": "META",
@@ -162,7 +162,7 @@
             "fifty_two_week_low": 479.8,
             "fifty_two_week_high": 796.25,
             "fifty_two_week_change_percent": 6.608713,
-            "timestamp": "2025-11-08T16:52:18.322152"
+            "timestamp": "2025-11-08T18:18:49.942723"
           },
           "profile": {
             "ticker": "META",
@@ -204,7 +204,7 @@
           "company": "Snap Inc",
           "exchange": "NYSE",
           "impact": "neutral",
-          "relevance": "Social media content distribution"
+          "relevance": "Social media platform for video distribution"
         },
         "finnhub_data": {
           "ticker": "SNAP",
@@ -223,7 +223,7 @@
             "fifty_two_week_low": 6.9,
             "fifty_two_week_high": 13.281,
             "fifty_two_week_change_percent": -31.354516999999998,
-            "timestamp": "2025-11-08T16:52:18.630418"
+            "timestamp": "2025-11-08T18:18:50.158183"
           },
           "profile": {
             "ticker": "SNAP",
@@ -265,7 +265,7 @@
           "company": "Discovery Inc",
           "exchange": "NASDAQ",
           "impact": "neutral",
-          "relevance": "Digital media and content platforms"
+          "relevance": "Digital media and content platform"
         },
         "finnhub_data": {
           "ticker": "DISCA",

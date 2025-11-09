@@ -127,7 +127,7 @@ def strip_json_block(text: str) -> str:
 def call_claude_json(client: anthropic.Anthropic, prompt: str, *, max_tokens: int = 1536) -> Dict[str, Any]:
     """Call Claude and parse the JSON response, returning {} on failure."""
     message = client.messages.create(
-        model="claude-3-5-sonnet-20241022",
+        model="claude-sonnet-4-5",
         max_tokens=max_tokens,
         temperature=0,
         messages=[{"role": "user", "content": prompt}],
@@ -431,7 +431,7 @@ if not prompt_twitter:
 
 print("Asking Claude for influential Twitter accounts...")
 message = client.messages.create(
-    model="claude-3-5-sonnet-20241022",
+    model="claude-sonnet-4-5",
     max_tokens=8192,
     temperature=0,
     messages=[{"role": "user", "content": prompt_twitter}],
@@ -596,7 +596,7 @@ if not prompt_stocks:
 
 print("Asking Claude for impacted tickers...")
 message = client.messages.create(
-    model="claude-3-5-sonnet-20241022",
+    model="claude-sonnet-4-5",
     max_tokens=2048,
     temperature=0,
     messages=[{"role": "user", "content": prompt_stocks}],

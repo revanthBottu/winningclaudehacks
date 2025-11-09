@@ -23,64 +23,50 @@ function injectAnalysis(data) {
     existing.remove();
   }
 
-  // Create and inject the analysis container
+  ensureStylesInjected();
+
+  // Create and attempt to place the analysis container
   const container = createAnalysisContainer(data);
   console.log("[ContentScript] Container created:", container);
-  console.log(
-    "[ContentScript] Container innerHTML length:",
-    container.innerHTML.length
-  );
 
-  // Find the main content area and insert AFTER it (not inside it)
-  const mainContent = document.querySelector("main");
+  const placed = tryPlaceContainer(container);
+  console.log("[ContentScript] Initial placement success:", placed);
 
-  console.log("[ContentScript] Target element:", mainContent);
-  console.log("[ContentScript] Target element tag:", mainContent?.tagName);
+  if (!placed) {
+    console.log("[ContentScript] Placement deferred; retrying...");
+    schedulePlacementRetry(container, 0);
+  }
+}
 
-  if (mainContent && mainContent.parentNode) {
-    // Insert after the main element as a sibling
-    mainContent.parentNode.insertBefore(container, mainContent.nextSibling);
-    console.log("[ContentScript] Container inserted after main element");
-  } else {
-    // Fallback: append to body
+function schedulePlacementRetry(container, attempt) {
+  if (!container || container.isConnected) {
+    return;
+  }
+
+  if (attempt > 8) {
+    console.warn("[ContentScript] Placement retries exhausted; using fallback");
     document.body.appendChild(container);
-    console.log("[ContentScript] Container appended to body (fallback)");
+    return;
   }
 
-  console.log("[ContentScript] Container appended. Checking if in DOM...");
-  const checkInDom = document.getElementById("polymarket-analysis-container");
-  console.log("[ContentScript] Container in DOM:", !!checkInDom);
-  if (checkInDom) {
-    console.log(
-      "[ContentScript] Container offsetHeight:",
-      checkInDom.offsetHeight
-    );
-    console.log(
-      "[ContentScript] Container offsetWidth:",
-      checkInDom.offsetWidth
-    );
-  }
+  setTimeout(() => {
+    if (container.isConnected) {
+      return;
+    }
+
+    const placed = tryPlaceContainer(container);
+    console.log(`[ContentScript] Retry #${attempt + 1} placement success:`, placed);
+
+    if (!placed) {
+      schedulePlacementRetry(container, attempt + 1);
+    }
+  }, 400);
 }
 
 function createAnalysisContainer(data) {
   const container = document.createElement("div");
   container.id = "polymarket-analysis-container";
-  container.style.cssText = `
-    background: #1a1b1f !important;
-    color: #ffffff !important;
-    padding: 24px !important;
-    margin: 24px 0 !important;
-    border-radius: 12px !important;
-    border: 1px solid #2d2e33 !important;
-    max-width: 100% !important;
-    position: relative !important;
-    z-index: 1 !important;
-    display: block !important;
-    visibility: visible !important;
-    opacity: 1 !important;
-    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
-  `;
-
+  container.className = "pm-ai-analysis";
   container.innerHTML = renderAnalysisData(data);
   return container;
 }
@@ -88,158 +74,149 @@ function createAnalysisContainer(data) {
 function renderAnalysisData(data) {
   const { entities = [], timeline = [], summary = {} } = data;
 
+  const safeEntities = entities.slice(0, 9);
+  const safeTimeline = timeline.slice(0, 12);
+
+  const summaryItems = [
+    { label: "Market Snapshot", value: summary.marketSnapshot },
+    { label: "Key Figures", value: summary.keyFiguresNarrative },
+    { label: "News Narrative", value: summary.newsNarrative },
+    { label: "Inference", value: summary.inference },
+  ].filter((item) => Boolean(item.value));
+
+  const escapeHtml = (value) => {
+    if (value == null) {
+      return "";
+    }
+    return String(value)
+      .replace(/&/g, "&amp;")
+      .replace(/</g, "&lt;")
+      .replace(/>/g, "&gt;")
+      .replace(/"/g, "&quot;")
+      .replace(/'/g, "&#39;");
+  };
+
+  const formatDate = (value) => {
+    if (!value) {
+      return "";
+    }
+    const date = new Date(value);
+    if (Number.isNaN(date.getTime())) {
+      return escapeHtml(value);
+    }
+    return date.toLocaleDateString(undefined, {
+      month: "short",
+      day: "numeric",
+      year: "numeric",
+    });
+  };
+
   return `
-    <div style="max-width: 1200px; margin: 0 auto;">
-      <h2 style="font-size: 24px; font-weight: 700; margin-bottom: 24px; color: #ffffff;">
-        AI-Powered Market Analysis
-      </h2>
-      
-      <!-- Entities Section -->
-      <div style="margin-bottom: 32px;">
-        <h3 style="font-size: 18px; font-weight: 600; margin-bottom: 16px; color: #ffffff;">
-          Key Entities (${entities.length})
-        </h3>
-        <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 16px;">
-          ${entities
-            .map(
-              (entity) => `
-            <div style="background: #24252a; border: 1px solid #2d2e33; border-radius: 8px; padding: 16px;">
-              <div style="display: flex; justify-content: space-between; align-items: start; margin-bottom: 8px;">
-                <div style="font-weight: 600; font-size: 16px; color: #ffffff;">
-                  ${entity.name}
-                </div>
-                <span style="background: ${
-                  entity.sentiment === "positive"
-                    ? "#064e3b"
-                    : entity.sentiment === "negative"
-                    ? "#7f1d1d"
-                    : "#374151"
-                }; color: ${
-                entity.sentiment === "positive"
-                  ? "#6ee7b7"
-                  : entity.sentiment === "negative"
-                  ? "#fca5a5"
-                  : "#9ca3af"
-              }; padding: 4px 8px; border-radius: 4px; font-size: 12px; font-weight: 500;">
-                  ${entity.sentiment}
-                </span>
-              </div>
-              <div style="font-size: 13px; color: #9ca3af; margin-bottom: 10px;">
-                ${entity.role}
-              </div>
-              <div style="font-size: 14px; color: #c7c8cc; margin-bottom: 12px;">
-                ${entity.recentHighlight}
-              </div>
-              <div style="font-size: 13px; color: #6b7280;">
-                ${entity.mentionCount} mentions
-                ${
-                  entity.mentionTrend !== 0
-                    ? `
-                  <span style="color: ${
-                    entity.mentionTrend > 0 ? "#22c55e" : "#ef4444"
-                  };">
-                    ${entity.mentionTrend > 0 ? "↑" : "↓"} ${Math.abs(
-                        entity.mentionTrend
-                      )}
-                  </span>
-                `
-                    : ""
-                }
-              </div>
-            </div>
-          `
-            )
-            .join("")}
+    <article class="pm-ai-analysis-card">
+      <header class="pm-ai-analysis-header">
+        <div>
+          <p class="pm-ai-analysis-label">AI-Powered Market Analysis</p>
+          <h2 class="pm-ai-analysis-title">${escapeHtml(summary.headline || "Market insights")}</h2>
         </div>
-      </div>
-      
-      <!-- Timeline Section -->
-      <div style="margin-bottom: 32px;">
-        <h3 style="font-size: 18px; font-weight: 600; margin-bottom: 16px; color: #ffffff;">
-          Event Timeline (${timeline.length} events)
-        </h3>
-        <div style="position: relative; padding-left: 32px;">
-          <div style="position: absolute; left: 7px; top: 0; bottom: 0; width: 2px; background: #2d2e33;"></div>
-          ${timeline
-            .map(
-              (event, index) => `
-            <div style="position: relative; margin-bottom: 24px; ${
-              index === timeline.length - 1 ? "margin-bottom: 0;" : ""
-            }">
-              <div style="position: absolute; left: -28px; top: 4px; width: 12px; height: 12px; border-radius: 50%; background: #3b82f6; border: 2px solid #1a1b1f;"></div>
-              <div style="background: #24252a; border: 1px solid #2d2e33; border-radius: 8px; padding: 16px;">
-                <div style="display: flex; justify-content: space-between; align-items: start; margin-bottom: 8px;">
-                  <div style="font-size: 14px; color: #c7c8cc;">
-                    ${new Date(event.timestamp).toLocaleDateString("en-US", {
-                      month: "short",
-                      day: "numeric",
-                      year: "numeric",
-                    })}
-                  </div>
-                  <span style="background: #3b82f6; color: #ffffff; padding: 4px 8px; border-radius: 4px; font-size: 12px; font-weight: 500;">
-                    ${event.source}
-                  </span>
-                </div>
-                <div style="font-size: 14px; color: #ffffff; line-height: 1.5; margin-bottom: 8px;">
-                  <strong>${event.title || ""}</strong>
-                </div>
-                <div style="font-size: 14px; color: #c7c8cc; line-height: 1.5;">
-                  ${event.content}
-                </div>
-                ${
-                  event.engagement
-                    ? `
-                  <div style="font-size: 13px; color: #6b7280; margin-top: 10px;">
-                    💬 ${event.engagement.toLocaleString()} engagements
-                  </div>
-                `
-                    : ""
-                }
-              </div>
-            </div>
-          `
-            )
-            .join("")}
+        <div class="pm-ai-analysis-meta">
+          ${summary.generatedAt ? `<span>Updated ${escapeHtml(formatDate(summary.generatedAt))}</span>` : ""}
+          ${summary.confidence ? `<span class="pm-ai-confidence">Confidence: <strong>${escapeHtml(summary.confidence)}</strong></span>` : ""}
         </div>
-      </div>
-      
-      <!-- AI Summary Section -->
-      <div style="background: #24252a; border: 1px solid #2d2e33; border-radius: 8px; padding: 20px;">
-        <h3 style="font-size: 18px; font-weight: 600; margin-bottom: 16px; color: #ffffff;">
-          AI Summary
-        </h3>
-        <div style="font-size: 14px; color: #ffffff; line-height: 1.6; margin-bottom: 16px;">
-          ${summary.inference || summary.headline || "No summary available"}
+      </header>
+
+      <details class="pm-ai-section" open>
+        <summary>
+          <span>Key Entities (${safeEntities.length})</span>
+          <span class="pm-ai-chevron" aria-hidden="true"></span>
+        </summary>
+        <div class="pm-ai-section-body">
+          ${safeEntities.length
+            ? `<div class="pm-ai-entity-grid">
+                ${safeEntities
+                  .map((entity) => {
+                    const trend = Number(entity.mentionTrend || 0);
+                    const trendText = trend === 0 ? "" : `${trend > 0 ? "↑" : "↓"} ${Math.abs(trend)}`;
+                    const sentiment = (entity.sentiment || "neutral").toLowerCase();
+                    return `
+                      <div class="pm-ai-entity-card">
+                        <div class="pm-ai-entity-header">
+                          <h3>${escapeHtml(entity.name || "Unknown entity")}</h3>
+                          <span class="pm-ai-tag pm-ai-tag-${sentiment}">${escapeHtml(entity.sentiment || "neutral")}</span>
+                        </div>
+                        ${entity.role ? `<p class="pm-ai-entity-role">${escapeHtml(entity.role)}</p>` : ""}
+                        ${entity.recentHighlight ? `<p class="pm-ai-entity-highlight">${escapeHtml(entity.recentHighlight)}</p>` : ""}
+                        <div class="pm-ai-entity-footer">
+                          <span>${escapeHtml(entity.mentionCount ?? "–")} mentions</span>
+                          ${trendText ? `<span class="pm-ai-entity-trend ${trend > 0 ? "pm-ai-trend-up" : "pm-ai-trend-down"}">${escapeHtml(trendText)}</span>` : ""}
+                        </div>
+                      </div>
+                    `;
+                  })
+                  .join("")}
+              </div>`
+            : `<p class="pm-ai-empty">No entity insights available yet.</p>`}
         </div>
-        ${
-          summary.caveats && summary.caveats.length > 0
-            ? `
-          <div style="margin-bottom: 16px;">
-            <div style="font-weight: 600; font-size: 14px; margin-bottom: 8px; color: #ffffff;">
-              Important Caveats:
-            </div>
-            <ul style="margin: 0; padding-left: 24px; font-size: 14px; color: #c7c8cc;">
-              ${summary.caveats
+      </details>
+
+      <details class="pm-ai-section" open>
+        <summary>
+          <span>Event Timeline (${safeTimeline.length})</span>
+          <span class="pm-ai-chevron" aria-hidden="true"></span>
+        </summary>
+        <div class="pm-ai-section-body">
+          ${safeTimeline.length
+            ? `<ol class="pm-ai-timeline">
+                ${safeTimeline
+                  .map((event) => `
+                    <li class="pm-ai-timeline-item">
+                      <div class="pm-ai-timeline-meta">
+                        <span class="pm-ai-timeline-date">${escapeHtml(formatDate(event.timestamp))}</span>
+                        ${event.source ? `<span class="pm-ai-tag pm-ai-tag-source">${escapeHtml(event.source)}</span>` : ""}
+                      </div>
+                      ${event.title ? `<h4>${escapeHtml(event.title)}</h4>` : ""}
+                      ${event.content ? `<p>${escapeHtml(event.content)}</p>` : ""}
+                      ${event.engagement ? `<p class="pm-ai-engagement">Engagement: ${escapeHtml(Number(event.engagement).toLocaleString())}</p>` : ""}
+                      ${event.url ? `<a class="pm-ai-link" href="${escapeHtml(event.url)}" target="_blank" rel="noopener">Open source ↗</a>` : ""}
+                    </li>
+                  `)
+                  .join("")}
+              </ol>`
+            : `<p class="pm-ai-empty">Timeline events will appear once new coverage is detected.</p>`}
+        </div>
+      </details>
+
+      <details class="pm-ai-section" open>
+        <summary>
+          <span>AI Summary</span>
+          <span class="pm-ai-chevron" aria-hidden="true"></span>
+        </summary>
+        <div class="pm-ai-section-body pm-ai-summary">
+          ${summaryItems.length
+            ? summaryItems
                 .map(
-                  (caveat) => `
-                <li style="margin-bottom: 4px;">${caveat}</li>
-              `
+                  (item) => `
+                    <section class="pm-ai-summary-block">
+                      <h3>${escapeHtml(item.label)}</h3>
+                      <p>${escapeHtml(item.value)}</p>
+                    </section>
+                  `
                 )
-                .join("")}
-            </ul>
-          </div>
-        `
-            : ""
-        }
-        <div style="margin-top: 16px; padding-top: 16px; border-top: 1px solid #2d2e33; display: flex; gap: 12px; align-items: center;">
-          <span style="font-size: 14px; color: #c7c8cc;">
-            Confidence: <span style="font-weight: 600; color: #3b82f6;">${
-              summary.confidence || "Unknown"
-            }</span>
-          </span>
+                .join("")
+            : `<p class="pm-ai-empty">Fresh summary will appear after analysis completes.</p>`}
+
+          ${summary.caveats && summary.caveats.length
+            ? `<section class="pm-ai-summary-block">
+                 <h3>Key Caveats</h3>
+                 <ul>
+                   ${summary.caveats
+                     .map((caveat) => `<li>${escapeHtml(caveat)}</li>`)
+                     .join("")}
+                 </ul>
+               </section>`
+            : ""}
         </div>
-      </div>
-    </div>
+      </details>
+    </article>
   `;
 }
 
@@ -342,3 +319,508 @@ if (document.readyState === "loading") {
 }
 
 console.log("[ContentScript] Setup complete");
+
+function ensureStylesInjected() {
+  if (document.getElementById("pm-ai-analysis-styles")) {
+    return;
+  }
+
+  const style = document.createElement("style");
+  style.id = "pm-ai-analysis-styles";
+  style.textContent = `
+    .pm-ai-analysis {
+      --pm-ai-surface: #1e2b3b;
+      --pm-ai-surface-elevated: #242f42;
+      --pm-ai-border: rgba(61, 82, 102, 0.45);
+      --pm-ai-border-soft: rgba(61, 82, 102, 0.25);
+      --pm-ai-text-primary: #f2f2f2;
+      --pm-ai-text-muted: rgba(242, 242, 242, 0.7);
+      --pm-ai-text-meta: rgba(242, 242, 242, 0.55);
+      --pm-ai-heading: rgba(242, 242, 242, 0.88);
+      --pm-ai-accent: #4f8cff;
+      --pm-ai-accent-soft: rgba(79, 140, 255, 0.18);
+      --pm-ai-positive: #20c997;
+      --pm-ai-positive-soft: rgba(32, 201, 151, 0.14);
+      --pm-ai-negative: #f87171;
+      --pm-ai-negative-soft: rgba(248, 113, 113, 0.18);
+      --pm-ai-neutral: #94a3b8;
+      --pm-ai-neutral-soft: rgba(148, 163, 184, 0.18);
+      --pm-ai-radius: 16px;
+      background: var(--pm-ai-surface);
+      border: 1px solid var(--pm-ai-border);
+      border-radius: var(--pm-ai-radius);
+      margin: 24px 0;
+      padding: 20px;
+      color: var(--pm-ai-text-primary);
+      font-family: inherit;
+    }
+
+    .pm-ai-analysis-card {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+
+    .pm-ai-analysis-header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 16px;
+      border-bottom: 1px solid var(--pm-ai-border-soft);
+      padding-bottom: 16px;
+    }
+
+    .pm-ai-analysis-label {
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      font-size: 11px;
+      color: var(--pm-ai-text-meta);
+      margin: 0;
+    }
+
+    .pm-ai-analysis-title {
+      margin: 4px 0 0;
+      font-size: 20px;
+      font-weight: 600;
+      color: var(--pm-ai-heading);
+    }
+
+    .pm-ai-analysis-meta {
+      display: flex;
+      gap: 12px;
+      align-items: center;
+      font-size: 12px;
+      color: var(--pm-ai-text-meta);
+    }
+
+    .pm-ai-analysis-meta strong {
+      color: var(--pm-ai-accent);
+      font-weight: 600;
+    }
+
+    .pm-ai-section {
+      border-radius: calc(var(--pm-ai-radius) - 4px);
+      background: var(--pm-ai-surface-elevated);
+      border: 1px solid var(--pm-ai-border-soft);
+      overflow: hidden;
+      transition: border-color 0.2s ease, background 0.2s ease;
+    }
+
+    .pm-ai-section + .pm-ai-section {
+      margin-top: 12px;
+    }
+
+    .pm-ai-section summary {
+      cursor: pointer;
+      list-style: none;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      padding: 16px 20px;
+      font-weight: 600;
+      font-size: 15px;
+      color: var(--pm-ai-heading);
+    }
+
+    .pm-ai-section summary::-webkit-details-marker {
+      display: none;
+    }
+
+    .pm-ai-section[open] {
+      border-color: var(--pm-ai-border);
+    }
+
+    .pm-ai-section[open] .pm-ai-section-body {
+      border-top: 1px solid var(--pm-ai-border-soft);
+    }
+
+    .pm-ai-section-body {
+      padding: 16px 20px 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+      color: var(--pm-ai-text-muted);
+    }
+
+    .pm-ai-chevron {
+      width: 14px;
+      height: 14px;
+      border-right: 2px solid currentColor;
+      border-bottom: 2px solid currentColor;
+      transform: rotate(45deg);
+      transition: transform 0.2s ease;
+    }
+
+    .pm-ai-section[open] .pm-ai-chevron {
+      transform: rotate(-135deg);
+    }
+
+    .pm-ai-entity-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+      gap: 16px;
+    }
+
+    .pm-ai-entity-card {
+      background: var(--pm-ai-surface-elevated);
+      background: color-mix(in srgb, var(--pm-ai-surface-elevated) 92%, #000 8%);
+      border: 1px solid var(--pm-ai-border-soft);
+      border-radius: 10px;
+      padding: 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .pm-ai-entity-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 12px;
+    }
+
+    .pm-ai-entity-header h3 {
+      margin: 0;
+      font-size: 15px;
+      font-weight: 600;
+      color: var(--pm-ai-heading);
+    }
+
+    .pm-ai-tag {
+      font-size: 11px;
+      font-weight: 600;
+      padding: 4px 8px;
+      border-radius: 999px;
+      text-transform: capitalize;
+      background: var(--pm-ai-accent-soft);
+      color: var(--pm-ai-accent);
+      white-space: nowrap;
+    }
+
+    .pm-ai-tag-positive {
+      background: var(--pm-ai-positive-soft);
+      color: var(--pm-ai-positive);
+    }
+
+    .pm-ai-tag-negative {
+      background: var(--pm-ai-negative-soft);
+      color: var(--pm-ai-negative);
+    }
+
+    .pm-ai-tag-neutral {
+      background: var(--pm-ai-neutral-soft);
+      color: var(--pm-ai-neutral);
+    }
+
+    .pm-ai-tag-source {
+      background: var(--pm-ai-accent-soft);
+      color: var(--pm-ai-accent);
+      color: color-mix(in srgb, var(--pm-ai-accent) 75%, white 25%);
+    }
+
+    .pm-ai-entity-role {
+      margin: 0;
+      font-size: 13px;
+      color: var(--pm-ai-text-meta);
+    }
+
+    .pm-ai-entity-highlight {
+      margin: 0;
+      font-size: 13px;
+      color: var(--pm-ai-text-muted);
+    }
+
+    .pm-ai-entity-footer {
+      display: flex;
+      justify-content: space-between;
+      font-size: 12px;
+      color: var(--pm-ai-text-meta);
+    }
+
+    .pm-ai-entity-trend {
+      font-weight: 600;
+    }
+
+    .pm-ai-trend-up {
+      color: var(--pm-ai-positive);
+    }
+
+    .pm-ai-trend-down {
+      color: var(--pm-ai-negative);
+    }
+
+    .pm-ai-timeline {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+    }
+
+    .pm-ai-timeline-item {
+      border-left: 2px solid var(--pm-ai-accent-soft);
+      padding-left: 16px;
+      position: relative;
+    }
+
+    .pm-ai-timeline-item::before {
+      content: "";
+      position: absolute;
+      left: -7px;
+      top: 6px;
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      background: var(--pm-ai-accent);
+      box-shadow: 0 0 0 3px var(--pm-ai-accent-soft);
+    }
+
+    .pm-ai-timeline-meta {
+      display: flex;
+      gap: 12px;
+      align-items: center;
+      font-size: 12px;
+      color: var(--pm-ai-text-meta);
+      margin-bottom: 6px;
+    }
+
+    .pm-ai-timeline-item h4 {
+      margin: 0 0 6px;
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--pm-ai-heading);
+    }
+
+    .pm-ai-timeline-item p {
+      margin: 0;
+      font-size: 13px;
+      color: var(--pm-ai-text-muted);
+    }
+
+    .pm-ai-engagement {
+      font-size: 12px;
+      color: var(--pm-ai-text-meta);
+    }
+
+    .pm-ai-link {
+      display: inline-flex;
+      gap: 6px;
+      align-items: center;
+      font-size: 12px;
+      color: var(--pm-ai-accent);
+      color: color-mix(in srgb, var(--pm-ai-accent) 70%, white 30%);
+      text-decoration: none;
+      margin-top: 8px;
+    }
+
+    .pm-ai-link:hover {
+      text-decoration: underline;
+    }
+
+    .pm-ai-summary {
+      gap: 20px;
+    }
+
+    .pm-ai-summary-block {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      background: var(--pm-ai-surface-elevated);
+      background: color-mix(in srgb, var(--pm-ai-surface-elevated) 90%, #000 10%);
+      border-radius: 10px;
+      padding: 14px;
+      border: 1px solid var(--pm-ai-border-soft);
+    }
+
+    .pm-ai-summary-block h3 {
+      margin: 0;
+      font-size: 14px;
+      color: var(--pm-ai-text-meta);
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
+
+    .pm-ai-summary-block p,
+    .pm-ai-summary-block li {
+      margin: 0;
+      font-size: 13px;
+      color: var(--pm-ai-text-muted);
+      line-height: 1.55;
+    }
+
+    .pm-ai-summary-block ul {
+      padding-left: 18px;
+      margin: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .pm-ai-empty {
+      margin: 0;
+      font-size: 13px;
+      color: var(--pm-ai-text-meta);
+    }
+
+    @media (max-width: 768px) {
+      .pm-ai-analysis {
+        margin: 20px 0;
+        padding: 16px;
+      }
+
+      .pm-ai-analysis-header {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+
+      .pm-ai-entity-grid {
+        grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+      }
+    }
+  `;
+
+  document.head.appendChild(style);
+}
+
+function matchWrapperStyles(container, referenceElement) {
+  if (!container || !referenceElement) {
+    return;
+  }
+
+  try {
+    const computed = window.getComputedStyle(referenceElement);
+    const supportsColorMix =
+      typeof CSS !== "undefined" && typeof CSS.supports === "function" &&
+      CSS.supports("color-mix(in srgb, red 50%, blue 50%)");
+
+    const background = computed.backgroundColor;
+    if (background && background !== "rgba(0, 0, 0, 0)" && background !== "transparent") {
+      container.style.setProperty("--pm-ai-surface", background);
+      container.style.setProperty("--pm-ai-surface-elevated", background);
+      if (supportsColorMix) {
+        container.style.setProperty(
+          "--pm-ai-surface-elevated",
+          `color-mix(in srgb, ${background} 92%, #000 8%)`
+        );
+      }
+    }
+
+    const color = computed.color;
+    if (color) {
+      container.style.setProperty("--pm-ai-text-primary", color);
+      container.style.setProperty("--pm-ai-text-muted", color);
+      container.style.setProperty("--pm-ai-text-meta", color);
+      container.style.setProperty("--pm-ai-heading", color);
+      if (supportsColorMix) {
+        container.style.setProperty(
+          "--pm-ai-text-muted",
+          `color-mix(in srgb, ${color} 70%, #000 30%)`
+        );
+        container.style.setProperty(
+          "--pm-ai-text-meta",
+          `color-mix(in srgb, ${color} 55%, #000 45%)`
+        );
+        container.style.setProperty(
+          "--pm-ai-heading",
+          `color-mix(in srgb, ${color} 85%, #fff 15%)`
+        );
+      }
+    }
+
+    const borderColor = computed.borderTopColor;
+    if (borderColor && borderColor !== "rgba(0, 0, 0, 0)" && borderColor !== "transparent") {
+      container.style.setProperty("--pm-ai-border", borderColor);
+      container.style.setProperty("--pm-ai-border-soft", borderColor);
+    }
+
+    const fontFamily = computed.fontFamily;
+    if (fontFamily) {
+      container.style.fontFamily = fontFamily;
+    }
+
+    const borderRadius = computed.borderRadius;
+    if (borderRadius && borderRadius !== "0px") {
+      container.style.setProperty("--pm-ai-radius", borderRadius);
+    }
+  } catch (error) {
+    console.warn("[ContentScript] Unable to mirror host styles:", error);
+  }
+}
+
+function tryPlaceContainer(container) {
+  const rulesInfo = findRulesSection();
+  const commentsSection = findCommentsSection();
+
+  if (rulesInfo) {
+    const { heading, wrapper } = rulesInfo;
+    const candidateParent = wrapper?.parentElement || heading?.parentElement || null;
+    const styleSource = wrapper || heading;
+
+    if (styleSource) {
+      matchWrapperStyles(container, styleSource);
+    }
+
+    if (commentsSection && candidateParent && candidateParent.contains(commentsSection)) {
+      candidateParent.insertBefore(container, commentsSection);
+      return true;
+    }
+
+    if (wrapper && wrapper.parentElement) {
+      wrapper.parentElement.insertBefore(container, wrapper);
+      return true;
+    }
+
+    if (heading && heading.parentElement) {
+      heading.parentElement.insertBefore(container, heading);
+      return true;
+    }
+  }
+
+  const mainContent = document.querySelector("main");
+  if (mainContent && mainContent.parentNode) {
+    matchWrapperStyles(container, mainContent);
+    mainContent.parentNode.insertBefore(container, mainContent.nextSibling);
+    return true;
+  }
+
+  if (document.body.contains(container)) {
+    return true;
+  }
+
+  return false;
+}
+
+function findRulesSection() {
+  const headings = Array.from(document.querySelectorAll("h1, h2, h3, h4"));
+  const rulesHeading = headings.find((el) => el.textContent?.trim().toLowerCase() === "rules");
+
+  if (!rulesHeading) {
+    return null;
+  }
+
+  const wrapperCandidate = rulesHeading.closest('[data-testid="event-rules"], section, article, div');
+  const wrapper = wrapperCandidate && wrapperCandidate !== rulesHeading ? wrapperCandidate : rulesHeading.parentElement;
+
+  return { heading: rulesHeading, wrapper };
+}
+
+function findCommentsSection() {
+  const headings = Array.from(document.querySelectorAll("h1, h2, h3, h4"));
+  const commentsHeading = headings.find((el) =>
+    el.textContent?.trim().toLowerCase().startsWith("comments")
+  );
+
+  if (commentsHeading) {
+    return commentsHeading.closest('section, article, div') || commentsHeading.parentElement;
+  }
+
+  const commentTextarea = document.querySelector('textarea[placeholder*="comment" i]');
+  if (commentTextarea) {
+    return commentTextarea.closest('section, article, div');
+  }
+
+  return null;
+}

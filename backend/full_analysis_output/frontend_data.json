@@ -1,128 +1,130 @@
 {
   "event": {
-    "id": "event-which-party-will-win-the-house-in-2026",
-    "question": "Which Party Will Win The House In 2026",
+    "id": "event-supreme-court-rules-in-favor-of-trump-s-tariffs",
+    "question": "Supreme Court rules in favor of Trump's tariffs?",
     "category": "Trade & Legal",
     "resolutionDate": "2026-04-08",
-    "currentProbability": 65,
+    "currentProbability": 40,
     "probabilityChange24h": 0.0,
-    "volume": 900000,
+    "volume": 800000,
     "trend": [
-      62,
-      63,
-      64,
-      65,
-      66,
-      67,
-      68
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43
     ],
-    "lastUpdated": "2025-11-09T13:30:01.804835"
+    "lastUpdated": "2025-11-09T15:02:14.341906"
+  },
+  "domain": {
+    "primary": "Legal/Courts",
+    "secondary": [
+      "Politics/Elections",
+      "Economy/Policy",
+      "Finance/Markets"
+    ],
+    "recommendedFocus": [
+      "Supreme Court justices",
+      "Trump and administration officials",
+      "Legal scholars and constitutional experts",
+      "Trade policy organizations",
+      "Countries affected by tariffs",
+      "Companies with tariff exposure"
+    ],
+    "entityPriorities": {
+      "stocks": {
+        "priority": 3,
+        "rationale": "Companies affected by tariffs (importers, exporters, manufacturers) have financial stakes in the outcome, though this is secondary to the legal/political aspects"
+      },
+      "people": {
+        "priority": 5,
+        "rationale": "Supreme Court justices are critical decision-makers; Trump as the policy originator; legal experts and administration officials are key figures in this case"
+      },
+      "organizations": {
+        "priority": 4,
+        "rationale": "The Supreme Court itself, DOJ, trade organizations, and legal advocacy groups challenging or defending the tariffs are central to the outcome"
+      },
+      "teams": {
+        "priority": 1,
+        "rationale": "Sports teams are not relevant to this legal/political market"
+      },
+      "countries": {
+        "priority": 4,
+        "rationale": "Countries targeted by tariffs (China, Mexico, Canada, EU) are highly relevant as they may be parties to legal challenges or affected by the ruling"
+      },
+      "products": {
+        "priority": 2,
+        "rationale": "Specific products subject to tariffs (steel, aluminum, etc.) provide context but are less critical than the legal and political entities"
+      }
+    }
   },
   "entities": [
     {
       "id": "entity-1",
-      "name": "Lockheed Martin Corporation (LMT)",
-      "role": "Aerospace & Defense",
-      "mentionCount": 200,
-      "mentionTrend": -2,
+      "name": "Caterpillar Inc. (CAT)",
+      "role": "Farm & Heavy Construction Machinery",
+      "mentionCount": 135,
+      "mentionTrend": -1,
       "sentiment": "negative",
-      "sentimentScore": -0.0225,
-      "recentHighlight": "Stock price: $458.35 (-2.25%)"
+      "sentimentScore": -0.0117,
+      "recentHighlight": "Stock price: $563.10 (-1.17%)"
     },
     {
       "id": "entity-2",
-      "name": "DraftKings Inc. (DKNG)",
-      "role": "Gambling",
-      "mentionCount": 583,
-      "mentionTrend": 9,
-      "sentiment": "positive",
-      "sentimentScore": 0.0865,
-      "recentHighlight": "Stock price: $30.40 (+8.65%)"
+      "name": "Nucor Corporation (NUE)",
+      "role": "Steel",
+      "mentionCount": 79,
+      "mentionTrend": 0,
+      "sentiment": "neutral",
+      "sentimentScore": -0.0024,
+      "recentHighlight": "Stock price: $144.31 (-0.24%)"
     },
     {
       "id": "entity-3",
-      "name": "Enphase Energy Inc. (ENPH)",
-      "role": "Solar",
-      "mentionCount": 252,
-      "mentionTrend": -3,
-      "sentiment": "negative",
-      "sentimentScore": -0.0312,
-      "recentHighlight": "Stock price: $30.21 (-3.12%)"
+      "name": "Ford Motor Company (F)",
+      "role": "Auto Manufacturers",
+      "mentionCount": 176,
+      "mentionTrend": 2,
+      "sentiment": "positive",
+      "sentimentScore": 0.0185,
+      "recentHighlight": "Stock price: $13.21 (+1.85%)"
     },
     {
       "id": "entity-4",
-      "name": "Exxon Mobil Corporation (XOM)",
-      "role": "Oil & Gas Integrated",
-      "mentionCount": 207,
-      "mentionTrend": 2,
+      "name": "General Motors Company (GM)",
+      "role": "Auto Manufacturers",
+      "mentionCount": 231,
+      "mentionTrend": 3,
       "sentiment": "positive",
-      "sentimentScore": 0.0238,
-      "recentHighlight": "Stock price: $117.22 (+2.38%)"
+      "sentimentScore": 0.0277,
+      "recentHighlight": "Stock price: $70.75 (+2.77%)"
     },
     {
       "id": "entity-5",
-      "name": "HCA Healthcare Inc. (HCA)",
-      "role": "Medical Care Facilities",
-      "mentionCount": 131,
+      "name": "Walmart Inc. (WMT)",
+      "role": "Discount Stores",
+      "mentionCount": 118,
       "mentionTrend": 1,
       "sentiment": "positive",
-      "sentimentScore": 0.0111,
-      "recentHighlight": "Stock price: $476.61 (+1.11%)"
+      "sentimentScore": 0.0089,
+      "recentHighlight": "Stock price: $102.59 (+0.89%)"
     },
     {
       "id": "entity-6",
-      "name": "First Solar Inc. (FSLR)",
-      "role": "Solar",
-      "mentionCount": 160,
-      "mentionTrend": -2,
-      "sentiment": "negative",
-      "sentimentScore": -0.016,
-      "recentHighlight": "Stock price: $267.64 (-1.60%)"
+      "name": "Target Corporation (TGT)",
+      "role": "Discount Stores",
+      "mentionCount": 205,
+      "mentionTrend": 2,
+      "sentiment": "positive",
+      "sentimentScore": 0.0234,
+      "recentHighlight": "Stock price: $91.24 (+2.34%)"
     },
     {
       "id": "entity-7",
-      "name": "The GEO Group Inc. (GEO)",
-      "role": "Security & Protection Services",
-      "mentionCount": 174,
-      "mentionTrend": -2,
-      "sentiment": "negative",
-      "sentimentScore": -0.0182,
-      "recentHighlight": "Stock price: $15.13 (-1.82%)"
-    },
-    {
-      "id": "entity-8",
-      "name": "@HakeemJeffries",
-      "role": "Influential Voice",
-      "mentionCount": 3,
-      "mentionTrend": 5,
-      "sentiment": "neutral",
-      "sentimentScore": 0.0,
-      "recentHighlight": "3 relevant tweets in last 14 days"
-    },
-    {
-      "id": "entity-9",
-      "name": "@NateSilver538",
-      "role": "Influential Voice",
-      "mentionCount": 2,
-      "mentionTrend": 0,
-      "sentiment": "neutral",
-      "sentimentScore": 0.0,
-      "recentHighlight": "2 relevant tweets in last 14 days"
-    },
-    {
-      "id": "entity-10",
-      "name": "@Redistrict",
-      "role": "Influential Voice",
-      "mentionCount": 3,
-      "mentionTrend": 5,
-      "sentiment": "neutral",
-      "sentimentScore": 0.0,
-      "recentHighlight": "3 relevant tweets in last 14 days"
-    },
-    {
-      "id": "entity-11",
-      "name": "@CookPolitical",
-      "role": "Influential Voice",
+      "name": "@SCOTUSblog",
+      "role": "Legal Expert/Policy Analyst",
       "mentionCount": 5,
       "mentionTrend": 5,
       "sentiment": "neutral",
@@ -130,275 +132,177 @@
       "recentHighlight": "5 relevant tweets in last 14 days"
     },
     {
-      "id": "entity-12",
-      "name": "@axios",
-      "role": "Influential Voice",
+      "id": "entity-8",
+      "name": "@steve_vladeck",
+      "role": "Legal Expert/Policy Analyst",
       "mentionCount": 1,
       "mentionTrend": 0,
       "sentiment": "neutral",
       "sentimentScore": 0.0,
       "recentHighlight": "1 relevant tweets in last 14 days"
-    },
-    {
-      "id": "entity-13",
-      "name": "@PunchbowlNews",
-      "role": "Influential Voice",
-      "mentionCount": 2,
-      "mentionTrend": 0,
-      "sentiment": "neutral",
-      "sentimentScore": 0.0,
-      "recentHighlight": "2 relevant tweets in last 14 days"
     }
   ],
   "timeline": [
     {
-      "id": "timeline-15",
-      "timestamp": "2025-11-09T13:30:01.804835",
-      "type": "reddit_search",
-      "source": "Reddit Search Suggestion #1",
-      "title": "Search: \"2026 midterm elections House predictions\"",
-      "content": "Directly targets discussions about the 2026 House races and predictions about which party will control the chamber Suggested subreddits: politics, PoliticalDiscussion, Ask_Politics, neutralpolitics",
-      "entityIds": [],
-      "engagement": null,
-      "url": "https://www.reddit.com/search?q=2026+midterm+elections+House+predictions"
-    },
-    {
-      "id": "timeline-16",
-      "timestamp": "2025-11-09T13:30:01.804835",
-      "type": "reddit_search",
-      "source": "Reddit Search Suggestion #2",
-      "title": "Search: \"House majority 2026 Democrats Republicans\"",
-      "content": "Captures discussions comparing both parties' chances of winning House control in 2026, including polling and analysis Suggested subreddits: politics, PoliticalDiscussion, moderatepolitics, fivethirtyeight",
-      "entityIds": [],
-      "engagement": null,
-      "url": "https://www.reddit.com/search?q=House+majority+2026+Democrats+Republicans"
-    },
-    {
-      "id": "timeline-17",
-      "timestamp": "2025-11-09T13:30:01.804835",
-      "type": "reddit_search",
-      "source": "Reddit Search Suggestion #3",
-      "title": "Search: \"2026 congressional races competitive districts\"",
-      "content": "Finds discussions about specific House races and competitive districts that will determine overall party control Suggested subreddits: politics, VoteDEM, Republican, PoliticalDiscussion",
-      "entityIds": [],
-      "engagement": null,
-      "url": "https://www.reddit.com/search?q=2026+congressional+races+competitive+districts"
-    },
-    {
-      "id": "timeline-18",
-      "timestamp": "2025-11-09T13:30:01.804835",
-      "type": "reddit_search",
-      "source": "Reddit Search Suggestion #4",
-      "title": "Search: \"midterm election forecast 2026\"",
-      "content": "Identifies analytical discussions and forecasting models predicting the 2026 midterm outcomes for House control Suggested subreddits: fivethirtyeight, politics, PoliticalDiscussion, Ask_Politics",
-      "entityIds": [],
-      "engagement": null,
-      "url": "https://www.reddit.com/search?q=midterm+election+forecast+2026"
-    },
-    {
-      "id": "timeline-12",
-      "timestamp": "2025-11-09T12:50:00+00:00",
-      "type": "social",
-      "source": "Twitter/@axios",
-      "title": "Tweet from @axios",
-      "content": "\"Shocking\" number of white clergy run as Democrats in 2026 https://t.co/Z5pF7FvqO9",
-      "entityIds": [
-        "entity-12"
-      ],
-      "engagement": 3,
-      "url": "https://twitter.com/axios"
-    },
-    {
-      "id": "timeline-14",
-      "timestamp": "2025-11-07T23:40:00+00:00",
-      "type": "social",
-      "source": "Twitter/@PunchbowlNews",
-      "title": "Tweet from @PunchbowlNews",
-      "content": "About two-thirds of K Street leaders say Republicans will shoulder more blame for the prolonged shutdown than Democrats.\n\n@shaniajshelton has more from our Canvass survey:\nhttps://t.co/twWfcTy8vS",
-      "entityIds": [
-        "entity-13"
-      ],
-      "engagement": 2,
-      "url": "https://twitter.com/PunchbowlNews"
-    },
-    {
-      "id": "timeline-13",
-      "timestamp": "2025-11-07T23:24:41+00:00",
-      "type": "social",
-      "source": "Twitter/@PunchbowlNews",
-      "title": "Tweet from @PunchbowlNews",
-      "content": "News: Utah Republicans will not mount a referendum campaign to try to block a new congressional map from taking effect in 2026.\n\n@allymutnick has the details:\nhttps://t.co/5zzYidx0pZ",
-      "entityIds": [
-        "entity-13"
-      ],
-      "engagement": 3,
-      "url": "https://twitter.com/PunchbowlNews"
-    },
-    {
-      "id": "timeline-5",
-      "timestamp": "2025-11-07T22:16:15+00:00",
-      "type": "social",
-      "source": "Twitter/@NateSilver538",
-      "title": "Tweet from @NateSilver538",
-      "content": "Poor guy. 😿 Oren is feeling pouty after Democrats won a bunch of elections on affordability on Tuesday night.",
-      "entityIds": [
-        "entity-9"
-      ],
-      "engagement": 16,
-      "url": "https://twitter.com/NateSilver538"
-    },
-    {
       "id": "timeline-1",
-      "timestamp": "2025-11-07T17:37:34+00:00",
-      "type": "social",
-      "source": "Twitter/@HakeemJeffries",
-      "title": "Tweet from @HakeemJeffries",
-      "content": "Democracy certainly dies in Darkness.\n\nThe Washington Post editorial board inexplicably defended Donald Trump’s scheme to steal five seats in Texas.\n\nThey are now hypocritically attacking Maryland’s effort to ensure a fair national map.\n\nGe",
+      "timestamp": "2025-11-09T15:02:14.341906",
+      "type": "news",
+      "source": "foxnews",
+      "title": "Trump’s own SCOTUS picks could wind up hurting him on tariffs",
+      "content": "Supreme Court oral arguments suggest Trump-appointed justices are skeptical of the administration's emergency tariff powers. Conservative justices Neil Gorsuch and Amy Coney Barrett raised significant questions about the legal basis for broad tariff implementation.",
+      "key_insight": "High likelihood of Supreme Court ruling against Trump's tariff strategy, potentially undermining his economic policy.",
       "entityIds": [
-        "entity-8"
+        "entity-1"
       ],
-      "engagement": 3586,
-      "url": "https://twitter.com/HakeemJeffries"
-    },
-    {
-      "id": "timeline-4",
-      "timestamp": "2025-11-07T16:21:32+00:00",
-      "type": "social",
-      "source": "Twitter/@NateSilver538",
-      "title": "Tweet from @NateSilver538",
-      "content": "I've got a chat up at NYT with @KSoltisAnderson and @FrankBruni where I continue to make cheery, optimistic noises about Democrats' performance on Tuesday. (The secret to Nate saying nice things about your party is winning elections.)\n\nhttp",
-      "entityIds": [
-        "entity-9"
-      ],
-      "engagement": 23,
-      "url": "https://twitter.com/NateSilver538"
-    },
-    {
-      "id": "timeline-9",
-      "timestamp": "2025-11-07T16:00:09+00:00",
-      "type": "social",
-      "source": "Twitter/@CookPolitical",
-      "title": "Tweet from @CookPolitical",
-      "content": "RT @JessicaTaylor: Tuesday’s elections showed a 7-9 pt shift in Trump’s ‘24 numbers. If we see that same shift (could be smaller or larger)…",
-      "entityIds": [
-        "entity-11"
-      ],
-      "engagement": 5,
-      "url": "https://twitter.com/CookPolitical"
-    },
-    {
-      "id": "timeline-11",
-      "timestamp": "2025-11-07T15:38:26+00:00",
-      "type": "social",
-      "source": "Twitter/@CookPolitical",
-      "title": "Tweet from @CookPolitical",
-      "content": "RT @amyewalter: A chocked-full @CookPolitical newsletter today; @JessicaTaylor on whether Tues. results alter SEN control math; @MattKleinO…",
-      "entityIds": [
-        "entity-11"
-      ],
-      "engagement": 4,
-      "url": "https://twitter.com/CookPolitical"
-    },
-    {
-      "id": "timeline-10",
-      "timestamp": "2025-11-07T02:41:08+00:00",
-      "type": "social",
-      "source": "Twitter/@CookPolitical",
-      "title": "Tweet from @CookPolitical",
-      "content": "Following Rep. Jared Golden's retirement announcement this week, we move ME-02 from Toss Up -&gt; Likely Republican.\n\nRead this from @ercovey: \n\nhttps://t.co/A66g38AIgz",
-      "entityIds": [
-        "entity-11"
-      ],
-      "engagement": 5,
-      "url": "https://twitter.com/CookPolitical"
+      "engagement": null,
+      "url": "https://www.foxnews.com/politics/supreme-court-justices-show-skepticism-trumps-emergency-tariff-powers-during-oral-arguments"
     },
     {
       "id": "timeline-2",
-      "timestamp": "2025-11-06T22:00:13+00:00",
-      "type": "social",
-      "source": "Twitter/@HakeemJeffries",
-      "title": "Tweet from @HakeemJeffries",
-      "content": "Republicans got smoked on Election Day.\n\nAnd everyone but the clueless House GOP knows it. https://t.co/05JnL8kEy1",
+      "timestamp": "2025-11-09T15:02:14.341906",
+      "type": "news",
+      "source": "hawaiitribune_herald",
+      "title": "The Supreme Court’s conservatives may be the end of tariffs",
+      "content": "Supreme Court conservatives appear poised to limit Trump's tariff authority under the International Emergency Economic Powers Act (IEEPA). Chief Justice Roberts and Justices Gorsuch and Barrett seem likely to side with liberal justices in challenging the tariff implementation.",
+      "key_insight": "Bipartisan judicial skepticism increases probability of tariffs being legally invalidated.",
       "entityIds": [
-        "entity-8"
+        "entity-1"
       ],
-      "engagement": 622,
-      "url": "https://twitter.com/HakeemJeffries"
-    },
-    {
-      "id": "timeline-8",
-      "timestamp": "2025-11-05T19:42:33+00:00",
-      "type": "social",
-      "source": "Twitter/@Redistrict",
-      "title": "Tweet from @Redistrict",
-      "content": "RT @CookPolitical: A blue wave is building; the only question now is whether it can be sustained for another twelve months. \n\nRead our anal…",
-      "entityIds": [
-        "entity-10"
-      ],
-      "engagement": 38,
-      "url": "https://twitter.com/Redistrict"
+      "engagement": null,
+      "url": "https://www.hawaiitribune-herald.com/2025/11/08/opinion/the-supreme-courts-conservatives-may-be-the-end-of-tariffs/"
     },
     {
       "id": "timeline-3",
-      "timestamp": "2025-11-05T19:29:04+00:00",
-      "type": "social",
-      "source": "Twitter/@HakeemJeffries",
-      "title": "Tweet from @HakeemJeffries",
-      "content": "Donald Trump’s endorsed candidates went down in flames throughout America.\n\nNow he’s trying to distance himself from the ass kicking.\n\nNobody is buying it. https://t.co/IVR758slS8",
+      "timestamp": "2025-11-09T15:02:14.341906",
+      "type": "news",
+      "source": "thestreet",
+      "title": "Prices at major retailers show we are paying more due to tariffs",
+      "content": "Retail prices have increased significantly since tariff announcements, creating economic pressure for middle-class households. Rising inflation and layoffs are compounding economic challenges for Americans who lack substantial stock market or real estate investments.",
+      "key_insight": "Tariffs are contributing to broader economic strain, potentially increasing public and political pressure against their continuation.",
       "entityIds": [
-        "entity-8"
+        "entity-1"
       ],
-      "engagement": 494,
-      "url": "https://twitter.com/HakeemJeffries"
+      "engagement": null,
+      "url": "https://www.thestreet.com/economy/prices-at-major-retailers-show-we-are-paying-more-due-to-tariffs"
     },
     {
-      "id": "timeline-6",
-      "timestamp": "2025-11-05T13:14:19+00:00",
-      "type": "social",
-      "source": "Twitter/@Redistrict",
-      "title": "Tweet from @Redistrict",
-      "content": "RT @amyewalter: Meanwhile, TX GOPers looking at the results last night should not feel great about basing their hopes for flipping redrawn…",
-      "entityIds": [
-        "entity-10"
-      ],
-      "engagement": 393,
-      "url": "https://twitter.com/Redistrict"
+      "id": "timeline-8",
+      "timestamp": "2025-11-09T15:02:14.341906",
+      "type": "reddit_search",
+      "source": "Reddit Search Suggestion #1",
+      "title": "Search: \"Supreme Court Trump tariffs\"",
+      "content": "Direct combination of all key entities - captures discussions specifically about SCOTUS decisions on Trump's tariff policies Suggested subreddits: politics, news, law, scotus",
+      "entityIds": [],
+      "engagement": null,
+      "url": "https://www.reddit.com/search?q=Supreme+Court+Trump+tariffs"
+    },
+    {
+      "id": "timeline-9",
+      "timestamp": "2025-11-09T15:02:14.341906",
+      "type": "reddit_search",
+      "source": "Reddit Search Suggestion #2",
+      "title": "Search: \"SCOTUS tariff ruling decision\"",
+      "content": "Focuses on Supreme Court tariff decisions with legal terminology, likely to find detailed analysis and case discussions Suggested subreddits: supremecourt, law, neutralpolitics, moderatepolitics",
+      "entityIds": [],
+      "engagement": null,
+      "url": "https://www.reddit.com/search?q=SCOTUS+tariff+ruling+decision"
+    },
+    {
+      "id": "timeline-10",
+      "timestamp": "2025-11-09T15:02:14.341906",
+      "type": "reddit_search",
+      "source": "Reddit Search Suggestion #3",
+      "title": "Search: \"Trump tariffs constitutional challenge\"",
+      "content": "Captures discussions about legal challenges to Trump's tariffs that could reach the Supreme Court, including constitutional arguments Suggested subreddits: politics, law, economics, trade",
+      "entityIds": [],
+      "engagement": null,
+      "url": "https://www.reddit.com/search?q=Trump+tariffs+constitutional+challenge"
+    },
+    {
+      "id": "timeline-11",
+      "timestamp": "2025-11-09T15:02:14.341906",
+      "type": "reddit_search",
+      "source": "Reddit Search Suggestion #4",
+      "title": "Search: \"presidential tariff authority Supreme Court\"",
+      "content": "Broader search covering executive power debates on tariffs that would encompass Trump-specific cases and precedent discussions Suggested subreddits: law, scotus, politicaldiscussion, askeconomics",
+      "entityIds": [],
+      "engagement": null,
+      "url": "https://www.reddit.com/search?q=presidential+tariff+authority+Supreme+Court"
     },
     {
       "id": "timeline-7",
-      "timestamp": "2025-11-05T03:47:26+00:00",
+      "timestamp": "2025-11-08T03:38:09+00:00",
       "type": "social",
-      "source": "Twitter/@Redistrict",
-      "title": "Tweet from @Redistrict",
-      "content": "If there's a consolation for Republicans, it's that they're on track to hold all the Trump 5-10 districts in VA (if narrowly in some cases), meaning the bottom didn't entirely drop out.",
+      "source": "Twitter/@steve_vladeck",
+      "title": "Tweet from @steve_vladeck",
+      "content": "Trying to figure out what #SCOTUS just did with #SNAP, and why Justice Jackson temporarily froze the district court's ruling?\n\nHere's me on what's going on—and why I think Jackson's move was savvy, notwithstanding the awful circumstances th",
       "entityIds": [
-        "entity-10"
+        "entity-8"
       ],
-      "engagement": 108,
-      "url": "https://twitter.com/Redistrict"
+      "engagement": 686,
+      "url": "https://twitter.com/steve_vladeck"
+    },
+    {
+      "id": "timeline-4",
+      "timestamp": "2025-11-08T02:29:22+00:00",
+      "type": "social",
+      "source": "Twitter/@SCOTUSblog",
+      "title": "Tweet from @SCOTUSblog",
+      "content": "In an order released to reporters at 9:17 p.m. EST on Friday, Justice Ketanji Brown Jackson issued the administrative stay that the government had requested, giving the court of appeals time to weigh in on the Trump administration's motion ",
+      "entityIds": [
+        "entity-7"
+      ],
+      "engagement": 73,
+      "url": "https://twitter.com/SCOTUSblog"
+    },
+    {
+      "id": "timeline-5",
+      "timestamp": "2025-11-08T02:15:37+00:00",
+      "type": "social",
+      "source": "Twitter/@SCOTUSblog",
+      "title": "Tweet from @SCOTUSblog",
+      "content": "NEW: The Trump administration on Friday night asked the Supreme Court to pause a ruling by a federal judge in Rhode Island that requires the government to pay $4 billion to fully fund the federal food-stamp program for November.\n\nhttps://t.",
+      "entityIds": [
+        "entity-7"
+      ],
+      "engagement": 48,
+      "url": "https://twitter.com/SCOTUSblog"
+    },
+    {
+      "id": "timeline-6",
+      "timestamp": "2025-11-06T23:13:37+00:00",
+      "type": "social",
+      "source": "Twitter/@SCOTUSblog",
+      "title": "Tweet from @SCOTUSblog",
+      "content": "Supreme Court sides with Trump administration on sex designations on passports\n\nhttps://t.co/aTBy8Cp0Jy",
+      "entityIds": [
+        "entity-7"
+      ],
+      "engagement": 48,
+      "url": "https://twitter.com/SCOTUSblog"
     }
   ],
   "summary": {
-    "eventId": "event-which-party-will-win-the-house-in-2026",
-    "headline": "Which Party Will Win The House In 2026",
-    "marketSnapshot": "Analysis covers 16 tweets from 6 accounts, 7 stocks, and 1 Reddit thread. Discussion centers on recent Democratic election performance and redistricting battles, with key political figures debating momentum heading into 2026.",
-    "keyFiguresNarrative": "@HakeemJeffries (House Democratic Leader) posted that Republicans got smoked on Election Day and everyone but House GOP knows it. @NateSilver538 noted Democrats won elections on affordability issues Tuesday night. @CookPolitical retweeted analysis showing a 7-9 point shift from Trump's 2024 numbers in recent elections.",
-    "newsNarrative": "No authoritative news articles passed the relevance filter for this analysis period. @axios tweeted about a shocking number of white clergy running as Democrats in 2026. Coverage remains limited to social media commentary rather than traditional reporting.",
-    "inference": "Sources favoring Democratic momentum cite recent election wins with 7-9 point swings from 2024 Trump numbers per @CookPolitical. @HakeemJeffries claims Republicans got smoked on Election Day. However, the sample includes only 16 tweets with limited engagement (highest at 3,586). No polling data or race-specific forecasts appear in the dataset. Stock movements suggest markets pricing in policy uncertainty around energy and healthcare.",
+    "eventId": "event-supreme-court-rules-in-favor-of-trump-s-tariffs",
+    "headline": "Supreme Court rules in favor of Trump's tariffs?",
+    "marketSnapshot": "Analysis covers 6 tweets from 2 accounts, 3 articles, 6 stocks, and 1 Reddit thread. Coverage reveals skepticism about Trump's tariff authority, with conservative Supreme Court justices questioning emergency powers during oral arguments.",
+    "keyFiguresNarrative": "@SCOTUSblog reported on Friday that the Trump administration requested the Supreme Court pause a Rhode Island ruling requiring $4 billion in food-stamp funding. @steve_vladeck analyzed Justice Jackson's temporary stay, calling it 'savvy' despite difficult circumstances. Fox News noted Trump's own SCOTUS picks could undermine his tariff position.",
+    "newsNarrative": "Fox News reported that Supreme Court justices showed skepticism toward Trump's emergency tariff powers during oral arguments. The Hawaii Tribune Herald noted conservative justices may end tariffs altogether. The Street documented that major retailers are raising prices due to tariffs, with consumers paying more across multiple categories.",
+    "inference": "Three articles suggest judicial skepticism toward tariff authority, with Fox News and Hawaii Tribune Herald citing conservative justices questioning Trump's powers. Stock market positioning shows mixed signals, with 4 of 6 tracked stocks facing negative impacts from tariffs. The limited tweet sample focuses on unrelated SNAP funding rather than tariff cases directly. Overall, 3 of 3 news sources lean toward judicial constraints on tariff authority.",
     "confidence": "low",
     "caveats": [
-      "Data coverage: Only 16 tweets from 6 accounts, zero news articles",
-      "Time window: Recent tweets reference Tuesday elections but timeframe unclear",
-      "Source diversity: Missing polling aggregators, race ratings, and district forecasts"
+      "Data coverage: Only 6 tweets analyzed, with content primarily about food-stamp funding rather than tariffs",
+      "Time window: No clear timeframe specified for data collection period",
+      "Source diversity: Limited to 2 Twitter accounts and 3 news outlets without direct Supreme Court reporting"
     ],
-    "generatedAt": "2025-11-09T13:30:01.804835",
-    "marketMovers": "No specific upcoming events or dates identified in the available data. Sources reference recent Tuesday elections but do not cite future debate dates, filing deadlines, or polling releases.",
-    "stockExposure": "$DKNG rose 8.6% while $ENPH fell 3.1% and $FSLR dropped 1.6%. Republican control would favor gambling deregulation and fossil fuels but threaten renewable energy subsidies. Defense stocks like $LMT and private prison operator $GEO also show exposure to House control outcomes.",
+    "generatedAt": "2025-11-09T15:02:14.341906",
+    "marketMovers": "No specific upcoming dates or events identified in the available data. Coverage focuses on ongoing oral arguments and judicial proceedings without clear timeline markers.",
+    "stockExposure": "$NUE and $CAT benefit from tariff protection, with steel producers shielded from foreign competition. $F, $GM, $WMT, and $TGT face negative impacts from higher input costs and import expenses, with automakers and retailers seeing margin compression.",
     "riskWarnings": [
-      "Sample limited to 16 tweets over unspecified period",
-      "Coverage gaps in polling data and race forecasts",
-      "Data may not reflect broader media consensus or voter sentiment"
+      "Sample limited to 6 tweets from only 2 accounts",
+      "Coverage gaps in direct Supreme Court tariff case proceedings",
+      "Data may not reflect recent oral argument developments or judicial signals"
     ],
-    "confidenceReasoning": "Analysis based on only 16 tweets with no articles or polling data. Primary limitation: extremely narrow source base lacking quantitative election forecasts or district-level analysis."
+    "confidenceReasoning": "Analysis based on only 9 total sources with limited direct coverage of tariff cases. Primary limitation: tweets focus on SNAP funding rather than tariff litigation, reducing relevance."
   }
 }

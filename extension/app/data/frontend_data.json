@@ -1,404 +1,415 @@
 {
   "event": {
-    "id": "event-which-party-will-win-the-house-in-2026",
-    "question": "Which Party Will Win The House In 2026",
+    "id": "event-when-will-the-government-shutdown-end-545",
+    "question": "When Will The Government Shutdown End 545",
     "category": "Trade & Legal",
     "resolutionDate": "2026-04-08",
-    "currentProbability": 55,
+    "currentProbability": 25,
     "probabilityChange24h": 0.0,
     "volume": 900000,
     "trend": [
-      52,
-      53,
-      54,
-      55,
-      56,
-      57,
-      58
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28
     ],
-    "lastUpdated": "2025-11-09T13:30:01.804835"
+    "lastUpdated": "2025-11-09T14:44:18.917288"
+  },
+  "domain": {
+    "primary": "Politics/Government",
+    "secondary": [
+      "Economy/Policy",
+      "Legal/Courts"
+    ],
+    "recommendedFocus": [
+      "politicians",
+      "congressional_leaders",
+      "political_parties",
+      "government_agencies",
+      "legislative_bodies",
+      "political_negotiators"
+    ],
+    "entityPriorities": {
+      "stocks": {
+        "priority": 2,
+        "rationale": "Government contractors and federal employee-dependent businesses may be affected, but not the primary focus of shutdown resolution"
+      },
+      "people": {
+        "priority": 5,
+        "rationale": "Key politicians (President, Congressional leaders, party negotiators) are critical decision-makers who directly determine when the shutdown ends"
+      },
+      "organizations": {
+        "priority": 4,
+        "rationale": "Political parties, Congressional committees, federal agencies, and government institutions are central to shutdown negotiations and resolution"
+      },
+      "teams": {
+        "priority": 1,
+        "rationale": "Sports teams are not relevant to government shutdown predictions"
+      },
+      "countries": {
+        "priority": 3,
+        "rationale": "The U.S. is the primary country involved; international reactions may have minor influence on resolution timeline"
+      },
+      "products": {
+        "priority": 1,
+        "rationale": "Products are not relevant to government shutdown resolution"
+      }
+    }
   },
   "entities": [
     {
       "id": "entity-1",
-      "name": "Lockheed Martin Corporation (LMT)",
-      "role": "Aerospace & Defense",
-      "mentionCount": 200,
-      "mentionTrend": -2,
-      "sentiment": "negative",
-      "sentimentScore": -0.0225,
-      "recentHighlight": "Stock price: $458.35 (-2.25%)"
-    },
-    {
-      "id": "entity-2",
-      "name": "DraftKings Inc. (DKNG)",
-      "role": "Gambling",
-      "mentionCount": 583,
-      "mentionTrend": 9,
-      "sentiment": "positive",
-      "sentimentScore": 0.0865,
-      "recentHighlight": "Stock price: $30.40 (+8.65%)"
-    },
-    {
-      "id": "entity-3",
-      "name": "Enphase Energy Inc. (ENPH)",
-      "role": "Solar",
-      "mentionCount": 252,
-      "mentionTrend": -3,
-      "sentiment": "negative",
-      "sentimentScore": -0.0312,
-      "recentHighlight": "Stock price: $30.21 (-3.12%)"
-    },
-    {
-      "id": "entity-4",
-      "name": "Exxon Mobil Corporation (XOM)",
-      "role": "Oil & Gas Integrated",
-      "mentionCount": 207,
-      "mentionTrend": 2,
-      "sentiment": "positive",
-      "sentimentScore": 0.0238,
-      "recentHighlight": "Stock price: $117.22 (+2.38%)"
-    },
-    {
-      "id": "entity-5",
-      "name": "HCA Healthcare Inc. (HCA)",
-      "role": "Medical Care Facilities",
-      "mentionCount": 131,
-      "mentionTrend": 1,
-      "sentiment": "positive",
-      "sentimentScore": 0.0111,
-      "recentHighlight": "Stock price: $476.61 (+1.11%)"
-    },
-    {
-      "id": "entity-6",
-      "name": "First Solar Inc. (FSLR)",
-      "role": "Solar",
-      "mentionCount": 160,
-      "mentionTrend": -2,
-      "sentiment": "negative",
-      "sentimentScore": -0.016,
-      "recentHighlight": "Stock price: $267.64 (-1.60%)"
-    },
-    {
-      "id": "entity-7",
-      "name": "The GEO Group Inc. (GEO)",
-      "role": "Security & Protection Services",
-      "mentionCount": 174,
-      "mentionTrend": -2,
-      "sentiment": "negative",
-      "sentimentScore": -0.0182,
-      "recentHighlight": "Stock price: $15.13 (-1.82%)"
-    },
-    {
-      "id": "entity-8",
-      "name": "@HakeemJeffries",
-      "role": "Influential Voice",
-      "mentionCount": 3,
-      "mentionTrend": 5,
-      "sentiment": "neutral",
-      "sentimentScore": 0.0,
-      "recentHighlight": "3 relevant tweets in last 14 days"
-    },
-    {
-      "id": "entity-9",
-      "name": "@NateSilver538",
-      "role": "Influential Voice",
+      "name": "@SpeakerJohnson",
+      "role": "Political Analyst",
       "mentionCount": 2,
       "mentionTrend": 0,
       "sentiment": "neutral",
       "sentimentScore": 0.0,
-      "recentHighlight": "2 relevant tweets in last 14 days"
+      "recentHighlight": "Blaming Democrats for prolonging government shutdown and urging them to vote to reopen government."
     },
     {
-      "id": "entity-10",
-      "name": "@Redistrict",
-      "role": "Influential Voice",
+      "id": "entity-2",
+      "name": "@jakesherman",
+      "role": "Political Analyst",
       "mentionCount": 3,
       "mentionTrend": 5,
       "sentiment": "neutral",
       "sentimentScore": 0.0,
-      "recentHighlight": "3 relevant tweets in last 14 days"
+      "recentHighlight": "I apologize, but I cannot find a specific tweet or perspective from @jakesherman in the provided tweets about the government shutdown. The tweets appe"
     },
     {
-      "id": "entity-11",
-      "name": "@CookPolitical",
-      "role": "Influential Voice",
+      "id": "entity-3",
+      "name": "@burgessev",
+      "role": "Political Analyst",
+      "mentionCount": 4,
+      "mentionTrend": 5,
+      "sentiment": "neutral",
+      "sentimentScore": 0.0,
+      "recentHighlight": "Tracking ongoing shutdown negotiations with cautious optimism about potential bipartisan resolution."
+    },
+    {
+      "id": "entity-4",
+      "name": "@ChadPergram",
+      "role": "Political Analyst",
       "mentionCount": 5,
       "mentionTrend": 5,
       "sentiment": "neutral",
       "sentimentScore": 0.0,
-      "recentHighlight": "5 relevant tweets in last 14 days"
+      "recentHighlight": "Tracking potential Senate test vote to end shutdown amid ongoing negotiations and uncertainty."
     },
     {
-      "id": "entity-12",
-      "name": "@axios",
-      "role": "Influential Voice",
-      "mentionCount": 1,
-      "mentionTrend": 0,
+      "id": "entity-5",
+      "name": "@POLITICOPro",
+      "role": "Political Analyst",
+      "mentionCount": 3,
+      "mentionTrend": 5,
       "sentiment": "neutral",
       "sentimentScore": 0.0,
-      "recentHighlight": "1 relevant tweets in last 14 days"
+      "recentHighlight": "Reporting on shutdown's cascading impacts on food aid, travel, and federal services amid ongoing uncertainty."
     },
     {
-      "id": "entity-13",
-      "name": "@PunchbowlNews",
-      "role": "Influential Voice",
-      "mentionCount": 2,
-      "mentionTrend": 0,
+      "id": "entity-6",
+      "name": "@HouseGOP",
+      "role": "Political Analyst",
+      "mentionCount": 4,
+      "mentionTrend": 5,
       "sentiment": "neutral",
       "sentimentScore": 0.0,
-      "recentHighlight": "2 relevant tweets in last 14 days"
+      "recentHighlight": "Blaming Democrats for prolonging government shutdown and blocking critical services for veterans."
     }
   ],
   "timeline": [
     {
-      "id": "timeline-15",
-      "timestamp": "2025-11-09T13:30:01.804835",
+      "id": "timeline-18",
+      "timestamp": "2025-11-09T14:44:18.917288",
       "type": "reddit_search",
       "source": "Reddit Search Suggestion #1",
-      "title": "Search: \"2026 midterm elections House predictions\"",
-      "content": "Directly targets discussions about the 2026 House races and predictions about which party will control the chamber Suggested subreddits: politics, PoliticalDiscussion, Ask_Politics, neutralpolitics",
+      "title": "Search: \"government shutdown end date\"",
+      "content": "Captures discussions about when the shutdown will conclude, including predictions and analysis of timeline Suggested subreddits: politics, news, neutralpolitics, politicaldiscussion",
       "entityIds": [],
       "engagement": null,
-      "url": "https://www.reddit.com/search?q=2026+midterm+elections+House+predictions"
+      "url": "https://www.reddit.com/search?q=government+shutdown+end+date"
     },
     {
-      "id": "timeline-16",
-      "timestamp": "2025-11-09T13:30:01.804835",
+      "id": "timeline-19",
+      "timestamp": "2025-11-09T14:44:18.917288",
       "type": "reddit_search",
       "source": "Reddit Search Suggestion #2",
-      "title": "Search: \"House majority 2026 Democrats Republicans\"",
-      "content": "Captures discussions comparing both parties' chances of winning House control in 2026, including polling and analysis Suggested subreddits: politics, PoliticalDiscussion, moderatepolitics, fivethirtyeight",
+      "title": "Search: \"government shutdown deal agreement\"",
+      "content": "Finds threads discussing negotiations and potential agreements that would end the shutdown Suggested subreddits: politics, news, moderatepolitics, ask_politics",
       "entityIds": [],
       "engagement": null,
-      "url": "https://www.reddit.com/search?q=House+majority+2026+Democrats+Republicans"
+      "url": "https://www.reddit.com/search?q=government+shutdown+deal+agreement"
+    },
+    {
+      "id": "timeline-20",
+      "timestamp": "2025-11-09T14:44:18.917288",
+      "type": "reddit_search",
+      "source": "Reddit Search Suggestion #3",
+      "title": "Search: \"government shutdown 2025 OR shutdown continues\"",
+      "content": "Identifies current shutdown discussions with temporal context and ongoing status updates Suggested subreddits: politics, news, uspolitics, politicaldiscussion",
+      "entityIds": [],
+      "engagement": null,
+      "url": "https://www.reddit.com/search?q=government+shutdown+2025+OR+shutdown+continues"
+    },
+    {
+      "id": "timeline-21",
+      "timestamp": "2025-11-09T14:44:18.917288",
+      "type": "reddit_search",
+      "source": "Reddit Search Suggestion #4",
+      "title": "Search: \"federal shutdown resolution congress\"",
+      "content": "Targets discussions about Congressional action and legislative paths to ending the shutdown Suggested subreddits: politics, neutralpolitics, news, moderatepolitics",
+      "entityIds": [],
+      "engagement": null,
+      "url": "https://www.reddit.com/search?q=federal+shutdown+resolution+congress"
     },
     {
       "id": "timeline-17",
-      "timestamp": "2025-11-09T13:30:01.804835",
-      "type": "reddit_search",
-      "source": "Reddit Search Suggestion #3",
-      "title": "Search: \"2026 congressional races competitive districts\"",
-      "content": "Finds discussions about specific House races and competitive districts that will determine overall party control Suggested subreddits: politics, VoteDEM, Republican, PoliticalDiscussion",
-      "entityIds": [],
-      "engagement": null,
-      "url": "https://www.reddit.com/search?q=2026+congressional+races+competitive+districts"
+      "timestamp": "2025-11-09T14:30:05+00:00",
+      "type": "social",
+      "source": "Twitter/@HouseGOP",
+      "title": "Tweet from @HouseGOP",
+      "content": "Today marks 40 DAYS of the Democrat Shutdown. SINCE DAY 1, the Senate Democrats have had the power to end this nonsense. Your guess is as good as ours as to why they don’t.",
+      "entityIds": [
+        "entity-6"
+      ],
+      "engagement": 26,
+      "url": "https://twitter.com/HouseGOP"
     },
     {
-      "id": "timeline-18",
-      "timestamp": "2025-11-09T13:30:01.804835",
-      "type": "reddit_search",
-      "source": "Reddit Search Suggestion #4",
-      "title": "Search: \"midterm election forecast 2026\"",
-      "content": "Identifies analytical discussions and forecasting models predicting the 2026 midterm outcomes for House control Suggested subreddits: fivethirtyeight, politics, PoliticalDiscussion, Ask_Politics",
-      "entityIds": [],
-      "engagement": null,
-      "url": "https://www.reddit.com/search?q=midterm+election+forecast+2026"
+      "id": "timeline-16",
+      "timestamp": "2025-11-09T13:03:01+00:00",
+      "type": "social",
+      "source": "Twitter/@HouseGOP",
+      "title": "Tweet from @HouseGOP",
+      "content": "👀 Want to know how many groups agree that Democrats need to end their shutdown?\n \n1792 Exchange\n40 Days for Life\n60 Plus Association\nAARP\nABC of Michigan\nABC of New Hampshire / Vermont\nAeronautical Repair Station Association\nAerospace Indus",
+      "entityIds": [
+        "entity-6"
+      ],
+      "engagement": 93,
+      "url": "https://twitter.com/HouseGOP"
     },
     {
       "id": "timeline-12",
-      "timestamp": "2025-11-09T12:50:00+00:00",
+      "timestamp": "2025-11-09T12:15:03+00:00",
       "type": "social",
-      "source": "Twitter/@axios",
-      "title": "Tweet from @axios",
-      "content": "\"Shocking\" number of white clergy run as Democrats in 2026 https://t.co/Z5pF7FvqO9",
+      "source": "Twitter/@POLITICOPro",
+      "title": "Tweet from @POLITICOPro",
+      "content": "College students, stressed about federal food aid uncertainty, look to campuses for support https://t.co/sqFlpXvaVk",
       "entityIds": [
-        "entity-12"
+        "entity-5"
       ],
-      "engagement": 3,
-      "url": "https://twitter.com/axios"
-    },
-    {
-      "id": "timeline-14",
-      "timestamp": "2025-11-07T23:40:00+00:00",
-      "type": "social",
-      "source": "Twitter/@PunchbowlNews",
-      "title": "Tweet from @PunchbowlNews",
-      "content": "About two-thirds of K Street leaders say Republicans will shoulder more blame for the prolonged shutdown than Democrats.\n\n@shaniajshelton has more from our Canvass survey:\nhttps://t.co/twWfcTy8vS",
-      "entityIds": [
-        "entity-13"
-      ],
-      "engagement": 2,
-      "url": "https://twitter.com/PunchbowlNews"
-    },
-    {
-      "id": "timeline-13",
-      "timestamp": "2025-11-07T23:24:41+00:00",
-      "type": "social",
-      "source": "Twitter/@PunchbowlNews",
-      "title": "Tweet from @PunchbowlNews",
-      "content": "News: Utah Republicans will not mount a referendum campaign to try to block a new congressional map from taking effect in 2026.\n\n@allymutnick has the details:\nhttps://t.co/5zzYidx0pZ",
-      "entityIds": [
-        "entity-13"
-      ],
-      "engagement": 3,
-      "url": "https://twitter.com/PunchbowlNews"
-    },
-    {
-      "id": "timeline-5",
-      "timestamp": "2025-11-07T22:16:15+00:00",
-      "type": "social",
-      "source": "Twitter/@NateSilver538",
-      "title": "Tweet from @NateSilver538",
-      "content": "Poor guy. 😿 Oren is feeling pouty after Democrats won a bunch of elections on affordability on Tuesday night.",
-      "entityIds": [
-        "entity-9"
-      ],
-      "engagement": 16,
-      "url": "https://twitter.com/NateSilver538"
-    },
-    {
-      "id": "timeline-1",
-      "timestamp": "2025-11-07T17:37:34+00:00",
-      "type": "social",
-      "source": "Twitter/@HakeemJeffries",
-      "title": "Tweet from @HakeemJeffries",
-      "content": "Democracy certainly dies in Darkness.\n\nThe Washington Post editorial board inexplicably defended Donald Trump’s scheme to steal five seats in Texas.\n\nThey are now hypocritically attacking Maryland’s effort to ensure a fair national map.\n\nGe",
-      "entityIds": [
-        "entity-8"
-      ],
-      "engagement": 3586,
-      "url": "https://twitter.com/HakeemJeffries"
-    },
-    {
-      "id": "timeline-4",
-      "timestamp": "2025-11-07T16:21:32+00:00",
-      "type": "social",
-      "source": "Twitter/@NateSilver538",
-      "title": "Tweet from @NateSilver538",
-      "content": "I've got a chat up at NYT with @KSoltisAnderson and @FrankBruni where I continue to make cheery, optimistic noises about Democrats' performance on Tuesday. (The secret to Nate saying nice things about your party is winning elections.)\n\nhttp",
-      "entityIds": [
-        "entity-9"
-      ],
-      "engagement": 23,
-      "url": "https://twitter.com/NateSilver538"
-    },
-    {
-      "id": "timeline-9",
-      "timestamp": "2025-11-07T16:00:09+00:00",
-      "type": "social",
-      "source": "Twitter/@CookPolitical",
-      "title": "Tweet from @CookPolitical",
-      "content": "RT @JessicaTaylor: Tuesday’s elections showed a 7-9 pt shift in Trump’s ‘24 numbers. If we see that same shift (could be smaller or larger)…",
-      "entityIds": [
-        "entity-11"
-      ],
-      "engagement": 5,
-      "url": "https://twitter.com/CookPolitical"
-    },
-    {
-      "id": "timeline-11",
-      "timestamp": "2025-11-07T15:38:26+00:00",
-      "type": "social",
-      "source": "Twitter/@CookPolitical",
-      "title": "Tweet from @CookPolitical",
-      "content": "RT @amyewalter: A chocked-full @CookPolitical newsletter today; @JessicaTaylor on whether Tues. results alter SEN control math; @MattKleinO…",
-      "entityIds": [
-        "entity-11"
-      ],
-      "engagement": 4,
-      "url": "https://twitter.com/CookPolitical"
+      "engagement": 0,
+      "url": "https://twitter.com/POLITICOPro"
     },
     {
       "id": "timeline-10",
-      "timestamp": "2025-11-07T02:41:08+00:00",
+      "timestamp": "2025-11-09T10:36:14+00:00",
       "type": "social",
-      "source": "Twitter/@CookPolitical",
-      "title": "Tweet from @CookPolitical",
-      "content": "Following Rep. Jared Golden's retirement announcement this week, we move ME-02 from Toss Up -&gt; Likely Republican.\n\nRead this from @ercovey: \n\nhttps://t.co/A66g38AIgz",
+      "source": "Twitter/@ChadPergram",
+      "title": "Tweet from @ChadPergram",
+      "content": "The Hitchhiker’s Guide On Efforts To End The Government Shutdown Today\n\nRepublicans are hopeful they may make a dent in ending the government shutdown for the first time today. But there’s a lot to figure out. \n\nSenate Republicans - and man",
       "entityIds": [
-        "entity-11"
+        "entity-4"
       ],
-      "engagement": 5,
-      "url": "https://twitter.com/CookPolitical"
+      "engagement": 13,
+      "url": "https://twitter.com/ChadPergram"
     },
     {
-      "id": "timeline-2",
-      "timestamp": "2025-11-06T22:00:13+00:00",
+      "id": "timeline-11",
+      "timestamp": "2025-11-09T09:05:24+00:00",
       "type": "social",
-      "source": "Twitter/@HakeemJeffries",
-      "title": "Tweet from @HakeemJeffries",
-      "content": "Republicans got smoked on Election Day.\n\nAnd everyone but the clueless House GOP knows it. https://t.co/05JnL8kEy1",
+      "source": "Twitter/@ChadPergram",
+      "title": "Tweet from @ChadPergram",
+      "content": "Senate in session this afternoon. GOP Conference to meet. Still no bill text on interim spending bill. GOP hopes to take test vote today on revamped plan",
       "entityIds": [
-        "entity-8"
+        "entity-4"
       ],
-      "engagement": 622,
-      "url": "https://twitter.com/HakeemJeffries"
+      "engagement": 6,
+      "url": "https://twitter.com/ChadPergram"
     },
     {
-      "id": "timeline-8",
-      "timestamp": "2025-11-05T19:42:33+00:00",
+      "id": "timeline-15",
+      "timestamp": "2025-11-09T02:28:23+00:00",
       "type": "social",
-      "source": "Twitter/@Redistrict",
-      "title": "Tweet from @Redistrict",
-      "content": "RT @CookPolitical: A blue wave is building; the only question now is whether it can be sustained for another twelve months. \n\nRead our anal…",
+      "source": "Twitter/@HouseGOP",
+      "title": "Tweet from @HouseGOP",
+      "content": "The Democrats have voted 15 times to keep the government CLOSED! They’ve decided to SUSPEND vital services that veterans rely on, including job assistance programs, mental health services, and health care services.\n \nDespicable.",
       "entityIds": [
-        "entity-10"
+        "entity-6"
       ],
-      "engagement": 38,
-      "url": "https://twitter.com/Redistrict"
+      "engagement": 208,
+      "url": "https://twitter.com/HouseGOP"
+    },
+    {
+      "id": "timeline-9",
+      "timestamp": "2025-11-09T01:32:45+00:00",
+      "type": "social",
+      "source": "Twitter/@ChadPergram",
+      "title": "Tweet from @ChadPergram",
+      "content": "Test vote in the Senate to end the government shutdown could come Sunday - if the GOP posts bill text https://t.co/prLvYP1I2D",
+      "entityIds": [
+        "entity-4"
+      ],
+      "engagement": 16,
+      "url": "https://twitter.com/ChadPergram"
+    },
+    {
+      "id": "timeline-13",
+      "timestamp": "2025-11-08T22:46:21+00:00",
+      "type": "social",
+      "source": "Twitter/@POLITICOPro",
+      "title": "Tweet from @POLITICOPro",
+      "content": "US airlines cancel more than 1,000 flights for a second straight day largely due to shutdown https://t.co/5caBunVUBx",
+      "entityIds": [
+        "entity-5"
+      ],
+      "engagement": 0,
+      "url": "https://twitter.com/POLITICOPro"
     },
     {
       "id": "timeline-3",
-      "timestamp": "2025-11-05T19:29:04+00:00",
+      "timestamp": "2025-11-08T22:03:51+00:00",
       "type": "social",
-      "source": "Twitter/@HakeemJeffries",
-      "title": "Tweet from @HakeemJeffries",
-      "content": "Donald Trump’s endorsed candidates went down in flames throughout America.\n\nNow he’s trying to distance himself from the ass kicking.\n\nNobody is buying it. https://t.co/IVR758slS8",
+      "source": "Twitter/@jakesherman",
+      "title": "Tweet from @jakesherman",
+      "content": "RT @AndrewDesiderio: NEW — Senate GOP Conference to meet at 12:30pm tomorrow. Senate to convene at noon for a rare Sunday session as they t…",
       "entityIds": [
-        "entity-8"
+        "entity-2"
       ],
-      "engagement": 494,
-      "url": "https://twitter.com/HakeemJeffries"
+      "engagement": 75,
+      "url": "https://twitter.com/jakesherman"
     },
     {
-      "id": "timeline-6",
-      "timestamp": "2025-11-05T13:14:19+00:00",
+      "id": "timeline-4",
+      "timestamp": "2025-11-08T22:03:48+00:00",
       "type": "social",
-      "source": "Twitter/@Redistrict",
-      "title": "Tweet from @Redistrict",
-      "content": "RT @amyewalter: Meanwhile, TX GOPers looking at the results last night should not feel great about basing their hopes for flipping redrawn…",
+      "source": "Twitter/@jakesherman",
+      "title": "Tweet from @jakesherman",
+      "content": "RT @maxpcohen: Shutdown latest: Senate has adjourned until 1:30 pm tomorrow.",
       "entityIds": [
-        "entity-10"
+        "entity-2"
       ],
-      "engagement": 393,
-      "url": "https://twitter.com/Redistrict"
+      "engagement": 11,
+      "url": "https://twitter.com/jakesherman"
+    },
+    {
+      "id": "timeline-5",
+      "timestamp": "2025-11-08T20:10:39+00:00",
+      "type": "social",
+      "source": "Twitter/@jakesherman",
+      "title": "Tweet from @jakesherman",
+      "content": "PUNCHBOWL NEWS SPECIAL EDITION: TWO SIDES DRIFT APART ON DAY 39 OF THE SHUTDOWN\n\nhttps://t.co/ALL8Ge23Xv",
+      "entityIds": [
+        "entity-2"
+      ],
+      "engagement": 9,
+      "url": "https://twitter.com/jakesherman"
+    },
+    {
+      "id": "timeline-8",
+      "timestamp": "2025-11-08T19:49:40+00:00",
+      "type": "social",
+      "source": "Twitter/@burgessev",
+      "title": "Tweet from @burgessev",
+      "content": "The Senate is not going to vote on anything today. There's a smattering of shutdown activity though\n\n- Bipartisan talks from Shaheen Crew continue. These are more positive than they've been for a few days\n\n- Appropriators are trying to clos",
+      "entityIds": [
+        "entity-3"
+      ],
+      "engagement": 25,
+      "url": "https://twitter.com/burgessev"
     },
     {
       "id": "timeline-7",
-      "timestamp": "2025-11-05T03:47:26+00:00",
+      "timestamp": "2025-11-08T18:43:51+00:00",
       "type": "social",
-      "source": "Twitter/@Redistrict",
-      "title": "Tweet from @Redistrict",
-      "content": "If there's a consolation for Republicans, it's that they're on track to hold all the Trump 5-10 districts in VA (if narrowly in some cases), meaning the bottom didn't entirely drop out.",
+      "source": "Twitter/@burgessev",
+      "title": "Tweet from @burgessev",
+      "content": "Schumer says GOP's rejection of Dems' ACA offer to reopen the government is a \"terrible mistake\"",
       "entityIds": [
-        "entity-10"
+        "entity-3"
       ],
-      "engagement": 108,
-      "url": "https://twitter.com/Redistrict"
+      "engagement": 34,
+      "url": "https://twitter.com/burgessev"
+    },
+    {
+      "id": "timeline-6",
+      "timestamp": "2025-11-08T18:41:49+00:00",
+      "type": "social",
+      "source": "Twitter/@burgessev",
+      "title": "Tweet from @burgessev",
+      "content": "Schumer says the flight cuts are a \"stunt\" because they are ramping up every day\n\n\"This isn't about safety. It's about politics masquerading as safety\"\n\n\"The level that they will go to putting the American people in discomfort and worse is ",
+      "entityIds": [
+        "entity-3"
+      ],
+      "engagement": 35,
+      "url": "https://twitter.com/burgessev"
+    },
+    {
+      "id": "timeline-14",
+      "timestamp": "2025-11-08T02:54:17+00:00",
+      "type": "social",
+      "source": "Twitter/@POLITICOPro",
+      "title": "Tweet from @POLITICOPro",
+      "content": "Jackson lets Trump hold back full SNAP funding for now https://t.co/AJN1l0UD29",
+      "entityIds": [
+        "entity-5"
+      ],
+      "engagement": 0,
+      "url": "https://twitter.com/POLITICOPro"
+    },
+    {
+      "id": "timeline-2",
+      "timestamp": "2025-11-08T01:10:15+00:00",
+      "type": "social",
+      "source": "Twitter/@SpeakerJohnson",
+      "title": "Tweet from @SpeakerJohnson",
+      "content": "The EASIEST WAY to end the chaos and put food back on families’ tables is for Democrats to release their hostage and vote to reopen the government.\n\nEvery day they delay means more moms skipping meals, more seniors facing empty pantries, an",
+      "entityIds": [
+        "entity-1"
+      ],
+      "engagement": 1492,
+      "url": "https://twitter.com/SpeakerJohnson"
+    },
+    {
+      "id": "timeline-1",
+      "timestamp": "2025-11-07T22:05:49+00:00",
+      "type": "social",
+      "source": "Twitter/@SpeakerJohnson",
+      "title": "Tweet from @SpeakerJohnson",
+      "content": "There’s a split screen in America — and the difference couldn’t be more clear.\n\nOn one side: President Trump and Republicans delivering results — SECURING the border, CUTTING taxes, UNLEASHING American energy, and making life MORE AFFORDABL",
+      "entityIds": [
+        "entity-1"
+      ],
+      "engagement": 1549,
+      "url": "https://twitter.com/SpeakerJohnson"
     }
   ],
   "summary": {
-    "eventId": "event-which-party-will-win-the-house-in-2026",
-    "headline": "Which Party Will Win The House In 2026",
-    "marketSnapshot": "Analysis covers 16 tweets from 6 accounts, 7 stocks, and 1 Reddit thread. Discussion centers on recent Democratic election performance and redistricting battles, with key political figures debating momentum heading into 2026.",
-    "keyFiguresNarrative": "@HakeemJeffries (House Democratic Leader) posted that Republicans got smoked on Election Day and everyone but House GOP knows it. @NateSilver538 noted Democrats won elections on affordability issues Tuesday night. @CookPolitical retweeted analysis showing a 7-9 point shift from Trump's 2024 numbers in recent elections.",
-    "newsNarrative": "No authoritative news articles passed the relevance filter for this analysis period. @axios tweeted about a shocking number of white clergy running as Democrats in 2026. Coverage remains limited to social media commentary rather than traditional reporting.",
-    "inference": "Sources favoring Democratic momentum cite recent election wins with 7-9 point swings from 2024 Trump numbers per @CookPolitical. @HakeemJeffries claims Republicans got smoked on Election Day. However, the sample includes only 16 tweets with limited engagement (highest at 3,586). No polling data or race-specific forecasts appear in the dataset. Stock movements suggest markets pricing in policy uncertainty around energy and healthcare.",
+    "eventId": "event-when-will-the-government-shutdown-end-545",
+    "headline": "When Will The Government Shutdown End 545",
+    "marketSnapshot": "Analysis covers 21 tweets from 6 accounts, 5 defense contractor stocks, and 1 Reddit thread. Congressional negotiations continue with bipartisan talks showing modest progress, but Democrats block test votes over unresolved Obamacare subsidy provisions.",
+    "keyFiguresNarrative": "@SpeakerJohnson (1.5K engagement) blamed Democrats for blocking government reopening votes. @burgessev reported Senate adjourned until 1:30pm with bipartisan Shaheen talks 'more positive than they've been for a few days.' @ChadPergram noted Republicans aim for test votes but lack bill text and Democratic support on healthcare remains the key impediment.",
+    "newsNarrative": "No authoritative news articles passed relevance filters for this analysis period. @POLITICOPro tweeted about shutdown impacts including over 1,000 flight cancellations for a second day and college students facing federal food aid uncertainty. Coverage gaps limit insight into formal negotiations and timeline projections.",
+    "inference": "Sources show divided positions with Republicans pushing for immediate votes and Democrats blocking action over healthcare provisions. @burgessev noted bipartisan talks improving but 'still not clear how the ACA issue is settled for Dems.' @ChadPergram reported Republicans 'optimistic they are in range' of 60 votes but 'significant pushback from Democrats because they don't have anything on health care.' Zero of 21 tweets indicate imminent resolution, with all sources citing unresolved ACA subsidy negotiations as the primary barrier.",
     "confidence": "low",
     "caveats": [
-      "Data coverage: Only 16 tweets from 6 accounts, zero news articles",
-      "Time window: Recent tweets reference Tuesday elections but timeframe unclear",
-      "Source diversity: Missing polling aggregators, race ratings, and district forecasts"
+      "Data coverage: 21 tweets only, no verified news articles analyzed",
+      "Time window: undefined recent period with no historical context",
+      "Source diversity: limited to 6 Twitter accounts, mostly congressional reporters"
     ],
-    "generatedAt": "2025-11-09T13:30:01.804835",
-    "marketMovers": "No specific upcoming events or dates identified in the available data. Sources reference recent Tuesday elections but do not cite future debate dates, filing deadlines, or polling releases.",
-    "stockExposure": "$DKNG rose 8.6% while $ENPH fell 3.1% and $FSLR dropped 1.6%. Republican control would favor gambling deregulation and fossil fuels but threaten renewable energy subsidies. Defense stocks like $LMT and private prison operator $GEO also show exposure to House control outcomes.",
+    "generatedAt": "2025-11-09T14:44:18.917288",
+    "marketMovers": "Senate GOP conference meets at 12:30pm Sunday with chamber session at 1:30pm. Republicans seek test vote on interim spending through January plus full funding for Congress, USDA, and VA through fall, pending bill text release and Democratic agreement on ACA subsidies.",
+    "stockExposure": "Defense contractors LMT, NOC, CACI, SAIC, and PAR face negative exposure due to contract payment delays and procurement halts. LMT dropped 2.25% while PAR surged 16.58%, though government services contractors derive 95% of revenue from federal contracts disrupted during shutdowns.",
     "riskWarnings": [
-      "Sample limited to 16 tweets over unspecified period",
-      "Coverage gaps in polling data and race forecasts",
-      "Data may not reflect broader media consensus or voter sentiment"
+      "Sample limited to 21 tweets over undefined recent period",
+      "Zero news articles passed relevance filters",
+      "No concrete timeline data from official sources",
+      "Reddit analysis based on search suggestions only, not actual threads"
     ],
-    "confidenceReasoning": "Analysis based on only 16 tweets with no articles or polling data. Primary limitation: extremely narrow source base lacking quantitative election forecasts or district-level analysis."
+    "confidenceReasoning": "Analysis based on only 21 tweets from 6 accounts with zero news articles. Primary limitation: lack of authoritative reporting and narrow source diversity prevents comprehensive assessment of shutdown end timing."
   }
 }

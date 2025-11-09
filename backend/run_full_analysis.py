@@ -574,32 +574,119 @@ print(f"\nRecommended Focus: {', '.join(recommended_focus)}")
 print()
 
 # ---------------------------------------------------------------------------
-# STEP 1: Twitter pipeline
+# PARALLEL DATA COLLECTION - Run all Claude prompts simultaneously
 # ---------------------------------------------------------------------------
-print("\n[1/5] TWITTER PIPELINE")
-print("-" * 80)
+print("\n[1-4/5] RUNNING ALL DATA PIPELINES IN PARALLEL")
+print("=" * 80)
 
+# Prepare all prompts
 prompt_twitter = os.getenv("PROMPT_TWITTER", "").replace("{MARKET_TITLE}", MARKET_TITLE)
+prompt_reddit = os.getenv("PROMPT_REDDIT", "").replace("{MARKET_TITLE}", MARKET_TITLE)
+prompt_stocks = os.getenv("PROMPT_STOCKS", "").replace("{MARKET_TITLE}", MARKET_TITLE)
+
 if not prompt_twitter:
     raise RuntimeError("PROMPT_TWITTER missing from environment")
+if not prompt_stocks:
+    raise RuntimeError("PROMPT_STOCKS missing from environment")
 
-print("Asking Claude for influential Twitter accounts...")
-message = client.messages.create(
-    model="claude-sonnet-4-5",
-    max_tokens=8192,
-    temperature=0,
-    messages=[{"role": "user", "content": prompt_twitter}],
-)
-response_text = "".join(chunk.text for chunk in message.content if hasattr(chunk, "text"))
+def fetch_twitter_suggestions() -> Dict[str, Any]:
+    """Get Twitter account suggestions from Claude"""
+    print("\n[TWITTER] Asking Claude for influential accounts...")
+    message = client.messages.create(
+        model="claude-sonnet-4-5",
+        max_tokens=8192,
+        temperature=0,
+        messages=[{"role": "user", "content": prompt_twitter}],
+    )
+    response_text = "".join(chunk.text for chunk in message.content if hasattr(chunk, "text"))
+    try:
+        data = json.loads(strip_json_block(response_text))
+        print(f"[TWITTER] ✓ Got suggestions for {len(data.get('twitter_usernames', []))} accounts")
+        return data
+    except json.JSONDecodeError as exc:
+        print(f"[TWITTER] ✗ Parse error: {exc}")
+        return {}
 
-try:
-    twitter_data = json.loads(strip_json_block(response_text))
-except json.JSONDecodeError as exc:
-    raise RuntimeError(f"Failed to parse Claude Twitter response: {exc}")
+def fetch_stocks_suggestions() -> Dict[str, Any]:
+    """Get stock ticker suggestions from Claude"""
+    print("\n[STOCKS] Asking Claude for impacted tickers...")
+    message = client.messages.create(
+        model="claude-sonnet-4-5",
+        max_tokens=2048,
+        temperature=0,
+        messages=[{"role": "user", "content": prompt_stocks}],
+    )
+    response_text = "".join(chunk.text for chunk in message.content if hasattr(chunk, "text"))
+    try:
+        data = json.loads(strip_json_block(response_text))
+        print(f"[STOCKS] ✓ Got {len(data.get('stocks', []))} candidate tickers")
+        return data
+    except json.JSONDecodeError as exc:
+        print(f"[STOCKS] ✗ Parse error: {exc}")
+        return {}
+
+def fetch_reddit_suggestions() -> Dict[str, Any]:
+    """Get Reddit search suggestions from Claude"""
+    if not prompt_reddit:
+        print("\n[REDDIT] Skipping - no prompt configured")
+        return {}
+    print("\n[REDDIT] Asking Claude for search suggestions...")
+    data = call_claude_json(client, prompt_reddit, max_tokens=2048)
+    if data:
+        print(f"[REDDIT] ✓ Got {len(data.get('search_queries', []))} search queries")
+    else:
+        print("[REDDIT] ✗ No suggestions returned")
+    return data
+
+def fetch_articles() -> List[Dict[str, Any]]:
+    """Fetch and filter articles"""
+    if os.getenv("SKIP_ARTICLES", "").lower() in ("true", "1", "yes"):
+        print("\n[ARTICLES] ⚠ Skipping - SKIP_ARTICLES enabled")
+        return []
+    
+    print("\n[ARTICLES] Starting article fetch...")
+    use_scrapingdog = os.getenv("SCRAPINGDOG_API_KEY") and len(os.getenv("SCRAPINGDOG_API_KEY", "")) > 10
+    
+    try:
+        if use_scrapingdog:
+            print("[ARTICLES] Using hybrid: NewsData.io → ScrapingDog → Claude")
+            articles = get_articles_with_scrapingdog(MARKET_TITLE, target_count=6, days_back=30)
+        else:
+            print("[ARTICLES] Using NewsData.io with Claude filtering")
+            articles = get_articles_newsdata(MARKET_TITLE, target_count=6, days_back=30)
+        
+        print(f"[ARTICLES] ✓ Got {len(articles)} articles")
+        return articles
+    except Exception as e:
+        print(f"[ARTICLES] ✗ Error: {str(e)[:100]}")
+        return []
+
+# Execute all Claude prompts + article fetch in parallel
+print("\nLaunching parallel data collection...")
+with ThreadPoolExecutor(max_workers=4) as executor:
+    future_twitter = executor.submit(fetch_twitter_suggestions)
+    future_stocks = executor.submit(fetch_stocks_suggestions)
+    future_reddit = executor.submit(fetch_reddit_suggestions)
+    future_articles = executor.submit(fetch_articles)
+    
+    # Wait for all to complete
+    twitter_data = future_twitter.result()
+    stocks_data = future_stocks.result()
+    reddit_response = future_reddit.result()
+    relevant_articles = future_articles.result()
+
+print("\n✓ All parallel data collection completed!")
+print("=" * 80)
+
+# ---------------------------------------------------------------------------
+# STEP 1: Process Twitter results
+# ---------------------------------------------------------------------------
+print("\n[1/5] TWITTER PIPELINE - Processing Results")
+print("-" * 80)
 
 usernames = twitter_data.get("twitter_usernames", [])
 usernames = list(dict.fromkeys(usernames))[:12]  # deduplicate and cap
-print(f"Found {len(usernames)} accounts: {', '.join(usernames)}")
+print(f"Processing {len(usernames)} accounts: {', '.join(usernames)}")
 
 twitter_service = TwitterService()
 twitter_results: Dict[str, Dict[str, Any]] = {}
@@ -669,97 +756,59 @@ total_relevant_tweets = sum(len(data["tweets"]) for data in filtered_twitter_res
 print(f"Kept {total_relevant_tweets} relevant tweets across {len(filtered_twitter_results)} accounts")
 
 # ---------------------------------------------------------------------------
-# STEP 2: Article pipeline
+# STEP 2: Process Article results
 # ---------------------------------------------------------------------------
-print("\n[2/5] ARTICLES PIPELINE")
+print("\n[2/5] ARTICLES PIPELINE - Processing Results")
 print("-" * 80)
 
-# Use hybrid approach: NewsData.io + ScrapingDog + Claude Haiku
-if os.getenv("SKIP_ARTICLES", "").lower() in ("true", "1", "yes"):
-    print("⚠ SKIP_ARTICLES=true - skipping article extraction")
-    extracted_articles: List[Dict[str, Any]] = []
-else:
-    # Check if ScrapingDog is available
-    use_scrapingdog = os.getenv("SCRAPINGDOG_API_KEY") and len(os.getenv("SCRAPINGDOG_API_KEY", "")) > 10
+# Format articles for the pipeline and display information
+extracted_articles: List[Dict[str, Any]] = []
+if relevant_articles:
+    # Generate clean summaries for UI display using Claude
+    relevant_articles = summarize_articles_for_display(MARKET_TITLE, relevant_articles)
     
-    if use_scrapingdog:
-        print("Using hybrid approach: NewsData.io → ScrapingDog → Claude Haiku")
-        try:
-            # Hybrid: NewsData finds URLs, ScrapingDog extracts content, Claude filters
-            relevant_articles = get_articles_with_scrapingdog(
-                MARKET_TITLE,
-                target_count=6,
-                days_back=30
-            )
-            print(f"\n✓ Got {len(relevant_articles)} relevant articles with full content\n")
-        except Exception as e:
-            print(f"⚠ ScrapingDog hybrid approach failed: {str(e)[:100]}")
-            print(f"  Falling back to NewsData.io only...")
-            relevant_articles = get_articles_newsdata(MARKET_TITLE, target_count=6, days_back=30)
-    else:
-        print("Using NewsData.io with Claude Haiku filtering (add SCRAPINGDOG_API_KEY for full content extraction)")
-        try:
-            relevant_articles = get_articles_newsdata(
-                MARKET_TITLE,
-                target_count=6,
-                days_back=30
-            )
-            print(f"Got {len(relevant_articles)} relevant articles\n")
-        except Exception as e:
-            print(f"⚠ NewsData fetch failed: {str(e)[:100]}")
-            relevant_articles = []
-
-    # Format articles for the pipeline and display information
-    extracted_articles: List[Dict[str, Any]] = []
-    if relevant_articles:
-        # Generate clean summaries for UI display using Claude
-        relevant_articles = summarize_articles_for_display(MARKET_TITLE, relevant_articles)
+    print("Article summaries:")
+    for idx, article in enumerate(relevant_articles, 1):
+        # Calculate word count from content/description
+        content = article.get('content') or article.get('description', '')
+        word_count = len(content.split()) if content else 0
         
-        print("Article summaries:")
-        for idx, article in enumerate(relevant_articles, 1):
-            # Calculate word count from content/description
-            content = article.get('content') or article.get('description', '')
-            word_count = len(content.split()) if content else 0
-            
-            # Display article information with Claude-generated summary
-            title = article.get('title', 'Untitled')
-            source = article.get('source', 'Unknown')
-            date = article.get('date', 'N/A')
-            display_summary = article.get('display_summary', content[:200] if content else 'No summary available')
-            key_insight = article.get('key_insight', '')
-            
-            print(f"\n  {idx}. {title}")
-            print(f"     Source: {source} | Date: {date} | Words: {word_count}")
-            print(f"     Summary: {display_summary}")
-            if key_insight:
-                print(f"     💡 Key Insight: {key_insight}")
-            
-            extracted_articles.append({
-                "article": article,
-                "word_count": word_count,
-                "success": True,
-            })
-            
-            # Ensure snippet exists for compatibility (use display_summary if available)
-            if "snippet" not in article:
-                article["snippet"] = display_summary[:260] if display_summary else content[:260] if content else ""
+        # Display article information with Claude-generated summary
+        title = article.get('title', 'Untitled')
+        source = article.get('source', 'Unknown')
+        date = article.get('date', 'N/A')
+        display_summary = article.get('display_summary', content[:200] if content else 'No summary available')
+        key_insight = article.get('key_insight', '')
         
-        print(f"\n✓ Extracted {len(extracted_articles)} articles successfully")
-    else:
-        print("No relevant articles found")
+        print(f"\n  {idx}. {title}")
+        print(f"     Source: {source} | Date: {date} | Words: {word_count}")
+        print(f"     Summary: {display_summary}")
+        if key_insight:
+            print(f"     💡 Key Insight: {key_insight}")
+        
+        extracted_articles.append({
+            "article": article,
+            "word_count": word_count,
+            "success": True,
+        })
+        
+        # Ensure snippet exists for compatibility (use display_summary if available)
+        if "snippet" not in article:
+            article["snippet"] = display_summary[:260] if display_summary else content[:260] if content else ""
+    
+    print(f"\n✓ Extracted {len(extracted_articles)} articles successfully")
+else:
+    print("No relevant articles found")
 
 # ---------------------------------------------------------------------------
-# STEP 3: Reddit pipeline
+# STEP 3: Process Reddit results
 # ---------------------------------------------------------------------------
-print("\n[3/5] REDDIT PIPELINE")
+print("\n[3/5] REDDIT PIPELINE - Processing Results")
 print("-" * 80)
 
-prompt_reddit = os.getenv("PROMPT_REDDIT", "").replace("{MARKET_TITLE}", MARKET_TITLE)
 reddit_threads: List[Dict[str, Any]] = []
-if prompt_reddit:
-    print("Asking Claude for Reddit search suggestions...")
-    reddit_response = call_claude_json(client, prompt_reddit, max_tokens=2048)
-    search_queries = reddit_response.get("search_queries", []) if isinstance(reddit_response, dict) else []
+search_queries = reddit_response.get("search_queries", []) if isinstance(reddit_response, dict) else []
+if search_queries:
     print(f"Claude suggested {len(search_queries)} search queries:")
     
     for query_info in search_queries:
@@ -774,39 +823,21 @@ if prompt_reddit:
         "type": "search_suggestions",
         "queries": search_queries
     })
-else:
-    print("PROMPT_REDDIT missing from environment; skipping Reddit pipeline.")
-
-if reddit_threads:
     print(f"Generated {len(reddit_threads)} Reddit search suggestions")
 else:
     print("No Reddit search suggestions generated")
 
 # ---------------------------------------------------------------------------
-# STEP 4: Stocks pipeline
+# STEP 4: Process Stocks results
 # ---------------------------------------------------------------------------
-print("\n[4/5] STOCKS PIPELINE")
+print("\n[4/5] STOCKS PIPELINE - Processing Results")
 print("-" * 80)
 
-prompt_stocks = os.getenv("PROMPT_STOCKS", "").replace("{MARKET_TITLE}", MARKET_TITLE)
-if not prompt_stocks:
-    raise RuntimeError("PROMPT_STOCKS missing from environment")
-
-print("Asking Claude for impacted tickers...")
-message = client.messages.create(
-    model="claude-sonnet-4-5",
-    max_tokens=2048,
-    temperature=0,
-    messages=[{"role": "user", "content": prompt_stocks}],
-)
-response_text = "".join(chunk.text for chunk in message.content if hasattr(chunk, "text"))
-try:
-    stocks_data = json.loads(strip_json_block(response_text))
-except json.JSONDecodeError as exc:
-    raise RuntimeError(f"Failed to parse Claude stocks response: {exc}")
-
 stocks = stocks_data.get("stocks", [])
-print(f"Found {len(stocks)} candidate stocks: {', '.join(stock['ticker'] for stock in stocks)}")
+if stocks:
+    print(f"Processing {len(stocks)} tickers: {', '.join(stock['ticker'] for stock in stocks)}")
+else:
+    print("No stock suggestions returned")
 
 stock_service = StockDataService()
 stock_results: List[Dict[str, Any]] = []
@@ -835,7 +866,7 @@ for stock_info in stocks:
         print(f"ERROR: {str(error)[:40]}")
 
 # ---------------------------------------------------------------------------
-# STEP 4: Generate frontend payload
+# STEP 5: Generate frontend payload
 # ---------------------------------------------------------------------------
 print("\n[5/5] GENERATING FRONTEND OUTPUT")
 print("-" * 80)

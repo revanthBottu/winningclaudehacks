@@ -24,16 +24,25 @@ export default defineConfig({
     },
   },
   server: {
-    port: 5173,
-    strictPort: true, // Fail if port 5173 is not available
+    port: 5000,
+    strictPort: true,
+    cors: {
+      origin: "*",
+      credentials: true,
+    },
+    headers: {
+      "Access-Control-Allow-Origin": "*",
+      "Access-Control-Allow-Methods": "GET, POST, PUT, DELETE, OPTIONS",
+      "Access-Control-Allow-Headers": "Content-Type",
+    },
     proxy: {
       "/api/twitter": {
-        target: "http://localhost:5001",  // Changed from 5000 to 5001
+        target: "http://localhost:5001", // Changed from 5000 to 5001
         changeOrigin: true,
         secure: false,
       },
       "/api/polymarket": {
-        target: "http://localhost:5001",  // Changed from 5000 to 5001
+        target: "http://localhost:5001", // Changed from 5000 to 5001
         changeOrigin: true,
         secure: false,
       },

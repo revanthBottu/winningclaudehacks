@@ -1,10 +1,10 @@
-<!doctype html>
+<!DOCTYPE html>
 <html>
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width,initial-scale=1" />
     <title>Prediction Market Analytics</title>
-    <link rel="stylesheet" href="extension/panel.css">
+    <link rel="stylesheet" href="panel.css" />
   </head>
   <body>
     <div id="root" class="panel-root">
@@ -13,20 +13,28 @@
         <button id="closeBtn" class="close-btn">✕</button>
       </div>
       <div id="content" class="panel-content">
-        <div id="status">Loading market data…</div>
-        <div id="marketInfo" style="display:none;"></div>
+        <!-- Generate Analysis Button at the top -->
+        <div id="generateControls" class="generate-controls">
+          <button id="generateBtn" class="generate-btn">
+            🔄 Generate Analysis
+          </button>
+          <div id="generateStatus" class="generate-status"></div>
+        </div>
 
-        <!-- Embedded app iframe (shows dev server or production app if copied into extension) -->
+        <div id="status" style="display: none">Loading market data…</div>
+        <div id="marketInfo" style="display: none"></div>
+
+        <!-- Embedded app iframe -->
         <div class="app-embed">
           <iframe id="appFrame" title="analytics-app" frameborder="0"></iframe>
         </div>
 
         <div class="actions">
-          <a id="openApp" target="_blank" rel="noopener">Open full analytics</a>
+          <a id="openApp" target="_blank" rel="noopener">Open in new tab</a>
         </div>
       </div>
     </div>
 
-    <script src="extension/panel.js"></script>
+    <script src="panel.js"></script>
   </body>
 </html>

@@ -1,57 +1,57 @@
 {
   "event": {
-    "id": "event-will-trump-be-elected-in-2028",
-    "question": "will trump be elected in 2028?",
+    "id": "event-super-bowl-champion-2026-731",
+    "question": "Super Bowl Champion 2026 731",
     "category": "Trade & Legal",
     "resolutionDate": "2026-04-08",
-    "currentProbability": 55,
+    "currentProbability": 65,
     "probabilityChange24h": 0.0,
     "volume": 800000,
     "trend": [
-      52,
-      53,
-      54,
-      55,
-      56,
-      57,
-      58
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68
     ],
-    "lastUpdated": "2025-11-09T03:34:26.861398"
+    "lastUpdated": "2025-11-09T08:14:59.258217"
   },
   "entities": [
     {
       "id": "entity-1",
-      "name": "Meta Platforms (META)",
-      "role": "Internet Content & Information",
-      "mentionCount": 91,
+      "name": "Comcast Corporation (CMCSA)",
+      "role": "Telecom Services",
+      "mentionCount": 73,
       "mentionTrend": 0,
       "sentiment": "neutral",
-      "sentimentScore": 0.0045,
-      "recentHighlight": "Stock price: $621.71 (+0.45%)"
+      "sentimentScore": 0.0015,
+      "recentHighlight": "Stock price: $27.35 (+0.15%)"
     },
     {
       "id": "entity-2",
-      "name": "Walt Disney Company (DIS)",
-      "role": "Entertainment",
-      "mentionCount": 78,
-      "mentionTrend": 0,
-      "sentiment": "neutral",
-      "sentimentScore": 0.0023,
-      "recentHighlight": "Stock price: $110.74 (+0.23%)"
+      "name": "Amazon.com Inc (AMZN)",
+      "role": "Internet Retail",
+      "mentionCount": 98,
+      "mentionTrend": 1,
+      "sentiment": "positive",
+      "sentimentScore": 0.0056,
+      "recentHighlight": "Stock price: $244.41 (+0.56%)"
     },
     {
       "id": "entity-3",
-      "name": "Fox Corporation (FOXA)",
+      "name": "Roku Inc (ROKU)",
       "role": "Entertainment",
-      "mentionCount": 88,
-      "mentionTrend": 0,
-      "sentiment": "neutral",
-      "sentimentScore": 0.004,
-      "recentHighlight": "Stock price: $65.97 (+0.40%)"
+      "mentionCount": 209,
+      "mentionTrend": -2,
+      "sentiment": "negative",
+      "sentimentScore": -0.024,
+      "recentHighlight": "Stock price: $102.30 (-2.40%)"
     },
     {
       "id": "entity-4",
-      "name": "@realDonaldTrump",
+      "name": "@AdamSchefter",
       "role": "Influential Voice",
       "mentionCount": 5,
       "mentionTrend": 5,
@@ -61,7 +61,7 @@
     },
     {
       "id": "entity-5",
-      "name": "@ProjectLincoln",
+      "name": "@RapSheet",
       "role": "Influential Voice",
       "mentionCount": 1,
       "mentionTrend": 0,
@@ -73,179 +73,179 @@
   "timeline": [
     {
       "id": "timeline-1",
-      "timestamp": "2025-11-09T03:34:26.861398",
+      "timestamp": "2025-11-09T08:14:59.258217",
       "type": "news",
       "source": "Usatoday",
-      "title": "Can Trump run in 2028? The Constitution bars him from a third term",
-      "content": "President Donald Trump made comments about running in 2028, but he is barred from being elected to a third term.",
+      "title": "Super Bowl 60 odds: Eagles favored to win another championship in 2026",
+      "content": "The dust has settled on the 2024 NFL season, as the Philadelphia Eagles have been crowned league champions. The Eagles beat the Kansas City Chiefs 40-22 in Super Bowl 59 to cap off the NFL ...",
       "entityIds": [
         "entity-1"
       ],
       "engagement": null,
-      "url": "https://www.usatoday.com/story/news/politics/2025/10/28/donald-trump-2028-third-term/86942942007/"
+      "url": "https://www.usatoday.com/story/sports/nfl/2025/02/09/super-bowl-60-odds-eagles-chiefs-ravens-2026/78345074007/"
     },
     {
       "id": "timeline-2",
-      "timestamp": "2025-11-09T03:34:26.861398",
+      "timestamp": "2025-11-09T08:14:59.258217",
       "type": "news",
       "source": "Cbsnews",
-      "title": "Can Trump run again in 2028? Get the details on term limits for ...",
-      "content": "But this means that Donald Trump, who was elected to office in 2016 and in 2024, cannot be elected president again in 2028.",
+      "title": "Who has won the Super Bowl throughout history? Full list of winners ...",
+      "content": "Here is the full list of every Super Bowl winner by year in NFL history, including the winners of the most recent games in 2025 and 2024.",
       "entityIds": [
         "entity-1"
       ],
       "engagement": null,
-      "url": "https://www.cbsnews.com/news/can-trump-run-again-2028/"
+      "url": "https://www.cbsnews.com/news/super-bowl-winners-list-history/"
     },
     {
       "id": "timeline-3",
-      "timestamp": "2025-11-09T03:34:26.861398",
+      "timestamp": "2025-11-09T08:14:59.258217",
       "type": "news",
-      "source": "Abcnews.Go",
-      "title": "Trump says 'it's pretty clear' he can't run for 3rd term",
-      "content": "The 22nd Amendment explicitly states that no person shall be elected president more than twice. On Monday, Trump said he would \"love to do it\" when asked about a potential 2028 bid.",
+      "source": "Usatoday",
+      "title": "Who will win Super Bowl 60? Way too early NFL predictions for 2026",
+      "content": "Super Bowl 60 may be a year away, but it's never too early for NFL fans to look at who might win the championship battle.",
       "entityIds": [
         "entity-1"
       ],
       "engagement": null,
-      "url": "https://abcnews.go.com/Politics/trump-pretty-clear-run-3rd-term/story?id=126968713"
+      "url": "https://www.usatoday.com/story/sports/nfl/2025/02/09/super-bowl-60-nfl-predictions-2026/78297576007/"
     },
     {
       "id": "timeline-4",
-      "timestamp": "2025-11-09T03:34:26.861398",
+      "timestamp": "2025-11-09T08:14:59.258217",
       "type": "news",
-      "source": "BBC",
-      "title": "Can Trump serve a third term as US president? - BBC",
-      "content": "Donald Trump is selling \"Trump 2028\" caps, and he's suggested there may be a loophole to the two-term limit.",
+      "source": "Usatoday",
+      "title": "When is Super Bowl 60? Date, time for 2026 NFL championship",
+      "content": "The 2025 NFL schedule is available, and plenty of football fans will be looking ahead to Super Bowl 60 because of it.",
       "entityIds": [
         "entity-1"
       ],
       "engagement": null,
-      "url": "https://www.bbc.com/news/articles/cx20lwedn23o"
+      "url": "https://www.usatoday.com/story/sports/nfl/2025/05/14/super-bowl-60-date-time-tv-channel/83633192007/"
     },
     {
       "id": "timeline-5",
-      "timestamp": "2025-11-09T03:34:26.861398",
+      "timestamp": "2025-11-09T08:14:59.258217",
       "type": "news",
       "source": "Usatoday",
-      "title": "Can Trump run for president again? He said he won't despite 2028 merch",
-      "content": "President Trump has remained a divisive figure, prompting mass protests and receiving low approval ratings. Can he run again in 2028? Does he want to?",
+      "title": "Super Bowl winners list: Every single NFL champion since Super Bowl 1",
+      "content": "Super Bowl 59 is set to crown the champion for the 2024 NFL season. Here's a look at the teams that won the previous 58.",
       "entityIds": [
         "entity-1"
       ],
       "engagement": null,
-      "url": "https://www.usatoday.com/story/news/politics/2025/06/23/trump-2028-campaign-president-terms/84316126007/"
+      "url": "https://www.usatoday.com/story/sports/nfl/super-bowl/2025/01/27/super-bowl-winners-list-every-nfl-champion/77950605007/"
     },
     {
       "id": "timeline-10",
-      "timestamp": "2025-11-09T03:34:26.861398",
+      "timestamp": "2025-11-09T08:14:59.258217",
       "type": "reddit_search",
       "source": "Reddit Search Suggestion #1",
-      "title": "Search: \"Trump 2028 presidential campaign\"",
-      "content": "Directly targets discussions about Trump's potential future presidential run Suggested subreddits: r/politics, r/Republican, r/PoliticalDiscussion",
+      "title": "Search: \"Super Bowl 2026 predictions favorites\"",
+      "content": "Targets early speculation and fan predictions about potential Super Bowl winners Suggested subreddits: r/nfl, r/sports, r/fantasyfootball",
       "entityIds": [],
       "engagement": null,
-      "url": "https://www.reddit.com/search?q=Trump+2028+presidential+campaign"
+      "url": "https://www.reddit.com/search?q=Super+Bowl+2026+predictions+favorites"
     },
     {
       "id": "timeline-11",
-      "timestamp": "2025-11-09T03:34:26.861398",
+      "timestamp": "2025-11-09T08:14:59.258217",
       "type": "reddit_search",
       "source": "Reddit Search Suggestion #2",
-      "title": "Search: \"Trump eligibility 2028 election\"",
-      "content": "Captures legal and procedural discussions about Trump's potential candidacy Suggested subreddits: r/law, r/politics, r/news",
+      "title": "Search: \"NFL championship contenders 2026 season\"",
+      "content": "Captures broader discussions about top teams likely to compete for the championship Suggested subreddits: r/nfl, r/sports",
       "entityIds": [],
       "engagement": null,
-      "url": "https://www.reddit.com/search?q=Trump+eligibility+2028+election"
+      "url": "https://www.reddit.com/search?q=NFL+championship+contenders+2026+season"
     },
     {
       "id": "timeline-12",
-      "timestamp": "2025-11-09T03:34:26.861398",
+      "timestamp": "2025-11-09T08:14:59.258217",
       "type": "reddit_search",
       "source": "Reddit Search Suggestion #3",
-      "title": "Search: \"Trump 2028 GOP nomination chances\"",
-      "content": "Focuses on Republican party dynamics and Trump's potential nomination Suggested subreddits: r/Conservative, r/Republican, r/PoliticalDiscussion",
+      "title": "Search: \"Future Super Bowl odds team rankings\"",
+      "content": "Finds discussions about betting odds and team performance projections Suggested subreddits: r/sportsbetting, r/nfl, r/sports",
       "entityIds": [],
       "engagement": null,
-      "url": "https://www.reddit.com/search?q=Trump+2028+GOP+nomination+chances"
+      "url": "https://www.reddit.com/search?q=Future+Super+Bowl+odds+team+rankings"
     },
     {
       "id": "timeline-13",
-      "timestamp": "2025-11-09T03:34:26.861398",
+      "timestamp": "2025-11-09T08:14:59.258217",
       "type": "reddit_search",
       "source": "Reddit Search Suggestion #4",
-      "title": "Search: \"Trump presidential run after 2024\"",
-      "content": "Broad query to capture speculative discussions about Trump's future political ambitions Suggested subreddits: r/politics, r/news, r/PoliticalDiscussion",
+      "title": "Search: \"NFL team rebuilding 2026 Super Bowl chances\"",
+      "content": "Explores team development and potential dark horse candidates for the championship Suggested subreddits: r/nfl, r/sports",
       "entityIds": [],
       "engagement": null,
-      "url": "https://www.reddit.com/search?q=Trump+presidential+run+after+2024"
+      "url": "https://www.reddit.com/search?q=NFL+team+rebuilding+2026+Super+Bowl+chances"
     },
     {
       "id": "timeline-9",
-      "timestamp": "2025-11-09T00:12:25+00:00",
+      "timestamp": "2025-11-09T04:17:00+00:00",
       "type": "social",
-      "source": "Twitter/@ProjectLincoln",
-      "title": "Tweet from @ProjectLincoln",
-      "content": "WATCH: Democrats can win everywhere—rural, suburban, and urban—if they stop chasing purity tests and start focusing on affordability and economic reality. @TheRickWilson on @Velshi https://t.co/wSeyBSffQt",
+      "source": "Twitter/@RapSheet",
+      "title": "Tweet from @RapSheet",
+      "content": "#Seahawks WR Cooper Kupp, questionable with a hamstring and heel injury, has a better shot of playing this week than last week. It's still up in the air, but he's got a chance.",
       "entityIds": [
         "entity-5"
       ],
-      "engagement": 394,
-      "url": "https://twitter.com/ProjectLincoln"
-    },
-    {
-      "id": "timeline-8",
-      "timestamp": "2025-10-14T02:46:13+00:00",
-      "type": "social",
-      "source": "Twitter/@realDonaldTrump",
-      "title": "Tweet from @realDonaldTrump",
-      "content": "https://t.co/08KV4EtQDZ",
-      "entityIds": [
-        "entity-4"
-      ],
-      "engagement": 56176,
-      "url": "https://twitter.com/realDonaldTrump"
+      "engagement": 41,
+      "url": "https://twitter.com/RapSheet"
     },
     {
       "id": "timeline-7",
-      "timestamp": "2025-09-30T00:35:34+00:00",
+      "timestamp": "2025-11-09T01:59:11+00:00",
       "type": "social",
-      "source": "Twitter/@realDonaldTrump",
-      "title": "Tweet from @realDonaldTrump",
-      "content": "https://t.co/JzQYLShOCt",
+      "source": "Twitter/@AdamSchefter",
+      "title": "Tweet from @AdamSchefter",
+      "content": "Bears RB D’Andre Swift, listed as questionable for Sunday due a groin injury and personal reasons, is expected to play vs. the Giants, per source.",
       "entityIds": [
         "entity-4"
       ],
-      "engagement": 82543,
-      "url": "https://twitter.com/realDonaldTrump"
+      "engagement": 128,
+      "url": "https://twitter.com/AdamSchefter"
+    },
+    {
+      "id": "timeline-8",
+      "timestamp": "2025-11-09T01:58:41+00:00",
+      "type": "social",
+      "source": "Twitter/@AdamSchefter",
+      "title": "Tweet from @AdamSchefter",
+      "content": "Panthers WR Tetairoa McMillan, listed as questionable for Sunday due to a hamstring injury, is expected to play vs. the Saints, per source.",
+      "entityIds": [
+        "entity-4"
+      ],
+      "engagement": 127,
+      "url": "https://twitter.com/AdamSchefter"
     },
     {
       "id": "timeline-6",
-      "timestamp": "2025-09-11T01:15:39+00:00",
+      "timestamp": "2025-11-08T21:48:24+00:00",
       "type": "social",
-      "source": "Twitter/@realDonaldTrump",
-      "title": "Tweet from @realDonaldTrump",
-      "content": "TO MY GREAT FELLOW AMERICANS… https://t.co/oRsrE5TTHr",
+      "source": "Twitter/@AdamSchefter",
+      "title": "Tweet from @AdamSchefter",
+      "content": "The NFL sent a memo to all teams Friday, asking them to hold a moment of silence Sunday as part of the pre-game ceremonies in memory of the late Cowboys defensive end Marshawn Kneeland.\n\nThe moment of silence will be followed by a message r",
       "entityIds": [
         "entity-4"
       ],
-      "engagement": 196777,
-      "url": "https://twitter.com/realDonaldTrump"
+      "engagement": 2064,
+      "url": "https://twitter.com/AdamSchefter"
     }
   ],
   "summary": {
-    "eventId": "event-will-trump-be-elected-in-2028",
-    "headline": "will trump be elected in 2028?",
-    "marketSnapshot": "The 2028 Trump election prediction market shows moderate engagement across 6 tweets, 5 articles, and 3 stock analyses, with significant focus on constitutional eligibility and potential campaign dynamics. Discussion volume suggests ongoing interest in Trump's political future despite legal and procedural uncertainties.",
-    "keyFiguresNarrative": "Donald Trump remains the central figure, with @realDonaldTrump maintaining high tweet engagement (52,899 and 56,176 interactions) and counter-narratives emerging from groups like @ProjectLincoln. Stock market reactions, particularly in media stocks like FOXA (positive impact, +0.40%), indicate potential political landscape shifts.",
-    "newsNarrative": "Major outlets like USA Today, CBS News, and BBC are extensively covering Trump's 2028 eligibility, with 5 articles exploring constitutional term limits and potential campaign scenarios. The consistent media focus suggests this remains an active and unresolved political question.",
-    "inference": "While constitutional barriers exist for a third consecutive term, Trump's persistent media presence and stock market reactions suggest continued political relevance. The prediction market appears to be pricing in complexity and uncertainty around his potential 2028 candidacy.",
+    "eventId": "event-super-bowl-champion-2026-731",
+    "headline": "Super Bowl Champion 2026 731",
+    "marketSnapshot": "The Super Bowl 2026 prediction market shows early momentum with 6 relevant tweets, 5 articles, and 3 stock analyses indicating significant interest in the upcoming championship. Preliminary discussions are centering around team favorites and potential outcomes for Super Bowl 60.",
+    "keyFiguresNarrative": "Key media voices like @AdamSchefter and @RapSheet are tracking player injuries and team dynamics that could impact championship prospects. The Philadelphia Eagles emerge as early favorites, with media outlets already speculating about their championship potential.",
+    "newsNarrative": "USA Today has published multiple deep-dive articles exploring Super Bowl 60 predictions, including early odds analysis and comprehensive team evaluations. The coverage suggests a complex landscape with multiple potential contenders for the 2026 championship.",
+    "inference": "Media and market signals suggest a competitive and unpredictable path to the 2026 Super Bowl, with streaming platforms like Amazon and traditional broadcasters positioning themselves to capitalize on the event. Stock movements in media and entertainment sectors indicate significant commercial interest in the upcoming championship.",
     "confidence": "medium",
     "caveats": [
-      "Limited tweet and article sample size",
-      "Constitutional interpretation remains fluid",
-      "Early-stage speculative market dynamics"
+      "Limited sample of current predictive data",
+      "Early speculation subject to significant change",
+      "Injury dynamics could dramatically shift team prospects"
     ],
-    "generatedAt": "2025-11-09T03:34:26.861398"
+    "generatedAt": "2025-11-09T08:14:59.258217"
   }
 }

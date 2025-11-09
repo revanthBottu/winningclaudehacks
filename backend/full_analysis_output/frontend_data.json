@@ -1,77 +1,57 @@
 {
   "event": {
-    "id": "event-will-the-supreme-court-rule-in-favor-of-trumps-tariffs",
-    "question": "Will The Supreme Court Rule In Favor Of Trumps Tariffs",
+    "id": "event-super-bowl-champion-2026-731",
+    "question": "Super Bowl Champion 2026 731",
     "category": "Trade & Legal",
     "resolutionDate": "2026-04-08",
-    "currentProbability": 25,
+    "currentProbability": 65,
     "probabilityChange24h": 0.0,
     "volume": 800000,
     "trend": [
-      22,
-      23,
-      24,
-      25,
-      26,
-      27,
-      28
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68
     ],
-    "lastUpdated": "2025-11-09T07:28:03.687424"
+    "lastUpdated": "2025-11-09T08:14:59.258217"
   },
   "entities": [
     {
       "id": "entity-1",
-      "name": "Apple Inc. (AAPL)",
-      "role": "Consumer Electronics",
-      "mentionCount": 93,
+      "name": "Comcast Corporation (CMCSA)",
+      "role": "Telecom Services",
+      "mentionCount": 73,
       "mentionTrend": 0,
       "sentiment": "neutral",
-      "sentimentScore": -0.0048,
-      "recentHighlight": "Stock price: $268.47 (-0.48%)"
+      "sentimentScore": 0.0015,
+      "recentHighlight": "Stock price: $27.35 (+0.15%)"
     },
     {
       "id": "entity-2",
-      "name": "Caterpillar Inc. (CAT)",
-      "role": "Farm & Heavy Construction Machinery",
-      "mentionCount": 135,
-      "mentionTrend": -1,
-      "sentiment": "negative",
-      "sentimentScore": -0.0117,
-      "recentHighlight": "Stock price: $563.10 (-1.17%)"
+      "name": "Amazon.com Inc (AMZN)",
+      "role": "Internet Retail",
+      "mentionCount": 98,
+      "mentionTrend": 1,
+      "sentiment": "positive",
+      "sentimentScore": 0.0056,
+      "recentHighlight": "Stock price: $244.41 (+0.56%)"
     },
     {
       "id": "entity-3",
-      "name": "NVIDIA Corporation (NVDA)",
-      "role": "Semiconductors",
-      "mentionCount": 67,
-      "mentionTrend": 0,
-      "sentiment": "neutral",
-      "sentimentScore": 0.0004,
-      "recentHighlight": "Stock price: $188.15 (+0.04%)"
+      "name": "Roku Inc (ROKU)",
+      "role": "Entertainment",
+      "mentionCount": 209,
+      "mentionTrend": -2,
+      "sentiment": "negative",
+      "sentimentScore": -0.024,
+      "recentHighlight": "Stock price: $102.30 (-2.40%)"
     },
     {
       "id": "entity-4",
-      "name": "Target Corporation (TGT)",
-      "role": "Discount Stores",
-      "mentionCount": 205,
-      "mentionTrend": 2,
-      "sentiment": "positive",
-      "sentimentScore": 0.0234,
-      "recentHighlight": "Stock price: $91.24 (+2.34%)"
-    },
-    {
-      "id": "entity-5",
-      "name": "Dell Technologies (DELL)",
-      "role": "Computer Hardware",
-      "mentionCount": 164,
-      "mentionTrend": -2,
-      "sentiment": "negative",
-      "sentimentScore": -0.0166,
-      "recentHighlight": "Stock price: $146.70 (-1.66%)"
-    },
-    {
-      "id": "entity-6",
-      "name": "@SCOTUSblog",
+      "name": "@AdamSchefter",
       "role": "Influential Voice",
       "mentionCount": 5,
       "mentionTrend": 5,
@@ -80,8 +60,8 @@
       "recentHighlight": "5 relevant tweets in last 14 days"
     },
     {
-      "id": "entity-7",
-      "name": "@JonathanTurley",
+      "id": "entity-5",
+      "name": "@RapSheet",
       "role": "Influential Voice",
       "mentionCount": 1,
       "mentionTrend": 0,
@@ -93,166 +73,179 @@
   "timeline": [
     {
       "id": "timeline-1",
-      "timestamp": "2025-11-09T07:28:03.687424",
+      "timestamp": "2025-11-09T08:14:59.258217",
       "type": "news",
-      "source": "Associated Press",
-      "title": "Here's what to know after Supreme Court case on Trump tariffs | AP News",
-      "content": "The Trump administration got a chilly reception at the Supreme Court, where a majority of the court questioned President Donald Trump's novel use of an emergency powers law to impose worldwide tariffs",
+      "source": "Usatoday",
+      "title": "Super Bowl 60 odds: Eagles favored to win another championship in 2026",
+      "content": "The dust has settled on the 2024 NFL season, as the Philadelphia Eagles have been crowned league champions. The Eagles beat the Kansas City Chiefs 40-22 in Super Bowl 59 to cap off the NFL ...",
       "entityIds": [
         "entity-1"
       ],
       "engagement": null,
-      "url": "https://apnews.com/article/supreme-court-trump-tariffs-6de9d1a477ddd59b995e8b87edf86372"
+      "url": "https://www.usatoday.com/story/sports/nfl/2025/02/09/super-bowl-60-odds-eagles-chiefs-ravens-2026/78345074007/"
     },
     {
       "id": "timeline-2",
-      "timestamp": "2025-11-09T07:28:03.687424",
+      "timestamp": "2025-11-09T08:14:59.258217",
       "type": "news",
-      "source": "Abcnews.Go",
-      "title": "Supreme Court hears Trump tariffs case, key justices appear skeptical ...",
-      "content": "The Supreme Court will decide whether President Trump's sweeping global tariffs are legal in a case with major consequences for the global economy and presidential power.",
+      "source": "Cbsnews",
+      "title": "Who has won the Super Bowl throughout history? Full list of winners ...",
+      "content": "Here is the full list of every Super Bowl winner by year in NFL history, including the winners of the most recent games in 2025 and 2024.",
       "entityIds": [
         "entity-1"
       ],
       "engagement": null,
-      "url": "https://abcnews.go.com/Politics/supreme-court-hears-trump-tariffs-case-staggering-importance/story?id=126950904"
+      "url": "https://www.cbsnews.com/news/super-bowl-winners-list-history/"
     },
     {
       "id": "timeline-3",
-      "timestamp": "2025-11-09T07:28:03.687424",
+      "timestamp": "2025-11-09T08:14:59.258217",
       "type": "news",
       "source": "Usatoday",
-      "title": "Will the Supreme Court view Trump's tariffs like Biden's policies?",
-      "content": "A principle the Supreme Court relied on to block President Biden's policies could be central to whether President Trump's worldwide tariffs are legal.",
+      "title": "Who will win Super Bowl 60? Way too early NFL predictions for 2026",
+      "content": "Super Bowl 60 may be a year away, but it's never too early for NFL fans to look at who might win the championship battle.",
       "entityIds": [
         "entity-1"
       ],
       "engagement": null,
-      "url": "https://www.usatoday.com/story/news/politics/2025/09/17/supreme-court-trump-tariffs-biden-major-questions-doctrine/86081576007/"
+      "url": "https://www.usatoday.com/story/sports/nfl/2025/02/09/super-bowl-60-nfl-predictions-2026/78297576007/"
     },
     {
       "id": "timeline-4",
-      "timestamp": "2025-11-09T07:28:03.687424",
+      "timestamp": "2025-11-09T08:14:59.258217",
       "type": "news",
-      "source": "Bloomberg",
-      "title": "Trump's Tariffs Face the Supreme Court. Here's What's at Stake",
-      "content": "The fate of the majority of President Donald Trump's tariffs is in the hands of the US Supreme Court after lower courts ruled that they were issued illegally under an emergency law. The tariffs ...",
+      "source": "Usatoday",
+      "title": "When is Super Bowl 60? Date, time for 2026 NFL championship",
+      "content": "The 2025 NFL schedule is available, and plenty of football fans will be looking ahead to Super Bowl 60 because of it.",
       "entityIds": [
         "entity-1"
       ],
       "engagement": null,
-      "url": "https://www.bloomberg.com/news/articles/2025-11-05/trump-s-tariffs-face-the-supreme-court-here-s-what-s-at-stake"
-    },
-    {
-      "id": "timeline-9",
-      "timestamp": "2025-11-09T07:28:03.687424",
-      "type": "reddit_search",
-      "source": "Reddit Search Suggestion #1",
-      "title": "Search: \"Supreme Court Trump tariffs legal challenge\"",
-      "content": "Captures legal discussions about the potential Supreme Court ruling on Trump's tariff policies Suggested subreddits: r/politics, r/law, r/supremecourt",
-      "entityIds": [],
-      "engagement": null,
-      "url": "https://www.reddit.com/search?q=Supreme+Court+Trump+tariffs+legal+challenge"
-    },
-    {
-      "id": "timeline-10",
-      "timestamp": "2025-11-09T07:28:03.687424",
-      "type": "reddit_search",
-      "source": "Reddit Search Suggestion #2",
-      "title": "Search: \"Trump trade policy Supreme Court case 2024\"",
-      "content": "Targets recent discussions about ongoing legal challenges to Trump's trade policies Suggested subreddits: r/news, r/politics, r/economics",
-      "entityIds": [],
-      "engagement": null,
-      "url": "https://www.reddit.com/search?q=Trump+trade+policy+Supreme+Court+case+2024"
-    },
-    {
-      "id": "timeline-11",
-      "timestamp": "2025-11-09T07:28:03.687424",
-      "type": "reddit_search",
-      "source": "Reddit Search Suggestion #3",
-      "title": "Search: \"Presidential tariffs constitutional review\"",
-      "content": "Finds broader discussions about the legal basis of presidential tariff powers Suggested subreddits: r/law, r/politics, r/supremecourt",
-      "entityIds": [],
-      "engagement": null,
-      "url": "https://www.reddit.com/search?q=Presidential+tariffs+constitutional+review"
-    },
-    {
-      "id": "timeline-12",
-      "timestamp": "2025-11-09T07:28:03.687424",
-      "type": "reddit_search",
-      "source": "Reddit Search Suggestion #4",
-      "title": "Search: \"SCOTUS Trump trade war legal challenge\"",
-      "content": "Captures discussions about potential Supreme Court intervention in trade policy disputes Suggested subreddits: r/politics, r/law, r/news",
-      "entityIds": [],
-      "engagement": null,
-      "url": "https://www.reddit.com/search?q=SCOTUS+Trump+trade+war+legal+challenge"
-    },
-    {
-      "id": "timeline-8",
-      "timestamp": "2025-11-08T17:25:14+00:00",
-      "type": "social",
-      "source": "Twitter/@JonathanTurley",
-      "title": "Tweet from @JonathanTurley",
-      "content": "Former Clinton campaign general counsel Marc Elias just called Sean Dunn, who hit a federal officer with a sandwich, \"a hero.\" Dunn was acquitted last week in D.C. despite admitting that he threw the object at the officer. Elias said Dunn w",
-      "entityIds": [
-        "entity-7"
-      ],
-      "engagement": 231,
-      "url": "https://twitter.com/JonathanTurley"
+      "url": "https://www.usatoday.com/story/sports/nfl/2025/05/14/super-bowl-60-date-time-tv-channel/83633192007/"
     },
     {
       "id": "timeline-5",
-      "timestamp": "2025-11-08T02:29:22+00:00",
-      "type": "social",
-      "source": "Twitter/@SCOTUSblog",
-      "title": "Tweet from @SCOTUSblog",
-      "content": "In an order released to reporters at 9:17 p.m. EST on Friday, Justice Ketanji Brown Jackson issued the administrative stay that the government had requested, giving the court of appeals time to weigh in on the Trump administration's motion ",
+      "timestamp": "2025-11-09T08:14:59.258217",
+      "type": "news",
+      "source": "Usatoday",
+      "title": "Super Bowl winners list: Every single NFL champion since Super Bowl 1",
+      "content": "Super Bowl 59 is set to crown the champion for the 2024 NFL season. Here's a look at the teams that won the previous 58.",
       "entityIds": [
-        "entity-6"
+        "entity-1"
       ],
-      "engagement": 72,
-      "url": "https://twitter.com/SCOTUSblog"
+      "engagement": null,
+      "url": "https://www.usatoday.com/story/sports/nfl/super-bowl/2025/01/27/super-bowl-winners-list-every-nfl-champion/77950605007/"
+    },
+    {
+      "id": "timeline-10",
+      "timestamp": "2025-11-09T08:14:59.258217",
+      "type": "reddit_search",
+      "source": "Reddit Search Suggestion #1",
+      "title": "Search: \"Super Bowl 2026 predictions favorites\"",
+      "content": "Targets early speculation and fan predictions about potential Super Bowl winners Suggested subreddits: r/nfl, r/sports, r/fantasyfootball",
+      "entityIds": [],
+      "engagement": null,
+      "url": "https://www.reddit.com/search?q=Super+Bowl+2026+predictions+favorites"
+    },
+    {
+      "id": "timeline-11",
+      "timestamp": "2025-11-09T08:14:59.258217",
+      "type": "reddit_search",
+      "source": "Reddit Search Suggestion #2",
+      "title": "Search: \"NFL championship contenders 2026 season\"",
+      "content": "Captures broader discussions about top teams likely to compete for the championship Suggested subreddits: r/nfl, r/sports",
+      "entityIds": [],
+      "engagement": null,
+      "url": "https://www.reddit.com/search?q=NFL+championship+contenders+2026+season"
+    },
+    {
+      "id": "timeline-12",
+      "timestamp": "2025-11-09T08:14:59.258217",
+      "type": "reddit_search",
+      "source": "Reddit Search Suggestion #3",
+      "title": "Search: \"Future Super Bowl odds team rankings\"",
+      "content": "Finds discussions about betting odds and team performance projections Suggested subreddits: r/sportsbetting, r/nfl, r/sports",
+      "entityIds": [],
+      "engagement": null,
+      "url": "https://www.reddit.com/search?q=Future+Super+Bowl+odds+team+rankings"
+    },
+    {
+      "id": "timeline-13",
+      "timestamp": "2025-11-09T08:14:59.258217",
+      "type": "reddit_search",
+      "source": "Reddit Search Suggestion #4",
+      "title": "Search: \"NFL team rebuilding 2026 Super Bowl chances\"",
+      "content": "Explores team development and potential dark horse candidates for the championship Suggested subreddits: r/nfl, r/sports",
+      "entityIds": [],
+      "engagement": null,
+      "url": "https://www.reddit.com/search?q=NFL+team+rebuilding+2026+Super+Bowl+chances"
+    },
+    {
+      "id": "timeline-9",
+      "timestamp": "2025-11-09T04:17:00+00:00",
+      "type": "social",
+      "source": "Twitter/@RapSheet",
+      "title": "Tweet from @RapSheet",
+      "content": "#Seahawks WR Cooper Kupp, questionable with a hamstring and heel injury, has a better shot of playing this week than last week. It's still up in the air, but he's got a chance.",
+      "entityIds": [
+        "entity-5"
+      ],
+      "engagement": 41,
+      "url": "https://twitter.com/RapSheet"
     },
     {
       "id": "timeline-7",
-      "timestamp": "2025-11-08T02:15:37+00:00",
+      "timestamp": "2025-11-09T01:59:11+00:00",
       "type": "social",
-      "source": "Twitter/@SCOTUSblog",
-      "title": "Tweet from @SCOTUSblog",
-      "content": "NEW: The Trump administration on Friday night asked the Supreme Court to pause a ruling by a federal judge in Rhode Island that requires the government to pay $4 billion to fully fund the federal food-stamp program for November.\n\nhttps://t.",
+      "source": "Twitter/@AdamSchefter",
+      "title": "Tweet from @AdamSchefter",
+      "content": "Bears RB D’Andre Swift, listed as questionable for Sunday due a groin injury and personal reasons, is expected to play vs. the Giants, per source.",
       "entityIds": [
-        "entity-6"
+        "entity-4"
       ],
-      "engagement": 47,
-      "url": "https://twitter.com/SCOTUSblog"
+      "engagement": 128,
+      "url": "https://twitter.com/AdamSchefter"
+    },
+    {
+      "id": "timeline-8",
+      "timestamp": "2025-11-09T01:58:41+00:00",
+      "type": "social",
+      "source": "Twitter/@AdamSchefter",
+      "title": "Tweet from @AdamSchefter",
+      "content": "Panthers WR Tetairoa McMillan, listed as questionable for Sunday due to a hamstring injury, is expected to play vs. the Saints, per source.",
+      "entityIds": [
+        "entity-4"
+      ],
+      "engagement": 127,
+      "url": "https://twitter.com/AdamSchefter"
     },
     {
       "id": "timeline-6",
-      "timestamp": "2025-11-06T23:13:37+00:00",
+      "timestamp": "2025-11-08T21:48:24+00:00",
       "type": "social",
-      "source": "Twitter/@SCOTUSblog",
-      "title": "Tweet from @SCOTUSblog",
-      "content": "Supreme Court sides with Trump administration on sex designations on passports\n\nhttps://t.co/aTBy8Cp0Jy",
+      "source": "Twitter/@AdamSchefter",
+      "title": "Tweet from @AdamSchefter",
+      "content": "The NFL sent a memo to all teams Friday, asking them to hold a moment of silence Sunday as part of the pre-game ceremonies in memory of the late Cowboys defensive end Marshawn Kneeland.\n\nThe moment of silence will be followed by a message r",
       "entityIds": [
-        "entity-6"
+        "entity-4"
       ],
-      "engagement": 48,
-      "url": "https://twitter.com/SCOTUSblog"
+      "engagement": 2064,
+      "url": "https://twitter.com/AdamSchefter"
     }
   ],
   "summary": {
-    "eventId": "event-will-the-supreme-court-rule-in-favor-of-trumps-tariffs",
-    "headline": "Will The Supreme Court Rule In Favor Of Trumps Tariffs",
-    "marketSnapshot": "The Supreme Court tariff case has generated significant discussion across 6 relevant tweets, 4 articles, and discussions involving 5 key stocks. Market participants are closely analyzing the potential legal and economic implications of the court's potential ruling on Trump's trade policies.",
-    "keyFiguresNarrative": "Key voices like @SCOTUSblog and @JonathanTurley are tracking the legal nuances, with major corporations such as Apple (AAPL), Caterpillar (CAT), and NVIDIA (NVDA) showing stock sensitivity to potential tariff outcomes. The market is particularly attentive to how the Supreme Court might interpret presidential trade authority.",
-    "newsNarrative": "Major outlets including Associated Press, ABC News, USA Today, and Bloomberg have published in-depth analyses exploring the Supreme Court's potential ruling, with article word counts ranging from 46 to 1,630 words. The coverage suggests a complex legal landscape with significant economic stakes.",
-    "inference": "The preponderance of negative stock impacts across tech and manufacturing sectors suggests market participants anticipate potential challenges to Trump's tariff policies. The Supreme Court appears skeptical, which could signal a ruling that constrains presidential trade intervention powers.",
+    "eventId": "event-super-bowl-champion-2026-731",
+    "headline": "Super Bowl Champion 2026 731",
+    "marketSnapshot": "The Super Bowl 2026 prediction market shows early momentum with 6 relevant tweets, 5 articles, and 3 stock analyses indicating significant interest in the upcoming championship. Preliminary discussions are centering around team favorites and potential outcomes for Super Bowl 60.",
+    "keyFiguresNarrative": "Key media voices like @AdamSchefter and @RapSheet are tracking player injuries and team dynamics that could impact championship prospects. The Philadelphia Eagles emerge as early favorites, with media outlets already speculating about their championship potential.",
+    "newsNarrative": "USA Today has published multiple deep-dive articles exploring Super Bowl 60 predictions, including early odds analysis and comprehensive team evaluations. The coverage suggests a complex landscape with multiple potential contenders for the 2026 championship.",
+    "inference": "Media and market signals suggest a competitive and unpredictable path to the 2026 Super Bowl, with streaming platforms like Amazon and traditional broadcasters positioning themselves to capitalize on the event. Stock movements in media and entertainment sectors indicate significant commercial interest in the upcoming championship.",
     "confidence": "medium",
     "caveats": [
-      "Limited tweet and article sample size",
-      "Predictive analysis based on current media interpretation",
-      "Stock market reactions may not perfectly predict legal outcomes"
+      "Limited sample of current predictive data",
+      "Early speculation subject to significant change",
+      "Injury dynamics could dramatically shift team prospects"
     ],
-    "generatedAt": "2025-11-09T07:28:03.687424"
+    "generatedAt": "2025-11-09T08:14:59.258217"
   }
 }

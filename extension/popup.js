@@ -100,6 +100,46 @@ function displayMarketData(data) {
  * Setup event listeners
  */
 function setupEventListeners() {
+  // Test analysis button
+  document.getElementById('test-analysis-btn').addEventListener('click', async () => {
+    const urlInput = document.getElementById('market-url-input');
+    const url = urlInput.value.trim();
+    
+    if (!url) {
+      showError('Please enter a Polymarket URL');
+      return;
+    }
+    
+    if (!url.includes('polymarket.com')) {
+      showError('Please enter a valid Polymarket URL');
+      return;
+    }
+    
+    try {
+      showLoading('Running analysis...');
+      document.getElementById('test-analysis-btn').disabled = true;
+      
+      const response = await chrome.runtime.sendMessage({
+        type: 'RUN_ANALYSIS',
+        marketUrl: url
+      });
+      
+      if (response && response.success) {
+        showSuccess(`Analysis complete for "${response.marketTitle}"! Check your dashboard at localhost:5173`);
+        if (response.polymarketData) {
+          displayMarketData(response.polymarketData);
+        }
+      } else {
+        showError(response?.error || 'Analysis failed');
+      }
+    } catch (error) {
+      console.error('Analysis error:', error);
+      showError(error.message || 'Failed to run analysis');
+    } finally {
+      document.getElementById('test-analysis-btn').disabled = false;
+    }
+  });
+
   // Extract data button
   document.getElementById('extract-btn').addEventListener('click', async () => {
     try {

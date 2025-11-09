@@ -3,22 +3,22 @@
   "name": "Polymarket Data Extractor",
   "version": "1.0.0",
   "description": "Extract market data from Polymarket pages and send to analytics dashboard",
-  "permissions": [
-    "activeTab",
-    "storage",
-    "scripting"
-  ],
-  "host_permissions": [
-    "https://polymarket.com/*"
-  ],
+  "permissions": ["activeTab", "storage", "scripting"],
+  "host_permissions": ["https://polymarket.com/*", "http://localhost:5001/*"],
   "background": {
     "service_worker": "background.js"
   },
   "content_scripts": [
     {
-      "matches": ["https://polymarket.com/event/*"],
-      "js": ["content.js"],
-      "run_at": "document_idle"
+      "matches": ["https://polymarket.com/*"],
+      "js": ["contentScript.js"],
+      "run_at": "document_end"
+    }
+  ],
+  "web_accessible_resources": [
+    {
+      "resources": ["panel.html", "panel.css", "panel.js", "app/*", "app/**/*"],
+      "matches": ["https://polymarket.com/*"]
     }
   ],
   "action": {

@@ -1,0 +1,235 @@
+{
+  "event": {
+    "id": "event-bank-of-canada-decision-in-january",
+    "question": "Bank Of Canada Decision In January",
+    "category": "Trade & Legal",
+    "resolutionDate": "2026-04-08",
+    "currentProbability": 50,
+    "probabilityChange24h": 0.0,
+    "volume": 800000,
+    "trend": [
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53
+    ],
+    "lastUpdated": "2025-11-09T07:50:35.399755"
+  },
+  "entities": [
+    {
+      "id": "entity-1",
+      "name": "Royal Bank of Canada (RY)",
+      "role": "Banks - Diversified",
+      "mentionCount": 67,
+      "mentionTrend": 0,
+      "sentiment": "neutral",
+      "sentimentScore": 0.0003,
+      "recentHighlight": "Stock price: $145.46 (+0.03%)"
+    },
+    {
+      "id": "entity-2",
+      "name": "Toronto-Dominion Bank (TD)",
+      "role": "Banks - Diversified",
+      "mentionCount": 100,
+      "mentionTrend": 1,
+      "sentiment": "positive",
+      "sentimentScore": 0.0058,
+      "recentHighlight": "Stock price: $80.90 (+0.58%)"
+    },
+    {
+      "id": "entity-3",
+      "name": "Bank of Montreal (BMO)",
+      "role": "Banks - Diversified",
+      "mentionCount": 96,
+      "mentionTrend": 1,
+      "sentiment": "positive",
+      "sentimentScore": 0.0053,
+      "recentHighlight": "Stock price: $123.58 (+0.53%)"
+    },
+    {
+      "id": "entity-4",
+      "name": "Canadian Imperial Bank of Commerce (CM)",
+      "role": "Banks - Diversified",
+      "mentionCount": 107,
+      "mentionTrend": 1,
+      "sentiment": "positive",
+      "sentimentScore": 0.0071,
+      "recentHighlight": "Stock price: $84.72 (+0.71%)"
+    },
+    {
+      "id": "entity-5",
+      "name": "@TorontoStar",
+      "role": "Influential Voice",
+      "mentionCount": 5,
+      "mentionTrend": 5,
+      "sentiment": "neutral",
+      "sentimentScore": 0.0,
+      "recentHighlight": "5 relevant tweets in last 14 days"
+    },
+    {
+      "id": "entity-6",
+      "name": "@BNNBloomberg",
+      "role": "Influential Voice",
+      "mentionCount": 1,
+      "mentionTrend": 0,
+      "sentiment": "neutral",
+      "sentimentScore": 0.0,
+      "recentHighlight": "1 relevant tweets in last 14 days"
+    }
+  ],
+  "timeline": [
+    {
+      "id": "timeline-1",
+      "timestamp": "2025-11-09T07:50:35.399755",
+      "type": "news",
+      "source": "Bloomberg",
+      "title": "Bank of Canada Cuts to 2.25%, Rates 'About the Right' Level",
+      "content": "Compared to its January projections, the Bank of Canada has downgraded its forecast for economic growth in 2025 to 1.2%, and in 2026 to 1.1%. Both were previously expected to be 1.8%.",
+      "entityIds": [
+        "entity-1"
+      ],
+      "engagement": null,
+      "url": "https://www.bloomberg.com/news/articles/2025-10-29/bank-of-canada-cuts-to-2-25-rates-at-about-the-right-level"
+    },
+    {
+      "id": "timeline-2",
+      "timestamp": "2025-11-09T07:50:35.399755",
+      "type": "news",
+      "source": "Bloomberg",
+      "title": "Bank of Canada to Downsize Cuts as Tariffs Brew: Decision Guide",
+      "content": "The Bank of Canada is likely to cut interest rates by a quarter percentage point on Wednesday as officials lay out their analysis of how US tariffs might derail a soft landing for the Canadian ...",
+      "entityIds": [
+        "entity-1"
+      ],
+      "engagement": null,
+      "url": "https://www.bloomberg.com/news/articles/2025-01-28/bank-of-canada-to-downsize-cuts-as-tariffs-brew-decision-guide"
+    },
+    {
+      "id": "timeline-3",
+      "timestamp": "2025-11-09T07:50:35.399755",
+      "type": "news",
+      "source": "Bloomberg",
+      "title": "Bank of Canada to End Quantitative Tightening Within Months",
+      "content": "The Bank of Canada says it plans to stop shrinking its balance sheet in the first half of this year, making it one of the first major central banks to signal an imminent end to its quantitative ...",
+      "entityIds": [
+        "entity-1"
+      ],
+      "engagement": null,
+      "url": "https://www.bloomberg.com/news/articles/2025-01-16/bank-of-canada-to-end-quantitative-tightening-within-months"
+    },
+    {
+      "id": "timeline-8",
+      "timestamp": "2025-11-09T07:50:35.399755",
+      "type": "reddit_search",
+      "source": "Reddit Search Suggestion #1",
+      "title": "Search: \"Bank of Canada interest rate decision january 2024\"",
+      "content": "Directly targets discussions about the upcoming monetary policy announcement with specific timeframe Suggested subreddits: r/canada, r/personalfinance, r/economics",
+      "entityIds": [],
+      "engagement": null,
+      "url": "https://www.reddit.com/search?q=Bank+of+Canada+interest+rate+decision+january+2024"
+    },
+    {
+      "id": "timeline-9",
+      "timestamp": "2025-11-09T07:50:35.399755",
+      "type": "reddit_search",
+      "source": "Reddit Search Suggestion #2",
+      "title": "Search: \"BoC monetary policy january inflation outlook\"",
+      "content": "Captures expert and investor perspectives on potential policy changes related to inflation Suggested subreddits: r/canadaeconomics, r/investing, r/economics",
+      "entityIds": [],
+      "engagement": null,
+      "url": "https://www.reddit.com/search?q=BoC+monetary+policy+january+inflation+outlook"
+    },
+    {
+      "id": "timeline-10",
+      "timestamp": "2025-11-09T07:50:35.399755",
+      "type": "reddit_search",
+      "source": "Reddit Search Suggestion #3",
+      "title": "Search: \"Macklem interest rate pause or cut january meeting\"",
+      "content": "Includes central bank governor's name and focuses on potential policy direction speculation Suggested subreddits: r/canada, r/personalfinance, r/canadianpolitics",
+      "entityIds": [],
+      "engagement": null,
+      "url": "https://www.reddit.com/search?q=Macklem+interest+rate+pause+or+cut+january+meeting"
+    },
+    {
+      "id": "timeline-11",
+      "timestamp": "2025-11-09T07:50:35.399755",
+      "type": "reddit_search",
+      "source": "Reddit Search Suggestion #4",
+      "title": "Search: \"Canadian economic forecast january central bank\"",
+      "content": "Broad query to capture comprehensive discussions about economic outlook and potential policy decisions Suggested subreddits: r/economics, r/investing, r/canada",
+      "entityIds": [],
+      "engagement": null,
+      "url": "https://www.reddit.com/search?q=Canadian+economic+forecast+january+central+bank"
+    },
+    {
+      "id": "timeline-4",
+      "timestamp": "2025-11-09T05:12:12+00:00",
+      "type": "social",
+      "source": "Twitter/@TorontoStar",
+      "title": "Tweet from @TorontoStar",
+      "content": "I've been dating my boyfriend for 20 years. When I say I want to get married, he gets so annoyed. Should I stay? Ask Lisi https://t.co/pyy6qxjoos",
+      "entityIds": [
+        "entity-5"
+      ],
+      "engagement": 0,
+      "url": "https://twitter.com/TorontoStar"
+    },
+    {
+      "id": "timeline-5",
+      "timestamp": "2025-11-09T04:01:43+00:00",
+      "type": "social",
+      "source": "Twitter/@TorontoStar",
+      "title": "Tweet from @TorontoStar",
+      "content": "Raptors vs. 76ers: Toronto's win streak ends because of a Maxey effort https://t.co/IGJxIDmbo5",
+      "entityIds": [
+        "entity-5"
+      ],
+      "engagement": 0,
+      "url": "https://twitter.com/TorontoStar"
+    },
+    {
+      "id": "timeline-6",
+      "timestamp": "2025-11-09T03:47:06+00:00",
+      "type": "social",
+      "source": "Twitter/@TorontoStar",
+      "title": "Tweet from @TorontoStar",
+      "content": "Canadian Jazz singer Matt Dusk gives us a tour of his spectacular west end home https://t.co/1arWF4JU3t",
+      "entityIds": [
+        "entity-5"
+      ],
+      "engagement": 0,
+      "url": "https://twitter.com/TorontoStar"
+    },
+    {
+      "id": "timeline-7",
+      "timestamp": "2025-11-08T23:00:30+00:00",
+      "type": "social",
+      "source": "Twitter/@BNNBloomberg",
+      "title": "Tweet from @BNNBloomberg",
+      "content": "The Week Ahead: Earnings from Manulife Financial, Barrick Mining https://t.co/6o2DAvMlD3",
+      "entityIds": [
+        "entity-6"
+      ],
+      "engagement": 0,
+      "url": "https://twitter.com/BNNBloomberg"
+    }
+  ],
+  "summary": {
+    "eventId": "event-bank-of-canada-decision-in-january",
+    "headline": "Bank Of Canada Decision In January",
+    "marketSnapshot": "The Bank of Canada decision for January is generating moderate market interest, with 6 relevant tweets, 3 articles, and 4 major bank stocks under analysis. Discussion centers around potential monetary policy shifts and interest rate implications.",
+    "keyFiguresNarrative": "Major Canadian banks like Royal Bank (RY), Toronto-Dominion (TD), Bank of Montreal (BMO), and CIBC (CM) are closely monitoring the potential decision, with stock prices showing slight volatility ranging from 0.03% to 0.71% changes. Key media voices include Bloomberg and BNNBloomberg tracking the potential policy movements.",
+    "newsNarrative": "Bloomberg articles suggest potential rate adjustments, with headlines indicating possible downsizing of cuts and considerations around quantitative tightening. The coverage implies a nuanced approach to monetary policy, balancing inflation concerns with economic stability.",
+    "inference": "The market appears positioned for a cautious, data-driven approach to monetary policy, with signals pointing towards a measured response to current economic conditions. Stakeholders are anticipating potential modest adjustments rather than dramatic policy shifts.",
+    "confidence": "medium",
+    "caveats": [
+      "Limited tweet and social media engagement",
+      "Predictive analysis based on partial data sources",
+      "Potential for unexpected economic developments"
+    ],
+    "generatedAt": "2025-11-09T07:50:35.399755"
+  }
+}

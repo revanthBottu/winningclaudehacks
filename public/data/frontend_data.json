@@ -1,47 +1,117 @@
 {
   "event": {
-    "id": "event-will-israel-allow-independent-journalists-into-gaza-by-december-31",
-    "question": "Will Israel Allow Independent Journalists Into Gaza By December 31",
+    "id": "event-fed-decision-in-december",
+    "question": "Fed Decision In December",
     "category": "Trade & Legal",
     "resolutionDate": "2026-04-08",
-    "currentProbability": 55,
+    "currentProbability": 65,
     "probabilityChange24h": 0.0,
-    "volume": 800000,
+    "volume": 875000,
     "trend": [
-      52,
-      53,
-      54,
-      55,
-      56,
-      57,
-      58
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68
     ],
-    "lastUpdated": "2025-11-09T09:41:14.068887"
+    "lastUpdated": "2025-11-09T13:53:54.229909"
   },
   "entities": [
     {
       "id": "entity-1",
-      "name": "New York Times Company (NYT)",
-      "role": "Publishing",
-      "mentionCount": 202,
-      "mentionTrend": 2,
-      "sentiment": "positive",
-      "sentimentScore": 0.0228,
-      "recentHighlight": "Stock price: $61.35 (+2.28%)"
+      "name": "JPMorgan Chase & Co. (JPM)",
+      "role": "Banks - Diversified",
+      "mentionCount": 80,
+      "mentionTrend": 0,
+      "sentiment": "neutral",
+      "sentimentScore": 0.0025,
+      "recentHighlight": "Stock price: $314.21 (+0.25%)"
     },
     {
       "id": "entity-2",
-      "name": "Comcast (CMCSA)",
-      "role": "Telecom Services",
-      "mentionCount": 73,
+      "name": "Bank of America Corporation (BAC)",
+      "role": "Banks - Diversified",
+      "mentionCount": 75,
       "mentionTrend": 0,
       "sentiment": "neutral",
-      "sentimentScore": 0.0015,
-      "recentHighlight": "Stock price: $27.35 (+0.15%)"
+      "sentimentScore": -0.0017,
+      "recentHighlight": "Stock price: $53.20 (-0.17%)"
     },
     {
       "id": "entity-3",
-      "name": "@IlanBerman",
+      "name": "SPDR S&P Homebuilders ETF (XHB)",
+      "role": "Unknown",
+      "mentionCount": 124,
+      "mentionTrend": 1,
+      "sentiment": "positive",
+      "sentimentScore": 0.0099,
+      "recentHighlight": "Stock price: $105.56 (+0.99%)"
+    },
+    {
+      "id": "entity-4",
+      "name": "SPDR S&P Regional Banking ETF (KRE)",
+      "role": "Unknown",
+      "mentionCount": 149,
+      "mentionTrend": 1,
+      "sentiment": "positive",
+      "sentimentScore": 0.0141,
+      "recentHighlight": "Stock price: $61.01 (+1.41%)"
+    },
+    {
+      "id": "entity-5",
+      "name": "iShares 20+ Year Treasury Bond ETF (TLT)",
+      "role": "Unknown",
+      "mentionCount": 77,
+      "mentionTrend": 0,
+      "sentiment": "neutral",
+      "sentimentScore": -0.0021,
+      "recentHighlight": "Stock price: $89.57 (-0.21%)"
+    },
+    {
+      "id": "entity-6",
+      "name": "Goldman Sachs Group Inc. (GS)",
+      "role": "Capital Markets",
+      "mentionCount": 74,
+      "mentionTrend": 0,
+      "sentiment": "neutral",
+      "sentimentScore": -0.0016,
+      "recentHighlight": "Stock price: $786.34 (-0.16%)"
+    },
+    {
+      "id": "entity-7",
+      "name": "U.S. Bancorp (USB)",
+      "role": "Banks - Regional",
+      "mentionCount": 125,
+      "mentionTrend": 1,
+      "sentiment": "positive",
+      "sentimentScore": 0.01,
+      "recentHighlight": "Stock price: $47.32 (+1.00%)"
+    },
+    {
+      "id": "entity-8",
+      "name": "@NickTimiraos",
+      "role": "Influential Voice",
+      "mentionCount": 2,
+      "mentionTrend": 0,
+      "sentiment": "neutral",
+      "sentimentScore": 0.0,
+      "recentHighlight": "2 relevant tweets in last 14 days"
+    },
+    {
+      "id": "entity-9",
+      "name": "@KobeissiLetter",
+      "role": "Influential Voice",
+      "mentionCount": 1,
+      "mentionTrend": 0,
+      "sentiment": "neutral",
+      "sentimentScore": 0.0,
+      "recentHighlight": "1 relevant tweets in last 14 days"
+    },
+    {
+      "id": "entity-10",
+      "name": "@lisaabramowicz1",
       "role": "Influential Voice",
       "mentionCount": 5,
       "mentionTrend": 5,
@@ -50,8 +120,18 @@
       "recentHighlight": "5 relevant tweets in last 14 days"
     },
     {
-      "id": "entity-4",
-      "name": "@AmbJohnBolton",
+      "id": "entity-11",
+      "name": "@boes_",
+      "role": "Influential Voice",
+      "mentionCount": 1,
+      "mentionTrend": 0,
+      "sentiment": "neutral",
+      "sentimentScore": 0.0,
+      "recentHighlight": "1 relevant tweets in last 14 days"
+    },
+    {
+      "id": "entity-12",
+      "name": "@economics",
       "role": "Influential Voice",
       "mentionCount": 1,
       "mentionTrend": 0,
@@ -63,166 +143,187 @@
   "timeline": [
     {
       "id": "timeline-1",
-      "timestamp": "2025-11-09T09:41:14.068887",
+      "timestamp": "2025-11-09T13:53:54.229909",
       "type": "news",
-      "source": "BBC",
-      "title": "UK backs call for Israel to allow foreign media into Gaza",
-      "content": "The UK is among 27 countries backing a statement calling for Israel to allow immediate independent foreign media access to Gaza. France, Germany, Australia, and Japan have also signed the text ...",
+      "source": "Nbcnews",
+      "title": "Federal Reserve cuts key interest rate in bid to boost job market",
+      "content": "Another cut in December is uncertain, however, as the Fed also confronts stubborn inflation, roaring AI investments and a government shutdown.",
       "entityIds": [
         "entity-1"
       ],
       "engagement": null,
-      "url": "https://www.bbc.com/news/articles/c05ed10zqj8o"
-    },
-    {
-      "id": "timeline-2",
-      "timestamp": "2025-11-09T09:41:14.068887",
-      "type": "news",
-      "source": "Fox News",
-      "title": "AFP 'concerned' for Gaza journalists facing starvation amid conflict ...",
-      "content": "AFP and major news outlets expressed concern for journalists in Gaza facing starvation, urging Israeli authorities to allow movement and ensure food supplies reach the region.",
-      "entityIds": [
-        "entity-1"
-      ],
-      "engagement": null,
-      "url": "https://www.foxnews.com/media/afp-news-desperately-concerned-journalists-gaza-urge-israeli-authorities-help"
-    },
-    {
-      "id": "timeline-3",
-      "timestamp": "2025-11-09T09:41:14.068887",
-      "type": "news",
-      "source": "BBC",
-      "title": "BBC and news agencies launch film calling on Israel to allow foreign ...",
-      "content": "The BBC and three international news agencies have released a short film calling on Israel to allow foreign journalists into Gaza. The film, launched by the corporation with Agence France-Presse ...",
-      "entityIds": [
-        "entity-1"
-      ],
-      "engagement": null,
-      "url": "https://www.bbc.com/news/articles/c8d7yrp80m8o"
-    },
-    {
-      "id": "timeline-4",
-      "timestamp": "2025-11-09T09:41:14.068887",
-      "type": "news",
-      "source": "Washington Post",
-      "title": "Israel needs to let journalists freely report the news in Gaza",
-      "content": "International reporting teams have been barred from entering Gaza without an escort from the Israel Defense Forces. This restriction must end.",
-      "entityIds": [
-        "entity-1"
-      ],
-      "engagement": null,
-      "url": "https://www.washingtonpost.com/opinions/2024/01/25/israel-gaza-news-reporters-access/"
-    },
-    {
-      "id": "timeline-9",
-      "timestamp": "2025-11-09T09:41:14.068887",
-      "type": "reddit_search",
-      "source": "Reddit Search Suggestion #1",
-      "title": "Search: \"Gaza journalist access Israel media restrictions\"",
-      "content": "Captures discussions about media access and current restrictions in the conflict zone Suggested subreddits: r/worldnews, r/Israel, r/Palestine",
-      "entityIds": [],
-      "engagement": null,
-      "url": "https://www.reddit.com/search?q=Gaza+journalist+access+Israel+media+restrictions"
+      "url": "https://www.nbcnews.com/business/economy/federal-reserve-interest-rate-decision-rcna240337"
     },
     {
       "id": "timeline-10",
-      "timestamp": "2025-11-09T09:41:14.068887",
+      "timestamp": "2025-11-09T13:53:54.229909",
       "type": "reddit_search",
-      "source": "Reddit Search Suggestion #2",
-      "title": "Search: \"Independent media entry Gaza war zone December 2023\"",
-      "content": "Targets specific timeframe and journalistic access challenges Suggested subreddits: r/news, r/geopolitics, r/mediabias",
+      "source": "Reddit Search Suggestion #1",
+      "title": "Search: \"Federal Reserve December FOMC meeting\"",
+      "content": "Captures discussions about the Federal Open Market Committee meeting in December, which is when the Fed makes interest rate decisions Suggested subreddits: economics, investing, stocks, wallstreetbets",
       "entityIds": [],
       "engagement": null,
-      "url": "https://www.reddit.com/search?q=Independent+media+entry+Gaza+war+zone+December+2023"
+      "url": "https://www.reddit.com/search?q=Federal+Reserve+December+FOMC+meeting"
     },
     {
       "id": "timeline-11",
-      "timestamp": "2025-11-09T09:41:14.068887",
+      "timestamp": "2025-11-09T13:53:54.229909",
       "type": "reddit_search",
-      "source": "Reddit Search Suggestion #3",
-      "title": "Search: \"Israel press freedom Gaza conflict reporting\"",
-      "content": "Focuses on broader press freedom issues and reporting challenges Suggested subreddits: r/journalism, r/media, r/worldpolitics",
+      "source": "Reddit Search Suggestion #2",
+      "title": "Search: \"Fed interest rate decision December 2024\"",
+      "content": "Directly targets discussions about the Fed's interest rate decision with specific timeframe, the most likely topic of a December Fed decision Suggested subreddits: economics, finance, investing, personalfinance",
       "entityIds": [],
       "engagement": null,
-      "url": "https://www.reddit.com/search?q=Israel+press+freedom+Gaza+conflict+reporting"
+      "url": "https://www.reddit.com/search?q=Fed+interest+rate+decision+December+2024"
     },
     {
       "id": "timeline-12",
-      "timestamp": "2025-11-09T09:41:14.068887",
+      "timestamp": "2025-11-09T13:53:54.229909",
       "type": "reddit_search",
-      "source": "Reddit Search Suggestion #4",
-      "title": "Search: \"Gaza humanitarian access international journalists\"",
-      "content": "Explores broader context of media and humanitarian access to conflict zones Suggested subreddits: r/humanitarian, r/warreports, r/internationalnews",
+      "source": "Reddit Search Suggestion #3",
+      "title": "Search: \"Powell December rate cut OR rate hike\"",
+      "content": "Focuses on Fed Chair Powell and the binary outcomes of the decision (rate cut vs hike), capturing predictive and analytical discussions Suggested subreddits: economics, stocks, investing, economy",
       "entityIds": [],
       "engagement": null,
-      "url": "https://www.reddit.com/search?q=Gaza+humanitarian+access+international+journalists"
+      "url": "https://www.reddit.com/search?q=Powell+December+rate+cut+OR+rate+hike"
     },
     {
-      "id": "timeline-6",
-      "timestamp": "2025-11-08T16:29:36+00:00",
-      "type": "social",
-      "source": "Twitter/@IlanBerman",
-      "title": "Tweet from @IlanBerman",
-      "content": "This. 10,000%",
-      "entityIds": [
-        "entity-3"
-      ],
-      "engagement": 1,
-      "url": "https://twitter.com/IlanBerman"
+      "id": "timeline-13",
+      "timestamp": "2025-11-09T13:53:54.229909",
+      "type": "reddit_search",
+      "source": "Reddit Search Suggestion #4",
+      "title": "Search: \"FOMC December announcement inflation\"",
+      "content": "Combines the official meeting name with inflation context, finding substantive policy discussions about the Fed's decision drivers Suggested subreddits: economics, finance, neutralnews, moderatepolitics",
+      "entityIds": [],
+      "engagement": null,
+      "url": "https://www.reddit.com/search?q=FOMC+December+announcement+inflation"
     },
     {
-      "id": "timeline-8",
-      "timestamp": "2025-11-08T13:55:40+00:00",
+      "id": "timeline-4",
+      "timestamp": "2025-11-09T00:50:00+00:00",
       "type": "social",
-      "source": "Twitter/@AmbJohnBolton",
-      "title": "Tweet from @AmbJohnBolton",
-      "content": "Prime Minister Carney’s apology for the Ontario-paid tariff ad showed weakness and it was a mistake. For Canada, it’s imperative that they don’t take steps that can't be walked back after the Supreme Court’s ruling on Trump’s tariffs.\n\nhttp",
+      "source": "Twitter/@KobeissiLetter",
+      "title": "Tweet from @KobeissiLetter",
+      "content": "CPI inflation data quality continues to decline:\n \nIn September, 40% of CPI items were estimated, up from 36% in August.\n\nWhen price data is unavailable, the BLS \"fills the gaps\" with estimated values, which typically account for ~10% of al",
       "entityIds": [
-        "entity-4"
+        "entity-9"
       ],
-      "engagement": 151,
-      "url": "https://twitter.com/AmbJohnBolton"
+      "engagement": 194,
+      "url": "https://twitter.com/KobeissiLetter"
+    },
+    {
+      "id": "timeline-3",
+      "timestamp": "2025-11-07T15:32:14+00:00",
+      "type": "social",
+      "source": "Twitter/@NickTimiraos",
+      "title": "Tweet from @NickTimiraos",
+      "content": "NEC Director Kevin Hassett to Bartiromo: The outlook for the economy next year is great. Separately, the Fed looks partisan for not cutting interest rates more than it has done already. A decision to not cut rates in December would be “inde",
+      "entityIds": [
+        "entity-8"
+      ],
+      "engagement": 33,
+      "url": "https://twitter.com/NickTimiraos"
+    },
+    {
+      "id": "timeline-2",
+      "timestamp": "2025-11-07T12:24:05+00:00",
+      "type": "social",
+      "source": "Twitter/@NickTimiraos",
+      "title": "Tweet from @NickTimiraos",
+      "content": "Fed vice chair Philip Jefferson adds his voice to the central bank leadership's recent message of caution on a December cut: \n\nThe key quote: \"It makes sense to proceed slowly as we approach the neutral rate.\" https://t.co/vIOiNcZ7tA",
+      "entityIds": [
+        "entity-8"
+      ],
+      "engagement": 39,
+      "url": "https://twitter.com/NickTimiraos"
     },
     {
       "id": "timeline-5",
-      "timestamp": "2025-11-03T11:06:55+00:00",
+      "timestamp": "2025-11-06T10:04:49+00:00",
       "type": "social",
-      "source": "Twitter/@IlanBerman",
-      "title": "Tweet from @IlanBerman",
-      "content": "RT @PostOpinions: \"If the Trump administration wants to remain competitive on the world stage, it will need to start thinking,\" @ilanberman…",
+      "source": "Twitter/@lisaabramowicz1",
+      "title": "Tweet from @lisaabramowicz1",
+      "content": "US companies announced the most job cuts for any October in more than two decades. \"This comes as AI adoption, softening consumer and corporate spending, and rising costs drive belt-tightening and hiring freezes:” Challenger, Gray &amp; Chr",
       "entityIds": [
-        "entity-3"
+        "entity-10"
       ],
-      "engagement": 2,
-      "url": "https://twitter.com/IlanBerman"
+      "engagement": 746,
+      "url": "https://twitter.com/lisaabramowicz1"
     },
     {
       "id": "timeline-7",
-      "timestamp": "2025-11-01T18:08:16+00:00",
+      "timestamp": "2025-11-05T14:22:55+00:00",
       "type": "social",
-      "source": "Twitter/@IlanBerman",
-      "title": "Tweet from @IlanBerman",
-      "content": "This. Precisely.",
+      "source": "Twitter/@lisaabramowicz1",
+      "title": "Tweet from @lisaabramowicz1",
+      "content": "McDonald's CEO highlighted the US's bifurcated consumer base today, with \"traffic from lower-income consumers declining nearly double digits\" in Q3 while \"traffic growth among higher-income consumers remains strong, increasing nearly double",
       "entityIds": [
-        "entity-3"
+        "entity-10"
       ],
-      "engagement": 1,
-      "url": "https://twitter.com/IlanBerman"
+      "engagement": 78,
+      "url": "https://twitter.com/lisaabramowicz1"
+    },
+    {
+      "id": "timeline-8",
+      "timestamp": "2025-11-05T13:54:16+00:00",
+      "type": "social",
+      "source": "Twitter/@boes_",
+      "title": "Tweet from @boes_",
+      "content": "Latest ADP data suggest there continues to be very little hiring, if any, happening in the U.S. outside of health care (https://t.co/YunLWqAFAx) https://t.co/WsD2llUhro",
+      "entityIds": [
+        "entity-11"
+      ],
+      "engagement": 2,
+      "url": "https://twitter.com/boes_"
+    },
+    {
+      "id": "timeline-6",
+      "timestamp": "2025-11-05T11:44:28+00:00",
+      "type": "social",
+      "source": "Twitter/@lisaabramowicz1",
+      "title": "Tweet from @lisaabramowicz1",
+      "content": "Cava echoes Chipotle's concerns. Cava's CEO: “When you look at the data, whether it’s consumer sentiment, Gen Z unemployment twice the national average or headwinds facing younger consumers, that there’s a challenging environment.” https://",
+      "entityIds": [
+        "entity-10"
+      ],
+      "engagement": 124,
+      "url": "https://twitter.com/lisaabramowicz1"
+    },
+    {
+      "id": "timeline-9",
+      "timestamp": "2025-10-29T18:24:03+00:00",
+      "type": "social",
+      "source": "Twitter/@economics",
+      "title": "Tweet from @economics",
+      "content": "RT @opinion: @JonathanJLevin @GregDaco @AllisonSchrager Fed officials delivered their second consecutive interest-rate reduction today to s…",
+      "entityIds": [
+        "entity-12"
+      ],
+      "engagement": 7,
+      "url": "https://twitter.com/economics"
     }
   ],
   "summary": {
-    "eventId": "event-will-israel-allow-independent-journalists-into-gaza-by-december-31",
-    "headline": "Will Israel Allow Independent Journalists Into Gaza By December 31",
-    "marketSnapshot": "The prediction market for Israel allowing independent journalists into Gaza by December 31 has generated significant media attention, with 6 relevant tweets, 4 articles, and multiple stock market implications. Discussion centers on press freedom and humanitarian access during the ongoing conflict.",
-    "keyFiguresNarrative": "Key voices like @IlanBerman and @AmbJohnBolton have been peripherally engaged, with media organizations such as BBC, Fox News, and Washington Post actively tracking journalist access restrictions. The New York Times stock (NYT) shows a 2.28% positive movement, suggesting potential market optimism about independent reporting.",
-    "newsNarrative": "Multiple articles from BBC and Fox News highlight international pressure on Israel to permit foreign media entry into Gaza, with specific calls for journalist safety and comprehensive conflict reporting. The UK has explicitly backed demands for media access, indicating growing diplomatic momentum around the issue.",
-    "inference": "Current evidence suggests a moderate likelihood of Israel permitting independent journalists into Gaza by December 31, with diplomatic and media pressure building incrementally. The multi-source coverage indicates this is a fluid, actively negotiated scenario with potential for rapid shifts.",
-    "confidence": "medium",
+    "eventId": "event-fed-decision-in-december",
+    "headline": "Fed Decision In December",
+    "marketSnapshot": "Analysis covers 10 tweets from 5 accounts, 1 article, 7 stocks, and 1 Reddit thread. Sources focus on Fed officials signaling caution about December rate cuts while political pressure mounts for easing. Labor market weakness and inflation data quality emerge as key decision factors.",
+    "keyFiguresNarrative": "@NickTimiraos reported NEC Director Kevin Hassett called a December non-cut 'indefensible' given weaker shutdown-related data and better-than-expected inflation. Fed Vice Chair Philip Jefferson countered that 'it makes sense to proceed slowly as we approach the neutral rate.' @lisaabramowicz1 highlighted October job cuts reaching the highest level in two decades per Challenger, Gray & Christmas data.",
+    "newsNarrative": "NBC News covered the Fed's recent rate cut aimed at boosting the job market in a 1,314-word analysis. Social media discussion centered on deteriorating CPI data quality, with @KobeissiLetter noting 40% of September CPI items were estimated, up from 36% in August and quadruple the typical 10% rate. Coverage emphasizes tension between political pressure for cuts and Fed caution on approaching neutral rates.",
+    "inference": "Sources favoring a December cut cite Kevin Hassett's argument that shutdown-weakened GDP and better inflation data justify easing. Sources opposing cite Fed Vice Chair Jefferson's caution on approaching neutral rates slowly. Labor market data presents mixed signals with record October job cuts but some sectors still hiring. Of the 10 relevant tweets analyzed, Fed officials' cautious messaging appears to outweigh political pressure for cuts.",
+    "confidence": "low",
     "caveats": [
-      "Limited tweet and article sample size",
-      "Geopolitical dynamics can change rapidly",
-      "Direct Israeli government response not fully captured"
+      "Data coverage: Only 10 tweets deemed explicitly relevant to December Fed decision",
+      "Time window: Collection period and recency of sources unclear from metadata",
+      "Source diversity: Heavy reliance on financial Twitter accounts with limited institutional research coverage"
     ],
-    "generatedAt": "2025-11-09T09:41:14.068887"
+    "generatedAt": "2025-11-09T13:53:54.229909",
+    "marketMovers": "Key focus is the December FOMC meeting decision. Labor market data shows weakness with ADP reporting minimal hiring outside healthcare and October announcing record job cuts for the month.",
+    "stockExposure": "$JPM, $BAC, $GS, $USB, and $KRE show positive exposure as banks benefit from higher rates through improved net interest margins. $XHB faces negative pressure from elevated mortgage costs while $TLT declines on inverse price-yield dynamics. Regional banking ETF $KRE gained 1.41% while homebuilders ETF $XHB rose 0.99% despite headwinds.",
+    "riskWarnings": [
+      "Sample limited to 10 tweets from 5 accounts over unspecified period",
+      "Coverage gaps in institutional analyst forecasts and Fed member voting intentions",
+      "Data may not reflect latest economic releases or Fed communications after collection date"
+    ],
+    "confidenceReasoning": "Analysis based on only 10 tweets and 1 article with no clear timeframe specified. Primary limitation: insufficient source diversity and volume to establish strong consensus on December decision probability."
   }
 }

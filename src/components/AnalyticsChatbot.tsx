@@ -16,10 +16,11 @@ interface Message {
 
 interface AnalyticsChatbotProps {
   data: AnalyticsData
+  inline?: boolean
 }
 
-export function AnalyticsChatbot({ data }: AnalyticsChatbotProps) {
-  const [isOpen, setIsOpen] = useState(false)
+export function AnalyticsChatbot({ data, inline = false }: AnalyticsChatbotProps) {
+  const [isOpen, setIsOpen] = useState(inline ? true : false)
   const [messages, setMessages] = useState<Message[]>([])
   const [input, setInput] = useState('')
   const [isLoading, setIsLoading] = useState(false)
@@ -114,7 +115,7 @@ Provide a clear, concise, and helpful answer based on the data provided. Be conv
     "What are the risks or caveats?"
   ]
 
-  if (!isOpen) {
+  if (!isOpen && !inline) {
     return (
       <motion.div
         initial={{ scale: 0.8, opacity: 0 }}
@@ -137,22 +138,24 @@ Provide a clear, concise, and helpful answer based on the data provided. Be conv
       initial={{ scale: 0.9, opacity: 0, y: 20 }}
       animate={{ scale: 1, opacity: 1, y: 0 }}
       exit={{ scale: 0.9, opacity: 0, y: 20 }}
-      className="fixed bottom-6 right-6 z-50 w-96 max-w-[calc(100vw-3rem)]"
+      className={inline ? "h-full" : "fixed bottom-6 right-6 z-50 w-96 max-w-[calc(100vw-3rem)]"}
     >
-      <Card className="flex flex-col h-[600px] max-h-[calc(100vh-3rem)] shadow-2xl">
+      <Card className={`flex flex-col ${inline ? "h-full" : "h-[600px] max-h-[calc(100vh-3rem)]"} shadow-2xl`}>
         <div className="flex items-center justify-between p-4 border-b border-border bg-accent/5">
           <div className="flex items-center gap-2">
             <Sparkle size={20} weight="duotone" className="text-accent" />
             <h3 className="font-semibold text-foreground font-data">Analytics Assistant</h3>
           </div>
-          <Button
-            variant="ghost"
-            size="sm"
-            onClick={() => setIsOpen(false)}
-            className="h-8 w-8 p-0"
-          >
-            <X size={16} />
-          </Button>
+          {!inline && (
+            <Button
+              variant="ghost"
+              size="sm"
+              onClick={() => setIsOpen(false)}
+              className="h-8 w-8 p-0"
+            >
+              <X size={16} />
+            </Button>
+          )}
         </div>
 
         <div className="flex-1 overflow-y-auto p-4">

@@ -60,6 +60,11 @@ function injectAnalysis(data) {
       checkInDom.offsetWidth
     );
   }
+
+  // Initialize chatbot after container is in DOM
+  setTimeout(() => {
+    initializeChatbot(data);
+  }, 100);
 }
 
 function createAnalysisContainer(data) {
@@ -204,43 +209,280 @@ function renderAnalysisData(data) {
       </div>
       
       <!-- AI Summary Section -->
-      <div style="background: #24252a; border: 1px solid #2d2e33; border-radius: 8px; padding: 20px;">
-        <h3 style="font-size: 18px; font-weight: 600; margin-bottom: 16px; color: #ffffff;">
-          AI Summary
-        </h3>
-        <div style="font-size: 14px; color: #ffffff; line-height: 1.6; margin-bottom: 16px;">
-          ${summary.inference || summary.headline || "No summary available"}
-        </div>
-        ${
-          summary.caveats && summary.caveats.length > 0
-            ? `
-          <div style="margin-bottom: 16px;">
-            <div style="font-weight: 600; font-size: 14px; margin-bottom: 8px; color: #ffffff;">
-              Important Caveats:
-            </div>
-            <ul style="margin: 0; padding-left: 24px; font-size: 14px; color: #c7c8cc;">
-              ${summary.caveats
-                .map(
-                  (caveat) => `
-                <li style="margin-bottom: 4px;">${caveat}</li>
-              `
-                )
-                .join("")}
-            </ul>
+      <div style="margin-bottom: 24px;">
+        <div style="background: #24252a; border: 1px solid #2d2e33; border-radius: 8px; padding: 20px;">
+          <h3 style="font-size: 18px; font-weight: 600; margin-bottom: 16px; color: #ffffff;">
+            AI Summary
+          </h3>
+          <div style="font-size: 14px; color: #ffffff; line-height: 1.6; margin-bottom: 16px;">
+            ${summary.inference || summary.headline || "No summary available"}
           </div>
-        `
-            : ""
-        }
-        <div style="margin-top: 16px; padding-top: 16px; border-top: 1px solid #2d2e33; display: flex; gap: 12px; align-items: center;">
-          <span style="font-size: 14px; color: #c7c8cc;">
-            Confidence: <span style="font-weight: 600; color: #3b82f6;">${
-              summary.confidence || "Unknown"
-            }</span>
-          </span>
+          ${
+            summary.caveats && summary.caveats.length > 0
+              ? `
+            <div style="margin-bottom: 16px;">
+              <div style="font-weight: 600; font-size: 14px; margin-bottom: 8px; color: #ffffff;">
+                Important Caveats:
+              </div>
+              <ul style="margin: 0; padding-left: 24px; font-size: 14px; color: #c7c8cc;">
+                ${summary.caveats
+                  .map(
+                    (caveat) => `
+                  <li style="margin-bottom: 4px;">${caveat}</li>
+                `
+                  )
+                  .join("")}
+              </ul>
+            </div>
+          `
+              : ""
+          }
+          <div style="margin-top: 16px; padding-top: 16px; border-top: 1px solid #2d2e33; display: flex; gap: 12px; align-items: center;">
+            <span style="font-size: 14px; color: #c7c8cc;">
+              Confidence: <span style="font-weight: 600; color: #3b82f6;">${
+                summary.confidence || "Unknown"
+              }</span>
+            </span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Analytics Chatbot Section -->
+      <div style="margin-bottom: 24px;">
+        <div id="analytics-chatbot-container" style="background: #24252a !important; border: 2px solid #3b82f6 !important; border-radius: 8px; display: flex !important; flex-direction: column; height: 600px; max-width: 100%; visibility: visible !important; opacity: 1 !important;">
+          <div style="padding: 16px; border-bottom: 1px solid #2d2e33; display: flex; align-items: center; gap: 8px; background: #1e3a8a;">
+            <span style="font-size: 20px;">✨</span>
+            <h3 style="font-size: 16px; font-weight: 600; margin: 0; color: #ffffff;">
+              Analytics Assistant
+            </h3>
+          </div>
+          
+          <div id="chatbot-messages" style="flex: 1; overflow-y: auto; padding: 16px; display: flex; flex-direction: column; gap: 12px;">
+            <div style="background: #1a1b1f; border-radius: 8px; padding: 12px; max-width: 85%;">
+              <p style="margin: 0; font-size: 14px; color: #c7c8cc; line-height: 1.5;">
+                Hi! I'm your analytics assistant. I can help you understand the market data, summaries, and insights. Ask me anything about the predictions, entities, timeline, or market trends!
+              </p>
+            </div>
+          </div>
+
+          <div style="padding: 16px; border-top: 1px solid #2d2e33;">
+            <div style="display: flex; gap: 8px; margin-bottom: 12px; flex-wrap: wrap;" id="suggested-questions">
+              <button class="suggested-question-btn" style="background: #2d2e33; border: 1px solid #3d3e43; color: #c7c8cc; padding: 6px 12px; border-radius: 6px; font-size: 13px; cursor: pointer; transition: all 0.2s;" data-question="What's the main takeaway from this analysis?">
+                What's the main takeaway?
+              </button>
+              <button class="suggested-question-btn" style="background: #2d2e33; border: 1px solid #3d3e43; color: #c7c8cc; padding: 6px 12px; border-radius: 6px; font-size: 13px; cursor: pointer; transition: all 0.2s;" data-question="Explain the current market trend">
+                Explain market trend
+              </button>
+              <button class="suggested-question-btn" style="background: #2d2e33; border: 1px solid #3d3e43; color: #c7c8cc; padding: 6px 12px; border-radius: 6px; font-size: 13px; cursor: pointer; transition: all 0.2s;" data-question="Who are the key figures?">
+                Who are key figures?
+              </button>
+              <button class="suggested-question-btn" style="background: #2d2e33; border: 1px solid #3d3e43; color: #c7c8cc; padding: 6px 12px; border-radius: 6px; font-size: 13px; cursor: pointer; transition: all 0.2s;" data-question="What are the risks or caveats?">
+                What are the risks?
+              </button>
+            </div>
+            <div style="display: flex; gap: 8px;">
+              <input 
+                type="text" 
+                id="chatbot-input" 
+                placeholder="Ask about the market data..." 
+                style="flex: 1; background: #1a1b1f; border: 1px solid #2d2e33; color: #ffffff; padding: 10px 12px; border-radius: 6px; font-size: 14px; outline: none;"
+              />
+              <button 
+                id="chatbot-send" 
+                style="background: #3b82f6; color: white; border: none; padding: 10px 16px; border-radius: 6px; font-size: 14px; cursor: pointer; font-weight: 600;"
+              >
+                Send
+              </button>
+            </div>
+          </div>
         </div>
       </div>
     </div>
   `;
+}
+
+// Initialize chatbot functionality
+function initializeChatbot(data) {
+  console.log("[Chatbot] Initializing with data:", data);
+  
+  const sendButton = document.getElementById("chatbot-send");
+  const inputField = document.getElementById("chatbot-input");
+  const messagesContainer = document.getElementById("chatbot-messages");
+  const suggestedQuestions = document.querySelectorAll(".suggested-question-btn");
+
+  console.log("[Chatbot] Found elements:", {
+    sendButton: !!sendButton,
+    inputField: !!inputField,
+    messagesContainer: !!messagesContainer,
+    suggestedQuestions: suggestedQuestions.length
+  });
+
+  if (!sendButton || !inputField || !messagesContainer) {
+    console.error("[Chatbot] Missing required elements!");
+    return;
+  }
+
+  // Store data for context
+  window.polymarketAnalysisData = data;
+
+  // Handle suggested questions
+  suggestedQuestions.forEach(btn => {
+    btn.addEventListener("mouseover", () => {
+      btn.style.background = "#3d3e43";
+      btn.style.borderColor = "#4d4e53";
+    });
+    btn.addEventListener("mouseout", () => {
+      btn.style.background = "#2d2e33";
+      btn.style.borderColor = "#3d3e43";
+    });
+    btn.addEventListener("click", () => {
+      const question = btn.getAttribute("data-question");
+      inputField.value = question;
+      sendMessage();
+    });
+  });
+
+  // Handle send button
+  sendButton.addEventListener("click", sendMessage);
+  
+  // Handle Enter key
+  inputField.addEventListener("keypress", (e) => {
+    if (e.key === "Enter" && !e.shiftKey) {
+      e.preventDefault();
+      sendMessage();
+    }
+  });
+
+  async function sendMessage() {
+    const message = inputField.value.trim();
+    if (!message) return;
+
+    // Add user message to chat
+    addMessageToChat(message, "user");
+    inputField.value = "";
+    
+    // Hide suggested questions after first message
+    const suggestedQuestionsContainer = document.getElementById("suggested-questions");
+    if (suggestedQuestionsContainer) {
+      suggestedQuestionsContainer.style.display = "none";
+    }
+
+    // Show loading indicator
+    const loadingId = addLoadingMessage();
+
+    try {
+      // Prepare context data
+      const contextData = {
+        entities: data.entities?.map(e => ({
+          name: e.name,
+          role: e.role,
+          mentionCount: e.mentionCount,
+          sentiment: e.sentiment,
+          highlight: e.recentHighlight
+        })) || [],
+        summary: data.summary || {},
+        timeline: data.timeline?.slice(0, 5) || []
+      };
+
+      // Call backend Claude API
+      const response = await fetch("http://localhost:5001/api/chat", {
+        method: "POST",
+        headers: {
+          "Content-Type": "application/json",
+        },
+        body: JSON.stringify({
+          message: message,
+          context: contextData
+        }),
+      });
+
+      if (!response.ok) {
+        throw new Error(`API request failed: ${response.status}`);
+      }
+
+      const result = await response.json();
+      
+      // Remove loading indicator
+      removeLoadingMessage(loadingId);
+      
+      // Add assistant response
+      addMessageToChat(result.response, "assistant");
+
+    } catch (error) {
+      console.error("[Chatbot] Error:", error);
+      removeLoadingMessage(loadingId);
+      addMessageToChat("Sorry, I encountered an error processing your question. Please try again.", "assistant");
+    }
+  }
+
+  function addMessageToChat(content, role) {
+    const messageDiv = document.createElement("div");
+    messageDiv.style.cssText = `
+      background: ${role === "user" ? "#3b82f6" : "#1a1b1f"};
+      color: ${role === "user" ? "#ffffff" : "#c7c8cc"};
+      border-radius: 8px;
+      padding: 12px;
+      max-width: 85%;
+      align-self: ${role === "user" ? "flex-end" : "flex-start"};
+      margin-left: ${role === "user" ? "auto" : "0"};
+    `;
+    
+    const textElement = document.createElement("p");
+    textElement.style.cssText = "margin: 0; font-size: 14px; line-height: 1.5; white-space: pre-wrap;";
+    textElement.textContent = content;
+    
+    messageDiv.appendChild(textElement);
+    messagesContainer.appendChild(messageDiv);
+    
+    // Scroll to bottom
+    messagesContainer.scrollTop = messagesContainer.scrollHeight;
+  }
+
+  function addLoadingMessage() {
+    const loadingId = "loading-" + Date.now();
+    const messageDiv = document.createElement("div");
+    messageDiv.id = loadingId;
+    messageDiv.style.cssText = `
+      background: #1a1b1f;
+      border-radius: 8px;
+      padding: 12px;
+      max-width: 85%;
+      align-self: flex-start;
+    `;
+    
+    messageDiv.innerHTML = `
+      <div style="display: flex; gap: 4px; align-items: center;">
+        <span style="width: 8px; height: 8px; background: #6b7280; border-radius: 50%; animation: bounce 1.4s infinite ease-in-out;"></span>
+        <span style="width: 8px; height: 8px; background: #6b7280; border-radius: 50%; animation: bounce 1.4s infinite ease-in-out; animation-delay: 0.16s;"></span>
+        <span style="width: 8px; height: 8px; background: #6b7280; border-radius: 50%; animation: bounce 1.4s infinite ease-in-out; animation-delay: 0.32s;"></span>
+      </div>
+    `;
+    
+    messagesContainer.appendChild(messageDiv);
+    messagesContainer.scrollTop = messagesContainer.scrollHeight;
+    
+    return loadingId;
+  }
+
+  function removeLoadingMessage(loadingId) {
+    const loadingElement = document.getElementById(loadingId);
+    if (loadingElement) {
+      loadingElement.remove();
+    }
+  }
+
+  // Add bounce animation
+  if (!document.getElementById("chatbot-animations")) {
+    const style = document.createElement("style");
+    style.id = "chatbot-animations";
+    style.textContent = `
+      @keyframes bounce {
+        0%, 80%, 100% { transform: scale(0); }
+        40% { transform: scale(1); }
+      }
+    `;
+    document.head.appendChild(style);
+  }
 }
 
 // Add Summarize button for analysis

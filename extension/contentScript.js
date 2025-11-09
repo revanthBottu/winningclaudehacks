@@ -1041,7 +1041,7 @@ function initializeChatbot(data) {
 function addTestButton() {
   const button = document.createElement("button");
   button.id = "polymarket-test-inject-button";
-  button.textContent = "Summarize";
+  button.textContent = "Summarize with PolySight";
   button.style.cssText = `
     z-index: 10000;
     background: #2c9cdb;
@@ -1102,7 +1102,7 @@ function addTestButton() {
       button.textContent = "✓ Analysis Complete!";
 
       setTimeout(() => {
-        button.textContent = "Summarize";
+        button.textContent = "Summarize with PolySight";
         button.disabled = false;
       }, 3000);
     } catch (error) {
@@ -1111,7 +1111,7 @@ function addTestButton() {
       button.style.background = "#2c9cdb";
 
       setTimeout(() => {
-        button.textContent = "Summarize";
+        button.textContent = "Summarize with PolySight";
         button.style.background = "#2c9cdb";
         button.disabled = false;
       }, 4000);

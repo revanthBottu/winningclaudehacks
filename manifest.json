@@ -1,18 +1,29 @@
 {
   "manifest_version": 3,
-  "name": "Prediction Market Analytics - Polymarket Helper",
+  "name": "PolySight - One Click AI Analyst",
   "version": "0.1.0",
-  "description": "Show Prediction Market Analytics popup when clicking bets on polymarket.com",
-  "permissions": ["activeTab", "scripting"],
+  "description": "AI-powered market analysis for Polymarket prediction markets",
+  "permissions": ["activeTab", "scripting", "storage"],
   "host_permissions": [
-    "*://*.polymarket.com/*"
+    "*://*.polymarket.com/*",
+    "http://localhost:5001/*"
   ],
   "background": {
     "service_worker": "extension/background.js"
   },
   "action": {
-    "default_title": "Prediction Market Analytics",
-    "default_popup": "extension/app/index.html"
+    "default_title": "PolySight - One Click AI Analyst",
+    "default_popup": "extension/popup.html",
+    "default_icon": {
+      "16": "extension/public/logo.png",
+      "48": "extension/public/logo.png",
+      "128": "extension/public/logo.png"
+    }
+  },
+  "icons": {
+    "16": "extension/public/logo.png",
+    "48": "extension/public/logo.png",
+    "128": "extension/public/logo.png"
   },
   "content_scripts": [
     {

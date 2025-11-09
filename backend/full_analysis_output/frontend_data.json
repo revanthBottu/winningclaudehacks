@@ -1,308 +1,231 @@
 {
   "event": {
-    "id": "event-supreme-court-rules-in-favor-of-trump-s-tariffs",
-    "question": "Supreme Court rules in favor of Trump's tariffs?",
+    "id": "event-when-will-the-government-shutdown-end-545",
+    "question": "When Will The Government Shutdown End 545",
     "category": "Trade & Legal",
     "resolutionDate": "2026-04-08",
-    "currentProbability": 40,
+    "currentProbability": 25,
     "probabilityChange24h": 0.0,
     "volume": 800000,
     "trend": [
-      37,
-      38,
-      39,
-      40,
-      41,
-      42,
-      43
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28
     ],
-    "lastUpdated": "2025-11-09T15:02:14.341906"
+    "lastUpdated": "2025-11-09T15:40:14.799160"
   },
   "domain": {
-    "primary": "Legal/Courts",
+    "primary": "Politics/Government",
     "secondary": [
-      "Politics/Elections",
       "Economy/Policy",
-      "Finance/Markets"
+      "Legal/Courts"
     ],
     "recommendedFocus": [
-      "Supreme Court justices",
-      "Trump and administration officials",
-      "Legal scholars and constitutional experts",
-      "Trade policy organizations",
-      "Countries affected by tariffs",
-      "Companies with tariff exposure"
+      "politicians",
+      "congressional_leaders",
+      "political_parties",
+      "government_agencies",
+      "legislative_bodies",
+      "political_negotiators"
     ],
     "entityPriorities": {
       "stocks": {
-        "priority": 3,
-        "rationale": "Companies affected by tariffs (importers, exporters, manufacturers) have financial stakes in the outcome, though this is secondary to the legal/political aspects"
+        "priority": 2,
+        "rationale": "Government contractors and federal employee-dependent businesses may be affected, but not the primary focus of shutdown resolution"
       },
       "people": {
         "priority": 5,
-        "rationale": "Supreme Court justices are critical decision-makers; Trump as the policy originator; legal experts and administration officials are key figures in this case"
+        "rationale": "Key politicians (President, Congressional leaders, party negotiators) are critical decision-makers who directly determine when the shutdown ends"
       },
       "organizations": {
         "priority": 4,
-        "rationale": "The Supreme Court itself, DOJ, trade organizations, and legal advocacy groups challenging or defending the tariffs are central to the outcome"
+        "rationale": "Political parties, Congressional committees, federal agencies, and government institutions are central to shutdown negotiations and resolution"
       },
       "teams": {
         "priority": 1,
-        "rationale": "Sports teams are not relevant to this legal/political market"
+        "rationale": "Sports teams are not relevant to government shutdown predictions"
       },
       "countries": {
-        "priority": 4,
-        "rationale": "Countries targeted by tariffs (China, Mexico, Canada, EU) are highly relevant as they may be parties to legal challenges or affected by the ruling"
+        "priority": 3,
+        "rationale": "The U.S. is the primary country involved; international reactions may have minor influence on resolution timeline"
       },
       "products": {
-        "priority": 2,
-        "rationale": "Specific products subject to tariffs (steel, aluminum, etc.) provide context but are less critical than the legal and political entities"
+        "priority": 1,
+        "rationale": "Products are not relevant to government shutdown resolution"
       }
     }
   },
   "entities": [
     {
       "id": "entity-1",
-      "name": "Caterpillar Inc. (CAT)",
-      "role": "Farm & Heavy Construction Machinery",
-      "mentionCount": 135,
-      "mentionTrend": -1,
-      "sentiment": "negative",
-      "sentimentScore": -0.0117,
-      "recentHighlight": "Stock price: $563.10 (-1.17%)"
-    },
-    {
-      "id": "entity-2",
-      "name": "Nucor Corporation (NUE)",
-      "role": "Steel",
-      "mentionCount": 79,
-      "mentionTrend": 0,
-      "sentiment": "neutral",
-      "sentimentScore": -0.0024,
-      "recentHighlight": "Stock price: $144.31 (-0.24%)"
-    },
-    {
-      "id": "entity-3",
-      "name": "Ford Motor Company (F)",
-      "role": "Auto Manufacturers",
-      "mentionCount": 176,
-      "mentionTrend": 2,
-      "sentiment": "positive",
-      "sentimentScore": 0.0185,
-      "recentHighlight": "Stock price: $13.21 (+1.85%)"
-    },
-    {
-      "id": "entity-4",
-      "name": "General Motors Company (GM)",
-      "role": "Auto Manufacturers",
-      "mentionCount": 231,
-      "mentionTrend": 3,
-      "sentiment": "positive",
-      "sentimentScore": 0.0277,
-      "recentHighlight": "Stock price: $70.75 (+2.77%)"
-    },
-    {
-      "id": "entity-5",
-      "name": "Walmart Inc. (WMT)",
-      "role": "Discount Stores",
-      "mentionCount": 118,
-      "mentionTrend": 1,
-      "sentiment": "positive",
-      "sentimentScore": 0.0089,
-      "recentHighlight": "Stock price: $102.59 (+0.89%)"
-    },
-    {
-      "id": "entity-6",
-      "name": "Target Corporation (TGT)",
-      "role": "Discount Stores",
-      "mentionCount": 205,
-      "mentionTrend": 2,
-      "sentiment": "positive",
-      "sentimentScore": 0.0234,
-      "recentHighlight": "Stock price: $91.24 (+2.34%)"
-    },
-    {
-      "id": "entity-7",
-      "name": "@SCOTUSblog",
-      "role": "Legal Expert/Policy Analyst",
-      "mentionCount": 5,
+      "name": "@POLITICOPro",
+      "role": "Political Analyst",
+      "mentionCount": 3,
       "mentionTrend": 5,
       "sentiment": "neutral",
       "sentimentScore": 0.0,
-      "recentHighlight": "5 relevant tweets in last 14 days"
+      "recentHighlight": "Highlighting ongoing disruptions to federal services and travel caused by the government shutdown."
     },
     {
-      "id": "entity-8",
-      "name": "@steve_vladeck",
-      "role": "Legal Expert/Policy Analyst",
-      "mentionCount": 1,
-      "mentionTrend": 0,
+      "id": "entity-2",
+      "name": "@burgessev",
+      "role": "Political Analyst",
+      "mentionCount": 4,
+      "mentionTrend": 5,
       "sentiment": "neutral",
       "sentimentScore": 0.0,
-      "recentHighlight": "1 relevant tweets in last 14 days"
+      "recentHighlight": "Tracking ongoing bipartisan talks and potential compromise to end the government shutdown."
     }
   ],
   "timeline": [
     {
-      "id": "timeline-1",
-      "timestamp": "2025-11-09T15:02:14.341906",
-      "type": "news",
-      "source": "foxnews",
-      "title": "Trump’s own SCOTUS picks could wind up hurting him on tariffs",
-      "content": "Supreme Court oral arguments suggest Trump-appointed justices are skeptical of the administration's emergency tariff powers. Conservative justices Neil Gorsuch and Amy Coney Barrett raised significant questions about the legal basis for broad tariff implementation.",
-      "key_insight": "High likelihood of Supreme Court ruling against Trump's tariff strategy, potentially undermining his economic policy.",
-      "entityIds": [
-        "entity-1"
-      ],
+      "id": "timeline-7",
+      "timestamp": "2025-11-09T15:40:14.799160",
+      "type": "reddit_search",
+      "source": "Reddit Search Suggestion #1",
+      "title": "Search: \"government shutdown end date\"",
+      "content": "Captures discussions about when the shutdown will conclude, including predictions and analysis of timeline Suggested subreddits: politics, news, neutralpolitics, politicaldiscussion",
+      "entityIds": [],
       "engagement": null,
-      "url": "https://www.foxnews.com/politics/supreme-court-justices-show-skepticism-trumps-emergency-tariff-powers-during-oral-arguments"
-    },
-    {
-      "id": "timeline-2",
-      "timestamp": "2025-11-09T15:02:14.341906",
-      "type": "news",
-      "source": "hawaiitribune_herald",
-      "title": "The Supreme Court’s conservatives may be the end of tariffs",
-      "content": "Supreme Court conservatives appear poised to limit Trump's tariff authority under the International Emergency Economic Powers Act (IEEPA). Chief Justice Roberts and Justices Gorsuch and Barrett seem likely to side with liberal justices in challenging the tariff implementation.",
-      "key_insight": "Bipartisan judicial skepticism increases probability of tariffs being legally invalidated.",
-      "entityIds": [
-        "entity-1"
-      ],
-      "engagement": null,
-      "url": "https://www.hawaiitribune-herald.com/2025/11/08/opinion/the-supreme-courts-conservatives-may-be-the-end-of-tariffs/"
-    },
-    {
-      "id": "timeline-3",
-      "timestamp": "2025-11-09T15:02:14.341906",
-      "type": "news",
-      "source": "thestreet",
-      "title": "Prices at major retailers show we are paying more due to tariffs",
-      "content": "Retail prices have increased significantly since tariff announcements, creating economic pressure for middle-class households. Rising inflation and layoffs are compounding economic challenges for Americans who lack substantial stock market or real estate investments.",
-      "key_insight": "Tariffs are contributing to broader economic strain, potentially increasing public and political pressure against their continuation.",
-      "entityIds": [
-        "entity-1"
-      ],
-      "engagement": null,
-      "url": "https://www.thestreet.com/economy/prices-at-major-retailers-show-we-are-paying-more-due-to-tariffs"
+      "url": "https://www.reddit.com/search?q=government+shutdown+end+date"
     },
     {
       "id": "timeline-8",
-      "timestamp": "2025-11-09T15:02:14.341906",
+      "timestamp": "2025-11-09T15:40:14.799160",
       "type": "reddit_search",
-      "source": "Reddit Search Suggestion #1",
-      "title": "Search: \"Supreme Court Trump tariffs\"",
-      "content": "Direct combination of all key entities - captures discussions specifically about SCOTUS decisions on Trump's tariff policies Suggested subreddits: politics, news, law, scotus",
+      "source": "Reddit Search Suggestion #2",
+      "title": "Search: \"government shutdown deal agreement\"",
+      "content": "Finds threads discussing negotiations and potential agreements that would end the shutdown Suggested subreddits: politics, news, moderatepolitics, ask_politics",
       "entityIds": [],
       "engagement": null,
-      "url": "https://www.reddit.com/search?q=Supreme+Court+Trump+tariffs"
+      "url": "https://www.reddit.com/search?q=government+shutdown+deal+agreement"
     },
     {
       "id": "timeline-9",
-      "timestamp": "2025-11-09T15:02:14.341906",
+      "timestamp": "2025-11-09T15:40:14.799160",
       "type": "reddit_search",
-      "source": "Reddit Search Suggestion #2",
-      "title": "Search: \"SCOTUS tariff ruling decision\"",
-      "content": "Focuses on Supreme Court tariff decisions with legal terminology, likely to find detailed analysis and case discussions Suggested subreddits: supremecourt, law, neutralpolitics, moderatepolitics",
+      "source": "Reddit Search Suggestion #3",
+      "title": "Search: \"government shutdown 2025 OR shutdown continues\"",
+      "content": "Identifies current shutdown discussions with temporal context and ongoing status updates Suggested subreddits: politics, news, uspolitics, politicaldiscussion",
       "entityIds": [],
       "engagement": null,
-      "url": "https://www.reddit.com/search?q=SCOTUS+tariff+ruling+decision"
+      "url": "https://www.reddit.com/search?q=government+shutdown+2025+OR+shutdown+continues"
     },
     {
       "id": "timeline-10",
-      "timestamp": "2025-11-09T15:02:14.341906",
-      "type": "reddit_search",
-      "source": "Reddit Search Suggestion #3",
-      "title": "Search: \"Trump tariffs constitutional challenge\"",
-      "content": "Captures discussions about legal challenges to Trump's tariffs that could reach the Supreme Court, including constitutional arguments Suggested subreddits: politics, law, economics, trade",
-      "entityIds": [],
-      "engagement": null,
-      "url": "https://www.reddit.com/search?q=Trump+tariffs+constitutional+challenge"
-    },
-    {
-      "id": "timeline-11",
-      "timestamp": "2025-11-09T15:02:14.341906",
+      "timestamp": "2025-11-09T15:40:14.799160",
       "type": "reddit_search",
       "source": "Reddit Search Suggestion #4",
-      "title": "Search: \"presidential tariff authority Supreme Court\"",
-      "content": "Broader search covering executive power debates on tariffs that would encompass Trump-specific cases and precedent discussions Suggested subreddits: law, scotus, politicaldiscussion, askeconomics",
+      "title": "Search: \"federal shutdown resolution congress\"",
+      "content": "Targets discussions about Congressional action and legislative paths to ending the shutdown Suggested subreddits: politics, neutralpolitics, news, moderatepolitics",
       "entityIds": [],
       "engagement": null,
-      "url": "https://www.reddit.com/search?q=presidential+tariff+authority+Supreme+Court"
+      "url": "https://www.reddit.com/search?q=federal+shutdown+resolution+congress"
     },
     {
-      "id": "timeline-7",
-      "timestamp": "2025-11-08T03:38:09+00:00",
+      "id": "timeline-1",
+      "timestamp": "2025-11-09T12:15:03+00:00",
       "type": "social",
-      "source": "Twitter/@steve_vladeck",
-      "title": "Tweet from @steve_vladeck",
-      "content": "Trying to figure out what #SCOTUS just did with #SNAP, and why Justice Jackson temporarily froze the district court's ruling?\n\nHere's me on what's going on—and why I think Jackson's move was savvy, notwithstanding the awful circumstances th",
+      "source": "Twitter/@POLITICOPro",
+      "title": "Tweet from @POLITICOPro",
+      "content": "College students, stressed about federal food aid uncertainty, look to campuses for support https://t.co/sqFlpXvaVk",
       "entityIds": [
-        "entity-8"
+        "entity-1"
       ],
-      "engagement": 686,
-      "url": "https://twitter.com/steve_vladeck"
+      "engagement": 0,
+      "url": "https://twitter.com/POLITICOPro"
     },
     {
-      "id": "timeline-4",
-      "timestamp": "2025-11-08T02:29:22+00:00",
+      "id": "timeline-2",
+      "timestamp": "2025-11-08T22:46:21+00:00",
       "type": "social",
-      "source": "Twitter/@SCOTUSblog",
-      "title": "Tweet from @SCOTUSblog",
-      "content": "In an order released to reporters at 9:17 p.m. EST on Friday, Justice Ketanji Brown Jackson issued the administrative stay that the government had requested, giving the court of appeals time to weigh in on the Trump administration's motion ",
+      "source": "Twitter/@POLITICOPro",
+      "title": "Tweet from @POLITICOPro",
+      "content": "US airlines cancel more than 1,000 flights for a second straight day largely due to shutdown https://t.co/5caBunVUBx",
       "entityIds": [
-        "entity-7"
+        "entity-1"
       ],
-      "engagement": 73,
-      "url": "https://twitter.com/SCOTUSblog"
+      "engagement": 0,
+      "url": "https://twitter.com/POLITICOPro"
     },
     {
       "id": "timeline-5",
-      "timestamp": "2025-11-08T02:15:37+00:00",
+      "timestamp": "2025-11-08T19:49:40+00:00",
       "type": "social",
-      "source": "Twitter/@SCOTUSblog",
-      "title": "Tweet from @SCOTUSblog",
-      "content": "NEW: The Trump administration on Friday night asked the Supreme Court to pause a ruling by a federal judge in Rhode Island that requires the government to pay $4 billion to fully fund the federal food-stamp program for November.\n\nhttps://t.",
+      "source": "Twitter/@burgessev",
+      "title": "Tweet from @burgessev",
+      "content": "The Senate is not going to vote on anything today. There's a smattering of shutdown activity though\n\n- Bipartisan talks from Shaheen Crew continue. These are more positive than they've been for a few days\n\n- Appropriators are trying to clos",
       "entityIds": [
-        "entity-7"
+        "entity-2"
       ],
-      "engagement": 48,
-      "url": "https://twitter.com/SCOTUSblog"
+      "engagement": 25,
+      "url": "https://twitter.com/burgessev"
     },
     {
       "id": "timeline-6",
-      "timestamp": "2025-11-06T23:13:37+00:00",
+      "timestamp": "2025-11-08T18:46:30+00:00",
       "type": "social",
-      "source": "Twitter/@SCOTUSblog",
-      "title": "Tweet from @SCOTUSblog",
-      "content": "Supreme Court sides with Trump administration on sex designations on passports\n\nhttps://t.co/aTBy8Cp0Jy",
+      "source": "Twitter/@burgessev",
+      "title": "Tweet from @burgessev",
+      "content": "Moreno is asking Schumer questions on the floor. Asks if there is a bill he can read\n\nSchumer: \"There is a proposal that is very simple\" (1 year ACA subsidies + minibus + CR)\n\nMoreno: \"Does it still have no income caps?\"\n\nSchumer says they ",
       "entityIds": [
-        "entity-7"
+        "entity-2"
       ],
-      "engagement": 48,
-      "url": "https://twitter.com/SCOTUSblog"
+      "engagement": 20,
+      "url": "https://twitter.com/burgessev"
+    },
+    {
+      "id": "timeline-4",
+      "timestamp": "2025-11-08T18:43:51+00:00",
+      "type": "social",
+      "source": "Twitter/@burgessev",
+      "title": "Tweet from @burgessev",
+      "content": "Schumer says GOP's rejection of Dems' ACA offer to reopen the government is a \"terrible mistake\"",
+      "entityIds": [
+        "entity-2"
+      ],
+      "engagement": 34,
+      "url": "https://twitter.com/burgessev"
+    },
+    {
+      "id": "timeline-3",
+      "timestamp": "2025-11-08T02:54:17+00:00",
+      "type": "social",
+      "source": "Twitter/@POLITICOPro",
+      "title": "Tweet from @POLITICOPro",
+      "content": "Jackson lets Trump hold back full SNAP funding for now https://t.co/AJN1l0UD29",
+      "entityIds": [
+        "entity-1"
+      ],
+      "engagement": 0,
+      "url": "https://twitter.com/POLITICOPro"
     }
   ],
   "summary": {
-    "eventId": "event-supreme-court-rules-in-favor-of-trump-s-tariffs",
-    "headline": "Supreme Court rules in favor of Trump's tariffs?",
-    "marketSnapshot": "Analysis covers 6 tweets from 2 accounts, 3 articles, 6 stocks, and 1 Reddit thread. Coverage reveals skepticism about Trump's tariff authority, with conservative Supreme Court justices questioning emergency powers during oral arguments.",
-    "keyFiguresNarrative": "@SCOTUSblog reported on Friday that the Trump administration requested the Supreme Court pause a Rhode Island ruling requiring $4 billion in food-stamp funding. @steve_vladeck analyzed Justice Jackson's temporary stay, calling it 'savvy' despite difficult circumstances. Fox News noted Trump's own SCOTUS picks could undermine his tariff position.",
-    "newsNarrative": "Fox News reported that Supreme Court justices showed skepticism toward Trump's emergency tariff powers during oral arguments. The Hawaii Tribune Herald noted conservative justices may end tariffs altogether. The Street documented that major retailers are raising prices due to tariffs, with consumers paying more across multiple categories.",
-    "inference": "Three articles suggest judicial skepticism toward tariff authority, with Fox News and Hawaii Tribune Herald citing conservative justices questioning Trump's powers. Stock market positioning shows mixed signals, with 4 of 6 tracked stocks facing negative impacts from tariffs. The limited tweet sample focuses on unrelated SNAP funding rather than tariff cases directly. Overall, 3 of 3 news sources lean toward judicial constraints on tariff authority.",
+    "eventId": "event-when-will-the-government-shutdown-end-545",
+    "headline": "When Will The Government Shutdown End 545",
+    "marketSnapshot": "Analysis covers 7 tweets from 2 accounts, 5 defense contractor stocks, and 1 Reddit thread. Sources focus on shutdown impacts including flight cancellations, food aid uncertainty, and ongoing Senate negotiations with no clear timeline for resolution.",
+    "keyFiguresNarrative": "@burgessev reported that bipartisan talks from the Shaheen Crew are more positive than recent days, though it remains unclear how the ACA issue will be settled for Democrats. Senator Marshall told @ChrisStirewalt he leans toward nuking the filibuster as the shutdown continues. @POLITICOPro noted US airlines canceled over 1,000 flights for a second straight day due to the shutdown.",
+    "newsNarrative": "No authoritative news articles passed the relevance filter for this analysis. Social media coverage from political reporters dominates available data. The limited news presence suggests either narrow search parameters or early-stage market activity before major outlets published comprehensive coverage.",
+    "inference": "Sources indicate negotiations are progressing with bipartisan talks showing improvement according to @burgessev. However, the ACA issue remains unresolved for Democrats and no Senate votes are scheduled. Flight cancellations and food aid disruptions show real-world impacts mounting. Only 7 tweets from 2 accounts provide limited signal on actual shutdown end timing.",
     "confidence": "low",
     "caveats": [
-      "Data coverage: Only 6 tweets analyzed, with content primarily about food-stamp funding rather than tariffs",
-      "Time window: No clear timeframe specified for data collection period",
-      "Source diversity: Limited to 2 Twitter accounts and 3 news outlets without direct Supreme Court reporting"
+      "Data coverage: Only 2 Twitter accounts and zero news articles analyzed",
+      "Time window: Unclear timeframe for tweet collection limits temporal context",
+      "Source diversity: No official government sources, think tanks, or major media outlets included"
     ],
-    "generatedAt": "2025-11-09T15:02:14.341906",
-    "marketMovers": "No specific upcoming dates or events identified in the available data. Coverage focuses on ongoing oral arguments and judicial proceedings without clear timeline markers.",
-    "stockExposure": "$NUE and $CAT benefit from tariff protection, with steel producers shielded from foreign competition. $F, $GM, $WMT, and $TGT face negative impacts from higher input costs and import expenses, with automakers and retailers seeing margin compression.",
+    "generatedAt": "2025-11-09T15:40:14.799160",
+    "marketMovers": "Senate appropriators are working to close out a minibus spending bill and post text, which would be a key piece of any deal to reopen government. No specific dates for votes or resolution milestones were identified in available sources.",
+    "stockExposure": "$LMT fell 2.25% and $NOC dropped 0.59% as defense contractors face contract payment delays during the shutdown. $CACI rose 0.83% and $SAIC gained 1.43% despite deriving most revenue from federal contracts that are disrupted.",
     "riskWarnings": [
-      "Sample limited to 6 tweets from only 2 accounts",
-      "Coverage gaps in direct Supreme Court tariff case proceedings",
-      "Data may not reflect recent oral argument developments or judicial signals"
+      "Sample limited to 7 tweets from only 2 accounts",
+      "Coverage gaps in official government statements and major news outlets",
+      "Data may not reflect behind-the-scenes negotiations or leadership discussions"
     ],
-    "confidenceReasoning": "Analysis based on only 9 total sources with limited direct coverage of tariff cases. Primary limitation: tweets focus on SNAP funding rather than tariff litigation, reducing relevance."
+    "confidenceReasoning": "Analysis based on only 7 tweets from 2 accounts with no news articles passing filters. Primary limitation: extremely narrow data sample provides insufficient signal for predicting shutdown end date."
   }
 }

@@ -23,282 +23,868 @@ function injectAnalysis(data) {
     existing.remove();
   }
 
-  // Create and inject the analysis container
+  ensureStylesInjected();
+
+  // Create and attempt to place the analysis container
   const container = createAnalysisContainer(data);
   console.log("[ContentScript] Container created:", container);
-  console.log(
-    "[ContentScript] Container innerHTML length:",
-    container.innerHTML.length
-  );
 
-  // Find the main content area and insert AFTER it (not inside it)
-  const mainContent = document.querySelector("main");
+  const placed = tryPlaceContainer(container);
+  console.log("[ContentScript] Initial placement success:", placed);
 
-  console.log("[ContentScript] Target element:", mainContent);
-  console.log("[ContentScript] Target element tag:", mainContent?.tagName);
-
-  if (mainContent && mainContent.parentNode) {
-    // Insert after the main element as a sibling
-    mainContent.parentNode.insertBefore(container, mainContent.nextSibling);
-    console.log("[ContentScript] Container inserted after main element");
+  if (!placed) {
+    console.log("[ContentScript] Placement deferred; retrying...");
+    schedulePlacementRetry(container, 0);
   } else {
-    // Fallback: append to body
+    // Initialize chatbot after container is in DOM
+    setTimeout(() => {
+      initializeChatbot(data);
+    }, 100);
+  }
+}
+
+function schedulePlacementRetry(container, attempt) {
+  if (!container || container.isConnected) {
+    return;
+  }
+
+  if (attempt > 8) {
+    console.warn("[ContentScript] Placement retries exhausted; using fallback");
     document.body.appendChild(container);
-    console.log("[ContentScript] Container appended to body (fallback)");
+    return;
   }
 
-  console.log("[ContentScript] Container appended. Checking if in DOM...");
-  const checkInDom = document.getElementById("polymarket-analysis-container");
-  console.log("[ContentScript] Container in DOM:", !!checkInDom);
-  if (checkInDom) {
-    console.log(
-      "[ContentScript] Container offsetHeight:",
-      checkInDom.offsetHeight
-    );
-    console.log(
-      "[ContentScript] Container offsetWidth:",
-      checkInDom.offsetWidth
-    );
-  }
-
-  // Initialize chatbot after container is in DOM
   setTimeout(() => {
-    initializeChatbot(data);
-  }, 100);
+    if (container.isConnected) {
+      return;
+    }
+
+    const placed = tryPlaceContainer(container);
+    console.log(`[ContentScript] Retry #${attempt + 1} placement success:`, placed);
+
+    if (!placed) {
+      schedulePlacementRetry(container, attempt + 1);
+    } else {
+      // Initialize chatbot after successful placement
+      setTimeout(() => {
+        initializeChatbot(window.polymarketAnalysisData || {});
+      }, 100);
+    }
+  }, 400);
 }
 
 function createAnalysisContainer(data) {
   const container = document.createElement("div");
   container.id = "polymarket-analysis-container";
-  container.style.cssText = `
-    background: #1a1b1f !important;
-    color: #ffffff !important;
-    padding: 24px !important;
-    margin: 24px 0 !important;
-    border-radius: 12px !important;
-    border: 1px solid #2d2e33 !important;
-    max-width: 100% !important;
-    position: relative !important;
-    z-index: 1 !important;
-    display: block !important;
-    visibility: visible !important;
-    opacity: 1 !important;
-    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
-  `;
-
+  container.className = "pm-ai-analysis";
   container.innerHTML = renderAnalysisData(data);
+  
+  // Store data globally for chatbot
+  window.polymarketAnalysisData = data;
+  
   return container;
 }
 
 function renderAnalysisData(data) {
   const { entities = [], timeline = [], summary = {} } = data;
 
+  const safeEntities = entities.slice(0, 9);
+  const safeTimeline = timeline.slice(0, 12);
+
+  const summaryItems = [
+    { label: "Market Snapshot", value: summary.marketSnapshot },
+    { label: "Key Figures", value: summary.keyFiguresNarrative },
+    { label: "News Narrative", value: summary.newsNarrative },
+    { label: "Inference", value: summary.inference },
+  ].filter((item) => Boolean(item.value));
+
+  const escapeHtml = (value) => {
+    if (value == null) {
+      return "";
+    }
+    return String(value)
+      .replace(/&/g, "&amp;")
+      .replace(/</g, "&lt;")
+      .replace(/>/g, "&gt;")
+      .replace(/"/g, "&quot;")
+      .replace(/'/g, "&#39;");
+  };
+
+  const formatDate = (value) => {
+    if (!value) {
+      return "";
+    }
+    const date = new Date(value);
+    if (Number.isNaN(date.getTime())) {
+      return escapeHtml(value);
+    }
+    return date.toLocaleDateString(undefined, {
+      month: "short",
+      day: "numeric",
+      year: "numeric",
+    });
+  };
+
   return `
-    <div style="max-width: 1200px; margin: 0 auto;">
-      <h2 style="font-size: 24px; font-weight: 700; margin-bottom: 24px; color: #ffffff;">
-        AI-Powered Market Analysis
-      </h2>
-      
-      <!-- Entities Section -->
-      <div style="margin-bottom: 32px;">
-        <h3 style="font-size: 18px; font-weight: 600; margin-bottom: 16px; color: #ffffff;">
-          Key Entities (${entities.length})
-        </h3>
-        <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 16px;">
-          ${entities
-            .map(
-              (entity) => `
-            <div style="background: #24252a; border: 1px solid #2d2e33; border-radius: 8px; padding: 16px;">
-              <div style="display: flex; justify-content: space-between; align-items: start; margin-bottom: 8px;">
-                <div style="font-weight: 600; font-size: 16px; color: #ffffff;">
-                  ${entity.name}
-                </div>
-                <span style="background: ${
-                  entity.sentiment === "positive"
-                    ? "#064e3b"
-                    : entity.sentiment === "negative"
-                    ? "#7f1d1d"
-                    : "#374151"
-                }; color: ${
-                entity.sentiment === "positive"
-                  ? "#6ee7b7"
-                  : entity.sentiment === "negative"
-                  ? "#fca5a5"
-                  : "#9ca3af"
-              }; padding: 4px 8px; border-radius: 4px; font-size: 12px; font-weight: 500;">
-                  ${entity.sentiment}
-                </span>
-              </div>
-              <div style="font-size: 13px; color: #9ca3af; margin-bottom: 10px;">
-                ${entity.role}
-              </div>
-              <div style="font-size: 14px; color: #c7c8cc; margin-bottom: 12px;">
-                ${entity.recentHighlight}
-              </div>
-              <div style="font-size: 13px; color: #6b7280;">
-                ${entity.mentionCount} mentions
-                ${
-                  entity.mentionTrend !== 0
-                    ? `
-                  <span style="color: ${
-                    entity.mentionTrend > 0 ? "#22c55e" : "#ef4444"
-                  };">
-                    ${entity.mentionTrend > 0 ? "↑" : "↓"} ${Math.abs(
-                        entity.mentionTrend
-                      )}
-                  </span>
-                `
-                    : ""
-                }
-              </div>
-            </div>
-          `
-            )
-            .join("")}
+    <div class="pm-ai-analysis-inner">
+      <!-- Header Section -->
+      <div class="pm-ai-header">
+        <div class="pm-ai-header-left">
+          <span class="pm-ai-header-label">AI-Powered Market Analysis</span>
+        </div>
+        <div class="pm-ai-header-right">
+          ${summary.generatedAt ? `<span class="pm-ai-header-meta">Updated ${escapeHtml(formatDate(summary.generatedAt))}</span>` : ""}
+          ${summary.confidence ? `<span class="pm-ai-header-meta">Confidence: <strong>${escapeHtml(summary.confidence)}</strong></span>` : ""}
         </div>
       </div>
-      
-      <!-- Timeline Section -->
-      <div style="margin-bottom: 32px;">
-        <h3 style="font-size: 18px; font-weight: 600; margin-bottom: 16px; color: #ffffff;">
-          Event Timeline (${timeline.length} events)
-        </h3>
-        <div style="position: relative; padding-left: 32px;">
-          <div style="position: absolute; left: 7px; top: 0; bottom: 0; width: 2px; background: #2d2e33;"></div>
-          ${timeline
-            .map(
-              (event, index) => `
-            <div style="position: relative; margin-bottom: 24px; ${
-              index === timeline.length - 1 ? "margin-bottom: 0;" : ""
-            }">
-              <div style="position: absolute; left: -28px; top: 4px; width: 12px; height: 12px; border-radius: 50%; background: #3b82f6; border: 2px solid #1a1b1f;"></div>
-              <div style="background: #24252a; border: 1px solid #2d2e33; border-radius: 8px; padding: 16px;">
-                <div style="display: flex; justify-content: space-between; align-items: start; margin-bottom: 8px;">
-                  <div style="font-size: 14px; color: #c7c8cc;">
-                    ${new Date(event.timestamp).toLocaleDateString("en-US", {
-                      month: "short",
-                      day: "numeric",
-                      year: "numeric",
-                    })}
-                  </div>
-                  <span style="background: #3b82f6; color: #ffffff; padding: 4px 8px; border-radius: 4px; font-size: 12px; font-weight: 500;">
-                    ${event.source}
-                  </span>
-                </div>
-                <div style="font-size: 14px; color: #ffffff; line-height: 1.5; margin-bottom: 8px;">
-                  <strong>${event.title || ""}</strong>
-                </div>
-                <div style="font-size: 14px; color: #c7c8cc; line-height: 1.5;">
-                  ${event.content}
-                </div>
-                ${
-                  event.engagement
-                    ? `
-                  <div style="font-size: 13px; color: #6b7280; margin-top: 10px;">
-                    💬 ${event.engagement.toLocaleString()} engagements
-                  </div>
-                `
-                    : ""
-                }
-              </div>
-            </div>
-          `
-            )
-            .join("")}
-        </div>
-      </div>
-      
-      <!-- AI Summary Section -->
-      <div style="margin-bottom: 24px;">
-        <div style="background: #24252a; border: 1px solid #2d2e33; border-radius: 8px; padding: 20px;">
-          <h3 style="font-size: 18px; font-weight: 600; margin-bottom: 16px; color: #ffffff;">
-            AI Summary
-          </h3>
-          <div style="font-size: 14px; color: #ffffff; line-height: 1.6; margin-bottom: 16px;">
-            ${summary.inference || summary.headline || "No summary available"}
-          </div>
-          ${
-            summary.caveats && summary.caveats.length > 0
-              ? `
-            <div style="margin-bottom: 16px;">
-              <div style="font-weight: 600; font-size: 14px; margin-bottom: 8px; color: #ffffff;">
-                Important Caveats:
-              </div>
-              <ul style="margin: 0; padding-left: 24px; font-size: 14px; color: #c7c8cc;">
-                ${summary.caveats
-                  .map(
-                    (caveat) => `
-                  <li style="margin-bottom: 4px;">${caveat}</li>
-                `
-                  )
+
+      <!-- Key Entities Section -->
+      <details class="pm-ai-section" open>
+        <summary>
+          <span>Key Entities (${safeEntities.length})</span>
+          <span class="pm-ai-chevron" aria-hidden="true"></span>
+        </summary>
+        <div class="pm-ai-section-body">
+          ${safeEntities.length
+            ? `<div class="pm-ai-entity-grid">
+                ${safeEntities
+                  .map((entity) => {
+                    const trend = Number(entity.mentionTrend || 0);
+                    const trendText = trend === 0 ? "" : `${trend > 0 ? "↑" : "↓"} ${Math.abs(trend)}`;
+                    const sentiment = (entity.sentiment || "neutral").toLowerCase();
+                    return `
+                      <div class="pm-ai-entity-card">
+                        <div class="pm-ai-entity-header">
+                          <h3>${escapeHtml(entity.name || "Unknown entity")}</h3>
+                          <span class="pm-ai-tag pm-ai-tag-${sentiment}">${escapeHtml(entity.sentiment || "neutral")}</span>
+                        </div>
+                        ${entity.role ? `<p class="pm-ai-entity-role">${escapeHtml(entity.role)}</p>` : ""}
+                        ${entity.recentHighlight ? `<p class="pm-ai-entity-highlight">${escapeHtml(entity.recentHighlight)}</p>` : ""}
+                        <div class="pm-ai-entity-footer">
+                          <span>${escapeHtml(entity.mentionCount ?? "–")} mentions</span>
+                          ${trendText ? `<span class="pm-ai-entity-trend ${trend > 0 ? "pm-ai-trend-up" : "pm-ai-trend-down"}">${escapeHtml(trendText)}</span>` : ""}
+                        </div>
+                      </div>
+                    `;
+                  })
                   .join("")}
-              </ul>
+              </div>`
+            : `<p class="pm-ai-empty">No entity insights available yet.</p>`}
+        </div>
+      </details>
+
+      <!-- Event Timeline Section -->
+      <details class="pm-ai-section" open>
+        <summary>
+          <span>Event Timeline (${safeTimeline.length})</span>
+          <span class="pm-ai-chevron" aria-hidden="true"></span>
+        </summary>
+        <div class="pm-ai-section-body">
+          ${safeTimeline.length
+            ? `<ol class="pm-ai-timeline">
+                ${safeTimeline
+                  .map((event) => `
+                    <li class="pm-ai-timeline-item">
+                      <div class="pm-ai-timeline-meta">
+                        <span class="pm-ai-timeline-date">${escapeHtml(formatDate(event.timestamp))}</span>
+                        ${event.source ? `<span class="pm-ai-tag pm-ai-tag-source">${escapeHtml(event.source)}</span>` : ""}
+                      </div>
+                      ${event.title ? `<h4>${escapeHtml(event.title)}</h4>` : ""}
+                      ${event.content ? `<p>${escapeHtml(event.content)}</p>` : ""}
+                      ${event.engagement ? `<p class="pm-ai-engagement">Engagement: ${escapeHtml(Number(event.engagement).toLocaleString())}</p>` : ""}
+                      ${event.url ? `<a class="pm-ai-link" href="${escapeHtml(event.url)}" target="_blank" rel="noopener">Open source ↗</a>` : ""}
+                    </li>
+                  `)
+                  .join("")}
+              </ol>`
+            : `<p class="pm-ai-empty">Timeline events will appear once new coverage is detected.</p>`}
+        </div>
+      </details>
+
+      <!-- AI Summary Section -->
+      <details class="pm-ai-section" open>
+        <summary>
+          <span>AI Summary</span>
+          <span class="pm-ai-chevron" aria-hidden="true"></span>
+        </summary>
+        <div class="pm-ai-section-body pm-ai-summary">
+          ${summaryItems.length
+            ? summaryItems
+                .map(
+                  (item) => `
+                    <section class="pm-ai-summary-block">
+                      <h3>${escapeHtml(item.label)}</h3>
+                      <p>${escapeHtml(item.value)}</p>
+                    </section>
+                  `
+                )
+                .join("")
+            : `<p class="pm-ai-empty">Fresh summary will appear after analysis completes.</p>`}
+
+          ${summary.caveats && summary.caveats.length
+            ? `<section class="pm-ai-summary-block">
+                 <h3>Key Caveats</h3>
+                 <ul>
+                   ${summary.caveats
+                     .map((caveat) => `<li>${escapeHtml(caveat)}</li>`)
+                     .join("")}
+                 </ul>
+               </section>`
+            : ""}
+        </div>
+      </details>
+
+      <!-- Analytics Assistant Section -->
+      <details class="pm-ai-section" open>
+        <summary>
+          <span>Analytics Assistant</span>
+          <span class="pm-ai-chevron" aria-hidden="true"></span>
+        </summary>
+        <div class="pm-ai-section-body">
+          <div id="analytics-chatbot-container" class="pm-ai-chatbot">
+            <div id="chatbot-messages" class="pm-ai-chatbot-messages">
+              <div class="pm-ai-message pm-ai-message-assistant">
+                <p>Hi! I'm your analytics assistant. I can help you understand the market data, summaries, and insights. Ask me anything about the predictions, entities, timeline, or market trends!</p>
+              </div>
             </div>
-          `
-              : ""
-          }
-          <div style="margin-top: 16px; padding-top: 16px; border-top: 1px solid #2d2e33; display: flex; gap: 12px; align-items: center;">
-            <span style="font-size: 14px; color: #c7c8cc;">
-              Confidence: <span style="font-weight: 600; color: #3b82f6;">${
-                summary.confidence || "Unknown"
-              }</span>
-            </span>
+
+            <div class="pm-ai-chatbot-input-area">
+              <div class="pm-ai-suggested-questions" id="suggested-questions">
+                <button class="pm-ai-suggested-btn" data-question="What's the main takeaway from this analysis?">
+                  What's the main takeaway?
+                </button>
+                <button class="pm-ai-suggested-btn" data-question="Explain the current market trend">
+                  Explain market trend
+                </button>
+                <button class="pm-ai-suggested-btn" data-question="Who are the key figures?">
+                  Who are key figures?
+                </button>
+                <button class="pm-ai-suggested-btn" data-question="What are the risks or caveats?">
+                  What are the risks?
+                </button>
+              </div>
+              <div class="pm-ai-chatbot-controls">
+                <input 
+                  type="text" 
+                  id="chatbot-input" 
+                  placeholder="Ask about the market data..." 
+                  class="pm-ai-chatbot-input"
+                />
+                <button id="chatbot-send" class="pm-ai-chatbot-send">
+                  Send
+                </button>
+              </div>
+            </div>
           </div>
         </div>
-      </div>
-
-      <!-- Analytics Chatbot Section -->
-      <div style="margin-bottom: 24px;">
-        <div id="analytics-chatbot-container" style="background: #24252a !important; border: 2px solid #3b82f6 !important; border-radius: 8px; display: flex !important; flex-direction: column; height: 600px; max-width: 100%; visibility: visible !important; opacity: 1 !important;">
-          <div style="padding: 16px; border-bottom: 1px solid #2d2e33; display: flex; align-items: center; gap: 8px; background: #1e3a8a;">
-            <span style="font-size: 20px;">✨</span>
-            <h3 style="font-size: 16px; font-weight: 600; margin: 0; color: #ffffff;">
-              Analytics Assistant
-            </h3>
-          </div>
-          
-          <div id="chatbot-messages" style="flex: 1; overflow-y: auto; padding: 16px; display: flex; flex-direction: column; gap: 12px;">
-            <div style="background: #1a1b1f; border-radius: 8px; padding: 12px; max-width: 85%;">
-              <p style="margin: 0; font-size: 14px; color: #c7c8cc; line-height: 1.5;">
-                Hi! I'm your analytics assistant. I can help you understand the market data, summaries, and insights. Ask me anything about the predictions, entities, timeline, or market trends!
-              </p>
-            </div>
-          </div>
-
-          <div style="padding: 16px; border-top: 1px solid #2d2e33;">
-            <div style="display: flex; gap: 8px; margin-bottom: 12px; flex-wrap: wrap;" id="suggested-questions">
-              <button class="suggested-question-btn" style="background: #2d2e33; border: 1px solid #3d3e43; color: #c7c8cc; padding: 6px 12px; border-radius: 6px; font-size: 13px; cursor: pointer; transition: all 0.2s;" data-question="What's the main takeaway from this analysis?">
-                What's the main takeaway?
-              </button>
-              <button class="suggested-question-btn" style="background: #2d2e33; border: 1px solid #3d3e43; color: #c7c8cc; padding: 6px 12px; border-radius: 6px; font-size: 13px; cursor: pointer; transition: all 0.2s;" data-question="Explain the current market trend">
-                Explain market trend
-              </button>
-              <button class="suggested-question-btn" style="background: #2d2e33; border: 1px solid #3d3e43; color: #c7c8cc; padding: 6px 12px; border-radius: 6px; font-size: 13px; cursor: pointer; transition: all 0.2s;" data-question="Who are the key figures?">
-                Who are key figures?
-              </button>
-              <button class="suggested-question-btn" style="background: #2d2e33; border: 1px solid #3d3e43; color: #c7c8cc; padding: 6px 12px; border-radius: 6px; font-size: 13px; cursor: pointer; transition: all 0.2s;" data-question="What are the risks or caveats?">
-                What are the risks?
-              </button>
-            </div>
-            <div style="display: flex; gap: 8px;">
-              <input 
-                type="text" 
-                id="chatbot-input" 
-                placeholder="Ask about the market data..." 
-                style="flex: 1; background: #1a1b1f; border: 1px solid #2d2e33; color: #ffffff; padding: 10px 12px; border-radius: 6px; font-size: 14px; outline: none;"
-              />
-              <button 
-                id="chatbot-send" 
-                style="background: #3b82f6; color: white; border: none; padding: 10px 16px; border-radius: 6px; font-size: 14px; cursor: pointer; font-weight: 600;"
-              >
-                Send
-              </button>
-            </div>
-          </div>
-        </div>
-      </div>
+      </details>
     </div>
   `;
+}
+
+function ensureStylesInjected() {
+  if (document.getElementById("pm-ai-analysis-styles")) {
+    return;
+  }
+
+  const style = document.createElement("style");
+  style.id = "pm-ai-analysis-styles";
+  style.textContent = `
+    .pm-ai-analysis {
+      --pm-ai-surface: #1d2b3a;
+      --pm-ai-surface-elevated: #243447;
+      --pm-ai-border: rgba(61, 82, 102, 0.45);
+      --pm-ai-border-soft: rgba(61, 82, 102, 0.25);
+      --pm-ai-text-primary: #f2f2f2;
+      --pm-ai-text-muted: rgba(242, 242, 242, 0.7);
+      --pm-ai-text-meta: rgba(242, 242, 242, 0.55);
+      --pm-ai-heading: rgba(242, 242, 242, 0.88);
+      --pm-ai-accent: #4f8cff;
+      --pm-ai-accent-soft: rgba(79, 140, 255, 0.18);
+      --pm-ai-positive: #20c997;
+      --pm-ai-positive-soft: rgba(32, 201, 151, 0.14);
+      --pm-ai-negative: #f87171;
+      --pm-ai-negative-soft: rgba(248, 113, 113, 0.18);
+      --pm-ai-neutral: #94a3b8;
+      --pm-ai-neutral-soft: rgba(148, 163, 184, 0.18);
+      --pm-ai-radius: 12px;
+      
+      background: var(--pm-ai-surface);
+      border: 1px solid var(--pm-ai-border);
+      border-radius: var(--pm-ai-radius);
+      margin: 24px 0;
+      padding: 0;
+      color: var(--pm-ai-text-primary);
+      font-family: "Open Sauce One", sans-serif;
+    }
+
+    .pm-ai-analysis-inner {
+      display: flex;
+      flex-direction: column;
+      gap: 0;
+    }
+
+    .pm-ai-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      padding: 20px 24px;
+      border-bottom: 1px solid var(--pm-ai-border-soft);
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+
+    .pm-ai-header-left {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    .pm-ai-header-label {
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--pm-ai-heading);
+    }
+
+    .pm-ai-header-right {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-end;
+      gap: 4px;
+      font-size: 12px;
+      color: var(--pm-ai-text-meta);
+    }
+
+    .pm-ai-header-meta {
+      font-size: 12px;
+      color: var(--pm-ai-text-meta);
+    }
+
+    .pm-ai-header-meta strong {
+      color: var(--pm-ai-accent);
+      text-transform: capitalize;
+      font-weight: 600;
+    }
+
+    .pm-ai-section {
+      border-radius: 0;
+      background: transparent;
+      border: none;
+      border-bottom: 1px solid var(--pm-ai-border-soft);
+      overflow: hidden;
+      transition: background 0.2s ease;
+      margin: 8px 0;
+    }
+
+    .pm-ai-section:last-child {
+      border-bottom: none;
+      margin-bottom: 0;
+    }
+
+    .pm-ai-section:first-of-type {
+      margin-top: 0;
+    }
+
+    .pm-ai-section summary {
+      cursor: pointer;
+      list-style: none;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      padding: 20px 24px;
+      font-weight: 600;
+      font-size: 15px;
+      color: var(--pm-ai-heading);
+      transition: background 0.15s ease;
+    }
+
+    .pm-ai-section summary:hover {
+      background: rgba(255, 255, 255, 0.02);
+    }
+
+    .pm-ai-section summary::-webkit-details-marker {
+      display: none;
+    }
+
+    .pm-ai-section[open] .pm-ai-section-body {
+      border-top: 1px solid var(--pm-ai-border-soft);
+    }
+
+    .pm-ai-section-body {
+      padding: 20px 24px 24px;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+      color: var(--pm-ai-text-muted);
+    }
+
+    .pm-ai-chevron {
+      width: 12px;
+      height: 12px;
+      border-right: 2px solid currentColor;
+      border-bottom: 2px solid currentColor;
+      transform: rotate(45deg);
+      transition: transform 0.2s ease;
+      opacity: 0.6;
+    }
+
+    .pm-ai-section[open] .pm-ai-chevron {
+      transform: rotate(-135deg);
+    }
+
+    .pm-ai-entity-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+      gap: 16px;
+    }
+
+    .pm-ai-entity-card {
+      background: var(--pm-ai-surface-elevated);
+      background: var(--pm-ai-surface-elevated);
+      border: 1px solid var(--pm-ai-border-soft);
+      border-radius: 10px;
+      padding: 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      transition: border-color 0.2s ease;
+    }
+
+    .pm-ai-entity-card:hover {
+      border-color: var(--pm-ai-border);
+    }
+
+    .pm-ai-entity-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 12px;
+    }
+
+    .pm-ai-entity-header h3 {
+      margin: 0;
+      font-size: 15px;
+      font-weight: 600;
+      color: var(--pm-ai-heading);
+    }
+
+    .pm-ai-tag {
+      font-size: 11px;
+      font-weight: 600;
+      padding: 4px 8px;
+      border-radius: 999px;
+      text-transform: capitalize;
+      background: var(--pm-ai-accent-soft);
+      color: var(--pm-ai-accent);
+      white-space: nowrap;
+    }
+
+    .pm-ai-tag-positive {
+      background: var(--pm-ai-positive-soft);
+      color: var(--pm-ai-positive);
+    }
+
+    .pm-ai-tag-negative {
+      background: var(--pm-ai-negative-soft);
+      color: var(--pm-ai-negative);
+    }
+
+    .pm-ai-tag-neutral {
+      background: var(--pm-ai-neutral-soft);
+      color: var(--pm-ai-neutral);
+    }
+
+    .pm-ai-tag-source {
+      background: var(--pm-ai-accent-soft);
+      color: var(--pm-ai-accent);
+    }
+
+    .pm-ai-entity-role {
+      margin: 0;
+      font-size: 13px;
+      color: var(--pm-ai-text-meta);
+    }
+
+    .pm-ai-entity-highlight {
+      margin: 0;
+      font-size: 13px;
+      color: var(--pm-ai-text-muted);
+    }
+
+    .pm-ai-entity-footer {
+      display: flex;
+      justify-content: space-between;
+      font-size: 12px;
+      color: var(--pm-ai-text-meta);
+      padding-top: 8px;
+      border-top: 1px solid var(--pm-ai-border-soft);
+    }
+
+    .pm-ai-entity-trend {
+      font-weight: 600;
+    }
+
+    .pm-ai-trend-up {
+      color: var(--pm-ai-positive);
+    }
+
+    .pm-ai-trend-down {
+      color: var(--pm-ai-negative);
+    }
+
+    .pm-ai-timeline {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+    }
+
+    .pm-ai-timeline-item {
+      border-left: 2px solid var(--pm-ai-accent-soft);
+      padding-left: 16px;
+      position: relative;
+    }
+
+    .pm-ai-timeline-item::before {
+      content: "";
+      position: absolute;
+      left: -7px;
+      top: 6px;
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      background: var(--pm-ai-accent);
+      box-shadow: 0 0 0 3px var(--pm-ai-accent-soft);
+    }
+
+    .pm-ai-timeline-meta {
+      display: flex;
+      gap: 12px;
+      align-items: center;
+      font-size: 12px;
+      color: var(--pm-ai-text-meta);
+      margin-bottom: 6px;
+    }
+
+    .pm-ai-timeline-item h4 {
+      margin: 0 0 6px;
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--pm-ai-heading);
+    }
+
+    .pm-ai-timeline-item p {
+      margin: 0;
+      font-size: 13px;
+      color: var(--pm-ai-text-muted);
+      line-height: 1.5;
+    }
+
+    .pm-ai-engagement {
+      font-size: 12px;
+      color: var(--pm-ai-text-meta);
+      margin-top: 6px !important;
+    }
+
+    .pm-ai-link {
+      display: inline-flex;
+      gap: 6px;
+      align-items: center;
+      font-size: 12px;
+      color: var(--pm-ai-accent);
+      text-decoration: none;
+      margin-top: 8px;
+    }
+
+    .pm-ai-link:hover {
+      text-decoration: underline;
+    }
+
+    .pm-ai-summary {
+      gap: 16px;
+    }
+
+    .pm-ai-summary-block {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .pm-ai-summary-block h3 {
+      margin: 0;
+      font-size: 13px;
+      color: var(--pm-ai-text-meta);
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      font-weight: 600;
+    }
+
+    .pm-ai-summary-block p,
+    .pm-ai-summary-block li {
+      margin: 0;
+      font-size: 14px;
+      color: var(--pm-ai-text-muted);
+      line-height: 1.6;
+    }
+
+    .pm-ai-summary-block ul {
+      padding-left: 18px;
+      margin: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .pm-ai-confidence-badge {
+      margin-top: 12px;
+      padding-top: 12px;
+      border-top: 1px solid var(--pm-ai-border-soft);
+      font-size: 13px;
+      color: var(--pm-ai-text-meta);
+      display: none; /* Hidden since confidence is in header now */
+    }
+
+    .pm-ai-confidence-badge strong {
+      color: var(--pm-ai-accent);
+      text-transform: capitalize;
+    }
+
+    .pm-ai-empty {
+      margin: 0;
+      font-size: 13px;
+      color: var(--pm-ai-text-meta);
+      font-style: italic;
+    }
+
+    /* Chatbot Styles */
+    .pm-ai-chatbot {
+      display: flex;
+      flex-direction: column;
+      background: var(--pm-ai-surface-elevated);
+      border-radius: 8px;
+      border: 1px solid var(--pm-ai-border-soft);
+      overflow: hidden;
+    }
+
+    .pm-ai-chatbot-messages {
+      max-height: 400px;
+      min-height: 200px;
+      overflow-y: auto;
+      padding: 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .pm-ai-message {
+      border-radius: 8px;
+      padding: 12px;
+      max-width: 85%;
+    }
+
+    .pm-ai-message-assistant {
+      background: rgba(255, 255, 255, 0.03);
+      align-self: flex-start;
+    }
+
+    .pm-ai-message-user {
+      background: var(--pm-ai-accent);
+      color: #ffffff;
+      align-self: flex-end;
+      margin-left: auto;
+    }
+
+    .pm-ai-message p {
+      margin: 0;
+      font-size: 14px;
+      line-height: 1.5;
+      white-space: pre-wrap;
+    }
+
+    .pm-ai-chatbot-input-area {
+      padding: 16px;
+      border-top: 1px solid var(--pm-ai-border-soft);
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .pm-ai-suggested-questions {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .pm-ai-suggested-btn {
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid var(--pm-ai-border-soft);
+      color: var(--pm-ai-text-muted);
+      padding: 6px 12px;
+      border-radius: 6px;
+      font-size: 13px;
+      cursor: pointer;
+      transition: all 0.2s;
+      font-family: inherit;
+    }
+
+    .pm-ai-suggested-btn:hover {
+      background: rgba(255, 255, 255, 0.08);
+      border-color: var(--pm-ai-border);
+    }
+
+    .pm-ai-chatbot-controls {
+      display: flex;
+      gap: 8px;
+    }
+
+    .pm-ai-chatbot-input {
+      flex: 1;
+      background: rgba(255, 255, 255, 0.03);
+      border: 1px solid var(--pm-ai-border-soft);
+      color: var(--pm-ai-text-primary);
+      padding: 10px 12px;
+      border-radius: 6px;
+      font-size: 14px;
+      outline: none;
+      font-family: inherit;
+      transition: border-color 0.2s ease;
+    }
+
+    .pm-ai-chatbot-input:focus {
+      border-color: var(--pm-ai-accent);
+    }
+
+    .pm-ai-chatbot-send {
+      background: var(--pm-ai-accent);
+      color: white;
+      border: none;
+      padding: 10px 16px;
+      border-radius: 6px;
+      font-size: 14px;
+      cursor: pointer;
+      font-weight: 600;
+      font-family: inherit;
+      transition: opacity 0.2s ease;
+    }
+
+    .pm-ai-chatbot-send:hover {
+      opacity: 0.9;
+    }
+
+    .pm-ai-chatbot-send:disabled {
+      opacity: 0.5;
+      cursor: not-allowed;
+    }
+
+    @keyframes bounce {
+      0%, 80%, 100% { transform: scale(0); }
+      40% { transform: scale(1); }
+    }
+
+    .pm-ai-loading-dot {
+      width: 8px;
+      height: 8px;
+      background: var(--pm-ai-text-meta);
+      border-radius: 50%;
+      animation: bounce 1.4s infinite ease-in-out;
+    }
+
+    .pm-ai-loading-dot:nth-child(2) {
+      animation-delay: 0.16s;
+    }
+
+    .pm-ai-loading-dot:nth-child(3) {
+      animation-delay: 0.32s;
+    }
+
+    @media (max-width: 768px) {
+      .pm-ai-analysis {
+        margin: 20px 0;
+      }
+
+      .pm-ai-header {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+
+      .pm-ai-header-right {
+        align-items: flex-start;
+      }
+
+      .pm-ai-section summary,
+      .pm-ai-section-body {
+        padding: 16px 20px;
+      }
+
+      .pm-ai-entity-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+  `;
+
+  document.head.appendChild(style);
+}
+
+function tryPlaceContainer(container) {
+  // Find Market Context section
+  const marketContextSection = findMarketContextSection();
+  const rulesSection = findRulesSection();
+
+  if (marketContextSection && rulesSection) {
+    const parent = marketContextSection.parentElement;
+    
+    if (parent && parent.contains(rulesSection)) {
+      parent.insertBefore(container, rulesSection);
+      console.log("[ContentScript] Placed between Market Context and Rules");
+      return true;
+    }
+  }
+
+  // Fallback to placing before Rules if Market Context not found
+  if (rulesSection && rulesSection.parentElement) {
+    rulesSection.parentElement.insertBefore(container, rulesSection);
+    console.log("[ContentScript] Placed before Rules");
+    return true;
+  }
+
+  // Final fallback
+  const mainContent = document.querySelector("main");
+  if (mainContent && mainContent.parentNode) {
+    mainContent.parentNode.insertBefore(container, mainContent.nextSibling);
+    console.log("[ContentScript] Placed after main");
+    return true;
+  }
+
+  return false;
+}
+
+function findMarketContextSection() {
+  const headings = Array.from(document.querySelectorAll("h1, h2, h3, h4"));
+  const contextHeading = headings.find((el) => 
+    el.textContent?.trim().toLowerCase() === "market context"
+  );
+
+  if (!contextHeading) {
+    return null;
+  }
+
+  return contextHeading.closest('section, article, div') || contextHeading.parentElement;
+}
+
+function findRulesSection() {
+  const headings = Array.from(document.querySelectorAll("h1, h2, h3, h4"));
+  const rulesHeading = headings.find((el) => 
+    el.textContent?.trim().toLowerCase() === "rules"
+  );
+
+  if (!rulesHeading) {
+    return null;
+  }
+
+  return rulesHeading.closest('section, article, div') || rulesHeading.parentElement;
 }
 
 // Initialize chatbot functionality
@@ -308,7 +894,7 @@ function initializeChatbot(data) {
   const sendButton = document.getElementById("chatbot-send");
   const inputField = document.getElementById("chatbot-input");
   const messagesContainer = document.getElementById("chatbot-messages");
-  const suggestedQuestions = document.querySelectorAll(".suggested-question-btn");
+  const suggestedQuestions = document.querySelectorAll(".pm-ai-suggested-btn");
 
   console.log("[Chatbot] Found elements:", {
     sendButton: !!sendButton,
@@ -322,19 +908,8 @@ function initializeChatbot(data) {
     return;
   }
 
-  // Store data for context
-  window.polymarketAnalysisData = data;
-
   // Handle suggested questions
   suggestedQuestions.forEach(btn => {
-    btn.addEventListener("mouseover", () => {
-      btn.style.background = "#3d3e43";
-      btn.style.borderColor = "#4d4e53";
-    });
-    btn.addEventListener("mouseout", () => {
-      btn.style.background = "#2d2e33";
-      btn.style.borderColor = "#3d3e43";
-    });
     btn.addEventListener("click", () => {
       const question = btn.getAttribute("data-question");
       inputField.value = question;
@@ -366,6 +941,9 @@ function initializeChatbot(data) {
     if (suggestedQuestionsContainer) {
       suggestedQuestionsContainer.style.display = "none";
     }
+
+    // Disable send button
+    sendButton.disabled = true;
 
     // Show loading indicator
     const loadingId = addLoadingMessage();
@@ -412,23 +990,16 @@ function initializeChatbot(data) {
       console.error("[Chatbot] Error:", error);
       removeLoadingMessage(loadingId);
       addMessageToChat("Sorry, I encountered an error processing your question. Please try again.", "assistant");
+    } finally {
+      sendButton.disabled = false;
     }
   }
 
   function addMessageToChat(content, role) {
     const messageDiv = document.createElement("div");
-    messageDiv.style.cssText = `
-      background: ${role === "user" ? "#3b82f6" : "#1a1b1f"};
-      color: ${role === "user" ? "#ffffff" : "#c7c8cc"};
-      border-radius: 8px;
-      padding: 12px;
-      max-width: 85%;
-      align-self: ${role === "user" ? "flex-end" : "flex-start"};
-      margin-left: ${role === "user" ? "auto" : "0"};
-    `;
+    messageDiv.className = `pm-ai-message pm-ai-message-${role}`;
     
     const textElement = document.createElement("p");
-    textElement.style.cssText = "margin: 0; font-size: 14px; line-height: 1.5; white-space: pre-wrap;";
     textElement.textContent = content;
     
     messageDiv.appendChild(textElement);
@@ -442,19 +1013,13 @@ function initializeChatbot(data) {
     const loadingId = "loading-" + Date.now();
     const messageDiv = document.createElement("div");
     messageDiv.id = loadingId;
-    messageDiv.style.cssText = `
-      background: #1a1b1f;
-      border-radius: 8px;
-      padding: 12px;
-      max-width: 85%;
-      align-self: flex-start;
-    `;
+    messageDiv.className = "pm-ai-message pm-ai-message-assistant";
     
     messageDiv.innerHTML = `
       <div style="display: flex; gap: 4px; align-items: center;">
-        <span style="width: 8px; height: 8px; background: #6b7280; border-radius: 50%; animation: bounce 1.4s infinite ease-in-out;"></span>
-        <span style="width: 8px; height: 8px; background: #6b7280; border-radius: 50%; animation: bounce 1.4s infinite ease-in-out; animation-delay: 0.16s;"></span>
-        <span style="width: 8px; height: 8px; background: #6b7280; border-radius: 50%; animation: bounce 1.4s infinite ease-in-out; animation-delay: 0.32s;"></span>
+        <span class="pm-ai-loading-dot"></span>
+        <span class="pm-ai-loading-dot"></span>
+        <span class="pm-ai-loading-dot"></span>
       </div>
     `;
     
@@ -470,19 +1035,6 @@ function initializeChatbot(data) {
       loadingElement.remove();
     }
   }
-
-  // Add bounce animation
-  if (!document.getElementById("chatbot-animations")) {
-    const style = document.createElement("style");
-    style.id = "chatbot-animations";
-    style.textContent = `
-      @keyframes bounce {
-        0%, 80%, 100% { transform: scale(0); }
-        40% { transform: scale(1); }
-      }
-    `;
-    document.head.appendChild(style);
-  }
 }
 
 // Add Summarize button for analysis
@@ -492,7 +1044,7 @@ function addTestButton() {
   button.textContent = "Summarize";
   button.style.cssText = `
     z-index: 10000;
-    background: #3b82f6;
+    background: #2c9cdb;
     color: white;
     border: none;
     padding: 12px 20px;
@@ -501,8 +1053,9 @@ function addTestButton() {
     font-weight: 600;
     cursor: pointer;
     box-shadow: 0 4px 12px rgba(59, 130, 246, 0.3);
-    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
-    margin-top: 2rem;
+    font-family: "Open Sauce One", sans-serif;
+    margin-top: 16px;
+    width: 100%;
   `;
 
   button.addEventListener("mouseover", () => {
@@ -510,7 +1063,7 @@ function addTestButton() {
   });
 
   button.addEventListener("mouseout", () => {
-    button.style.background = "#3b82f6";
+    button.style.background = "#2c9cdb";
   });
 
   button.addEventListener("click", async () => {
@@ -519,14 +1072,11 @@ function addTestButton() {
     button.disabled = true;
 
     try {
-      // Get current page URL
       const marketUrl = window.location.href;
       console.log("[Summarize Button] Market URL:", marketUrl);
 
-      // Update button to show progress
       button.textContent = "Fetching data sources...";
 
-      // Call Flask /api/analyze endpoint to generate fresh analysis
       const analyzeResponse = await fetch("http://localhost:5001/api/analyze", {
         method: "POST",
         headers: {
@@ -542,10 +1092,8 @@ function addTestButton() {
       const analyzeResult = await analyzeResponse.json();
       console.log("[Summarize Button] Analysis complete:", analyzeResult);
 
-      // Update button to show we're processing
       button.textContent = "Processing insights...";
 
-      // Fetch the generated data
       const dataResponse = await fetch("http://localhost:5001/api/data");
       const data = await dataResponse.json();
       console.log("[Summarize Button] Data received:", data);
@@ -560,19 +1108,21 @@ function addTestButton() {
     } catch (error) {
       console.error("[Summarize Button] Error:", error);
       button.textContent = `✗ Error: ${error.message}`;
-      button.style.background = "#ef4444";
+      button.style.background = "#2c9cdb";
 
       setTimeout(() => {
         button.textContent = "Summarize";
-        button.style.background = "#3b82f6";
+        button.style.background = "#2c9cdb";
         button.disabled = false;
       }, 4000);
     }
   });
 
-  // document.body.appendChild(button);
-  document.querySelector("#trade-widget > div").insertBefore(button, document.querySelector("#trade-widget > div").childNodes[document.querySelector("#trade-widget > div").childNodes.length - 2]);
-  console.log("[ContentScript] Test button added to ", document.querySelector("#trade-widget > div"));
+  const tradeWidget = document.querySelector("#trade-widget > div");
+  if (tradeWidget) {
+    tradeWidget.insertBefore(button, tradeWidget.childNodes[tradeWidget.childNodes.length - 2]);
+    console.log("[ContentScript] Test button added to trade widget");
+  }
 }
 
 // Add test button when page loads

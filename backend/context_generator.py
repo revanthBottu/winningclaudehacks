@@ -21,46 +21,7 @@ if sys.platform == 'win32':
 # Add backend to path
 sys.path.insert(0, os.path.dirname(__file__))
 
-from market_prompts import (
-    get_twitter_prompt,
-    get_articles_prompt,
-    get_stocks_prompt,
-    get_reddit_prompt,
-)
-from twitter_service import TwitterService
-from web_search_service import search_articles
-from article_extractor import ArticleExtractor
-from stock_data_service import StockDataService
-from reddit_service import RedditService
-
-load_dotenv()
-
-
-def _strip_json_block(text: str) -> str:
-    """Remove Markdown fences that occasionally wrap Claude JSON."""
-    stripped = text.strip()
-    if stripped.startswith("```json"):
-        stripped = stripped[7:]
-    if stripped.startswith("```"):
-        stripped = stripped[3:]
-    if stripped.endswith("```"):
-        stripped = stripped[:-3]
-    return stripped.strip()
-
-
-def _message_to_text(message: Any) -> str:
-    """Concatenate text content blocks from an Anthropic response."""
-    parts: List[str] = []
-    for block in getattr(message, "content", []):
-        text = getattr(block, "text", None)
-        if text is None and isinstance(block, dict):
-            text = block.get("text")
-        if text:
-            parts.append(text)
-    return "".join(parts)
-
-
-class ContextGenerator:
+from market_prompts import (op
     """
     Generate comprehensive market analysis context from multiple sources
     """

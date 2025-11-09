@@ -10,8 +10,10 @@ for live reloading in the UI.
 import json
 import os
 import re
+import shutil
 import sys
 from datetime import datetime, timedelta
+from pathlib import Path
 from textwrap import dedent
 from typing import Any, Dict, Iterable, List
 
@@ -20,6 +22,18 @@ from dateutil import parser as date_parser
 
 # Ensure UTF-8 output for console logs
 sys.stdout.reconfigure(encoding="utf-8")
+
+# ---------------------------------------------------------------------------
+# Clear all __pycache__ directories before starting
+# ---------------------------------------------------------------------------
+print("Clearing __pycache__ directories...")
+backend_dir = Path(__file__).parent
+for pycache_dir in backend_dir.rglob("__pycache__"):
+    try:
+        shutil.rmtree(pycache_dir)
+        print(f"  Removed {pycache_dir}")
+    except Exception as e:
+        print(f"  Warning: Could not remove {pycache_dir}: {e}")
 
 # Make backend modules importable
 sys.path.insert(0, os.path.dirname(__file__))
@@ -438,38 +452,50 @@ print(f"Kept {total_relevant_tweets} relevant tweets across {len(filtered_twitte
 print("\n[2/5] ARTICLES PIPELINE")
 print("-" * 80)
 
-print("Searching DuckDuckGo for recent coverage...")
-raw_articles = search_articles(MARKET_TITLE, max_results=12, headless=True)
-print(f"Found {len(raw_articles)} raw articles")
-
-relevant_articles = filter_articles_with_ai(client, MARKET_TITLE, focus_terms, raw_articles)
-print(f"AI kept {len(relevant_articles)} highly relevant articles")
-
-extracted_articles: List[Dict[str, Any]] = []
-if relevant_articles:
-    print("Extracting article content for kept URLs...")
-    with ArticleExtractor(headless=True) as extractor:
-        for article in relevant_articles:
-            title = article.get("title", "Untitled")
-            url = article.get("url", "")
-            print(f"  {title[:60]}...", end=" ")
-            try:
-                result = extractor.extract_article(url, title)
-                if result.get("success"):
-                    extracted_articles.append(
-                        {
-                            "article": article,
-                            "word_count": result.get("word_count", 0),
-                            "success": True,
-                        }
-                    )
-                    print(f"{result.get('word_count', 0)} words")
-                else:
-                    print("FAILED")
-            except Exception as error:  # noqa: BLE001
-                print(f"ERROR: {str(error)[:40]}")
+# Allow skipping articles if rate-limited or timing out
+if os.getenv("SKIP_ARTICLES", "").lower() in ("true", "1", "yes"):
+    print("⚠ SKIP_ARTICLES=true - skipping article extraction to avoid rate limits")
+    extracted_articles: List[Dict[str, Any]] = []
 else:
-    print("No relevant articles to extract after filtering")
+    print("Searching DuckDuckGo for recent coverage...")
+    try:
+        raw_articles = search_articles(MARKET_TITLE, max_results=8, headless=True)  # Reduced from 12 to 8
+        print(f"Found {len(raw_articles)} raw articles")
+    except Exception as e:
+        print(f"⚠ Search failed (likely rate-limited): {str(e)[:100]}")
+        raw_articles = []
+
+    relevant_articles = filter_articles_with_ai(client, MARKET_TITLE, focus_terms, raw_articles) if raw_articles else []
+    print(f"AI kept {len(relevant_articles)} highly relevant articles")
+
+    extracted_articles: List[Dict[str, Any]] = []
+    if relevant_articles:
+        print("Extracting article content for kept URLs...")
+        with ArticleExtractor(headless=True) as extractor:
+            for article in relevant_articles:
+                title = article.get("title", "Untitled")
+                url = article.get("url", "")
+                print(f"  {title[:60]}...", end=" ")
+                try:
+                    result = extractor.extract_article(url, title)
+                    if result.get("success"):
+                        extracted_articles.append(
+                            {
+                                "article": article,
+                                "word_count": result.get("word_count", 0),
+                                "success": True,
+                            }
+                        )
+                        print(f"{result.get('word_count', 0)} words")
+                    else:
+                        print("FAILED")
+                    # Add delay between extractions to avoid rate limiting
+                    import time
+                    time.sleep(2)  # 2 second delay between articles
+                except Exception as error:  # noqa: BLE001
+                    print(f"ERROR: {str(error)[:40]}")
+    else:
+        print("No relevant articles to extract after filtering")
 
 for article in extracted_articles:
     if "article" in article and "snippet" not in article["article"]:
@@ -486,48 +512,30 @@ print("-" * 80)
 prompt_reddit = os.getenv("PROMPT_REDDIT", "").replace("{MARKET_TITLE}", MARKET_TITLE)
 reddit_threads: List[Dict[str, Any]] = []
 if prompt_reddit:
-    print("Asking Claude for active Reddit discussions...")
+    print("Asking Claude for Reddit search suggestions...")
     reddit_response = call_claude_json(client, prompt_reddit, max_tokens=2048)
-    candidate_threads = reddit_response.get("threads", []) if isinstance(reddit_response, dict) else []
-    print(f"Claude suggested {len(candidate_threads)} threads")
-
-    reddit_service = RedditService()
-    for thread_info in candidate_threads[:MAX_REDDIT_THREADS]:
-        url = thread_info.get("url")
-        if not url:
-            continue
-        thread = reddit_service.fetch_thread(url)
-        if not thread:
-            print("  Skipping thread (failed to fetch metadata)")
-            continue
-
-        description = thread.selftext.strip()
-        if not description and isinstance(thread_info.get("title"), str):
-            description = thread_info["title"].strip()
-        reddit_threads.append(
-            {
-                "title": thread.title or thread_info.get("title", ""),
-                "subreddit": thread.subreddit or thread_info.get("subreddit", ""),
-                "url": thread.permalink,
-                "upvotes": thread.upvotes or int(thread_info.get("upvotes", 0) or 0),
-                "comments": thread.comments or int(thread_info.get("comments", 0) or 0),
-                "author": thread.author,
-                "created_at": thread.created_at_iso,
-                "selftext": description,
-                "top_comment": thread.top_comment,
-            }
-        )
-        print(
-            f"  r/{reddit_threads[-1]['subreddit'] or 'unknown'}: "
-            f"{reddit_threads[-1]['upvotes']} upvotes / {reddit_threads[-1]['comments']} comments"
-        )
+    search_queries = reddit_response.get("search_queries", []) if isinstance(reddit_response, dict) else []
+    print(f"Claude suggested {len(search_queries)} search queries:")
+    
+    for query_info in search_queries:
+        query = query_info.get("query", "")
+        subreddits = query_info.get("suggested_subreddits", [])
+        rationale = query_info.get("rationale", "")
+        print(f"  • '{query}' in r/{'/r/'.join(subreddits)}")
+        print(f"    Rationale: {rationale}")
+    
+    # Store search queries in a format the frontend can display
+    reddit_threads.append({
+        "type": "search_suggestions",
+        "queries": search_queries
+    })
 else:
     print("PROMPT_REDDIT missing from environment; skipping Reddit pipeline.")
 
 if reddit_threads:
-    print(f"Collected {len(reddit_threads)} Reddit threads after validation")
+    print(f"Generated {len(reddit_threads)} Reddit search suggestions")
 else:
-    print("No Reddit threads collected")
+    print("No Reddit search suggestions generated")
 
 # ---------------------------------------------------------------------------
 # STEP 4: Stocks pipeline
@@ -673,6 +681,10 @@ for username, data in filtered_twitter_results.items():
     )
 
 for thread in reddit_threads:
+    # Skip search suggestions - they don't have thread metadata for entities
+    if thread.get("type") == "search_suggestions":
+        continue
+    
     entity_id = f"entity-{entity_counter}"
     entity_counter += 1
     entity_map[f"reddit::{thread['url']}"] = entity_id
@@ -747,6 +759,27 @@ for username, data in filtered_twitter_results.items():
         )
 
 for thread in reddit_threads:
+    # Handle search suggestions differently - add them as timeline entries
+    if thread.get("type") == "search_suggestions":
+        for idx, query_info in enumerate(thread.get("queries", []), 1):
+            query = query_info.get("query", "")
+            subreddits = query_info.get("suggested_subreddits", [])
+            rationale = query_info.get("rationale", "")
+            frontend_data["timeline"].append(
+                {
+                    "id": f"timeline-{len(frontend_data['timeline']) + 1}",
+                    "timestamp": analysis_timestamp.isoformat(),
+                    "type": "reddit_search",
+                    "source": f"Reddit Search Suggestion #{idx}",
+                    "title": f"Search: \"{query}\"",
+                    "content": f"{rationale} Suggested subreddits: {', '.join(subreddits)}",
+                    "entityIds": [],
+                    "engagement": None,
+                    "url": f"https://www.reddit.com/search?q={query.replace(' ', '+')}",
+                }
+            )
+        continue
+    
     entity_id = entity_map.get(f"reddit::{thread['url']}")
     timestamp = thread.get("created_at") or analysis_timestamp.isoformat()
     content = thread.get("selftext") or thread.get("top_comment", {}).get("body") or thread.get("title", "")
@@ -799,7 +832,7 @@ statistics = {
         "Tweets limited to posts the AI judged to be explicitly about the market topic.",
         "Article extraction depends on DuckDuckGo index freshness.",
         "Stock connections rely on qualitative impact reasoning from Claude.",
-        "Reddit coverage trimmed to a couple of the highest-signal recent threads.",
+        "Reddit search suggestions provided - actual thread discovery requires manual search.",
     ],
 }
 
@@ -835,7 +868,7 @@ summary_payload = {
         for tweet in data.get("tweets", [])[:2]
     ],
     "reddit_threads": [
-        {
+        thread if thread.get("type") == "search_suggestions" else {
             "title": thread.get("title"),
             "subreddit": thread.get("subreddit"),
             "url": thread.get("url"),

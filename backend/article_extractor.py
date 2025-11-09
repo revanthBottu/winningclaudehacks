@@ -47,7 +47,7 @@ class ArticleExtractor:
         
         try:
             self.driver = webdriver.Chrome(options=chrome_options)
-            self.driver.set_page_load_timeout(30)
+            self.driver.set_page_load_timeout(60)  # Increased from 30 to 60 seconds
         except Exception as e:
             raise RuntimeError(f"Failed to initialize Chrome driver: {str(e)}")
     

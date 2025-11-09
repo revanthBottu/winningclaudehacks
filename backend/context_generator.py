@@ -12,6 +12,10 @@ from typing import Dict, List, Any
 from dotenv import load_dotenv
 import anthropic
 
+# Fix Windows encoding issues
+if sys.platform == 'win32':
+    sys.stdout.reconfigure(encoding='utf-8')
+
 # Add backend to path
 sys.path.insert(0, os.path.dirname(__file__))
 
@@ -236,7 +240,7 @@ class ContextGenerator:
         
         message = client.messages.create(
             model="claude-3-5-haiku-20241022",  # Use Haiku
-            max_tokens=16000,
+            max_tokens=8192,
             messages=[{"role": "user", "content": summary_prompt}]
         )
         
@@ -260,6 +264,14 @@ class ContextGenerator:
         twitter_data = context.get('twitter_data', {})
         articles_data = context.get('articles_data', {})
         stocks_data = context.get('stocks_data', {})
+        
+        # Trim article content to first 500 words to avoid token limits
+        if articles_data and 'articles' in articles_data:
+            for article in articles_data['articles']:
+                if 'content' in article and isinstance(article['content'], str):
+                    words = article['content'].split()
+                    if len(words) > 500:
+                        article['content'] = ' '.join(words[:500]) + '...'
         
         prompt = f"""You are an expert market analyst. Given comprehensive context about a prediction market, generate a structured analysis for a frontend dashboard.
 

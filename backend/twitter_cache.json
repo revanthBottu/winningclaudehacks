@@ -1,8 +1,386 @@
 {
   "elonmusk_tweets": {
-    "timestamp": "2025-11-08T14:44:24.332320",
+    "timestamp": "2025-11-08T18:06:44.037486",
     "username": "elonmusk",
     "tweets": [
+      {
+        "tweet_id": "1987309024250110236",
+        "bookmarks": 0,
+        "created_at": "Sat Nov 08 23:59:28 +0000 2025",
+        "favorites": 0,
+        "text": "RT @kelenthir: @beffjezos Upgrade is a euphemism https://t.co/uWpejhUSmV",
+        "lang": "en",
+        "source": "<a href=\"http://twitter.com/download/iphone\" rel=\"nofollow\">Twitter for iPhone</a>",
+        "views": "1",
+        "quotes": 0,
+        "entities": {
+          "hashtags": [],
+          "symbols": [],
+          "timestamps": [],
+          "urls": [],
+          "user_mentions": [
+            {
+              "id_str": "1355486719",
+              "name": "notsure",
+              "screen_name": "kelenthir"
+            },
+            {
+              "id_str": "1556550048862928898",
+              "name": "Beff – e/acc",
+              "screen_name": "beffjezos"
+            }
+          ]
+        },
+        "replies": 0,
+        "retweets": 207,
+        "conversation_id": "1987309024250110236",
+        "media": {
+          "video": [
+            {
+              "media_url_https": "https://pbs.twimg.com/amplify_video_thumb/1987300518037770240/img/kEmbUw5jN-n-j9hw.jpg",
+              "variants": [
+                {
+                  "content_type": "application/x-mpegURL",
+                  "url": "https://video.twimg.com/amplify_video/1987300518037770240/pl/cuTcxId5v0BgM9Cz.m3u8?tag=23"
+                },
+                {
+                  "bitrate": 5184000,
+                  "content_type": "video/mp4",
+                  "url": "https://video.twimg.com/amplify_video/1987300518037770240/vid/avc1/576x856/e2TRs9MpXha6QlD-.mp4?tag=23"
+                }
+              ],
+              "aspect_ratio": [
+                29,
+                43
+              ],
+              "duration": 6041,
+              "original_info": {
+                "height": 1376,
+                "width": 928,
+                "focus_rects": []
+              },
+              "id": "1987300518037770240"
+            }
+          ]
+        },
+        "author": {
+          "rest_id": "44196397",
+          "name": "Elon Musk",
+          "screen_name": "elonmusk",
+          "avatar": "https://pbs.twimg.com/profile_images/1983681414370619392/oTT3nm5Z_normal.jpg",
+          "blue_verified": true
+        },
+        "retweeted": {
+          "id": "1987300570885918938"
+        },
+        "retweeted_tweet": {
+          "tweet_id": "1987300570885918938",
+          "bookmarks": 53,
+          "created_at": "Sat Nov 08 23:25:53 +0000 2025",
+          "favorites": 1208,
+          "text": "@beffjezos Upgrade is a euphemism https://t.co/uWpejhUSmV",
+          "lang": "en",
+          "views": "353821",
+          "quotes": 11,
+          "entities": {
+            "hashtags": [],
+            "media": [
+              {
+                "display_url": "pic.x.com/uWpejhUSmV",
+                "expanded_url": "https://x.com/kelenthir/status/1987300570885918938/video/1",
+                "id_str": "1987300518037770240",
+                "indices": [
+                  34,
+                  57
+                ],
+                "media_key": "13_1987300518037770240",
+                "media_url_https": "https://pbs.twimg.com/amplify_video_thumb/1987300518037770240/img/kEmbUw5jN-n-j9hw.jpg",
+                "type": "video",
+                "url": "https://t.co/uWpejhUSmV",
+                "additional_media_info": {
+                  "monetizable": false
+                },
+                "ext_media_availability": {
+                  "status": "Available"
+                },
+                "sizes": {
+                  "large": {
+                    "h": 1376,
+                    "w": 928,
+                    "resize": "fit"
+                  },
+                  "medium": {
+                    "h": 1200,
+                    "w": 809,
+                    "resize": "fit"
+                  },
+                  "small": {
+                    "h": 680,
+                    "w": 459,
+                    "resize": "fit"
+                  },
+                  "thumb": {
+                    "h": 150,
+                    "w": 150,
+                    "resize": "crop"
+                  }
+                },
+                "original_info": {
+                  "height": 1376,
+                  "width": 928,
+                  "focus_rects": []
+                },
+                "video_info": {
+                  "aspect_ratio": [
+                    29,
+                    43
+                  ],
+                  "duration_millis": 6041,
+                  "variants": [
+                    {
+                      "content_type": "application/x-mpegURL",
+                      "url": "https://video.twimg.com/amplify_video/1987300518037770240/pl/cuTcxId5v0BgM9Cz.m3u8?tag=23"
+                    },
+                    {
+                      "bitrate": 5184000,
+                      "content_type": "video/mp4",
+                      "url": "https://video.twimg.com/amplify_video/1987300518037770240/vid/avc1/576x856/e2TRs9MpXha6QlD-.mp4?tag=23"
+                    }
+                  ]
+                },
+                "media_results": {
+                  "result": {
+                    "media_key": "13_1987300518037770240"
+                  }
+                },
+                "grok_post_id": "1ea0edfa-4283-4ad1-abd6-7351ea2349bc"
+              }
+            ],
+            "symbols": [],
+            "timestamps": [],
+            "urls": [],
+            "user_mentions": [
+              {
+                "id_str": "1556550048862928898",
+                "name": "Beff – e/acc",
+                "screen_name": "beffjezos",
+                "indices": [
+                  0,
+                  10
+                ]
+              }
+            ]
+          },
+          "replies": 202,
+          "retweets": 207,
+          "conversation_id": "1987292952046285127",
+          "author": {
+            "rest_id": "1355486719",
+            "name": "notsure",
+            "screen_name": "kelenthir",
+            "avatar": "https://pbs.twimg.com/profile_images/1955646563075678208/jr54_YjY_normal.jpg",
+            "blue_verified": true
+          },
+          "media": {
+            "video": [
+              {
+                "media_url_https": "https://pbs.twimg.com/amplify_video_thumb/1987300518037770240/img/kEmbUw5jN-n-j9hw.jpg",
+                "variants": [
+                  {
+                    "content_type": "application/x-mpegURL",
+                    "url": "https://video.twimg.com/amplify_video/1987300518037770240/pl/cuTcxId5v0BgM9Cz.m3u8?tag=23"
+                  },
+                  {
+                    "bitrate": 5184000,
+                    "content_type": "video/mp4",
+                    "url": "https://video.twimg.com/amplify_video/1987300518037770240/vid/avc1/576x856/e2TRs9MpXha6QlD-.mp4?tag=23"
+                  }
+                ],
+                "aspect_ratio": [
+                  29,
+                  43
+                ],
+                "duration": 6041,
+                "original_info": {
+                  "height": 1376,
+                  "width": 928,
+                  "focus_rects": []
+                },
+                "id": "1987300518037770240"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "tweet_id": "1987308784927334618",
+        "bookmarks": 0,
+        "created_at": "Sat Nov 08 23:58:31 +0000 2025",
+        "favorites": 0,
+        "text": "RT @doganuraldesign: Show me your cool Grok Imagine shots!\n\nTry the new text-to-image model, it's upgraded\n\nPure Grok image + video ↓ https…",
+        "lang": "en",
+        "source": "<a href=\"http://twitter.com/download/iphone\" rel=\"nofollow\">Twitter for iPhone</a>",
+        "views": null,
+        "quotes": 0,
+        "entities": {
+          "hashtags": [],
+          "symbols": [],
+          "timestamps": [],
+          "urls": [],
+          "user_mentions": [
+            {
+              "id_str": "1553043003496960000",
+              "name": "Dogan Ural",
+              "screen_name": "doganuraldesign"
+            }
+          ]
+        },
+        "replies": 0,
+        "retweets": 198,
+        "conversation_id": "1987308784927334618",
+        "media": [],
+        "author": {
+          "rest_id": "44196397",
+          "name": "Elon Musk",
+          "screen_name": "elonmusk",
+          "avatar": "https://pbs.twimg.com/profile_images/1983681414370619392/oTT3nm5Z_normal.jpg",
+          "blue_verified": true
+        },
+        "retweeted": {
+          "id": "1987227853679657378"
+        },
+        "retweeted_tweet": {
+          "tweet_id": "1987227853679657378",
+          "bookmarks": 80,
+          "created_at": "Sat Nov 08 18:36:55 +0000 2025",
+          "favorites": 1194,
+          "text": "Show me your cool Grok Imagine shots!\n\nTry the new text-to-image model, it's upgraded\n\nPure Grok image + video ↓ https://t.co/V0UIjBjDFI",
+          "lang": "en",
+          "views": "377130",
+          "quotes": 19,
+          "entities": {
+            "hashtags": [],
+            "media": [
+              {
+                "display_url": "pic.x.com/V0UIjBjDFI",
+                "expanded_url": "https://x.com/doganuraldesign/status/1987227853679657378/video/1",
+                "id_str": "1987227791247523840",
+                "indices": [
+                  113,
+                  136
+                ],
+                "media_key": "13_1987227791247523840",
+                "media_url_https": "https://pbs.twimg.com/amplify_video_thumb/1987227791247523840/img/fCeTMWS0MHFdh5c_.jpg",
+                "type": "video",
+                "url": "https://t.co/V0UIjBjDFI",
+                "additional_media_info": {
+                  "monetizable": false
+                },
+                "ext_media_availability": {
+                  "status": "Available"
+                },
+                "sizes": {
+                  "large": {
+                    "h": 1376,
+                    "w": 928,
+                    "resize": "fit"
+                  },
+                  "medium": {
+                    "h": 1200,
+                    "w": 809,
+                    "resize": "fit"
+                  },
+                  "small": {
+                    "h": 680,
+                    "w": 459,
+                    "resize": "fit"
+                  },
+                  "thumb": {
+                    "h": 150,
+                    "w": 150,
+                    "resize": "crop"
+                  }
+                },
+                "original_info": {
+                  "height": 1376,
+                  "width": 928,
+                  "focus_rects": []
+                },
+                "allow_download_status": {
+                  "allow_download": true
+                },
+                "video_info": {
+                  "aspect_ratio": [
+                    29,
+                    43
+                  ],
+                  "duration_millis": 6041,
+                  "variants": [
+                    {
+                      "content_type": "application/x-mpegURL",
+                      "url": "https://video.twimg.com/amplify_video/1987227791247523840/pl/FuT6YlyZK8RB80WT.m3u8?tag=23"
+                    },
+                    {
+                      "bitrate": 5184000,
+                      "content_type": "video/mp4",
+                      "url": "https://video.twimg.com/amplify_video/1987227791247523840/vid/avc1/576x856/am4SXWb4XpqcWTUs.mp4?tag=23"
+                    }
+                  ]
+                },
+                "media_results": {
+                  "result": {
+                    "media_key": "13_1987227791247523840"
+                  }
+                },
+                "grok_post_id": "6e819bbd-9f2c-4802-a138-8f85883019c5"
+              }
+            ],
+            "symbols": [],
+            "timestamps": [],
+            "urls": [],
+            "user_mentions": []
+          },
+          "replies": 330,
+          "retweets": 198,
+          "conversation_id": "1987227853679657378",
+          "author": {
+            "rest_id": "1553043003496960000",
+            "name": "Dogan Ural",
+            "screen_name": "doganuraldesign",
+            "avatar": "https://pbs.twimg.com/profile_images/1840794096291442688/JrhE7vnL_normal.jpg",
+            "blue_verified": true
+          },
+          "media": {
+            "video": [
+              {
+                "media_url_https": "https://pbs.twimg.com/amplify_video_thumb/1987227791247523840/img/fCeTMWS0MHFdh5c_.jpg",
+                "variants": [
+                  {
+                    "content_type": "application/x-mpegURL",
+                    "url": "https://video.twimg.com/amplify_video/1987227791247523840/pl/FuT6YlyZK8RB80WT.m3u8?tag=23"
+                  },
+                  {
+                    "bitrate": 5184000,
+                    "content_type": "video/mp4",
+                    "url": "https://video.twimg.com/amplify_video/1987227791247523840/vid/avc1/576x856/am4SXWb4XpqcWTUs.mp4?tag=23"
+                  }
+                ],
+                "aspect_ratio": [
+                  29,
+                  43
+                ],
+                "duration": 6041,
+                "original_info": {
+                  "height": 1376,
+                  "width": 928,
+                  "focus_rects": []
+                },
+                "id": "1987227791247523840"
+              }
+            ]
+          }
+        }
+      },
       {
         "tweet_id": "1987274359824916731",
         "bookmarks": 0,
@@ -11,7 +389,7 @@
         "text": "RT @veggie_eric: hold on tight https://t.co/8Worw9nfPz",
         "lang": "en",
         "source": "<a href=\"http://twitter.com/download/iphone\" rel=\"nofollow\">Twitter for iPhone</a>",
-        "views": null,
+        "views": "5",
         "quotes": 0,
         "entities": {
           "hashtags": [],
@@ -27,7 +405,7 @@
           ]
         },
         "replies": 0,
-        "retweets": 89,
+        "retweets": 673,
         "conversation_id": "1987274359824916731",
         "media": {
           "photo": [
@@ -53,13 +431,13 @@
         },
         "retweeted_tweet": {
           "tweet_id": "1987248915394273379",
-          "bookmarks": 46,
+          "bookmarks": 323,
           "created_at": "Sat Nov 08 20:00:37 +0000 2025",
-          "favorites": 794,
+          "favorites": 4745,
           "text": "hold on tight https://t.co/8Worw9nfPz",
           "lang": "en",
-          "views": "36745",
-          "quotes": 10,
+          "views": "738484",
+          "quotes": 47,
           "entities": {
             "hashtags": [],
             "media": [
@@ -165,8 +543,8 @@
             "urls": [],
             "user_mentions": []
           },
-          "replies": 121,
-          "retweets": 89,
+          "replies": 546,
+          "retweets": 673,
           "conversation_id": "1987248915394273379",
           "author": {
             "rest_id": "1219282049070063617",
@@ -191,14 +569,14 @@
       },
       {
         "tweet_id": "1987274254703030387",
-        "bookmarks": 20,
+        "bookmarks": 431,
         "created_at": "Sat Nov 08 21:41:18 +0000 2025",
-        "favorites": 495,
+        "favorites": 8320,
         "text": "Update your @Grok app for the latest capabilities \n\nhttps://t.co/u2y4RZSsOD",
         "lang": "en",
         "source": "<a href=\"http://twitter.com/download/iphone\" rel=\"nofollow\">Twitter for iPhone</a>",
-        "views": "78477",
-        "quotes": 5,
+        "views": "2367870",
+        "quotes": 86,
         "entities": {
           "hashtags": [],
           "symbols": [],
@@ -218,8 +596,8 @@
             }
           ]
         },
-        "replies": 258,
-        "retweets": 81,
+        "replies": 1702,
+        "retweets": 1276,
         "conversation_id": "1987274254703030387",
         "media": [],
         "author": {
@@ -231,15 +609,15 @@
         },
         "quoted": {
           "tweet_id": "1987165716772954487",
-          "bookmarks": 35,
+          "bookmarks": 123,
           "created_at": "Sat Nov 08 14:30:01 +0000 2025",
-          "favorites": 610,
+          "favorites": 1010,
           "text": "Another upgrade for Grok Imagine. It’s now at the point where it’s almost impossible to tell what’s real and what’s AI.\n\nUpdate your Grok app! https://t.co/ZIqtDZJkiN",
           "lang": "en",
-          "views": "114767",
-          "quotes": 21,
-          "replies": 262,
-          "retweets": 108,
+          "views": "2413799",
+          "quotes": 43,
+          "replies": 383,
+          "retweets": 169,
           "conversation_id": "1987165716772954487",
           "author": {
             "rest_id": "1389913567671975937",
@@ -287,7 +665,7 @@
         "text": "RT @JamesLucasIT: @elonmusk Aeneas fleeing Troy \n\nMade with Grok Imagine https://t.co/UpVDDwPKIa",
         "lang": "en",
         "source": "<a href=\"http://twitter.com/download/iphone\" rel=\"nofollow\">Twitter for iPhone</a>",
-        "views": null,
+        "views": "4",
         "quotes": 0,
         "entities": {
           "hashtags": [],
@@ -308,7 +686,7 @@
           ]
         },
         "replies": 0,
-        "retweets": 52,
+        "retweets": 354,
         "conversation_id": "1987273893380563133",
         "media": {
           "video": [
@@ -351,13 +729,13 @@
         },
         "retweeted_tweet": {
           "tweet_id": "1987235986502271094",
-          "bookmarks": 20,
+          "bookmarks": 103,
           "created_at": "Sat Nov 08 19:09:14 +0000 2025",
-          "favorites": 377,
+          "favorites": 2035,
           "text": "@elonmusk Aeneas fleeing Troy \n\nMade with Grok Imagine https://t.co/UpVDDwPKIa",
           "lang": "en",
-          "views": "51866",
-          "quotes": 5,
+          "views": "564505",
+          "quotes": 14,
           "entities": {
             "hashtags": [],
             "media": [
@@ -450,8 +828,8 @@
               }
             ]
           },
-          "replies": 65,
-          "retweets": 52,
+          "replies": 192,
+          "retweets": 354,
           "conversation_id": "1987233644449271896",
           "author": {
             "rest_id": "1027214104661028864",
@@ -493,14 +871,14 @@
       },
       {
         "tweet_id": "1987273588257529914",
-        "bookmarks": 30,
+        "bookmarks": 499,
         "created_at": "Sat Nov 08 21:38:39 +0000 2025",
-        "favorites": 810,
+        "favorites": 10663,
         "text": "Haha exactly 😂",
         "lang": "en",
         "source": "<a href=\"http://twitter.com/download/iphone\" rel=\"nofollow\">Twitter for iPhone</a>",
-        "views": "157435",
-        "quotes": 7,
+        "views": "4876617",
+        "quotes": 45,
         "entities": {
           "hashtags": [],
           "symbols": [],
@@ -508,8 +886,8 @@
           "urls": [],
           "user_mentions": []
         },
-        "replies": 313,
-        "retweets": 106,
+        "replies": 893,
+        "retweets": 1056,
         "conversation_id": "1987273588257529914",
         "media": [],
         "author": {
@@ -521,15 +899,15 @@
         },
         "quoted": {
           "tweet_id": "1987200430938456068",
-          "bookmarks": 92,
+          "bookmarks": 687,
           "created_at": "Sat Nov 08 16:47:57 +0000 2025",
-          "favorites": 801,
+          "favorites": 3659,
           "text": "Designing an inference chip for robots is actually very difficult.\n\nIn data centers each chip is bathed in jacuzzi and babysat by nannies. If they died it would be hot swapped by one of their clones.\n\nThe fault rate of GPUs in datacenter is actually quite high. Industrial average",
           "lang": "en",
-          "views": "190851",
-          "quotes": 8,
-          "replies": 50,
-          "retweets": 65,
+          "views": "5053968",
+          "quotes": 62,
+          "replies": 212,
+          "retweets": 264,
           "conversation_id": "1987200430938456068",
           "author": {
             "rest_id": "1577705091737432070",
@@ -543,14 +921,14 @@
       },
       {
         "tweet_id": "1987273367389708518",
-        "bookmarks": 51,
+        "bookmarks": 449,
         "created_at": "Sat Nov 08 21:37:47 +0000 2025",
-        "favorites": 1532,
+        "favorites": 10596,
         "text": "Grok 4 (Blazing) Fast with 2M window context",
         "lang": "en",
         "source": "<a href=\"http://twitter.com/download/iphone\" rel=\"nofollow\">Twitter for iPhone</a>",
-        "views": "253765",
-        "quotes": 15,
+        "views": "2334358",
+        "quotes": 82,
         "entities": {
           "hashtags": [],
           "symbols": [],
@@ -558,8 +936,8 @@
           "urls": [],
           "user_mentions": []
         },
-        "replies": 508,
-        "retweets": 220,
+        "replies": 1470,
+        "retweets": 1522,
         "conversation_id": "1987273367389708518",
         "media": [],
         "author": {
@@ -571,15 +949,15 @@
         },
         "quoted": {
           "tweet_id": "1987222897174380719",
-          "bookmarks": 10,
+          "bookmarks": 76,
           "created_at": "Sat Nov 08 18:17:14 +0000 2025",
-          "favorites": 142,
+          "favorites": 702,
           "text": "Boom!\n\nGrok 4 Fast now has a huge 2M token context window!\n\nWhy is this important? \n\nThis context window can allow substantially documents or code bases to be loaded  as a single prompt for interrogation and consideration.\n\nWith the added bonus of being insanely fast with almost https://t.co/555eSPbZVs",
           "lang": "en",
-          "views": "269669",
-          "quotes": 5,
-          "replies": 26,
-          "retweets": 16,
+          "views": "2375738",
+          "quotes": 28,
+          "replies": 89,
+          "retweets": 83,
           "conversation_id": "1987222897174380719",
           "author": {
             "rest_id": "101584084",
@@ -626,7 +1004,7 @@
           ]
         },
         "replies": 0,
-        "retweets": 457,
+        "retweets": 622,
         "conversation_id": "1987233730822594573",
         "media": [],
         "author": {
@@ -641,13 +1019,13 @@
         },
         "retweeted_tweet": {
           "tweet_id": "1987128602211864980",
-          "bookmarks": 138,
+          "bookmarks": 182,
           "created_at": "Sat Nov 08 12:02:32 +0000 2025",
-          "favorites": 2615,
+          "favorites": 3244,
           "text": "xAI quietly dropped a massive update for Grok-4-Fast today.\n\nUse Grok4-Heavy + Grok-4-Fast + Grok-Code-Fast-1 for code. Grok4 is the best model in the world right now.\n\nReasoning Mode:\nJumped from 77.5% to 94.1% completion rate.\n\nNon-Reasoning Mode:\nJumped from 77.9% to 97.9%.\n\n2M context, unified modes, and SOTA.\n\nAPI: $0.20/M input tokens, $0.50/M output. SuperGrok/Premium+ for unlimited.\n\nMultimodal (text + images) with built-in web/X search.",
           "lang": "en",
-          "views": "618014",
-          "quotes": 27,
+          "views": "798183",
+          "quotes": 28,
           "entities": {
             "hashtags": [],
             "media": [
@@ -753,8 +1131,8 @@
             "urls": [],
             "user_mentions": []
           },
-          "replies": 363,
-          "retweets": 457,
+          "replies": 399,
+          "retweets": 622,
           "conversation_id": "1987128602211864980",
           "author": {
             "rest_id": "1587601034339561472",
@@ -779,14 +1157,14 @@
       },
       {
         "tweet_id": "1987233644449271896",
-        "bookmarks": 487,
+        "bookmarks": 738,
         "created_at": "Sat Nov 08 18:59:56 +0000 2025",
-        "favorites": 16252,
+        "favorites": 23090,
         "text": "Getting there",
         "lang": "en",
         "source": "<a href=\"http://twitter.com/download/iphone\" rel=\"nofollow\">Twitter for iPhone</a>",
-        "views": "3057088",
-        "quotes": 103,
+        "views": "4526943",
+        "quotes": 128,
         "entities": {
           "hashtags": [],
           "symbols": [],
@@ -794,8 +1172,8 @@
           "urls": [],
           "user_mentions": []
         },
-        "replies": 2222,
-        "retweets": 1738,
+        "replies": 2659,
+        "retweets": 2614,
         "conversation_id": "1987233644449271896",
         "media": [],
         "author": {
@@ -807,15 +1185,15 @@
         },
         "quoted": {
           "tweet_id": "1987101326443225255",
-          "bookmarks": 98,
+          "bookmarks": 124,
           "created_at": "Sat Nov 08 10:14:09 +0000 2025",
-          "favorites": 967,
+          "favorites": 1203,
           "text": "I never thought I’d say this, but…\n\nGrok might have reached Midjourney-level aesthetics\n\nJust try it and tell me what you think https://t.co/n7bnvvF4ww",
           "lang": "en",
-          "views": "3145111",
-          "quotes": 21,
-          "replies": 233,
-          "retweets": 85,
+          "views": "4600267",
+          "quotes": 33,
+          "replies": 282,
+          "retweets": 100,
           "conversation_id": "1987101326443225255",
           "author": {
             "rest_id": "1553043003496960000",
@@ -840,14 +1218,14 @@
       },
       {
         "tweet_id": "1987100116080337324",
-        "bookmarks": 1154,
+        "bookmarks": 1259,
         "created_at": "Sat Nov 08 10:09:20 +0000 2025",
-        "favorites": 25377,
+        "favorites": 27398,
         "text": "Made with Grok Imagine",
         "lang": "en",
         "source": "<a href=\"http://twitter.com/download/iphone\" rel=\"nofollow\">Twitter for iPhone</a>",
-        "views": "5597221",
-        "quotes": 221,
+        "views": "6064849",
+        "quotes": 227,
         "entities": {
           "hashtags": [],
           "symbols": [],
@@ -855,8 +1233,8 @@
           "urls": [],
           "user_mentions": []
         },
-        "replies": 4351,
-        "retweets": 3649,
+        "replies": 4815,
+        "retweets": 4273,
         "conversation_id": "1987100116080337324",
         "media": [],
         "author": {
@@ -868,15 +1246,15 @@
         },
         "quoted": {
           "tweet_id": "1987094841223008332",
-          "bookmarks": 406,
+          "bookmarks": 441,
           "created_at": "Sat Nov 08 09:48:23 +0000 2025",
-          "favorites": 1877,
+          "favorites": 2001,
           "text": "𝕲𝖗𝖔k 𝕴𝖒𝖆𝖌𝖎𝖓𝖊·˚ ༘ ☾ ⋆｡˚ ☄︎ https://t.co/G03wa2JqJU",
           "lang": "en",
-          "views": "5595413",
-          "quotes": 97,
-          "replies": 317,
-          "retweets": 287,
+          "views": "6053608",
+          "quotes": 107,
+          "replies": 335,
+          "retweets": 311,
           "conversation_id": "1987094841223008332",
           "author": {
             "rest_id": "1587601034339561472",
@@ -933,14 +1311,14 @@
       },
       {
         "tweet_id": "1987095584923394268",
-        "bookmarks": 1019,
+        "bookmarks": 1209,
         "created_at": "Sat Nov 08 09:51:20 +0000 2025",
-        "favorites": 29136,
+        "favorites": 32639,
         "text": "Grok",
         "lang": "en",
         "source": "<a href=\"http://twitter.com/download/iphone\" rel=\"nofollow\">Twitter for iPhone</a>",
-        "views": "4192594",
-        "quotes": 143,
+        "views": "4582357",
+        "quotes": 153,
         "entities": {
           "hashtags": [],
           "symbols": [],
@@ -948,8 +1326,8 @@
           "urls": [],
           "user_mentions": []
         },
-        "replies": 3725,
-        "retweets": 5774,
+        "replies": 4269,
+        "retweets": 6676,
         "conversation_id": "1987095584923394268",
         "media": [],
         "author": {
@@ -961,15 +1339,15 @@
         },
         "quoted": {
           "tweet_id": "1987088612115067291",
-          "bookmarks": 161,
+          "bookmarks": 172,
           "created_at": "Sat Nov 08 09:23:38 +0000 2025",
-          "favorites": 2139,
+          "favorites": 2293,
           "text": "BREAKING: Grok just got a major upgrade. Grok-4-Fast got a big boost.\n\nMassive jump in reasoning quality and completion rate.\n\n• Reasoning mode: 77.5% → 94.1% \n• Non-reasoning: 77.9% → 97.9%\n\nGrok just got a whole lot smarter. \n\nGreat work xAI team. https://t.co/yQAgry2JDd",
           "lang": "en",
-          "views": "4295474",
-          "quotes": 89,
-          "replies": 578,
-          "retweets": 468,
+          "views": "4699620",
+          "quotes": 94,
+          "replies": 609,
+          "retweets": 501,
           "conversation_id": "1987088612115067291",
           "author": {
             "rest_id": "1389913567671975937",
@@ -1021,7 +1399,7 @@
           ]
         },
         "replies": 0,
-        "retweets": 656,
+        "retweets": 737,
         "conversation_id": "1987095332707311843",
         "media": {
           "video": [
@@ -1064,13 +1442,13 @@
         },
         "retweeted_tweet": {
           "tweet_id": "1987094976707055946",
-          "bookmarks": 122,
+          "bookmarks": 128,
           "created_at": "Sat Nov 08 09:48:55 +0000 2025",
-          "favorites": 3142,
+          "favorites": 3451,
           "text": "@elonmusk Created by Grok.\n\nGrok Imagine 💫 https://t.co/1zfTAJqEOe",
           "lang": "en",
-          "views": "759733",
-          "quotes": 35,
+          "views": "798880",
+          "quotes": 37,
           "entities": {
             "hashtags": [],
             "media": [
@@ -1163,8 +1541,8 @@
               }
             ]
           },
-          "replies": 1005,
-          "retweets": 656,
+          "replies": 1365,
+          "retweets": 737,
           "conversation_id": "1987091684765929633",
           "author": {
             "rest_id": "1721704151615197184",
@@ -1212,7 +1590,7 @@
         "text": "RT @icreatelife: Grok Imagine got an upgrade. How it supports TEXT to VIDEO. \n\nHere’s JRPG video game prompt you can try out. Handles crowd…",
         "lang": "en",
         "source": "<a href=\"http://twitter.com/download/iphone\" rel=\"nofollow\">Twitter for iPhone</a>",
-        "views": "18",
+        "views": "38",
         "quotes": 0,
         "entities": {
           "hashtags": [],
@@ -1228,7 +1606,7 @@
           ]
         },
         "replies": 0,
-        "retweets": 1374,
+        "retweets": 1866,
         "conversation_id": "1987092558632395121",
         "media": [],
         "author": {
@@ -1243,13 +1621,13 @@
         },
         "retweeted_tweet": {
           "tweet_id": "1987063774449430763",
-          "bookmarks": 442,
+          "bookmarks": 514,
           "created_at": "Sat Nov 08 07:44:56 +0000 2025",
-          "favorites": 3735,
+          "favorites": 4476,
           "text": "Grok Imagine got an upgrade. How it supports TEXT to VIDEO. \n\nHere’s JRPG video game prompt you can try out. Handles crowds and anime pretty well too.  \n\npromot: Cinematic gameplay footage from a modern JRPG video gane, bustling marketplace with NPCs and vendors, warm lantern lighting , third-person camera angle, dynamic lighting with volumetric god rays, particle effects, detailed character models with cloth physics, game engine graphics, photorealistic textures, depth of field, motion blur, 4K resolution, anime-inspired art direction, atmospheric environmental storytelling, UI elements visible including HP/MP bars and minimap, smooth 60fps camera movement",
           "lang": "en",
-          "views": "868676",
-          "quotes": 38,
+          "views": "929443",
+          "quotes": 40,
           "entities": {
             "hashtags": [],
             "media": [
@@ -1332,8 +1710,8 @@
             "urls": [],
             "user_mentions": []
           },
-          "replies": 1076,
-          "retweets": 1374,
+          "replies": 1503,
+          "retweets": 1866,
           "conversation_id": "1987063774449430763",
           "author": {
             "rest_id": "2433741582",
@@ -1381,7 +1759,7 @@
         "text": "RT @tunguz: LOL imagine still reading Forbes https://t.co/etyrTP37Qn",
         "lang": "en",
         "source": "<a href=\"http://twitter.com/download/iphone\" rel=\"nofollow\">Twitter for iPhone</a>",
-        "views": "11",
+        "views": "15",
         "quotes": 0,
         "entities": {
           "hashtags": [],
@@ -1397,7 +1775,7 @@
           ]
         },
         "replies": 0,
-        "retweets": 1458,
+        "retweets": 1958,
         "conversation_id": "1987092061200539873",
         "media": {
           "photo": [
@@ -1423,13 +1801,13 @@
         },
         "retweeted_tweet": {
           "tweet_id": "1986931610038501397",
-          "bookmarks": 336,
+          "bookmarks": 410,
           "created_at": "Fri Nov 07 22:59:45 +0000 2025",
-          "favorites": 5722,
+          "favorites": 6545,
           "text": "LOL imagine still reading Forbes https://t.co/etyrTP37Qn",
           "lang": "en",
-          "views": "864289",
-          "quotes": 67,
+          "views": "921877",
+          "quotes": 72,
           "entities": {
             "hashtags": [],
             "media": [
@@ -1535,8 +1913,8 @@
             "urls": [],
             "user_mentions": []
           },
-          "replies": 1048,
-          "retweets": 1458,
+          "replies": 1466,
+          "retweets": 1958,
           "conversation_id": "1986931610038501397",
           "author": {
             "rest_id": "23511272",
@@ -1561,14 +1939,14 @@
       },
       {
         "tweet_id": "1987091684765929633",
-        "bookmarks": 1016,
+        "bookmarks": 1219,
         "created_at": "Sat Nov 08 09:35:50 +0000 2025",
-        "favorites": 17067,
+        "favorites": 19503,
         "text": "Grok Imagine prompt:\n\nAdd a sexy vampire boyfriend with big teeth, pointy elf ears and a big mustache. https://t.co/kV1IX6JBXb",
         "lang": "en",
         "source": "<a href=\"http://twitter.com/download/iphone\" rel=\"nofollow\">Twitter for iPhone</a>",
-        "views": "2863320",
-        "quotes": 273,
+        "views": "3204889",
+        "quotes": 314,
         "entities": {
           "hashtags": [],
           "symbols": [],
@@ -1576,8 +1954,8 @@
           "urls": [],
           "user_mentions": []
         },
-        "replies": 4026,
-        "retweets": 4276,
+        "replies": 4630,
+        "retweets": 5350,
         "conversation_id": "1987091684765929633",
         "media": {
           "video": [
@@ -1618,15 +1996,15 @@
       },
       {
         "tweet_id": "1987087713204641988",
-        "bookmarks": 2863,
+        "bookmarks": 3445,
         "created_at": "Sat Nov 08 09:20:03 +0000 2025",
-        "favorites": 31309,
+        "favorites": 35195,
         "text": "Grok Imagine prompt:\n\nShe smiles and says “I will always love you” https://t.co/cjDu3MuDCZ",
         "lang": "en",
-        "views": "5780824",
-        "quotes": 1001,
-        "replies": 6175,
-        "retweets": 5017,
+        "views": "6959717",
+        "quotes": 1214,
+        "replies": 7206,
+        "retweets": 6316,
         "conversation_id": "1987087713204641988",
         "media": {
           "video": [
@@ -1674,15 +2052,15 @@
       },
       {
         "tweet_id": "1987088112888299597",
-        "bookmarks": 104,
+        "bookmarks": 109,
         "created_at": "Sat Nov 08 09:21:39 +0000 2025",
-        "favorites": 2205,
+        "favorites": 2493,
         "text": "I just used the above prompt on the Grok image below:",
         "lang": "en",
-        "views": "1196112",
-        "quotes": 16,
-        "replies": 987,
-        "retweets": 506,
+        "views": "1266039",
+        "quotes": 17,
+        "replies": 1360,
+        "retweets": 590,
         "conversation_id": "1987087713204641988",
         "media": [],
         "reply_to": "1987087713204641988",
@@ -1702,15 +2080,15 @@
         },
         "quoted": {
           "tweet_id": "1986831867216285947",
-          "bookmarks": 84,
+          "bookmarks": 86,
           "created_at": "Fri Nov 07 16:23:25 +0000 2025",
-          "favorites": 445,
+          "favorites": 458,
           "text": "Holy moly Grok Imagine's image generation is getting so good 🤯 https://t.co/bcA8xjQlWa",
           "lang": "en",
-          "views": "1226184",
-          "quotes": 11,
-          "replies": 109,
-          "retweets": 28,
+          "views": "1296962",
+          "quotes": 13,
+          "replies": 112,
+          "retweets": 29,
           "conversation_id": "1986831867216285947",
           "author": {
             "rest_id": "1547623016238002179",
@@ -1735,14 +2113,14 @@
       },
       {
         "tweet_id": "1987083588052066588",
-        "bookmarks": 1818,
+        "bookmarks": 2044,
         "created_at": "Sat Nov 08 09:03:40 +0000 2025",
-        "favorites": 47169,
+        "favorites": 51531,
         "text": "This is actually a major Grok upgrade, but we decided to release it quietly this time. \n\nGave us time to smooth out the rough edges.",
         "lang": "en",
         "source": "<a href=\"http://twitter.com/download/iphone\" rel=\"nofollow\">Twitter for iPhone</a>",
-        "views": "6576513",
-        "quotes": 237,
+        "views": "7420596",
+        "quotes": 248,
         "entities": {
           "hashtags": [],
           "symbols": [],
@@ -1750,8 +2128,8 @@
           "urls": [],
           "user_mentions": []
         },
-        "replies": 4243,
-        "retweets": 6586,
+        "replies": 4808,
+        "retweets": 7608,
         "conversation_id": "1987083588052066588",
         "media": [],
         "author": {
@@ -1763,15 +2141,15 @@
         },
         "quoted": {
           "tweet_id": "1986888888322040055",
-          "bookmarks": 357,
+          "bookmarks": 385,
           "created_at": "Fri Nov 07 20:10:00 +0000 2025",
-          "favorites": 4420,
+          "favorites": 4750,
           "text": "GROK JUST GOT A WHOLE LOT SMARTER\n\nxAI quietly patched Grok-4-Fast... and the before/after is wild.\n\n“Reasoning” mode jumped from 77.5% to 94.1% complete responses. \n\n“Non-reasoning”? Up to a staggering 97.9%.\n\nAll thanks to one thing: better injected system prompts.\n\nNo press https://t.co/cx92CiWFqn",
           "lang": "en",
-          "views": "6810057",
-          "quotes": 54,
-          "replies": 359,
-          "retweets": 569,
+          "views": "7667489",
+          "quotes": 56,
+          "replies": 392,
+          "retweets": 620,
           "conversation_id": "1986888888322040055",
           "author": {
             "rest_id": "1319287761048723458",
@@ -1796,14 +2174,14 @@
       },
       {
         "tweet_id": "1987082820087652467",
-        "bookmarks": 1234,
+        "bookmarks": 1397,
         "created_at": "Sat Nov 08 09:00:37 +0000 2025",
-        "favorites": 21298,
+        "favorites": 23452,
         "text": "Dogan has good taste",
         "lang": "en",
         "source": "<a href=\"http://twitter.com/download/iphone\" rel=\"nofollow\">Twitter for iPhone</a>",
-        "views": "4916174",
-        "quotes": 109,
+        "views": "5361479",
+        "quotes": 112,
         "entities": {
           "hashtags": [],
           "symbols": [],
@@ -1811,8 +2189,8 @@
           "urls": [],
           "user_mentions": []
         },
-        "replies": 2465,
-        "retweets": 3259,
+        "replies": 2939,
+        "retweets": 3903,
         "conversation_id": "1987082820087652467",
         "media": [],
         "author": {
@@ -1824,15 +2202,15 @@
         },
         "quoted": {
           "tweet_id": "1987071068482511286",
-          "bookmarks": 395,
+          "bookmarks": 436,
           "created_at": "Sat Nov 08 08:13:55 +0000 2025",
-          "favorites": 1465,
+          "favorites": 1616,
           "text": "Grok is beautiful\n\nText-to-image just got a massive upgrade!\n\nGo check it out, you'll be surprised\n\nGrok image + Grok video https://t.co/vUtNaDU18W",
           "lang": "en",
-          "views": "5018355",
-          "quotes": 21,
-          "replies": 213,
-          "retweets": 127,
+          "views": "5475808",
+          "quotes": 26,
+          "replies": 225,
+          "retweets": 137,
           "conversation_id": "1987071068482511286",
           "author": {
             "rest_id": "1553043003496960000",
@@ -1895,7 +2273,7 @@
         "text": "RT @cb_doge: You can now access Grok right from your lock screen.\n\nJust add the Grok widget: long tap your home screen, choose customise, t…",
         "lang": "en",
         "source": "<a href=\"http://twitter.com/download/iphone\" rel=\"nofollow\">Twitter for iPhone</a>",
-        "views": "14",
+        "views": "18",
         "quotes": 0,
         "entities": {
           "hashtags": [],
@@ -1911,7 +2289,7 @@
           ]
         },
         "replies": 0,
-        "retweets": 1389,
+        "retweets": 1892,
         "conversation_id": "1987082427454660802",
         "media": [],
         "author": {
@@ -1926,13 +2304,13 @@
         },
         "retweeted_tweet": {
           "tweet_id": "1987067471593869535",
-          "bookmarks": 283,
+          "bookmarks": 373,
           "created_at": "Sat Nov 08 07:59:37 +0000 2025",
-          "favorites": 3736,
+          "favorites": 4611,
           "text": "You can now access Grok right from your lock screen.\n\nJust add the Grok widget: long tap your home screen, choose customise, tap add widget, and pick Grok.\n\nOne tap access to Grok on your phone. https://t.co/pzOKui6PU7",
           "lang": "en",
-          "views": "762246",
-          "quotes": 43,
+          "views": "819103",
+          "quotes": 45,
           "entities": {
             "hashtags": [],
             "media": [
@@ -2035,8 +2413,8 @@
             "urls": [],
             "user_mentions": []
           },
-          "replies": 1236,
-          "retweets": 1389,
+          "replies": 1667,
+          "retweets": 1892,
           "conversation_id": "1987067471593869535",
           "author": {
             "rest_id": "1389913567671975937",
@@ -2053,165 +2431,6 @@
                 "sizes": {
                   "h": 1080,
                   "w": 800
-                }
-              }
-            ]
-          }
-        }
-      },
-      {
-        "tweet_id": "1987081630352351674",
-        "bookmarks": 0,
-        "created_at": "Sat Nov 08 08:55:53 +0000 2025",
-        "favorites": 0,
-        "text": "RT @Starlink: Starlink will soon be available on British Airways, Aer Lingus, Iberia, Level and Vueling aircraft.\n\nStream, game, work and m…",
-        "lang": "en",
-        "source": "<a href=\"http://twitter.com/download/iphone\" rel=\"nofollow\">Twitter for iPhone</a>",
-        "views": "72",
-        "quotes": 0,
-        "entities": {
-          "hashtags": [],
-          "symbols": [],
-          "timestamps": [],
-          "urls": [],
-          "user_mentions": [
-            {
-              "id_str": "1330170106501079041",
-              "name": "Starlink",
-              "screen_name": "Starlink"
-            }
-          ]
-        },
-        "replies": 0,
-        "retweets": 1480,
-        "conversation_id": "1987081630352351674",
-        "media": [],
-        "author": {
-          "rest_id": "44196397",
-          "name": "Elon Musk",
-          "screen_name": "elonmusk",
-          "avatar": "https://pbs.twimg.com/profile_images/1983681414370619392/oTT3nm5Z_normal.jpg",
-          "blue_verified": true
-        },
-        "retweeted": {
-          "id": "1986925249355784274"
-        },
-        "retweeted_tweet": {
-          "tweet_id": "1986925249355784274",
-          "bookmarks": 162,
-          "created_at": "Fri Nov 07 22:34:29 +0000 2025",
-          "favorites": 5656,
-          "text": "Starlink will soon be available on British Airways, Aer Lingus, Iberia, Level and Vueling aircraft.\n\nStream, game, work and more with reliable high-speed in-flight connectivity 🛰️✈️",
-          "lang": "en",
-          "views": "1324009",
-          "quotes": 27,
-          "entities": {
-            "hashtags": [],
-            "symbols": [],
-            "timestamps": [],
-            "urls": [],
-            "user_mentions": []
-          },
-          "replies": 939,
-          "retweets": 1480,
-          "conversation_id": "1986925249355784274",
-          "quoted": {
-            "tweet_id": "1986453681542238260",
-            "bookmarks": 21,
-            "created_at": "Thu Nov 06 15:20:38 +0000 2025",
-            "favorites": 441,
-            "text": "STARLINK: The International Airlines Group (IAG) announced a partnership with SpaceX to deploy Starlink across its member airlines including British Airways, Aer Lingus, Iberia, Vueling, and Iberia Express.\n\nInstallation will start in 2026 on 500 of its 600 jets, with the https://t.co/d6OGRlyWRa",
-            "lang": "en",
-            "views": "1330976",
-            "quotes": 6,
-            "replies": 19,
-            "retweets": 56,
-            "conversation_id": "1986453681542238260",
-            "author": {
-              "rest_id": "1234183597583740929",
-              "name": "S.E. Robinson, Jr.",
-              "screen_name": "SERobinsonJr",
-              "avatar": "https://pbs.twimg.com/profile_images/1927447708777721856/xapfzlBL_normal.jpg",
-              "blue_verified": true
-            },
-            "media": {
-              "photo": [
-                {
-                  "media_url_https": "https://pbs.twimg.com/media/G5FNCChWEAAjeBI.jpg",
-                  "id": "1986453608078905344",
-                  "sizes": {
-                    "h": 676,
-                    "w": 1200
-                  }
-                }
-              ]
-            }
-          },
-          "author": {
-            "rest_id": "1330170106501079041",
-            "name": "Starlink",
-            "screen_name": "Starlink",
-            "avatar": "https://pbs.twimg.com/profile_images/1720501511271383040/FXz_jiJu_normal.jpg",
-            "blue_verified": true
-          },
-          "media": []
-        }
-      },
-      {
-        "tweet_id": "1987065437117686101",
-        "bookmarks": 604,
-        "created_at": "Sat Nov 08 07:51:32 +0000 2025",
-        "favorites": 20834,
-        "text": "Grok upgrades",
-        "lang": "en",
-        "source": "<a href=\"http://twitter.com/download/iphone\" rel=\"nofollow\">Twitter for iPhone</a>",
-        "views": "4581959",
-        "quotes": 107,
-        "entities": {
-          "hashtags": [],
-          "symbols": [],
-          "timestamps": [],
-          "urls": [],
-          "user_mentions": []
-        },
-        "replies": 2908,
-        "retweets": 3165,
-        "conversation_id": "1987065437117686101",
-        "media": [],
-        "author": {
-          "rest_id": "44196397",
-          "name": "Elon Musk",
-          "screen_name": "elonmusk",
-          "avatar": "https://pbs.twimg.com/profile_images/1983681414370619392/oTT3nm5Z_normal.jpg",
-          "blue_verified": true
-        },
-        "quoted": {
-          "tweet_id": "1986949680278937736",
-          "bookmarks": 105,
-          "created_at": "Sat Nov 08 00:11:34 +0000 2025",
-          "favorites": 1018,
-          "text": "New Grok upgrade:\n\n-grok-4-fast-reasoning: 77.5% -&gt; 94.1%\n\n-grok-4-fast-non-reasoning: 77.9 -&gt; 97.9%\n\nMy tests show significant ability increases in reasoning for potential agentic work.\n\nThe fastest improving AI model in history…\n\n   (Via @xlr8harder) https://t.co/My63UVWNEn",
-          "lang": "en",
-          "views": "4638138",
-          "quotes": 25,
-          "replies": 119,
-          "retweets": 117,
-          "conversation_id": "1986949680278937736",
-          "author": {
-            "rest_id": "101584084",
-            "name": "Brian Roemmele",
-            "screen_name": "BrianRoemmele",
-            "avatar": "https://pbs.twimg.com/profile_images/1492616506/Brian-Med-Green-Fin_normal.png",
-            "blue_verified": true
-          },
-          "media": {
-            "photo": [
-              {
-                "media_url_https": "https://pbs.twimg.com/media/G5MQNA2bIAU6EYB.jpg",
-                "id": "1986949676353134597",
-                "sizes": {
-                  "h": 304,
-                  "w": 1200
                 }
               }
             ]
@@ -11874,7 +12093,7 @@
     "count": 20
   },
   "MrBeast_tweets": {
-    "timestamp": "2025-11-08T18:04:46.465793",
+    "timestamp": "2025-11-08T18:07:42.178821",
     "username": "MrBeast",
     "tweets": [
       {
@@ -11884,7 +12103,7 @@
         "favorites": 11475,
         "text": "Next week Beast Land our brand new theme park opens!!!! We built custom games modeled after our videos that don’t exist ANYWHERE else and will have the world’s largest prize wall :D https://t.co/CdNvme2xG2",
         "lang": "en",
-        "views": "13735469",
+        "views": "13738268",
         "quotes": 979,
         "replies": 1710,
         "retweets": 798,
@@ -11923,7 +12142,7 @@
         "favorites": 2135,
         "text": "I didn’t want this to be like a typical theme park. Thought of things from first principles and created games I would love to play! Tons of original games created plus of course we have rollercoasters and rides. Opening day is November 13th ❤️",
         "lang": "en",
-        "views": "744548",
+        "views": "744666",
         "quotes": 13,
         "replies": 287,
         "retweets": 111,
@@ -11952,7 +12171,7 @@
         "favorites": 1928,
         "text": "Tickets https://t.co/qUzXMsWLQA",
         "lang": "en",
-        "views": "1138109",
+        "views": "1138216",
         "quotes": 15,
         "replies": 312,
         "retweets": 137,
@@ -11988,7 +12207,7 @@
         "text": "Who are the most cracked YouTube strategists out there? Need some help on a project.",
         "lang": "en",
         "source": "<a href=\"http://twitter.com/download/iphone\" rel=\"nofollow\">Twitter for iPhone</a>",
-        "views": "1459804",
+        "views": "1459877",
         "quotes": 80,
         "entities": {
           "hashtags": [],
@@ -12013,11 +12232,11 @@
         "tweet_id": "1985492856379978064",
         "bookmarks": 509,
         "created_at": "Mon Nov 03 23:42:40 +0000 2025",
-        "favorites": 19361,
+        "favorites": 19362,
         "text": "I laid out every video I’m uploading next year and half of them are so crazy/big I’m not really sure if they’re even remotely possible. We’re taking our content to a whole new level in 2026, must level up.",
         "lang": "en",
         "source": "<a href=\"http://twitter.com/download/iphone\" rel=\"nofollow\">Twitter for iPhone</a>",
-        "views": "1328934",
+        "views": "1328978",
         "quotes": 132,
         "entities": {
           "hashtags": [],
@@ -12046,7 +12265,7 @@
         "text": "It’s cool to see Speed getting so big off of his own style of content. Lots of YouTubers think the only way to succeed is to copy others. Next MrBeast won’t do what I do, next speed won’t do what he does. Find what content is true to you!",
         "lang": "en",
         "source": "<a href=\"http://twitter.com/download/iphone\" rel=\"nofollow\">Twitter for iPhone</a>",
-        "views": "3008634",
+        "views": "3008704",
         "quotes": 303,
         "entities": {
           "hashtags": [],
@@ -12075,7 +12294,7 @@
         "text": "Which Twitter account should I give $10,000 to? Winner decided in 24 hours 🙏🏻@scubaryan_  @kirawontmiss @FearedBuck @ExtremeBlitz__",
         "lang": "en",
         "source": "<a href=\"http://twitter.com/download/iphone\" rel=\"nofollow\">Twitter for iPhone</a>",
-        "views": "8471528",
+        "views": "8471571",
         "quotes": 1363,
         "entities": {
           "hashtags": [],
@@ -12125,7 +12344,7 @@
         "text": "Shoutout to Disneyland for working with us to surprise a bunch of amazing Make-A-Wish kids in the park. We recreated some of our videos so they could be in their own MrBeast challenge at Disneyland! (Not for a video, just for fun)\n\nA day I'll never forget❤️ https://t.co/iwjrueRzyT",
         "lang": "en",
         "source": "<a href=\"http://twitter.com/download/iphone\" rel=\"nofollow\">Twitter for iPhone</a>",
-        "views": "1373701",
+        "views": "1373734",
         "quotes": 103,
         "entities": {
           "hashtags": [],
@@ -12161,10 +12380,10 @@
         "tweet_id": "1982517882081952000",
         "bookmarks": 909,
         "created_at": "Sun Oct 26 18:41:11 +0000 2025",
-        "favorites": 7377,
+        "favorites": 7378,
         "text": "BeastLabs is out now! Episodes are only 3 minutes because hiring so many talented artists is expensive and I want to practice before I make a full length 12 episodes/20 mins show. They crushed, let me know what you think! https://t.co/LpapzMBMdR",
         "lang": "en",
-        "views": "3301510",
+        "views": "3301529",
         "quotes": 368,
         "replies": 966,
         "retweets": 373,
@@ -12225,7 +12444,7 @@
         "favorites": 975,
         "text": "Here’s the link to our new animation channel https://t.co/kTz9FcMRCw",
         "lang": "en",
-        "views": "682525",
+        "views": "682554",
         "quotes": 4,
         "replies": 154,
         "retweets": 96,
@@ -12261,7 +12480,7 @@
         "text": "How we delivered life saving medicine to 70 giraffes in the wild, was weirdly fun lol https://t.co/m9qN23AuVH",
         "lang": "en",
         "source": "<a href=\"http://twitter.com/download/iphone\" rel=\"nofollow\">Twitter for iPhone</a>",
-        "views": "29343608",
+        "views": "29343624",
         "quotes": 470,
         "entities": {
           "hashtags": [],
@@ -12319,18 +12538,18 @@
     "count": 11
   },
   "YouTube_tweets": {
-    "timestamp": "2025-11-08T18:02:45.032179",
+    "timestamp": "2025-11-08T18:06:57.773955",
     "username": "YouTube",
     "tweets": [
       {
         "tweet_id": "1987173263743615124",
         "bookmarks": 18,
         "created_at": "Sat Nov 08 15:00:00 +0000 2025",
-        "favorites": 481,
+        "favorites": 482,
         "text": "you, me, and a fall cafe ambiance video 🫶",
         "lang": "en",
         "source": "<a href=\"https://prod8.sprinklr.com/\" rel=\"nofollow\">Sprinklr Care</a>",
-        "views": "126016",
+        "views": "126377",
         "quotes": 15,
         "entities": {
           "hashtags": [],
@@ -12358,7 +12577,7 @@
         "favorites": 156,
         "text": "hey AUC students, pack up your ex’s old stuff and meet us at the DUMP truck 💐 @IAMSUMMERWALKER https://t.co/t4qwC4sw7H",
         "lang": "en",
-        "views": "133287",
+        "views": "133438",
         "quotes": 1,
         "replies": 73,
         "retweets": 22,
@@ -12403,7 +12622,7 @@
         "favorites": 131,
         "text": "@IAMSUMMERWALKER https://t.co/H5EHfQKmqf",
         "lang": "qme",
-        "views": "112163",
+        "views": "112237",
         "quotes": 1,
         "replies": 16,
         "retweets": 12,
@@ -12446,7 +12665,7 @@
         "text": "don’t blink or you’ll miss it 😂 → https://t.co/CIMfDe49ZR https://t.co/SdUz0bWGfL",
         "lang": "en",
         "source": "<a href=\"https://prod8.sprinklr.com/\" rel=\"nofollow\">Sprinklr Care</a>",
-        "views": "180469",
+        "views": "180545",
         "quotes": 6,
         "entities": {
           "hashtags": [],
@@ -12524,7 +12743,7 @@
         "text": "sipping hot drinks while watching youtube 🧡",
         "lang": "en",
         "source": "<a href=\"https://prod8.sprinklr.com/\" rel=\"nofollow\">Sprinklr Care</a>",
-        "views": "269047",
+        "views": "269081",
         "quotes": 35,
         "entities": {
           "hashtags": [],
@@ -12599,7 +12818,7 @@
           "favorites": 458,
           "text": "Our @youtube teams have been hard at work building the best experience for our @youtubecreators, viewers, and partners. In just the last few weeks, we’ve shipped: \n\n🥽 @youtube videos on @Samsung Galaxy XR\n💡A conversational AI tool for academic videos (for 18+ in the US) \n⏰ A new Shorts feed timer\n🔍 New likeness detection technology for all @youtube Partner Program creators\n🎥 Members-only livestreams for monetizing creators (eligible for channel memberships)\n📺 Updated controls and icons on our video player\n🛞 Like button animations based on the video you're watching\n💬 Threaded comments \n🔎 A @Google Lens integration in Shorts \n🇯🇵🇮🇳🇵🇭 Premium Lite in Japan, India, and the Philippines\n🗣️ Multi-language audio for millions of new creators \n🪄 More effects to build in Effect Maker\n✂️ More editing capabilities on Android \n👾 Unique AI stickers with text prompts \n🎶 @YouTubeMusic on @Waymo",
           "lang": "en",
-          "views": "244809",
+          "views": "244829",
           "quotes": 16,
           "entities": {
             "hashtags": [],
@@ -12666,7 +12885,7 @@
         "text": "every season can be fall if you learn a gazillion pumpkin spice recipes",
         "lang": "en",
         "source": "<a href=\"https://prod8.sprinklr.com/\" rel=\"nofollow\">Sprinklr Care</a>",
-        "views": "271194",
+        "views": "271206",
         "quotes": 10,
         "entities": {
           "hashtags": [],
@@ -12695,7 +12914,7 @@
         "text": "which fall recipe are you learning?",
         "lang": "en",
         "source": "<a href=\"http://twitter.com/download/iphone\" rel=\"nofollow\">Twitter for iPhone</a>",
-        "views": "471291",
+        "views": "471301",
         "quotes": 14,
         "entities": {
           "hashtags": [],
@@ -12724,7 +12943,7 @@
         "text": "if your pet had a youtube account, what would they post?",
         "lang": "en",
         "source": "<a href=\"https://prod8.sprinklr.com/\" rel=\"nofollow\">Sprinklr Care</a>",
-        "views": "619295",
+        "views": "619304",
         "quotes": 53,
         "entities": {
           "hashtags": [],
@@ -12753,7 +12972,7 @@
         "text": "when the video editing is so good it could be on the big screen 🤩",
         "lang": "en",
         "source": "<a href=\"https://prod8.sprinklr.com/\" rel=\"nofollow\">Sprinklr Care</a>",
-        "views": "441208",
+        "views": "441228",
         "quotes": 19,
         "entities": {
           "hashtags": [],
@@ -12782,7 +13001,7 @@
         "text": "BooTube 👻",
         "lang": "en",
         "source": "<a href=\"https://prod8.sprinklr.com/\" rel=\"nofollow\">Sprinklr Care</a>",
-        "views": "564204",
+        "views": "564217",
         "quotes": 63,
         "entities": {
           "hashtags": [],
@@ -12811,7 +13030,7 @@
         "text": "can y'all decode this ancient prophecy for us? --&gt; 👍✍️✅",
         "lang": "en",
         "source": "<a href=\"https://prod8.sprinklr.com/\" rel=\"nofollow\">Sprinklr Care</a>",
-        "views": "521701",
+        "views": "521709",
         "quotes": 14,
         "entities": {
           "hashtags": [],
@@ -12840,7 +13059,7 @@
         "text": "some youtube lore runs deeper than any tv show",
         "lang": "en",
         "source": "<a href=\"https://prod8.sprinklr.com/\" rel=\"nofollow\">Sprinklr Care</a>",
-        "views": "466334",
+        "views": "466341",
         "quotes": 24,
         "entities": {
           "hashtags": [],
@@ -12869,7 +13088,7 @@
         "text": "GRWM for a midnight broom ride",
         "lang": "en",
         "source": "<a href=\"https://prod8.sprinklr.com/\" rel=\"nofollow\">Sprinklr Care</a>",
-        "views": "457049",
+        "views": "457052",
         "quotes": 6,
         "entities": {
           "hashtags": [],
@@ -12898,7 +13117,7 @@
         "text": "which types of videos instantly boost your mood?",
         "lang": "en",
         "source": "<a href=\"https://prod8.sprinklr.com/\" rel=\"nofollow\">Sprinklr Care</a>",
-        "views": "563908",
+        "views": "563911",
         "quotes": 57,
         "entities": {
           "hashtags": [],
@@ -12927,7 +13146,7 @@
         "text": "like, comment, subscribe: spooky, scary, or skeletons",
         "lang": "en",
         "source": "<a href=\"https://prod8.sprinklr.com/\" rel=\"nofollow\">Sprinklr Care</a>",
-        "views": "785562",
+        "views": "785565",
         "quotes": 18,
         "entities": {
           "hashtags": [],
@@ -12956,7 +13175,7 @@
         "text": "which creator has halloween vibes all year?",
         "lang": "en",
         "source": "<a href=\"https://prod8.sprinklr.com/\" rel=\"nofollow\">Sprinklr Care</a>",
-        "views": "565215",
+        "views": "565218",
         "quotes": 31,
         "entities": {
           "hashtags": [],
@@ -12981,7 +13200,7 @@
     "count": 17
   },
   "PewDiePie_tweets": {
-    "timestamp": "2025-11-08T18:04:52.491755",
+    "timestamp": "2025-11-08T18:06:48.841233",
     "username": "PewDiePie",
     "tweets": [],
     "count": 0
@@ -15703,7 +15922,7 @@
     "count": 0
   },
   "MarkRober_tweets": {
-    "timestamp": "2025-11-08T18:04:49.859934",
+    "timestamp": "2025-11-08T18:06:46.854498",
     "username": "MarkRober",
     "tweets": [
       {
@@ -16408,18 +16627,18 @@
     "count": 5
   },
   "KSI_tweets": {
-    "timestamp": "2025-11-08T18:04:58.600711",
+    "timestamp": "2025-11-08T18:06:51.211097",
     "username": "KSI",
     "tweets": [
       {
         "tweet_id": "1987118446446784715",
         "bookmarks": 75,
         "created_at": "Sat Nov 08 11:22:11 +0000 2025",
-        "favorites": 2558,
+        "favorites": 2559,
         "text": "Let’s try this again shall we? Gabriel captain yet again. 6 at the back baby. THIS TIME US GABRIEL CAPTAINERS WILL WIN! Also Liverpool aren’t as leaky anymore now that they’ve plugged the defensive hole that was Kerkez. So maybe Liverpool will stop Haaland? We’ll see lmao. Porro gone, timber in, triple arsenal defence. Let’s beat that Chelsea clean sheet record Arsenal!\n\nPoints: 682\nRank: 24728\nCaptain: Gabriel\nPedro Porro to Timber \n\nGood luck everyone 🙏🏿",
         "lang": "en",
         "source": "<a href=\"http://twitter.com/download/iphone\" rel=\"nofollow\">Twitter for iPhone</a>",
-        "views": "661871",
+        "views": "662743",
         "quotes": 28,
         "entities": {
           "hashtags": [],
@@ -16459,7 +16678,7 @@
         "text": "They can both go fuck themselves. They had their chance, now I don’t give a shit anymore. Fuck off and let me focus on YouTube and music",
         "lang": "en",
         "source": "<a href=\"http://twitter.com/download/iphone\" rel=\"nofollow\">Twitter for iPhone</a>",
-        "views": "4513237",
+        "views": "4513797",
         "quotes": 108,
         "entities": {
           "hashtags": [],
@@ -16486,7 +16705,7 @@
           "favorites": 891,
           "text": "‼️ Jake Paul and Nakisa Bidarian on the possibility of making the KSI fight happen:\n\nJake: “I don’t think this one is super realistic anymore. We haven’t heard anything from their side in a while.”\n\nNakisa: “The fight has to happen. It will happen. I honestly believe it’s going https://t.co/Y6worltc6r",
           "lang": "en",
-          "views": "4520896",
+          "views": "4521604",
           "quotes": 9,
           "replies": 66,
           "retweets": 22,
@@ -16520,7 +16739,7 @@
         "text": "Is Andrew gonna do his job and promote? @MamsTaylor",
         "lang": "en",
         "source": "<a href=\"http://twitter.com/download/iphone\" rel=\"nofollow\">Twitter for iPhone</a>",
-        "views": "942670",
+        "views": "942834",
         "quotes": 10,
         "entities": {
           "hashtags": [],
@@ -16553,7 +16772,7 @@
           "favorites": 194,
           "text": "‼️ Argentinian King drenches Small Spartan Jay with water then Jay throws the table 💦\n\n[Via - @MisfitsBoxing’s IG] https://t.co/PPhrKlH4XX",
           "lang": "en",
-          "views": "830245",
+          "views": "830403",
           "quotes": 5,
           "replies": 13,
           "retweets": 14,
@@ -16614,7 +16833,7 @@
         "text": "79 points overall. Gabriel captain felt Fantastic…Then Haaland ruined the party 🤣. Still got a green arrow haha. Time to get rid of Pedro Porro…Might get another Arsenal defender. ALSO THE ONE TIME I BENCH PAQUETA FFS KMT…Anyway…\n\n682 points\n27830 -&gt; 24728 https://t.co/hKrya9jxYJ",
         "lang": "en",
         "source": "<a href=\"http://twitter.com/download/iphone\" rel=\"nofollow\">Twitter for iPhone</a>",
-        "views": "665671",
+        "views": "665676",
         "quotes": 6,
         "entities": {
           "hashtags": [],
@@ -16652,7 +16871,7 @@
           "favorites": 3183,
           "text": "GABRIEL CAPTAIN. IM DOING IT. Also Bournemouth are very good right now so I don’t feel comfortable captaining Haaland this week. 5 at the back yet again. Brought in Mbuemo because United actually look good (Yeah I hated writing this bit).\n\nPoints: 603\nRank: 27830\nCaptain: Gabriel https://t.co/JiUL1pZMhf",
           "lang": "en",
-          "views": "1359781",
+          "views": "1359795",
           "quotes": 11,
           "replies": 110,
           "retweets": 27,
@@ -16685,7 +16904,7 @@
         "favorites": 968,
         "text": "Make us laugh, win $1000. Video out now! https://t.co/nyxZWPxvSb",
         "lang": "en",
-        "views": "113992",
+        "views": "113996",
         "quotes": 4,
         "replies": 52,
         "retweets": 18,
@@ -16720,7 +16939,7 @@
         "favorites": 154,
         "text": "https://t.co/4JdMjEc6bX",
         "lang": "zxx",
-        "views": "157228",
+        "views": "157232",
         "quotes": 1,
         "replies": 7,
         "retweets": 5,
@@ -16756,7 +16975,7 @@
         "text": "GABRIEL CAPTAIN. IM DOING IT. Also Bournemouth are very good right now so I don’t feel comfortable captaining Haaland this week. 5 at the back yet again. Brought in Mbuemo because United actually look good (Yeah I hated writing this bit).\n\nPoints: 603\nRank: 27830\nCaptain: Gabriel\nKing to Mbuemo \n\nGood luck everyone 🙏🏿",
         "lang": "en",
         "source": "<a href=\"http://twitter.com/download/iphone\" rel=\"nofollow\">Twitter for iPhone</a>",
-        "views": "1359781",
+        "views": "1359795",
         "quotes": 11,
         "entities": {
           "hashtags": [],
@@ -16796,7 +17015,7 @@
         "text": "https://t.co/sToJZ3Yg0p",
         "lang": "zxx",
         "source": "<a href=\"http://twitter.com/download/iphone\" rel=\"nofollow\">Twitter for iPhone</a>",
-        "views": "2623047",
+        "views": "2623050",
         "quotes": 91,
         "entities": {
           "hashtags": [],
@@ -16868,7 +17087,7 @@
         "text": "I ain’t going to the next misfits event. Hopefully Chase knocks Tate out 👍🏿",
         "lang": "en",
         "source": "<a href=\"http://twitter.com/download/iphone\" rel=\"nofollow\">Twitter for iPhone</a>",
-        "views": "1201452",
+        "views": "1201453",
         "quotes": 52,
         "entities": {
           "hashtags": [],
@@ -16897,7 +17116,7 @@
         "text": "Bro has been focused on misfits rather than managing me lol. And you decide to do this shit",
         "lang": "en",
         "source": "<a href=\"http://twitter.com/download/iphone\" rel=\"nofollow\">Twitter for iPhone</a>",
-        "views": "3021469",
+        "views": "3021474",
         "quotes": 46,
         "entities": {
           "hashtags": [],
@@ -16926,7 +17145,7 @@
         "text": "Fuck mams",
         "lang": "en",
         "source": "<a href=\"http://twitter.com/download/iphone\" rel=\"nofollow\">Twitter for iPhone</a>",
-        "views": "3191972",
+        "views": "3191973",
         "quotes": 54,
         "entities": {
           "hashtags": [],
@@ -16955,7 +17174,7 @@
         "text": "Legit cba",
         "lang": "hu",
         "source": "<a href=\"http://twitter.com/download/iphone\" rel=\"nofollow\">Twitter for iPhone</a>",
-        "views": "801066",
+        "views": "801067",
         "quotes": 5,
         "entities": {
           "hashtags": [],
@@ -16984,7 +17203,7 @@
         "text": "This year people are trying to test me fr. WHAT THE ACTUAL FUCK IS GOING ON? This is the dumbest thing I’ve ever seen in my life. Let’s make ANDREW TATE THE CEO OF MISFITS?!? ARE YOU FUCKING SERIOUS?!?",
         "lang": "en",
         "source": "<a href=\"http://twitter.com/download/iphone\" rel=\"nofollow\">Twitter for iPhone</a>",
-        "views": "2738517",
+        "views": "2738519",
         "quotes": 140,
         "entities": {
           "hashtags": [],
@@ -17013,7 +17232,7 @@
         "text": "lol",
         "lang": "qst",
         "source": "<a href=\"http://twitter.com/download/iphone\" rel=\"nofollow\">Twitter for iPhone</a>",
-        "views": "1918710",
+        "views": "1918714",
         "quotes": 11,
         "entities": {
           "hashtags": [],
@@ -17040,7 +17259,7 @@
           "favorites": 9031,
           "text": "Misfits Mania 🥊\n\nThe Fight Before Christmas 🎄\n\nDubai 20.12.2025\n\nThe CEO Andrew Tate will be fighting the Misfits Heavyweight Champion Chase DeMoor \n\nThe dawn of a new era has begun 🐍 https://t.co/f6z9jmVE9W",
           "lang": "en",
-          "views": "4038859",
+          "views": "4038877",
           "quotes": 227,
           "replies": 428,
           "retweets": 666,
@@ -17111,7 +17330,7 @@
         "text": "52 points in total (hasn’t updated yet)\n\n5 at the back still going strong and managed to go up rank.\n\nCurrently ranked 27,438. Might not go Saka next week. Will have a think about who to bring in. Sarr, Mbuemo, Rice etc. Have a goodnight 🙌🏿",
         "lang": "en",
         "source": "<a href=\"http://twitter.com/download/iphone\" rel=\"nofollow\">Twitter for iPhone</a>",
-        "views": "1197530",
+        "views": "1197532",
         "quotes": 3,
         "entities": {
           "hashtags": [],
@@ -17138,7 +17357,7 @@
           "favorites": 1676,
           "text": "Gyokores is gone. Hurts to remove him as an Arsenal fan but I need Saka after this Palace game. Brought in Welbeck because he’s on fire. Gabriel flagged but I think he’ll play. 5 at the back ftw\n\nPoints: 551\nRank: 28200\nCaptain: Haaland\nGyokores to Welbeck \n\nGood luck everyone 🙏🏿 https://t.co/IXi5fikpXV",
           "lang": "en",
-          "views": "1517519",
+          "views": "1517522",
           "quotes": 6,
           "replies": 87,
           "retweets": 20,
@@ -18067,5 +18286,2194 @@
       }
     ],
     "count": 6
+  },
+  "mkbhd_tweets": {
+    "timestamp": "2025-11-08T18:06:55.142292",
+    "username": "mkbhd",
+    "tweets": [
+      {
+        "tweet_id": "1986456807200436683",
+        "bookmarks": 7087,
+        "created_at": "Thu Nov 06 15:33:04 +0000 2025",
+        "favorites": 64360,
+        "text": "You know what's bothering me for no reason?\nUp until 1080p, we referred to video resolutions by their VERTICAL RESOLUTION\n\n426x240 = \"240p\"\n854x480 = \"480p\"\n1280x720 = \"720p\"\n1920x1080 = \"1080p\"\n\nBut then above that, we started using HORIZONTAL resolution, but rounded\n\n7680x4230 = \"8K\"\n3840x2160 = \"4K\"\n\nAnd then for everything in between, we just... threw that out?\n\n2560x1440 = \"2K\" ?????????\n2772x1272 = \"1.5K\" ????????",
+        "lang": "en",
+        "source": "<a href=\"https://mobile.twitter.com\" rel=\"nofollow\">Twitter Web App</a>",
+        "views": "4506764",
+        "quotes": 332,
+        "entities": {
+          "hashtags": [],
+          "symbols": [],
+          "timestamps": [],
+          "urls": [],
+          "user_mentions": []
+        },
+        "replies": 1500,
+        "retweets": 3115,
+        "conversation_id": "1986456807200436683",
+        "media": [],
+        "author": {
+          "rest_id": "29873662",
+          "name": "Marques Brownlee",
+          "screen_name": "MKBHD",
+          "avatar": "https://pbs.twimg.com/profile_images/1468001914302390278/B_Xv_8gu_normal.jpg",
+          "blue_verified": true
+        }
+      },
+      {
+        "tweet_id": "1986442156584693998",
+        "bookmarks": 0,
+        "created_at": "Thu Nov 06 14:34:51 +0000 2025",
+        "favorites": 0,
+        "text": "RT @saeioura: my fav youtuber uploaded a video as soon as i sat down for my meal https://t.co/FqSheCxaLP",
+        "lang": "en",
+        "source": "<a href=\"https://mobile.twitter.com\" rel=\"nofollow\">Twitter Web App</a>",
+        "views": "106",
+        "quotes": 0,
+        "entities": {
+          "hashtags": [],
+          "symbols": [],
+          "timestamps": [],
+          "urls": [],
+          "user_mentions": [
+            {
+              "id_str": "1010938933247692801",
+              "name": "︎︎ s",
+              "screen_name": "saeioura"
+            }
+          ]
+        },
+        "replies": 0,
+        "retweets": 7483,
+        "conversation_id": "1986442156584693998",
+        "media": {
+          "video": [
+            {
+              "media_url_https": "https://pbs.twimg.com/tweet_video_thumb/G462YMeWYAAJSUn.jpg",
+              "variants": [
+                {
+                  "bitrate": 0,
+                  "content_type": "video/mp4",
+                  "url": "https://video.twimg.com/tweet_video/G462YMeWYAAJSUn.mp4"
+                }
+              ],
+              "aspect_ratio": [
+                25,
+                14
+              ],
+              "duration": null,
+              "original_info": {
+                "height": 196,
+                "width": 350,
+                "focus_rects": []
+              },
+              "id": "1985725012498604032"
+            }
+          ]
+        },
+        "author": {
+          "rest_id": "29873662",
+          "name": "Marques Brownlee",
+          "screen_name": "MKBHD",
+          "avatar": "https://pbs.twimg.com/profile_images/1468001914302390278/B_Xv_8gu_normal.jpg",
+          "blue_verified": true
+        },
+        "retweeted": {
+          "id": "1985725087803138218"
+        },
+        "retweeted_tweet": {
+          "tweet_id": "1985725087803138218",
+          "bookmarks": 2466,
+          "created_at": "Tue Nov 04 15:05:28 +0000 2025",
+          "favorites": 108724,
+          "text": "my fav youtuber uploaded a video as soon as i sat down for my meal https://t.co/FqSheCxaLP",
+          "lang": "en",
+          "views": "903926",
+          "quotes": 435,
+          "entities": {
+            "hashtags": [],
+            "media": [
+              {
+                "display_url": "pic.x.com/FqSheCxaLP",
+                "expanded_url": "https://x.com/saeioura/status/1985725087803138218/photo/1",
+                "id_str": "1985725012498604032",
+                "indices": [
+                  67,
+                  90
+                ],
+                "media_key": "16_1985725012498604032",
+                "media_url_https": "https://pbs.twimg.com/tweet_video_thumb/G462YMeWYAAJSUn.jpg",
+                "type": "animated_gif",
+                "url": "https://t.co/FqSheCxaLP",
+                "ext_media_availability": {
+                  "status": "Available"
+                },
+                "sizes": {
+                  "large": {
+                    "h": 196,
+                    "w": 350,
+                    "resize": "fit"
+                  },
+                  "medium": {
+                    "h": 196,
+                    "w": 350,
+                    "resize": "fit"
+                  },
+                  "small": {
+                    "h": 196,
+                    "w": 350,
+                    "resize": "fit"
+                  },
+                  "thumb": {
+                    "h": 150,
+                    "w": 150,
+                    "resize": "crop"
+                  }
+                },
+                "original_info": {
+                  "height": 196,
+                  "width": 350,
+                  "focus_rects": []
+                },
+                "video_info": {
+                  "aspect_ratio": [
+                    25,
+                    14
+                  ],
+                  "variants": [
+                    {
+                      "bitrate": 0,
+                      "content_type": "video/mp4",
+                      "url": "https://video.twimg.com/tweet_video/G462YMeWYAAJSUn.mp4"
+                    }
+                  ]
+                },
+                "media_results": {
+                  "result": {
+                    "media_key": "16_1985725012498604032"
+                  }
+                }
+              }
+            ],
+            "symbols": [],
+            "timestamps": [],
+            "urls": [],
+            "user_mentions": []
+          },
+          "replies": 91,
+          "retweets": 7483,
+          "conversation_id": "1985725087803138218",
+          "author": {
+            "rest_id": "1010938933247692801",
+            "name": "︎︎ s",
+            "screen_name": "saeioura",
+            "avatar": "https://pbs.twimg.com/profile_images/1775564663045959681/1BPwd2pR_normal.jpg",
+            "blue_verified": false
+          },
+          "media": {
+            "video": [
+              {
+                "media_url_https": "https://pbs.twimg.com/tweet_video_thumb/G462YMeWYAAJSUn.jpg",
+                "variants": [
+                  {
+                    "bitrate": 0,
+                    "content_type": "video/mp4",
+                    "url": "https://video.twimg.com/tweet_video/G462YMeWYAAJSUn.mp4"
+                  }
+                ],
+                "aspect_ratio": [
+                  25,
+                  14
+                ],
+                "duration": null,
+                "original_info": {
+                  "height": 196,
+                  "width": 350,
+                  "focus_rects": []
+                },
+                "id": "1985725012498604032"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "tweet_id": "1986154842910241114",
+        "bookmarks": 353,
+        "created_at": "Wed Nov 05 19:33:10 +0000 2025",
+        "favorites": 4945,
+        "text": "Alright let's hear your best TECH hot takes. Like the ones you agree with to bump them to the top 👀",
+        "lang": "en",
+        "source": "<a href=\"https://mobile.twitter.com\" rel=\"nofollow\">Twitter Web App</a>",
+        "views": "812653",
+        "quotes": 96,
+        "entities": {
+          "hashtags": [],
+          "symbols": [],
+          "timestamps": [],
+          "urls": [],
+          "user_mentions": []
+        },
+        "replies": 2153,
+        "retweets": 130,
+        "conversation_id": "1986154842910241114",
+        "media": [],
+        "author": {
+          "rest_id": "29873662",
+          "name": "Marques Brownlee",
+          "screen_name": "MKBHD",
+          "avatar": "https://pbs.twimg.com/profile_images/1468001914302390278/B_Xv_8gu_normal.jpg",
+          "blue_verified": true
+        }
+      },
+      {
+        "tweet_id": "1986083096157167935",
+        "bookmarks": 232,
+        "created_at": "Wed Nov 05 14:48:04 +0000 2025",
+        "favorites": 5184,
+        "text": "Realme wasted NO time in taking a little inspiration https://t.co/3H1uD91Tyx",
+        "lang": "en",
+        "source": "<a href=\"https://mobile.twitter.com\" rel=\"nofollow\">Twitter Web App</a>",
+        "views": "860223",
+        "quotes": 37,
+        "entities": {
+          "hashtags": [],
+          "symbols": [],
+          "timestamps": [],
+          "urls": [],
+          "user_mentions": []
+        },
+        "replies": 208,
+        "retweets": 161,
+        "conversation_id": "1986083096157167935",
+        "media": {
+          "photo": [
+            {
+              "media_url_https": "https://pbs.twimg.com/media/G4_7rIfXAAEI-5v.jpg",
+              "id": "1986082679125639169",
+              "sizes": {
+                "h": 1072,
+                "w": 1122
+              }
+            }
+          ]
+        },
+        "author": {
+          "rest_id": "29873662",
+          "name": "Marques Brownlee",
+          "screen_name": "MKBHD",
+          "avatar": "https://pbs.twimg.com/profile_images/1468001914302390278/B_Xv_8gu_normal.jpg",
+          "blue_verified": true
+        }
+      },
+      {
+        "tweet_id": "1984335269156565141",
+        "bookmarks": 121,
+        "created_at": "Fri Oct 31 19:02:49 +0000 2025",
+        "favorites": 7752,
+        "text": "Happy Halloween, here’s an envelope https://t.co/y2k2hsBB1Z",
+        "lang": "en",
+        "source": "<a href=\"http://twitter.com/download/iphone\" rel=\"nofollow\">Twitter for iPhone</a>",
+        "views": "283404",
+        "quotes": 13,
+        "entities": {
+          "hashtags": [],
+          "symbols": [],
+          "timestamps": [],
+          "urls": [],
+          "user_mentions": []
+        },
+        "replies": 154,
+        "retweets": 165,
+        "conversation_id": "1984335269156565141",
+        "media": {
+          "photo": [
+            {
+              "media_url_https": "https://pbs.twimg.com/media/G4nGaMzWYAA8msU.jpg",
+              "id": "1984335264248913920",
+              "sizes": {
+                "h": 1200,
+                "w": 900
+              }
+            }
+          ]
+        },
+        "author": {
+          "rest_id": "29873662",
+          "name": "Marques Brownlee",
+          "screen_name": "MKBHD",
+          "avatar": "https://pbs.twimg.com/profile_images/1468001914302390278/B_Xv_8gu_normal.jpg",
+          "blue_verified": true
+        }
+      },
+      {
+        "tweet_id": "1983890676363173973",
+        "bookmarks": 0,
+        "created_at": "Thu Oct 30 13:36:10 +0000 2025",
+        "favorites": 0,
+        "text": "RT @MKBHD: NEW VIDEO - We have to talk about this humanoid robot: https://t.co/X3t23uuD56 https://t.co/asn9noy9JL",
+        "lang": "en",
+        "source": "<a href=\"https://mobile.twitter.com\" rel=\"nofollow\">Twitter Web App</a>",
+        "views": "27",
+        "quotes": 0,
+        "entities": {
+          "hashtags": [],
+          "symbols": [],
+          "timestamps": [],
+          "urls": [
+            {
+              "display_url": "youtu.be/j31dmodZ-5c",
+              "expanded_url": "https://youtu.be/j31dmodZ-5c",
+              "url": "https://t.co/X3t23uuD56"
+            }
+          ],
+          "user_mentions": [
+            {
+              "id_str": "29873662",
+              "name": "Marques Brownlee",
+              "screen_name": "MKBHD"
+            }
+          ]
+        },
+        "replies": 0,
+        "retweets": 224,
+        "conversation_id": "1983890676363173973",
+        "media": {
+          "photo": [
+            {
+              "media_url_https": "https://pbs.twimg.com/media/G4eN1BEW8AAsjEF.jpg",
+              "id": "1983710102839291904",
+              "sizes": {
+                "h": 675,
+                "w": 1200
+              }
+            }
+          ]
+        },
+        "author": {
+          "rest_id": "29873662",
+          "name": "Marques Brownlee",
+          "screen_name": "MKBHD",
+          "avatar": "https://pbs.twimg.com/profile_images/1468001914302390278/B_Xv_8gu_normal.jpg",
+          "blue_verified": true
+        },
+        "retweeted": {
+          "id": "1983712231360717206"
+        },
+        "retweeted_tweet": {
+          "tweet_id": "1983712231360717206",
+          "bookmarks": 583,
+          "created_at": "Thu Oct 30 01:47:06 +0000 2025",
+          "favorites": 4403,
+          "text": "NEW VIDEO - We have to talk about this humanoid robot: https://t.co/X3t23uuD56 https://t.co/asn9noy9JL",
+          "lang": "en",
+          "views": "2746472",
+          "quotes": 141,
+          "entities": {
+            "hashtags": [],
+            "media": [
+              {
+                "display_url": "pic.x.com/asn9noy9JL",
+                "expanded_url": "https://x.com/MKBHD/status/1983712231360717206/photo/1",
+                "id_str": "1983710102839291904",
+                "indices": [
+                  79,
+                  102
+                ],
+                "media_key": "3_1983710102839291904",
+                "media_url_https": "https://pbs.twimg.com/media/G4eN1BEW8AAsjEF.jpg",
+                "type": "photo",
+                "url": "https://t.co/asn9noy9JL",
+                "ext_media_availability": {
+                  "status": "Available"
+                },
+                "features": {
+                  "large": {
+                    "faces": [
+                      {
+                        "x": 956,
+                        "y": 163,
+                        "h": 504,
+                        "w": 504
+                      }
+                    ]
+                  },
+                  "medium": {
+                    "faces": [
+                      {
+                        "x": 597,
+                        "y": 101,
+                        "h": 315,
+                        "w": 315
+                      }
+                    ]
+                  },
+                  "small": {
+                    "faces": [
+                      {
+                        "x": 338,
+                        "y": 57,
+                        "h": 178,
+                        "w": 178
+                      }
+                    ]
+                  },
+                  "orig": {
+                    "faces": [
+                      {
+                        "x": 956,
+                        "y": 163,
+                        "h": 504,
+                        "w": 504
+                      }
+                    ]
+                  }
+                },
+                "sizes": {
+                  "large": {
+                    "h": 1080,
+                    "w": 1920,
+                    "resize": "fit"
+                  },
+                  "medium": {
+                    "h": 675,
+                    "w": 1200,
+                    "resize": "fit"
+                  },
+                  "small": {
+                    "h": 383,
+                    "w": 680,
+                    "resize": "fit"
+                  },
+                  "thumb": {
+                    "h": 150,
+                    "w": 150,
+                    "resize": "crop"
+                  }
+                },
+                "original_info": {
+                  "height": 1080,
+                  "width": 1920,
+                  "focus_rects": [
+                    {
+                      "x": 0,
+                      "y": 0,
+                      "w": 1920,
+                      "h": 1075
+                    },
+                    {
+                      "x": 756,
+                      "y": 0,
+                      "w": 1080,
+                      "h": 1080
+                    },
+                    {
+                      "x": 823,
+                      "y": 0,
+                      "w": 947,
+                      "h": 1080
+                    },
+                    {
+                      "x": 1026,
+                      "y": 0,
+                      "w": 540,
+                      "h": 1080
+                    },
+                    {
+                      "x": 0,
+                      "y": 0,
+                      "w": 1920,
+                      "h": 1080
+                    }
+                  ]
+                },
+                "allow_download_status": {
+                  "allow_download": true
+                },
+                "media_results": {
+                  "result": {
+                    "media_key": "3_1983710102839291904"
+                  }
+                }
+              }
+            ],
+            "symbols": [],
+            "timestamps": [],
+            "urls": [
+              {
+                "display_url": "youtu.be/j31dmodZ-5c",
+                "expanded_url": "https://youtu.be/j31dmodZ-5c",
+                "url": "https://t.co/X3t23uuD56",
+                "indices": [
+                  55,
+                  78
+                ]
+              }
+            ],
+            "user_mentions": []
+          },
+          "replies": 296,
+          "retweets": 224,
+          "conversation_id": "1983712231360717206",
+          "author": {
+            "rest_id": "29873662",
+            "name": "Marques Brownlee",
+            "screen_name": "MKBHD",
+            "avatar": "https://pbs.twimg.com/profile_images/1468001914302390278/B_Xv_8gu_normal.jpg",
+            "blue_verified": true
+          },
+          "media": {
+            "photo": [
+              {
+                "media_url_https": "https://pbs.twimg.com/media/G4eN1BEW8AAsjEF.jpg",
+                "id": "1983710102839291904",
+                "sizes": {
+                  "h": 675,
+                  "w": 1200
+                }
+              }
+            ]
+          }
+        }
+      },
+      {
+        "tweet_id": "1983712231360717206",
+        "bookmarks": 583,
+        "created_at": "Thu Oct 30 01:47:06 +0000 2025",
+        "favorites": 4403,
+        "text": "NEW VIDEO - We have to talk about this humanoid robot: https://t.co/X3t23uuD56 https://t.co/asn9noy9JL",
+        "lang": "en",
+        "source": "<a href=\"https://mobile.twitter.com\" rel=\"nofollow\">Twitter Web App</a>",
+        "views": "2746472",
+        "quotes": 141,
+        "entities": {
+          "hashtags": [],
+          "symbols": [],
+          "timestamps": [],
+          "urls": [
+            {
+              "display_url": "youtu.be/j31dmodZ-5c",
+              "expanded_url": "https://youtu.be/j31dmodZ-5c",
+              "url": "https://t.co/X3t23uuD56"
+            }
+          ],
+          "user_mentions": []
+        },
+        "replies": 296,
+        "retweets": 224,
+        "conversation_id": "1983712231360717206",
+        "media": {
+          "photo": [
+            {
+              "media_url_https": "https://pbs.twimg.com/media/G4eN1BEW8AAsjEF.jpg",
+              "id": "1983710102839291904",
+              "sizes": {
+                "h": 675,
+                "w": 1200
+              }
+            }
+          ]
+        },
+        "author": {
+          "rest_id": "29873662",
+          "name": "Marques Brownlee",
+          "screen_name": "MKBHD",
+          "avatar": "https://pbs.twimg.com/profile_images/1468001914302390278/B_Xv_8gu_normal.jpg",
+          "blue_verified": true
+        }
+      },
+      {
+        "tweet_id": "1983706913713090830",
+        "bookmarks": 6,
+        "created_at": "Thu Oct 30 01:25:58 +0000 2025",
+        "favorites": 1526,
+        "text": "Uploading... 🤖",
+        "lang": "en",
+        "source": "<a href=\"https://mobile.twitter.com\" rel=\"nofollow\">Twitter Web App</a>",
+        "views": "194458",
+        "quotes": 2,
+        "entities": {
+          "hashtags": [],
+          "symbols": [],
+          "timestamps": [],
+          "urls": [],
+          "user_mentions": []
+        },
+        "replies": 57,
+        "retweets": 29,
+        "conversation_id": "1983706913713090830",
+        "media": [],
+        "author": {
+          "rest_id": "29873662",
+          "name": "Marques Brownlee",
+          "screen_name": "MKBHD",
+          "avatar": "https://pbs.twimg.com/profile_images/1468001914302390278/B_Xv_8gu_normal.jpg",
+          "blue_verified": true
+        }
+      },
+      {
+        "tweet_id": "1983520864587956234",
+        "bookmarks": 3134,
+        "created_at": "Wed Oct 29 13:06:40 +0000 2025",
+        "favorites": 27876,
+        "text": "So to be clear, this is a preorder for a humanoid home robot that will cost $20,000 or $500/month when it (maybe) ships next year, and currently is not finished. Joanna Stern got to do a demo in its current state, and 100% of its actions are tele-operated (https://t.co/nOAfAJca8l)\n\nI see this as more of a hype reel for a thing that they're hoping to be able to make someday... which is becoming SO common with products these days",
+        "lang": "en",
+        "source": "<a href=\"https://mobile.twitter.com\" rel=\"nofollow\">Twitter Web App</a>",
+        "views": "9271627",
+        "quotes": 377,
+        "entities": {
+          "hashtags": [],
+          "symbols": [],
+          "timestamps": [],
+          "urls": [],
+          "user_mentions": []
+        },
+        "replies": 1404,
+        "retweets": 1515,
+        "conversation_id": "1983520864587956234",
+        "media": [],
+        "author": {
+          "rest_id": "29873662",
+          "name": "Marques Brownlee",
+          "screen_name": "MKBHD",
+          "avatar": "https://pbs.twimg.com/profile_images/1468001914302390278/B_Xv_8gu_normal.jpg",
+          "blue_verified": true
+        },
+        "quoted": {
+          "tweet_id": "1983233494575952138",
+          "bookmarks": 29637,
+          "created_at": "Tue Oct 28 18:04:46 +0000 2025",
+          "favorites": 70001,
+          "text": "NEO The Home Robot\nOrder Today https://t.co/fTQtCHB4UW",
+          "lang": "en",
+          "views": "67456463",
+          "quotes": 14819,
+          "replies": 6913,
+          "retweets": 10334,
+          "conversation_id": "1983233494575952138",
+          "author": {
+            "rest_id": "755183838532370432",
+            "name": "1X",
+            "screen_name": "1x_tech",
+            "avatar": "https://pbs.twimg.com/profile_images/1983234898866642944/hf9603Sx_normal.jpg",
+            "blue_verified": false
+          },
+          "media": {
+            "video": [
+              {
+                "media_url_https": "https://pbs.twimg.com/amplify_video_thumb/1983232943272407042/img/e2u9_OSb9WKcTNCO.jpg",
+                "variants": [
+                  {
+                    "content_type": "application/x-mpegURL",
+                    "url": "https://video.twimg.com/amplify_video/1983232943272407042/pl/DtiLna3LhBnWIT5a.m3u8?tag=21"
+                  },
+                  {
+                    "bitrate": 256000,
+                    "content_type": "video/mp4",
+                    "url": "https://video.twimg.com/amplify_video/1983232943272407042/vid/avc1/480x270/JJmmYxuEHx65n9zL.mp4?tag=21"
+                  },
+                  {
+                    "bitrate": 832000,
+                    "content_type": "video/mp4",
+                    "url": "https://video.twimg.com/amplify_video/1983232943272407042/vid/avc1/640x360/Y1R7cPbeSHPvd92c.mp4?tag=21"
+                  },
+                  {
+                    "bitrate": 2176000,
+                    "content_type": "video/mp4",
+                    "url": "https://video.twimg.com/amplify_video/1983232943272407042/vid/avc1/1280x720/pUXkd1zeF92BuyXl.mp4?tag=21"
+                  },
+                  {
+                    "bitrate": 10368000,
+                    "content_type": "video/mp4",
+                    "url": "https://video.twimg.com/amplify_video/1983232943272407042/vid/avc1/1920x1080/53Jw_eWIibkkyJba.mp4?tag=21"
+                  },
+                  {
+                    "bitrate": 25128000,
+                    "content_type": "video/mp4",
+                    "url": "https://video.twimg.com/amplify_video/1983232943272407042/vid/avc1/3840x2160/ZQa50SiF0Hs7Je6z.mp4?tag=21"
+                  }
+                ],
+                "aspect_ratio": [
+                  16,
+                  9
+                ],
+                "duration": 593291,
+                "original_info": {
+                  "height": 2160,
+                  "width": 3840,
+                  "focus_rects": []
+                },
+                "id": "1983232943272407042"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "tweet_id": "1983278858670616887",
+        "bookmarks": 440,
+        "created_at": "Tue Oct 28 21:05:02 +0000 2025",
+        "favorites": 7987,
+        "text": "Actual unedited shots from a smartphone camera https://t.co/TS8pyTCQj1",
+        "lang": "en",
+        "source": "<a href=\"https://mobile.twitter.com\" rel=\"nofollow\">Twitter Web App</a>",
+        "views": "999477",
+        "quotes": 15,
+        "entities": {
+          "hashtags": [],
+          "symbols": [],
+          "timestamps": [],
+          "urls": [],
+          "user_mentions": []
+        },
+        "replies": 121,
+        "retweets": 186,
+        "conversation_id": "1983278858670616887",
+        "media": {
+          "photo": [
+            {
+              "media_url_https": "https://pbs.twimg.com/media/G4YFQRZWQAA9nYV.jpg",
+              "id": "1983278463009046528",
+              "sizes": {
+                "h": 900,
+                "w": 1200
+              }
+            },
+            {
+              "media_url_https": "https://pbs.twimg.com/media/G4YFbAmWkAAzxYk.jpg",
+              "id": "1983278647478751232",
+              "sizes": {
+                "h": 1200,
+                "w": 900
+              }
+            },
+            {
+              "media_url_https": "https://pbs.twimg.com/media/G4YFjRWWwAEMzPP.jpg",
+              "id": "1983278789414010881",
+              "sizes": {
+                "h": 1200,
+                "w": 900
+              }
+            },
+            {
+              "media_url_https": "https://pbs.twimg.com/media/G4YFlhCWQAA0HNn.jpg",
+              "id": "1983278827984797696",
+              "sizes": {
+                "h": 1200,
+                "w": 900
+              }
+            }
+          ]
+        },
+        "author": {
+          "rest_id": "29873662",
+          "name": "Marques Brownlee",
+          "screen_name": "MKBHD",
+          "avatar": "https://pbs.twimg.com/profile_images/1468001914302390278/B_Xv_8gu_normal.jpg",
+          "blue_verified": true
+        },
+        "quoted": {
+          "tweet_id": "1983272972816408839",
+          "bookmarks": 2335,
+          "created_at": "Tue Oct 28 20:41:38 +0000 2025",
+          "favorites": 10902,
+          "text": "The shots you can get with this thing are actually super impressive https://t.co/3xtuigGEAl",
+          "lang": "en",
+          "views": "2046413",
+          "quotes": 51,
+          "replies": 176,
+          "retweets": 603,
+          "conversation_id": "1983272972816408839",
+          "author": {
+            "rest_id": "29873662",
+            "name": "Marques Brownlee",
+            "screen_name": "MKBHD",
+            "avatar": "https://pbs.twimg.com/profile_images/1468001914302390278/B_Xv_8gu_normal.jpg",
+            "blue_verified": true
+          },
+          "media": {
+            "video": [
+              {
+                "media_url_https": "https://pbs.twimg.com/amplify_video_thumb/1983272613834080256/img/B3Q9Tr4jfWWHn09J.jpg",
+                "variants": [
+                  {
+                    "content_type": "application/x-mpegURL",
+                    "url": "https://video.twimg.com/amplify_video/1983272613834080256/pl/D3mhoVwHmUH6gzbE.m3u8?tag=21&v=ba6"
+                  },
+                  {
+                    "bitrate": 632000,
+                    "content_type": "video/mp4",
+                    "url": "https://video.twimg.com/amplify_video/1983272613834080256/vid/avc1/320x568/UezdVH3V4SI_xHxD.mp4?tag=21"
+                  },
+                  {
+                    "bitrate": 950000,
+                    "content_type": "video/mp4",
+                    "url": "https://video.twimg.com/amplify_video/1983272613834080256/vid/avc1/480x852/2OA0APLBLnSdEwgy.mp4?tag=21"
+                  },
+                  {
+                    "bitrate": 2176000,
+                    "content_type": "video/mp4",
+                    "url": "https://video.twimg.com/amplify_video/1983272613834080256/vid/avc1/720x1280/9S0bkC1ElEALBACe.mp4?tag=21"
+                  },
+                  {
+                    "bitrate": 10368000,
+                    "content_type": "video/mp4",
+                    "url": "https://video.twimg.com/amplify_video/1983272613834080256/vid/avc1/1080x1920/6cri6V1KsBZTqPyc.mp4?tag=21"
+                  },
+                  {
+                    "bitrate": 25128000,
+                    "content_type": "video/mp4",
+                    "url": "https://video.twimg.com/amplify_video/1983272613834080256/vid/avc1/2160x3840/wyiqpXazFRroj2qk.mp4?tag=21"
+                  }
+                ],
+                "aspect_ratio": [
+                  9,
+                  16
+                ],
+                "duration": 84751,
+                "original_info": {
+                  "height": 3840,
+                  "width": 2160,
+                  "focus_rects": []
+                },
+                "id": "1983272613834080256"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "tweet_id": "1983272972816408839",
+        "bookmarks": 2335,
+        "created_at": "Tue Oct 28 20:41:38 +0000 2025",
+        "favorites": 10902,
+        "text": "The shots you can get with this thing are actually super impressive https://t.co/3xtuigGEAl",
+        "lang": "en",
+        "source": "<a href=\"http://twitter.com/download/iphone\" rel=\"nofollow\">Twitter for iPhone</a>",
+        "views": "2046413",
+        "quotes": 51,
+        "entities": {
+          "hashtags": [],
+          "symbols": [],
+          "timestamps": [],
+          "urls": [],
+          "user_mentions": []
+        },
+        "replies": 176,
+        "retweets": 603,
+        "conversation_id": "1983272972816408839",
+        "media": {
+          "video": [
+            {
+              "media_url_https": "https://pbs.twimg.com/amplify_video_thumb/1983272613834080256/img/B3Q9Tr4jfWWHn09J.jpg",
+              "variants": [
+                {
+                  "content_type": "application/x-mpegURL",
+                  "url": "https://video.twimg.com/amplify_video/1983272613834080256/pl/D3mhoVwHmUH6gzbE.m3u8?tag=21&v=ba6"
+                },
+                {
+                  "bitrate": 632000,
+                  "content_type": "video/mp4",
+                  "url": "https://video.twimg.com/amplify_video/1983272613834080256/vid/avc1/320x568/UezdVH3V4SI_xHxD.mp4?tag=21"
+                },
+                {
+                  "bitrate": 950000,
+                  "content_type": "video/mp4",
+                  "url": "https://video.twimg.com/amplify_video/1983272613834080256/vid/avc1/480x852/2OA0APLBLnSdEwgy.mp4?tag=21"
+                },
+                {
+                  "bitrate": 2176000,
+                  "content_type": "video/mp4",
+                  "url": "https://video.twimg.com/amplify_video/1983272613834080256/vid/avc1/720x1280/9S0bkC1ElEALBACe.mp4?tag=21"
+                },
+                {
+                  "bitrate": 10368000,
+                  "content_type": "video/mp4",
+                  "url": "https://video.twimg.com/amplify_video/1983272613834080256/vid/avc1/1080x1920/6cri6V1KsBZTqPyc.mp4?tag=21"
+                },
+                {
+                  "bitrate": 25128000,
+                  "content_type": "video/mp4",
+                  "url": "https://video.twimg.com/amplify_video/1983272613834080256/vid/avc1/2160x3840/wyiqpXazFRroj2qk.mp4?tag=21"
+                }
+              ],
+              "aspect_ratio": [
+                9,
+                16
+              ],
+              "duration": 84751,
+              "original_info": {
+                "height": 3840,
+                "width": 2160,
+                "focus_rects": []
+              },
+              "id": "1983272613834080256"
+            }
+          ]
+        },
+        "author": {
+          "rest_id": "29873662",
+          "name": "Marques Brownlee",
+          "screen_name": "MKBHD",
+          "avatar": "https://pbs.twimg.com/profile_images/1468001914302390278/B_Xv_8gu_normal.jpg",
+          "blue_verified": true
+        }
+      },
+      {
+        "tweet_id": "1983163368568697038",
+        "bookmarks": 0,
+        "created_at": "Tue Oct 28 13:26:07 +0000 2025",
+        "favorites": 0,
+        "text": "RT @TTrogdon: This is unequivocally the most astounding capture of the atmosphere that I have ever seen. \n\nIf you are a younger meteorologi…",
+        "lang": "en",
+        "source": "<a href=\"https://mobile.twitter.com\" rel=\"nofollow\">Twitter Web App</a>",
+        "views": "955",
+        "quotes": 0,
+        "entities": {
+          "hashtags": [],
+          "symbols": [],
+          "timestamps": [],
+          "urls": [],
+          "user_mentions": [
+            {
+              "id_str": "525249617",
+              "name": "Taylor Trogdon",
+              "screen_name": "TTrogdon"
+            }
+          ]
+        },
+        "replies": 0,
+        "retweets": 1210,
+        "conversation_id": "1983163368568697038",
+        "media": [],
+        "author": {
+          "rest_id": "29873662",
+          "name": "Marques Brownlee",
+          "screen_name": "MKBHD",
+          "avatar": "https://pbs.twimg.com/profile_images/1468001914302390278/B_Xv_8gu_normal.jpg",
+          "blue_verified": true
+        },
+        "retweeted": {
+          "id": "1982973585812848911"
+        },
+        "retweeted_tweet": {
+          "tweet_id": "1982973585812848911",
+          "bookmarks": 4066,
+          "created_at": "Tue Oct 28 00:51:59 +0000 2025",
+          "favorites": 17411,
+          "text": "This is unequivocally the most astounding capture of the atmosphere that I have ever seen. \n\nIf you are a younger meteorologist, watch this then attempt to understand it through study. All hurricanes have a center, not all hurricanes attain cyclostrophic balance and produce one of the rarest phenomena on planet earth.",
+          "lang": "en",
+          "views": "1535442",
+          "quotes": 9,
+          "entities": {
+            "hashtags": [],
+            "symbols": [],
+            "timestamps": [],
+            "urls": [],
+            "user_mentions": []
+          },
+          "replies": 32,
+          "retweets": 1210,
+          "conversation_id": "1982973585812848911",
+          "quoted": {
+            "tweet_id": "1982919129784037592",
+            "bookmarks": 4838,
+            "created_at": "Mon Oct 27 21:15:36 +0000 2025",
+            "favorites": 18089,
+            "text": "Fifth and final pass through Hurricane Melissa for our crew today.  Just after noon entering from the NW corner exiting SE. https://t.co/BVtyIlZpsx",
+            "lang": "en",
+            "views": "3376144",
+            "quotes": 525,
+            "replies": 118,
+            "retweets": 3012,
+            "conversation_id": "1982911146266075605",
+            "author": {
+              "rest_id": "1169306850078208000",
+              "name": "Tropical Cowboy of Danger",
+              "screen_name": "FlynonymousWX",
+              "avatar": "https://pbs.twimg.com/profile_images/1800009483155853312/CS7LztsW_normal.jpg",
+              "blue_verified": true
+            },
+            "media": {
+              "video": [
+                {
+                  "media_url_https": "https://pbs.twimg.com/amplify_video_thumb/1982917931735334914/img/7fHUiKmWKg57bxvy.jpg",
+                  "variants": [
+                    {
+                      "content_type": "application/x-mpegURL",
+                      "url": "https://video.twimg.com/amplify_video/1982917931735334914/pl/hZVMJi_rEHtMG5Cl.m3u8?tag=14&v=cfc"
+                    },
+                    {
+                      "bitrate": 288000,
+                      "content_type": "video/mp4",
+                      "url": "https://video.twimg.com/amplify_video/1982917931735334914/vid/avc1/480x270/QhDCcP8EExztYTfD.mp4?tag=14"
+                    },
+                    {
+                      "bitrate": 832000,
+                      "content_type": "video/mp4",
+                      "url": "https://video.twimg.com/amplify_video/1982917931735334914/vid/avc1/640x360/tOMZuN8B4WVa2mPl.mp4?tag=14"
+                    },
+                    {
+                      "bitrate": 2176000,
+                      "content_type": "video/mp4",
+                      "url": "https://video.twimg.com/amplify_video/1982917931735334914/vid/avc1/1280x720/NgpRNUw9IaZe5T0x.mp4?tag=14"
+                    }
+                  ],
+                  "aspect_ratio": [
+                    16,
+                    9
+                  ],
+                  "duration": 186953,
+                  "original_info": {
+                    "height": 720,
+                    "width": 1280,
+                    "focus_rects": []
+                  },
+                  "id": "1982917931735334914"
+                }
+              ]
+            }
+          },
+          "author": {
+            "rest_id": "525249617",
+            "name": "Taylor Trogdon",
+            "screen_name": "TTrogdon",
+            "avatar": "https://pbs.twimg.com/profile_images/910562766624346112/2LtT-fV3_normal.jpg",
+            "blue_verified": false
+          },
+          "media": []
+        }
+      },
+      {
+        "tweet_id": "1983161020559569172",
+        "bookmarks": 0,
+        "created_at": "Tue Oct 28 13:16:47 +0000 2025",
+        "favorites": 0,
+        "text": "RT @avstorm: YouTube's new like animations https://t.co/n3FRtasP3D",
+        "lang": "en",
+        "source": "<a href=\"https://mobile.twitter.com\" rel=\"nofollow\">Twitter Web App</a>",
+        "views": "48",
+        "quotes": 0,
+        "entities": {
+          "hashtags": [],
+          "symbols": [],
+          "timestamps": [],
+          "urls": [],
+          "user_mentions": [
+            {
+              "id_str": "809153395",
+              "name": "Andreas Storm",
+              "screen_name": "avstorm"
+            }
+          ]
+        },
+        "replies": 0,
+        "retweets": 479,
+        "conversation_id": "1983161020559569172",
+        "media": {
+          "video": [
+            {
+              "media_url_https": "https://pbs.twimg.com/amplify_video_thumb/1983066347962511360/img/scU7LaSe02NtAW72.jpg",
+              "variants": [
+                {
+                  "content_type": "application/x-mpegURL",
+                  "url": "https://video.twimg.com/amplify_video/1983066347962511360/pl/Sa_p7_neznIab72q.m3u8?tag=21&v=cfc"
+                },
+                {
+                  "bitrate": 256000,
+                  "content_type": "video/mp4",
+                  "url": "https://video.twimg.com/amplify_video/1983066347962511360/vid/avc1/480x270/r52FuLfHcwBA8zkZ.mp4?tag=21"
+                },
+                {
+                  "bitrate": 832000,
+                  "content_type": "video/mp4",
+                  "url": "https://video.twimg.com/amplify_video/1983066347962511360/vid/avc1/640x360/XEm8jOSsCRvuUYuK.mp4?tag=21"
+                },
+                {
+                  "bitrate": 2176000,
+                  "content_type": "video/mp4",
+                  "url": "https://video.twimg.com/amplify_video/1983066347962511360/vid/avc1/1280x720/oBF0okdDph0FpAdh.mp4?tag=21"
+                },
+                {
+                  "bitrate": 10368000,
+                  "content_type": "video/mp4",
+                  "url": "https://video.twimg.com/amplify_video/1983066347962511360/vid/avc1/2560x1440/NxWg9d0MxDDIyXeT.mp4?tag=21"
+                }
+              ],
+              "aspect_ratio": [
+                16,
+                9
+              ],
+              "duration": 12833,
+              "original_info": {
+                "height": 1440,
+                "width": 2560,
+                "focus_rects": []
+              },
+              "id": "1983066347962511360"
+            }
+          ]
+        },
+        "author": {
+          "rest_id": "29873662",
+          "name": "Marques Brownlee",
+          "screen_name": "MKBHD",
+          "avatar": "https://pbs.twimg.com/profile_images/1468001914302390278/B_Xv_8gu_normal.jpg",
+          "blue_verified": true
+        },
+        "retweeted": {
+          "id": "1983066476144886019"
+        },
+        "retweeted_tweet": {
+          "tweet_id": "1983066476144886019",
+          "bookmarks": 1454,
+          "created_at": "Tue Oct 28 07:01:06 +0000 2025",
+          "favorites": 11037,
+          "text": "YouTube's new like animations https://t.co/n3FRtasP3D",
+          "lang": "en",
+          "views": "516788",
+          "quotes": 90,
+          "entities": {
+            "hashtags": [],
+            "media": [
+              {
+                "display_url": "pic.x.com/n3FRtasP3D",
+                "expanded_url": "https://x.com/avstorm/status/1983066476144886019/video/1",
+                "id_str": "1983066347962511360",
+                "indices": [
+                  30,
+                  53
+                ],
+                "media_key": "13_1983066347962511360",
+                "media_url_https": "https://pbs.twimg.com/amplify_video_thumb/1983066347962511360/img/scU7LaSe02NtAW72.jpg",
+                "type": "video",
+                "url": "https://t.co/n3FRtasP3D",
+                "additional_media_info": {
+                  "monetizable": false
+                },
+                "ext_media_availability": {
+                  "status": "Available"
+                },
+                "sizes": {
+                  "large": {
+                    "h": 1152,
+                    "w": 2048,
+                    "resize": "fit"
+                  },
+                  "medium": {
+                    "h": 675,
+                    "w": 1200,
+                    "resize": "fit"
+                  },
+                  "small": {
+                    "h": 383,
+                    "w": 680,
+                    "resize": "fit"
+                  },
+                  "thumb": {
+                    "h": 150,
+                    "w": 150,
+                    "resize": "crop"
+                  }
+                },
+                "original_info": {
+                  "height": 1440,
+                  "width": 2560,
+                  "focus_rects": []
+                },
+                "allow_download_status": {
+                  "allow_download": true
+                },
+                "video_info": {
+                  "aspect_ratio": [
+                    16,
+                    9
+                  ],
+                  "duration_millis": 12833,
+                  "variants": [
+                    {
+                      "content_type": "application/x-mpegURL",
+                      "url": "https://video.twimg.com/amplify_video/1983066347962511360/pl/Sa_p7_neznIab72q.m3u8?tag=21&v=cfc"
+                    },
+                    {
+                      "bitrate": 256000,
+                      "content_type": "video/mp4",
+                      "url": "https://video.twimg.com/amplify_video/1983066347962511360/vid/avc1/480x270/r52FuLfHcwBA8zkZ.mp4?tag=21"
+                    },
+                    {
+                      "bitrate": 832000,
+                      "content_type": "video/mp4",
+                      "url": "https://video.twimg.com/amplify_video/1983066347962511360/vid/avc1/640x360/XEm8jOSsCRvuUYuK.mp4?tag=21"
+                    },
+                    {
+                      "bitrate": 2176000,
+                      "content_type": "video/mp4",
+                      "url": "https://video.twimg.com/amplify_video/1983066347962511360/vid/avc1/1280x720/oBF0okdDph0FpAdh.mp4?tag=21"
+                    },
+                    {
+                      "bitrate": 10368000,
+                      "content_type": "video/mp4",
+                      "url": "https://video.twimg.com/amplify_video/1983066347962511360/vid/avc1/2560x1440/NxWg9d0MxDDIyXeT.mp4?tag=21"
+                    }
+                  ]
+                },
+                "media_results": {
+                  "result": {
+                    "media_key": "13_1983066347962511360"
+                  }
+                }
+              }
+            ],
+            "symbols": [],
+            "timestamps": [],
+            "urls": [],
+            "user_mentions": []
+          },
+          "replies": 189,
+          "retweets": 479,
+          "conversation_id": "1983066476144886019",
+          "author": {
+            "rest_id": "809153395",
+            "name": "Andreas Storm",
+            "screen_name": "avstorm",
+            "avatar": "https://pbs.twimg.com/profile_images/1597285797316759566/e8EWx4QR_normal.jpg",
+            "blue_verified": true
+          },
+          "media": {
+            "video": [
+              {
+                "media_url_https": "https://pbs.twimg.com/amplify_video_thumb/1983066347962511360/img/scU7LaSe02NtAW72.jpg",
+                "variants": [
+                  {
+                    "content_type": "application/x-mpegURL",
+                    "url": "https://video.twimg.com/amplify_video/1983066347962511360/pl/Sa_p7_neznIab72q.m3u8?tag=21&v=cfc"
+                  },
+                  {
+                    "bitrate": 256000,
+                    "content_type": "video/mp4",
+                    "url": "https://video.twimg.com/amplify_video/1983066347962511360/vid/avc1/480x270/r52FuLfHcwBA8zkZ.mp4?tag=21"
+                  },
+                  {
+                    "bitrate": 832000,
+                    "content_type": "video/mp4",
+                    "url": "https://video.twimg.com/amplify_video/1983066347962511360/vid/avc1/640x360/XEm8jOSsCRvuUYuK.mp4?tag=21"
+                  },
+                  {
+                    "bitrate": 2176000,
+                    "content_type": "video/mp4",
+                    "url": "https://video.twimg.com/amplify_video/1983066347962511360/vid/avc1/1280x720/oBF0okdDph0FpAdh.mp4?tag=21"
+                  },
+                  {
+                    "bitrate": 10368000,
+                    "content_type": "video/mp4",
+                    "url": "https://video.twimg.com/amplify_video/1983066347962511360/vid/avc1/2560x1440/NxWg9d0MxDDIyXeT.mp4?tag=21"
+                  }
+                ],
+                "aspect_ratio": [
+                  16,
+                  9
+                ],
+                "duration": 12833,
+                "original_info": {
+                  "height": 1440,
+                  "width": 2560,
+                  "focus_rects": []
+                },
+                "id": "1983066347962511360"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "tweet_id": "1982957459644781020",
+        "bookmarks": 170,
+        "created_at": "Mon Oct 27 23:47:54 +0000 2025",
+        "favorites": 6538,
+        "text": "Hol up how long has YouTube been doing this 😅\n\nhttps://t.co/407fdYvUCr https://t.co/MdlJRuosqd",
+        "lang": "en",
+        "source": "<a href=\"http://twitter.com/download/iphone\" rel=\"nofollow\">Twitter for iPhone</a>",
+        "views": "471677",
+        "quotes": 9,
+        "entities": {
+          "hashtags": [],
+          "symbols": [],
+          "timestamps": [],
+          "urls": [
+            {
+              "display_url": "youtu.be/sI4y8jDO6kc?si…",
+              "expanded_url": "https://youtu.be/sI4y8jDO6kc?si=xyHf7hEGVufUwoVT",
+              "url": "https://t.co/407fdYvUCr"
+            }
+          ],
+          "user_mentions": []
+        },
+        "replies": 167,
+        "retweets": 90,
+        "conversation_id": "1982957459644781020",
+        "media": {
+          "video": [
+            {
+              "media_url_https": "https://pbs.twimg.com/amplify_video_thumb/1982957439474376704/img/aE33GJwehDOACwp7.jpg",
+              "variants": [
+                {
+                  "content_type": "application/x-mpegURL",
+                  "url": "https://video.twimg.com/amplify_video/1982957439474376704/pl/jEDDPDm1Qs803Pe1.m3u8?tag=21"
+                },
+                {
+                  "bitrate": 632000,
+                  "content_type": "video/mp4",
+                  "url": "https://video.twimg.com/amplify_video/1982957439474376704/vid/avc1/320x694/TpZIrL8CDNRG9w5H.mp4?tag=21"
+                },
+                {
+                  "bitrate": 950000,
+                  "content_type": "video/mp4",
+                  "url": "https://video.twimg.com/amplify_video/1982957439474376704/vid/avc1/480x1042/9GuY2mHXB_JRYg1O.mp4?tag=21"
+                },
+                {
+                  "bitrate": 2176000,
+                  "content_type": "video/mp4",
+                  "url": "https://video.twimg.com/amplify_video/1982957439474376704/vid/avc1/622x1352/jfr8kf7MmQe40Zls.mp4?tag=21"
+                }
+              ],
+              "aspect_ratio": [
+                311,
+                676
+              ],
+              "duration": 6185,
+              "original_info": {
+                "height": 1352,
+                "width": 622,
+                "focus_rects": []
+              },
+              "id": "1982957439474376704"
+            }
+          ]
+        },
+        "author": {
+          "rest_id": "29873662",
+          "name": "Marques Brownlee",
+          "screen_name": "MKBHD",
+          "avatar": "https://pbs.twimg.com/profile_images/1468001914302390278/B_Xv_8gu_normal.jpg",
+          "blue_verified": true
+        }
+      },
+      {
+        "tweet_id": "1982875244466712623",
+        "bookmarks": 0,
+        "created_at": "Mon Oct 27 18:21:12 +0000 2025",
+        "favorites": 0,
+        "text": "RT @LegionHoops: VICTOR WEMBANYAMA IS NOT REAL.\nhttps://t.co/hkX4zZz77s",
+        "lang": "en",
+        "source": "<a href=\"https://mobile.twitter.com\" rel=\"nofollow\">Twitter Web App</a>",
+        "views": "61",
+        "quotes": 0,
+        "entities": {
+          "hashtags": [],
+          "symbols": [],
+          "timestamps": [],
+          "urls": [],
+          "user_mentions": [
+            {
+              "id_str": "291438698",
+              "name": "Legion Hoops",
+              "screen_name": "LegionHoops"
+            }
+          ]
+        },
+        "replies": 0,
+        "retweets": 9160,
+        "conversation_id": "1982875244466712623",
+        "media": {
+          "video": [
+            {
+              "media_url_https": "https://pbs.twimg.com/amplify_video_thumb/1982529421656436736/img/QGWZVH1Ne4AnAIOO.jpg",
+              "variants": [
+                {
+                  "content_type": "application/x-mpegURL",
+                  "url": "https://video.twimg.com/amplify_video/1982529421656436736/pl/BgxJjYLeYxmBfeRW.m3u8?tag=21&v=8ed"
+                },
+                {
+                  "bitrate": 432000,
+                  "content_type": "video/mp4",
+                  "url": "https://video.twimg.com/amplify_video/1982529421656436736/vid/avc1/320x320/P4uFBuc5qAej1j8x.mp4?tag=21"
+                },
+                {
+                  "bitrate": 832000,
+                  "content_type": "video/mp4",
+                  "url": "https://video.twimg.com/amplify_video/1982529421656436736/vid/avc1/540x540/qq1onn6zaytPdbL_.mp4?tag=21"
+                },
+                {
+                  "bitrate": 1280000,
+                  "content_type": "video/mp4",
+                  "url": "https://video.twimg.com/amplify_video/1982529421656436736/vid/avc1/720x720/cVn9Afdots_UXvS0.mp4?tag=21"
+                },
+                {
+                  "bitrate": 8768000,
+                  "content_type": "video/mp4",
+                  "url": "https://video.twimg.com/amplify_video/1982529421656436736/vid/avc1/1080x1080/mgfrDQqMY644A30c.mp4?tag=21"
+                }
+              ],
+              "aspect_ratio": [
+                1,
+                1
+              ],
+              "duration": 20741,
+              "original_info": {
+                "height": 1440,
+                "width": 1440,
+                "focus_rects": []
+              },
+              "id": "1982529421656436736"
+            }
+          ]
+        },
+        "author": {
+          "rest_id": "29873662",
+          "name": "Marques Brownlee",
+          "screen_name": "MKBHD",
+          "avatar": "https://pbs.twimg.com/profile_images/1468001914302390278/B_Xv_8gu_normal.jpg",
+          "blue_verified": true
+        },
+        "retweeted": {
+          "id": "1982530194935288015"
+        },
+        "retweeted_tweet": {
+          "tweet_id": "1982530194935288015",
+          "bookmarks": 5203,
+          "created_at": "Sun Oct 26 19:30:06 +0000 2025",
+          "favorites": 96239,
+          "text": "VICTOR WEMBANYAMA IS NOT REAL.\nhttps://t.co/hkX4zZz77s",
+          "lang": "en",
+          "views": "6608225",
+          "quotes": 2727,
+          "entities": {
+            "hashtags": [],
+            "media": [
+              {
+                "display_url": "pic.x.com/hkX4zZz77s",
+                "expanded_url": "https://x.com/BalaPattySZN/status/1982529506553315366/video/1",
+                "id_str": "1982529421656436736",
+                "indices": [
+                  31,
+                  54
+                ],
+                "media_key": "13_1982529421656436736",
+                "media_url_https": "https://pbs.twimg.com/amplify_video_thumb/1982529421656436736/img/QGWZVH1Ne4AnAIOO.jpg",
+                "source_status_id_str": "1982529506553315366",
+                "source_user_id_str": "3002650903",
+                "type": "video",
+                "url": "https://t.co/hkX4zZz77s",
+                "additional_media_info": {
+                  "monetizable": false,
+                  "source_user": {
+                    "user_results": {
+                      "result": {
+                        "__typename": "User",
+                        "id": "VXNlcjozMDAyNjUwOTAz",
+                        "rest_id": "3002650903",
+                        "affiliates_highlighted_label": {
+                          "label": {
+                            "url": {
+                              "url": "https://twitter.com/PolymarketSport",
+                              "urlType": "DeepLink"
+                            },
+                            "badge": {
+                              "url": "https://pbs.twimg.com/profile_images/1973191967778758656/CqCDy21k_bigger.jpg"
+                            },
+                            "description": "Polymarket Sports",
+                            "userLabelType": "BusinessLabel",
+                            "userLabelDisplayType": "Badge"
+                          }
+                        },
+                        "avatar": {
+                          "image_url": "https://pbs.twimg.com/profile_images/1985538345066192896/ZiHuTTZr_normal.jpg"
+                        },
+                        "core": {
+                          "created_at": "Fri Jan 30 00:20:44 +0000 2015",
+                          "name": "Bala",
+                          "screen_name": "BalaPattySZN"
+                        },
+                        "dm_permissions": {
+                          "can_dm": true
+                        },
+                        "follow_request_sent": false,
+                        "has_graduated_access": true,
+                        "is_blue_verified": true,
+                        "legacy": {
+                          "default_profile": true,
+                          "default_profile_image": false,
+                          "description": "wbb + spurs enthusiast also make art • @spurs • @lvaces • @chelseafcw — support WOMENS HOOPS #PorVida",
+                          "entities": {
+                            "description": {
+                              "urls": []
+                            }
+                          },
+                          "fast_followers_count": 0,
+                          "favourites_count": 385285,
+                          "followers_count": 11332,
+                          "friends_count": 2056,
+                          "has_custom_timelines": true,
+                          "is_translator": false,
+                          "listed_count": 70,
+                          "media_count": 15331,
+                          "normal_followers_count": 11332,
+                          "pinned_tweet_ids_str": [],
+                          "possibly_sensitive": false,
+                          "profile_banner_url": "https://pbs.twimg.com/profile_banners/3002650903/1762275521",
+                          "profile_interstitial_type": "",
+                          "statuses_count": 62846,
+                          "translator_type": "none",
+                          "want_retweets": false,
+                          "withheld_in_countries": []
+                        },
+                        "location": {
+                          "location": ""
+                        },
+                        "media_permissions": {
+                          "can_media_tag": true
+                        },
+                        "parody_commentary_fan_label": "None",
+                        "profile_image_shape": "Circle",
+                        "professional": {
+                          "rest_id": "1769304986259743040",
+                          "professional_type": "Business",
+                          "category": []
+                        },
+                        "profile_bio": {
+                          "description": "wbb + spurs enthusiast also make art • @spurs • @lvaces • @chelseafcw — support WOMENS HOOPS #PorVida"
+                        },
+                        "privacy": {
+                          "protected": false
+                        },
+                        "relationship_perspectives": {
+                          "following": false
+                        },
+                        "tipjar_settings": {
+                          "is_enabled": false,
+                          "cash_app_handle": "$balapatty1"
+                        },
+                        "verification": {
+                          "verified": false
+                        },
+                        "profile_description_language": "en"
+                      }
+                    }
+                  }
+                },
+                "ext_media_availability": {
+                  "status": "Available"
+                },
+                "sizes": {
+                  "large": {
+                    "h": 1440,
+                    "w": 1440,
+                    "resize": "fit"
+                  },
+                  "medium": {
+                    "h": 1200,
+                    "w": 1200,
+                    "resize": "fit"
+                  },
+                  "small": {
+                    "h": 680,
+                    "w": 680,
+                    "resize": "fit"
+                  },
+                  "thumb": {
+                    "h": 150,
+                    "w": 150,
+                    "resize": "crop"
+                  }
+                },
+                "original_info": {
+                  "height": 1440,
+                  "width": 1440,
+                  "focus_rects": []
+                },
+                "allow_download_status": {
+                  "allow_download": true
+                },
+                "video_info": {
+                  "aspect_ratio": [
+                    1,
+                    1
+                  ],
+                  "duration_millis": 20741,
+                  "variants": [
+                    {
+                      "content_type": "application/x-mpegURL",
+                      "url": "https://video.twimg.com/amplify_video/1982529421656436736/pl/BgxJjYLeYxmBfeRW.m3u8?tag=21&v=8ed"
+                    },
+                    {
+                      "bitrate": 432000,
+                      "content_type": "video/mp4",
+                      "url": "https://video.twimg.com/amplify_video/1982529421656436736/vid/avc1/320x320/P4uFBuc5qAej1j8x.mp4?tag=21"
+                    },
+                    {
+                      "bitrate": 832000,
+                      "content_type": "video/mp4",
+                      "url": "https://video.twimg.com/amplify_video/1982529421656436736/vid/avc1/540x540/qq1onn6zaytPdbL_.mp4?tag=21"
+                    },
+                    {
+                      "bitrate": 1280000,
+                      "content_type": "video/mp4",
+                      "url": "https://video.twimg.com/amplify_video/1982529421656436736/vid/avc1/720x720/cVn9Afdots_UXvS0.mp4?tag=21"
+                    },
+                    {
+                      "bitrate": 8768000,
+                      "content_type": "video/mp4",
+                      "url": "https://video.twimg.com/amplify_video/1982529421656436736/vid/avc1/1080x1080/mgfrDQqMY644A30c.mp4?tag=21"
+                    }
+                  ]
+                },
+                "media_results": {
+                  "result": {
+                    "media_key": "13_1982529421656436736"
+                  }
+                }
+              }
+            ],
+            "symbols": [],
+            "timestamps": [],
+            "urls": [],
+            "user_mentions": []
+          },
+          "replies": 900,
+          "retweets": 9160,
+          "conversation_id": "1982530194935288015",
+          "author": {
+            "rest_id": "291438698",
+            "name": "Legion Hoops",
+            "screen_name": "LegionHoops",
+            "avatar": "https://pbs.twimg.com/profile_images/1458336928252628996/3kFMzxin_normal.jpg",
+            "blue_verified": true
+          },
+          "media": {
+            "video": [
+              {
+                "media_url_https": "https://pbs.twimg.com/amplify_video_thumb/1982529421656436736/img/QGWZVH1Ne4AnAIOO.jpg",
+                "variants": [
+                  {
+                    "content_type": "application/x-mpegURL",
+                    "url": "https://video.twimg.com/amplify_video/1982529421656436736/pl/BgxJjYLeYxmBfeRW.m3u8?tag=21&v=8ed"
+                  },
+                  {
+                    "bitrate": 432000,
+                    "content_type": "video/mp4",
+                    "url": "https://video.twimg.com/amplify_video/1982529421656436736/vid/avc1/320x320/P4uFBuc5qAej1j8x.mp4?tag=21"
+                  },
+                  {
+                    "bitrate": 832000,
+                    "content_type": "video/mp4",
+                    "url": "https://video.twimg.com/amplify_video/1982529421656436736/vid/avc1/540x540/qq1onn6zaytPdbL_.mp4?tag=21"
+                  },
+                  {
+                    "bitrate": 1280000,
+                    "content_type": "video/mp4",
+                    "url": "https://video.twimg.com/amplify_video/1982529421656436736/vid/avc1/720x720/cVn9Afdots_UXvS0.mp4?tag=21"
+                  },
+                  {
+                    "bitrate": 8768000,
+                    "content_type": "video/mp4",
+                    "url": "https://video.twimg.com/amplify_video/1982529421656436736/vid/avc1/1080x1080/mgfrDQqMY644A30c.mp4?tag=21"
+                  }
+                ],
+                "aspect_ratio": [
+                  1,
+                  1
+                ],
+                "duration": 20741,
+                "original_info": {
+                  "height": 1440,
+                  "width": 1440,
+                  "focus_rects": []
+                },
+                "id": "1982529421656436736"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "tweet_id": "1981198078628811167",
+        "bookmarks": 180,
+        "created_at": "Thu Oct 23 03:16:45 +0000 2025",
+        "favorites": 8256,
+        "text": "Wait... YouTube comments are actually  threaded now 🥹 https://t.co/ryMxEa8XOZ",
+        "lang": "en",
+        "source": "<a href=\"http://twitter.com/download/android\" rel=\"nofollow\">Twitter for Android</a>",
+        "views": "444481",
+        "quotes": 41,
+        "entities": {
+          "hashtags": [],
+          "symbols": [],
+          "timestamps": [],
+          "urls": [],
+          "user_mentions": []
+        },
+        "replies": 306,
+        "retweets": 158,
+        "conversation_id": "1981198078628811167",
+        "media": {
+          "photo": [
+            {
+              "media_url_https": "https://pbs.twimg.com/media/G36hJdbXEAAaNSD.jpg",
+              "id": "1981198069979877376",
+              "sizes": {
+                "h": 1200,
+                "w": 580
+              }
+            }
+          ]
+        },
+        "author": {
+          "rest_id": "29873662",
+          "name": "Marques Brownlee",
+          "screen_name": "MKBHD",
+          "avatar": "https://pbs.twimg.com/profile_images/1468001914302390278/B_Xv_8gu_normal.jpg",
+          "blue_verified": true
+        }
+      },
+      {
+        "tweet_id": "1980681294196478457",
+        "bookmarks": 519,
+        "created_at": "Tue Oct 21 17:03:14 +0000 2025",
+        "favorites": 4568,
+        "text": "Apple silicon. Simple, right?\nFull video: https://t.co/E1u5ppIOTW https://t.co/RQaXelgITP",
+        "lang": "en",
+        "source": "<a href=\"http://twitter.com/download/iphone\" rel=\"nofollow\">Twitter for iPhone</a>",
+        "views": "1491635",
+        "quotes": 27,
+        "entities": {
+          "hashtags": [],
+          "symbols": [],
+          "timestamps": [],
+          "urls": [
+            {
+              "display_url": "youtu.be/rU9aqBv0YdY",
+              "expanded_url": "https://youtu.be/rU9aqBv0YdY",
+              "url": "https://t.co/E1u5ppIOTW"
+            }
+          ],
+          "user_mentions": []
+        },
+        "replies": 99,
+        "retweets": 201,
+        "conversation_id": "1980681294196478457",
+        "media": {
+          "video": [
+            {
+              "media_url_https": "https://pbs.twimg.com/amplify_video_thumb/1980681042026500096/img/aQIRhZwJbM0nCnn9.jpg",
+              "variants": [
+                {
+                  "content_type": "application/x-mpegURL",
+                  "url": "https://video.twimg.com/amplify_video/1980681042026500096/pl/7IcP3goWx5Z20g_e.m3u8?tag=21&v=fb4"
+                },
+                {
+                  "bitrate": 256000,
+                  "content_type": "video/mp4",
+                  "url": "https://video.twimg.com/amplify_video/1980681042026500096/vid/avc1/540x270/gIn21uWDMG-7Dx20.mp4?tag=21"
+                },
+                {
+                  "bitrate": 832000,
+                  "content_type": "video/mp4",
+                  "url": "https://video.twimg.com/amplify_video/1980681042026500096/vid/avc1/720x360/jA0nsIXlRkAiiCz1.mp4?tag=21"
+                },
+                {
+                  "bitrate": 2176000,
+                  "content_type": "video/mp4",
+                  "url": "https://video.twimg.com/amplify_video/1980681042026500096/vid/avc1/1440x720/MKLQJkKcgVDF3Rii.mp4?tag=21"
+                },
+                {
+                  "bitrate": 10368000,
+                  "content_type": "video/mp4",
+                  "url": "https://video.twimg.com/amplify_video/1980681042026500096/vid/avc1/2160x1080/r5owxmGVPlDcXltN.mp4?tag=21"
+                },
+                {
+                  "bitrate": 25128000,
+                  "content_type": "video/mp4",
+                  "url": "https://video.twimg.com/amplify_video/1980681042026500096/vid/avc1/3840x1920/_bDUu3Pu9dscTcva.mp4?tag=21"
+                }
+              ],
+              "aspect_ratio": [
+                2,
+                1
+              ],
+              "duration": 72505,
+              "original_info": {
+                "height": 1920,
+                "width": 3840,
+                "focus_rects": []
+              },
+              "id": "1980681042026500096"
+            }
+          ]
+        },
+        "author": {
+          "rest_id": "29873662",
+          "name": "Marques Brownlee",
+          "screen_name": "MKBHD",
+          "avatar": "https://pbs.twimg.com/profile_images/1468001914302390278/B_Xv_8gu_normal.jpg",
+          "blue_verified": true
+        }
+      }
+    ],
+    "count": 17
+  },
+  "TeamYouTube_tweets": {
+    "timestamp": "2025-11-08T18:07:01.112387",
+    "username": "TeamYouTube",
+    "tweets": [
+      {
+        "tweet_id": "1985415454706340146",
+        "bookmarks": 52,
+        "created_at": "Mon Nov 03 18:35:06 +0000 2025",
+        "favorites": 257,
+        "text": "We’re making it easier to edit on the YouTube Create app! Turn footage into a first draft in minutes using Edit with AI: \n\n📲 Download the app\n🎞️ Add videos or photos\n🪄 Choose a style\n🎬 Edit the draft & make it your own before you publish\n\nAll the details: https://t.co/cHqASBpbh0",
+        "lang": "en",
+        "source": "<a href=\"https://prod8.sprinklr.com/\" rel=\"nofollow\">Sprinklr Care</a>",
+        "views": "82343",
+        "quotes": 17,
+        "entities": {
+          "hashtags": [],
+          "symbols": [],
+          "timestamps": [],
+          "urls": [],
+          "user_mentions": []
+        },
+        "replies": 611,
+        "retweets": 29,
+        "conversation_id": "1985415454706340146",
+        "media": [],
+        "author": {
+          "rest_id": "3031071234",
+          "name": "TeamYouTube",
+          "screen_name": "TeamYouTube",
+          "avatar": "https://pbs.twimg.com/profile_images/1900242085678112768/PsrVfgsD_normal.jpg",
+          "blue_verified": true
+        }
+      },
+      {
+        "tweet_id": "1978620627977404549",
+        "bookmarks": 170,
+        "created_at": "Thu Oct 16 00:34:53 +0000 2025",
+        "favorites": 2412,
+        "text": "This issue has been fixed – you should now be able to play videos on YouTube, YouTube Music, and YouTube TV! ♥️",
+        "lang": "en",
+        "source": "<a href=\"https://mobile.twitter.com\" rel=\"nofollow\">Twitter Web App</a>",
+        "views": "1906388",
+        "quotes": 87,
+        "entities": {
+          "hashtags": [],
+          "symbols": [],
+          "timestamps": [],
+          "urls": [],
+          "user_mentions": []
+        },
+        "replies": 1149,
+        "retweets": 413,
+        "conversation_id": "1978620627977404549",
+        "media": [],
+        "author": {
+          "rest_id": "3031071234",
+          "name": "TeamYouTube",
+          "screen_name": "TeamYouTube",
+          "avatar": "https://pbs.twimg.com/profile_images/1900242085678112768/PsrVfgsD_normal.jpg",
+          "blue_verified": true
+        },
+        "quoted": {
+          "tweet_id": "1978613573434712298",
+          "bookmarks": 219,
+          "created_at": "Thu Oct 16 00:06:51 +0000 2025",
+          "favorites": 2947,
+          "text": "If you’re not able to play videos on YouTube right now – we’re on it! Thanks for your patience, and you can follow along here for updates: https://t.co/EcPxm09f77",
+          "lang": "en",
+          "views": "661470",
+          "quotes": 186,
+          "replies": 612,
+          "retweets": 465,
+          "conversation_id": "1978613573434712298",
+          "author": {
+            "rest_id": "3031071234",
+            "name": "TeamYouTube",
+            "screen_name": "TeamYouTube",
+            "avatar": "https://pbs.twimg.com/profile_images/1900242085678112768/PsrVfgsD_normal.jpg",
+            "blue_verified": true
+          },
+          "media": []
+        }
+      },
+      {
+        "tweet_id": "1978613573434712298",
+        "bookmarks": 219,
+        "created_at": "Thu Oct 16 00:06:51 +0000 2025",
+        "favorites": 2947,
+        "text": "If you’re not able to play videos on YouTube right now – we’re on it! Thanks for your patience, and you can follow along here for updates: https://t.co/EcPxm09f77",
+        "lang": "en",
+        "source": "<a href=\"https://mobile.twitter.com\" rel=\"nofollow\">Twitter Web App</a>",
+        "views": "661470",
+        "quotes": 186,
+        "entities": {
+          "hashtags": [],
+          "symbols": [],
+          "timestamps": [],
+          "urls": [
+            {
+              "display_url": "yt.be/CYdih",
+              "expanded_url": "https://yt.be/CYdih",
+              "url": "https://t.co/EcPxm09f77"
+            }
+          ],
+          "user_mentions": []
+        },
+        "replies": 612,
+        "retweets": 465,
+        "conversation_id": "1978613573434712298",
+        "media": [],
+        "author": {
+          "rest_id": "3031071234",
+          "name": "TeamYouTube",
+          "screen_name": "TeamYouTube",
+          "avatar": "https://pbs.twimg.com/profile_images/1900242085678112768/PsrVfgsD_normal.jpg",
+          "blue_verified": true
+        }
+      },
+      {
+        "tweet_id": "1976317588348006506",
+        "bookmarks": 579,
+        "created_at": "Thu Oct 09 16:03:25 +0000 2025",
+        "favorites": 2207,
+        "text": "Today is the day we're launching our pilot program to give some previously terminated creators a chance to rejoin YouTube.\n\nWe know there's a lot of interest and questions – key points below:\n\n* What’s happening? Starting today, some previously terminated creators will have the opportunity to request a new YouTube channel. Not every eligible creator will have the option to request a new channel right away – we’re rolling this out slowly as we carefully review requests and learn from the pilot.\n\n* What does a new channel mean? Creators accepted through this pilot can create new channels. A new channel means a fresh start – creators can build back their community, upload old content (that follows our Community Guidelines), and apply for YPP once their new channel is eligible.\n\n* How will YouTube review requests? We'll consider a variety of factors like the severity or persistence of the original violations, or whether a creator’s on- or off-platform activity harmed or may continue to harm the YouTube community.\n\n* Who isn’t eligible? Terminated creators are not eligible to request a new channel until one year after their termination date. Also, not every type of channel termination will be eligible for this pilot. For example, creators terminated for copyright infringement or those who violated our Creator Responsibility policies.\n\n* What about appeals? Creators can still appeal if they want our team to take another look at their original channel termination. This option is available for one year after a termination.\n\n* Important Reminder: Our Community Guidelines and other policies still apply, and creators will not have another opportunity to return to YouTube if they are terminated again.\n\nWe’re looking forward to providing an opportunity for creators to start fresh and bring their voice back to YouTube. \n\nMore details → https://t.co/tRNB4woAdI",
+        "lang": "en",
+        "source": "<a href=\"https://mobile.twitter.com\" rel=\"nofollow\">Twitter Web App</a>",
+        "views": "800230",
+        "quotes": 181,
+        "entities": {
+          "hashtags": [],
+          "symbols": [],
+          "timestamps": [],
+          "urls": [],
+          "user_mentions": []
+        },
+        "replies": 1655,
+        "retweets": 257,
+        "conversation_id": "1976317588348006506",
+        "media": [],
+        "author": {
+          "rest_id": "3031071234",
+          "name": "TeamYouTube",
+          "screen_name": "TeamYouTube",
+          "avatar": "https://pbs.twimg.com/profile_images/1900242085678112768/PsrVfgsD_normal.jpg",
+          "blue_verified": true
+        }
+      },
+      {
+        "tweet_id": "1975608572722749527",
+        "bookmarks": 44,
+        "created_at": "Tue Oct 07 17:06:03 +0000 2025",
+        "favorites": 326,
+        "text": "We’re bringing the magic of Google Lens to Shorts!\n\nUse our new Lens functionality to search for anything you see while watching Shorts 🔎\n\nInstructions here: https://t.co/rJw3IvBfTK",
+        "lang": "en",
+        "source": "<a href=\"https://mobile.twitter.com\" rel=\"nofollow\">Twitter Web App</a>",
+        "views": "267827",
+        "quotes": 15,
+        "entities": {
+          "hashtags": [],
+          "symbols": [],
+          "timestamps": [],
+          "urls": [
+            {
+              "display_url": "youtube.com/shorts/yNRIcYU…",
+              "expanded_url": "https://www.youtube.com/shorts/yNRIcYUazM8",
+              "url": "https://t.co/rJw3IvBfTK"
+            }
+          ],
+          "user_mentions": []
+        },
+        "replies": 368,
+        "retweets": 30,
+        "conversation_id": "1975608572722749527",
+        "media": [],
+        "author": {
+          "rest_id": "3031071234",
+          "name": "TeamYouTube",
+          "screen_name": "TeamYouTube",
+          "avatar": "https://pbs.twimg.com/profile_images/1900242085678112768/PsrVfgsD_normal.jpg",
+          "blue_verified": true
+        }
+      },
+      {
+        "tweet_id": "1970552600602063249",
+        "bookmarks": 0,
+        "created_at": "Tue Sep 23 18:15:25 +0000 2025",
+        "favorites": 0,
+        "text": "RT @UpdatesFromYT: We've had a lot of questions about a pathway back to YouTube for some terminated creators to set up a new channel. This…",
+        "lang": "en",
+        "source": "<a href=\"https://mobile.twitter.com\" rel=\"nofollow\">Twitter Web App</a>",
+        "views": null,
+        "quotes": 0,
+        "entities": {
+          "hashtags": [],
+          "symbols": [],
+          "timestamps": [],
+          "urls": [],
+          "user_mentions": [
+            {
+              "id_str": "1038120930663231488",
+              "name": "Updates From YouTube",
+              "screen_name": "UpdatesFromYT"
+            }
+          ]
+        },
+        "replies": 0,
+        "retweets": 107,
+        "conversation_id": "1970552600602063249",
+        "media": [],
+        "author": {
+          "rest_id": "3031071234",
+          "name": "TeamYouTube",
+          "screen_name": "TeamYouTube",
+          "avatar": "https://pbs.twimg.com/profile_images/1900242085678112768/PsrVfgsD_normal.jpg",
+          "blue_verified": true
+        },
+        "retweeted": {
+          "id": "1970549152699543938"
+        },
+        "retweeted_tweet": {
+          "tweet_id": "1970549152699543938",
+          "bookmarks": 216,
+          "created_at": "Tue Sep 23 18:01:43 +0000 2025",
+          "favorites": 963,
+          "text": "We've had a lot of questions about a pathway back to YouTube for some terminated creators to set up a new channel. This will be a limited pilot project that will be available to a subset of creators in addition to those channels terminated for policies that have been deprecated. More to come soon!",
+          "lang": "en",
+          "views": "271646",
+          "quotes": 103,
+          "entities": {
+            "hashtags": [],
+            "symbols": [],
+            "timestamps": [],
+            "urls": [],
+            "user_mentions": []
+          },
+          "replies": 760,
+          "retweets": 107,
+          "conversation_id": "1970549152699543938",
+          "author": {
+            "rest_id": "1038120930663231488",
+            "name": "Updates From YouTube",
+            "screen_name": "UpdatesFromYT",
+            "avatar": "https://pbs.twimg.com/profile_images/1938632136124436480/R7l4sZva_normal.png",
+            "blue_verified": true
+          },
+          "media": []
+        }
+      },
+      {
+        "tweet_id": "1967968315407540460",
+        "bookmarks": 102,
+        "created_at": "Tue Sep 16 15:06:24 +0000 2025",
+        "favorites": 327,
+        "text": "We just shared a lot of new info about exciting new features coming soon to YouTube that will help you create, connect w/ your fans, and grow your business! ✨\n\nSee all the details of what we announced @ our annual Made on YouTube in the thread below 🧵: https://t.co/Ea47kInklD",
+        "lang": "en",
+        "views": "92491",
+        "quotes": 17,
+        "replies": 415,
+        "retweets": 45,
+        "conversation_id": "1967968315407540460",
+        "media": [],
+        "entities": {
+          "hashtags": [],
+          "symbols": [],
+          "timestamps": [],
+          "urls": [
+            {
+              "display_url": "goo.gle/4gwR9BY",
+              "expanded_url": "https://goo.gle/4gwR9BY",
+              "url": "https://t.co/Ea47kInklD"
+            }
+          ],
+          "user_mentions": []
+        },
+        "author": {
+          "rest_id": "3031071234",
+          "name": "TeamYouTube",
+          "screen_name": "TeamYouTube",
+          "avatar": null,
+          "blue_verified": true
+        }
+      },
+      {
+        "tweet_id": "1967968321682157616",
+        "bookmarks": 9,
+        "created_at": "Tue Sep 16 15:06:25 +0000 2025",
+        "favorites": 89,
+        "text": "We’re continuing to add new features to help you power up the businesses you’ve built on YouTube!\n\n✅ New feature to help you dynamically insert brand segments into your long form videos \n🔗 Add a link to a brand's site in Shorts \n\nMore details: https://t.co/QNbbrKFVfF",
+        "lang": "en",
+        "views": "66646",
+        "quotes": 3,
+        "replies": 77,
+        "retweets": 12,
+        "conversation_id": "1967968315407540460",
+        "media": [],
+        "reply_to": "1967968319677350297",
+        "entities": {
+          "hashtags": [],
+          "symbols": [],
+          "timestamps": [],
+          "urls": [
+            {
+              "display_url": "goo.gle/3VVTWLa",
+              "expanded_url": "https://goo.gle/3VVTWLa",
+              "url": "https://t.co/QNbbrKFVfF"
+            }
+          ],
+          "user_mentions": []
+        },
+        "author": {
+          "rest_id": "3031071234",
+          "name": "TeamYouTube",
+          "screen_name": "TeamYouTube",
+          "avatar": null,
+          "blue_verified": true
+        }
+      },
+      {
+        "tweet_id": "1967968325645807699",
+        "bookmarks": 11,
+        "created_at": "Tue Sep 16 15:06:26 +0000 2025",
+        "favorites": 95,
+        "text": "We can't wait to see all the amazing things you do with these new tools. Subscribe to our forum post to get all the latest updates on when these features roll out 💌\n\nStay updated here: https://t.co/Ea47kInklD",
+        "lang": "en",
+        "views": "56671",
+        "quotes": 0,
+        "replies": 84,
+        "retweets": 16,
+        "conversation_id": "1967968315407540460",
+        "media": [],
+        "reply_to": "1967968321682157616",
+        "entities": {
+          "hashtags": [],
+          "symbols": [],
+          "timestamps": [],
+          "urls": [
+            {
+              "display_url": "goo.gle/4gwR9BY",
+              "expanded_url": "https://goo.gle/4gwR9BY",
+              "url": "https://t.co/Ea47kInklD"
+            }
+          ],
+          "user_mentions": []
+        },
+        "author": {
+          "rest_id": "3031071234",
+          "name": "TeamYouTube",
+          "screen_name": "TeamYouTube",
+          "avatar": null,
+          "blue_verified": true
+        }
+      }
+    ],
+    "count": 9
   }
 }

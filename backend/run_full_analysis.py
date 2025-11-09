@@ -219,6 +219,51 @@ def detect_domain_and_entity_types(client: anthropic.Anthropic, market_title: st
     return result
 
 
+def summarize_twitter_content(client: anthropic.Anthropic, username: str, tweets: List[Dict[str, Any]], market_title: str) -> str:
+    """Generate a one-sentence summary of what this Twitter user has been saying about the market."""
+    if not tweets:
+        return f"No recent tweets about {market_title}"
+    
+    # Combine tweet texts
+    tweet_texts = []
+    for tweet in tweets[:5]:  # Use up to 5 most recent tweets
+        text = tweet.get("text", "")
+        if text:
+            tweet_texts.append(text[:280])  # Truncate if needed
+    
+    if not tweet_texts:
+        return f"{len(tweets)} relevant tweets in last 14 days"
+    
+    prompt = dedent(f"""
+        Summarize what @{username} has been saying about this topic in ONE concise sentence (max 100 chars).
+        
+        Topic: {market_title}
+        
+        Recent tweets:
+        {chr(10).join(f"- {text}" for text in tweet_texts)}
+        
+        Create a brief summary that captures their main perspective or key points. Start with an action verb.
+        Examples: "Arguing that...", "Highlighting concerns about...", "Tracking developments in...", "Predicting that..."
+        
+        Return ONLY the summary sentence, no quotes or extra text.
+    """).strip()
+    
+    try:
+        message = client.messages.create(
+            model="claude-3-5-haiku-20241022",  # Use Haiku for speed
+            max_tokens=150,
+            temperature=0,
+            messages=[{"role": "user", "content": prompt}],
+        )
+        summary = "".join(chunk.text for chunk in message.content if hasattr(chunk, "text")).strip()
+        # Remove quotes if Claude added them
+        summary = summary.strip('"').strip("'")
+        return summary[:150]  # Ensure it's not too long
+    except Exception as e:
+        print(f"  ⚠ Failed to summarize tweets from @{username}: {str(e)[:50]}")
+        return f"{len(tweets)} relevant tweets in last 14 days"
+
+
 def filter_articles_with_ai(
     client: anthropic.Anthropic,
     market_title: str,
@@ -857,6 +902,7 @@ for result in stock_results:
         }
     )
 
+print("\nGenerating Twitter entity summaries...")
 for username, data in filtered_twitter_results.items():
     tweets = data.get("tweets", [])
     if not tweets:
@@ -864,6 +910,10 @@ for username, data in filtered_twitter_results.items():
     entity_id = f"entity-{entity_counter}"
     entity_counter += 1
     entity_map[username.lower()] = entity_id
+
+    # Generate a quick summary of what this user has been saying
+    tweet_summary = summarize_twitter_content(client, username, tweets, MARKET_TITLE)
+    print(f"  @{username}: {tweet_summary}")
 
     # Use domain-specific label for social media entities
     frontend_data["entities"].append(
@@ -875,7 +925,7 @@ for username, data in filtered_twitter_results.items():
             "mentionTrend": 5 if len(tweets) >= 3 else 0,
             "sentiment": "neutral",
             "sentimentScore": 0.0,
-            "recentHighlight": f"{len(tweets)} relevant tweets in last 14 days",
+            "recentHighlight": tweet_summary,
         }
     )
 

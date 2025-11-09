@@ -1,8 +1,25 @@
-fastapi==0.115.6
-uvicorn[standard]==0.34.0
-praw==7.8.1
-python-dotenv==1.0.1
+# Web Framework
 flask>=3.0.0
 flask-cors>=4.0.0
+
+# HTTP Requests & Web Scraping
 requests>=2.31.0
 beautifulsoup4>=4.12.0
+
+# Selenium for article extraction
+selenium>=4.15.0
+
+# Date & Time Parsing
+python-dateutil>=2.8.2
+
+# Environment Variables
+python-dotenv>=1.0.1
+
+# Reddit API
+praw>=7.8.1
+
+# Stock Data
+yfinance>=0.2.33
+
+# Claude AI
+anthropic>=0.39.0

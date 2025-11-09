@@ -261,11 +261,8 @@ def generate_summary_with_ai(
     """Create a verbose structured summary using Claude."""
     prompt = dedent(
         f"""
-        You are an expert AI market analyst. Craft a clear, scannable briefing for the prediction market
-    "{market_title}" using the structured data below. Make it EASY TO READ with bullet points and spacing,
-    while CITING SPECIFIC SOURCES for credibility.
-
-        Focus terms: {', '.join(focus_terms) if focus_terms else 'use the market title keywords'}
+        You are a data aggregator. Present factual information about the prediction market "{market_title}" 
+        in bullet-point format. DO NOT add opinions, assessments, or interpretations - just state what the data shows.
 
         <data>
         {json.dumps(payload, indent=2, ensure_ascii=False)}
@@ -273,61 +270,55 @@ def generate_summary_with_ai(
 
         Return JSON with the following shape (no additional keys):
         {{
-          "marketSnapshot": "2-3 sentences with key numbers upfront. Format: 'Analyzed X tweets from Y accounts, Z articles, and N stocks over [timeframe]. Current sentiment: [brief description]. Market focus: [1-2 key themes].'",
+          "marketSnapshot": "Data coverage:\\n• X tweets analyzed from Y accounts\\n• Z articles from W sources\\n• N stocks tracked\\n• Coverage period: [dates]",
           
-          "keyFiguresNarrative": "3-4 sentences in bullet-style format. Each sentence covers ONE key figure with: name/handle, follower count, their recent position/statement (with date), and why it matters. Use line breaks between figures for readability. Example: '• @username (500K followers) stated on Nov 1st that... This signals X.\\n• [Expert Name] from [Org]...'",
+          "keyFiguresNarrative": "Key voices found:\\n• @username (XK followers) - Posted on [date]: '[quote or summary]'\\n• @username2 (XK followers) - Posted on [date]: '[quote or summary]'\\n• [continue for 3-4 key figures]",
           
-          "newsNarrative": "3-4 sentences covering major headlines. Cite 2-3 key articles with format: '[Outlet] (date): [1 sentence summary with key data point].' Use bullets or line breaks between articles. Focus on concrete facts and numbers, not fluff.",
+          "newsNarrative": "Article coverage:\\n• [Outlet], [date]: [headline] - [1 key fact/number]\\n• [Outlet], [date]: [headline] - [1 key fact/number]\\n• [continue for 2-3 articles]",
           
-          "marketMovers": "2-3 bullet points of upcoming catalysts. Format: '• [Date]: [Event] - Expected impact: [specific outcome].' Be concise but specific. Only include events with clear dates/timelines.",
+          "marketMovers": "Upcoming events:\\n• [Date]: [Event name]\\n• [Date]: [Event name]\\n• [continue if more events]",
           
-          "stockExposure": "2-3 sentences maximum. List relevant tickers with brief explanation: '$TICKER ([market cap]) would [benefit/suffer] because [1 specific reason].' Skip if no clear stock connection.",
+          "stockExposure": "Related stocks:\\n• $TICKER ([Company], cap: $XB) - [1 line connection to market]\\n• $TICKER ([Company], cap: $XB) - [1 line connection to market]",
           
-          "inference": "4-5 sentences structured as:\\n\\n**Probability Assessment:** [X-Y% range] based on [top 2 factors].\\n\\n**Bull Case:** [2 strongest data points with sources]\\n\\n**Bear Case:** [2 strongest data points with sources]\\n\\n**Most Likely:** [1-2 sentence conclusion]",
+          "inference": "Data signals:\\n\\n**Supporting factors:**\\n• [Fact with source]\\n• [Fact with source]\\n\\n**Opposing factors:**\\n• [Fact with source]\\n• [Fact with source]\\n\\n**Consensus:** [X out of Y sources lean toward/against outcome]",
           
           "riskWarnings": [
-            "⚠️ [Risk type]: [Specific metric/concern in 10 words or less]",
-            "⚠️ [Risk type]: [Specific metric/concern in 10 words or less]",
-            "⚠️ [Risk type]: [Specific metric/concern in 10 words or less]"
+            "⚠️ Sample size: [specific number/limitation]",
+            "⚠️ Data coverage: [specific gap]",
+            "⚠️ Timeline: [specific constraint]"
           ],
           
           "confidence": "high/medium/low",
           
-          "confidenceReasoning": "2-3 sentences. Format: 'Confidence is [level] because: [1] data quality metric, [2] consensus level, [3] gap or strength.' Be direct and quantitative where possible.",
+          "confidenceReasoning": "Data quality:\\n• Sources analyzed: [X]\\n• Consensus level: [Y out of Z agree]\\n• Data gaps: [specific limitations]",
           
           "caveats": [
-            "[Limitation]: [Impact in 15 words or less]",
-            "[Limitation]: [Impact in 15 words or less]",
-            "[Limitation]: [Impact in 15 words or less]"
+            "Data limited to [specific constraint]",
+            "Coverage excludes [specific gap]",
+            "Analysis period: [specific timeframe]"
           ]
         }}
 
-        FORMATTING RULES FOR READABILITY:
-        1. Use line breaks (\\n) between distinct points within a field
-        2. Use bullets (•) or numbered lists for multiple items
-        3. Use bold (**text**) for section headers within longer fields
-        4. Keep individual sentences under 25 words when possible
-        5. Front-load key numbers and facts - details after
-        6. Use "X out of Y" format for proportions, not percentages alone
+        CRITICAL RULES:
+        1. FACTS ONLY: State what sources said/reported, not what you think it means
+        2. BULLET FORMAT: Start every distinct point with "•" and line break (\\n)
+        3. CITATIONS REQUIRED: Every fact must include source (@handle, [Outlet], $TICKER)
+        4. NO INTERPRETATION: Don't say "suggests", "indicates", "signals" - just report the data
+        5. KEEP IT SHORT: Each bullet = 1 fact with 1 source, max 15 words
+        6. QUANTIFY: Use exact numbers (X out of Y) not qualitative terms (many, some, most)
         
-        CITATION FORMAT (keep concise):
-        - Twitter: "@handle (XK followers, date)" 
-        - Articles: "[Outlet], date" or "[Outlet]: [headline]"
-        - Stocks: "$TICK (cap: $XB)"
+        BAD (too interpretive): "Experts are bearish on this outcome"
+        GOOD (factual): "• @expert1 (100K) posted Nov 5: 'Unlikely to happen'\\n• @expert2 (50K) posted Nov 6: 'Low probability'"
         
-        CONTENT PRIORITIES:
-        1. SCANNABLE: Reader should grasp key points in 30 seconds
-        2. CITED: Every major claim needs a source, but keep citations brief
-        3. ACTIONABLE: Focus on what matters for the market outcome
-        4. SPECIFIC: Real numbers, dates, names - no generic language
-        5. BALANCED: Show both bull and bear evidence
+        BAD (no structure): "Several articles covered this topic recently"
+        GOOD (bullet format): "• Reuters, Nov 8: [Headline] - Reports X data\\n• Bloomberg, Nov 7: [Headline] - Cites Y figure"
         
-        CONFIDENCE CALIBRATION:
-        - HIGH: 20+ sources, >70% consensus, primary sources, <30 days to close
-        - MEDIUM: 10-20 sources, mixed signals, 30-90 days to close  
-        - LOW: <10 sources, high divergence, >90 days to close
+        CONFIDENCE CALIBRATION (based on data quantity only):
+        - HIGH: 20+ sources analyzed
+        - MEDIUM: 10-20 sources analyzed
+        - LOW: <10 sources analyzed
 
-        Return ONLY valid JSON. Make every field easy to scan while being evidence-based.
+        Return ONLY valid JSON. Present raw data in bullet format with no analytical spin.
         """
     )
 

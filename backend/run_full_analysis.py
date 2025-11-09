@@ -261,9 +261,9 @@ def generate_summary_with_ai(
     """Create a verbose structured summary using Claude."""
     prompt = dedent(
         f"""
-        You are an expert AI market analyst. Craft a comprehensive, evidence-based briefing for the prediction market
-    "{market_title}" using the structured data below. Your analysis must be VERBOSE, CITE SPECIFIC SOURCES, and provide
-    actionable insights with concrete evidence.
+        You are an expert AI market analyst. Craft a clear, scannable briefing for the prediction market
+    "{market_title}" using the structured data below. Make it EASY TO READ with bullet points and spacing,
+    while CITING SPECIFIC SOURCES for credibility.
 
         Focus terms: {', '.join(focus_terms) if focus_terms else 'use the market title keywords'}
 
@@ -273,51 +273,61 @@ def generate_summary_with_ai(
 
         Return JSON with the following shape (no additional keys):
         {{
-          "marketSnapshot": "4-6 sentences providing detailed overview. Include: total data points analyzed (X tweets from Y accounts, Z articles from W sources, N stocks tracked), time period covered, geographic/topic scope, and current market sentiment distribution. BE SPECIFIC with numbers.",
+          "marketSnapshot": "2-3 sentences with key numbers upfront. Format: 'Analyzed X tweets from Y accounts, Z articles, and N stocks over [timeframe]. Current sentiment: [brief description]. Market focus: [1-2 key themes].'",
           
-          "keyFiguresNarrative": "5-7 sentences analyzing the most influential voices and decision-makers. For EACH key figure mentioned, cite their specific statements or actions with source attribution (e.g., 'According to @username on [date]...' or 'As reported by [outlet] on [date]...'). Include their follower counts, expertise areas, and why their opinion matters. Mention any divergence or consensus among experts.",
+          "keyFiguresNarrative": "3-4 sentences in bullet-style format. Each sentence covers ONE key figure with: name/handle, follower count, their recent position/statement (with date), and why it matters. Use line breaks between figures for readability. Example: '• @username (500K followers) stated on Nov 1st that... This signals X.\\n• [Expert Name] from [Org]...'",
           
-          "newsNarrative": "5-7 sentences synthesizing media coverage with SPECIFIC CITATIONS. Reference at least 3-4 major articles by name and publication (e.g., '[Article Title]' published in [Outlet] on [date] reported that...'). Highlight: emerging trends, conflicting narratives, data points from articles (poll numbers, financial figures, timeline milestones), and what major outlets are emphasizing vs. downplaying.",
+          "newsNarrative": "3-4 sentences covering major headlines. Cite 2-3 key articles with format: '[Outlet] (date): [1 sentence summary with key data point].' Use bullets or line breaks between articles. Focus on concrete facts and numbers, not fluff.",
           
-          "marketMovers": "4-5 sentences identifying CONCRETE CATALYSTS that could swing this market. Include: upcoming dates/events with specific timestamps, pending decisions with named decision-makers, scheduled announcements, earnings reports, policy deadlines, or data releases. For each catalyst, explain its potential directional impact (bullish/bearish) with reasoning.",
+          "marketMovers": "2-3 bullet points of upcoming catalysts. Format: '• [Date]: [Event] - Expected impact: [specific outcome].' Be concise but specific. Only include events with clear dates/timelines.",
           
-          "stockExposure": "3-4 sentences analyzing related stock movements and financial implications. Reference specific tickers analyzed, their current performance trends, and explain the causal chain between the market outcome and stock price (e.g., 'If X happens, $TICKER would benefit because [specific revenue stream/cost structure impact]'). Include market cap context where relevant.",
+          "stockExposure": "2-3 sentences maximum. List relevant tickers with brief explanation: '$TICKER ([market cap]) would [benefit/suffer] because [1 specific reason].' Skip if no clear stock connection.",
           
-          "inference": "6-8 sentences providing your analytical thesis on market direction. Structure: (1) Current probability range with justification, (2) Bull case with 2-3 supporting data points and sources, (3) Bear case with 2-3 supporting data points and sources, (4) Most likely scenario based on weight of evidence, (5) Key indicators to monitor. BE SPECIFIC - no generic statements. Every claim must tie back to cited evidence from the data.",
+          "inference": "4-5 sentences structured as:\\n\\n**Probability Assessment:** [X-Y% range] based on [top 2 factors].\\n\\n**Bull Case:** [2 strongest data points with sources]\\n\\n**Bear Case:** [2 strongest data points with sources]\\n\\n**Most Likely:** [1-2 sentence conclusion]",
           
           "riskWarnings": [
-            "Market-specific risk 1 with explanation (e.g., 'High volatility risk: Only X data points analyzed over Y-day period, with Z% of sources showing conflicting signals')",
-            "Market-specific risk 2 with explanation (e.g., 'Liquidity concerns: Market volume is $X with only Y active traders, suggesting potential for manipulation')",
-            "Market-specific risk 3 with explanation (e.g., 'Information gap: Limited coverage from primary decision-makers - only N% of key stakeholders represented in data')",
-            "Market-specific risk 4 with explanation (e.g., 'Timeline uncertainty: Resolution date is X days away but Y% of relevant information may not be public until Z days before close')"
+            "⚠️ [Risk type]: [Specific metric/concern in 10 words or less]",
+            "⚠️ [Risk type]: [Specific metric/concern in 10 words or less]",
+            "⚠️ [Risk type]: [Specific metric/concern in 10 words or less]"
           ],
           
           "confidence": "high/medium/low",
           
-          "confidenceReasoning": "3-4 sentences explaining your confidence level. Include: data quality metrics (source credibility, sample size, recency), consensus vs. divergence among experts, presence/absence of primary sources, any gaps in coverage, and comparison to baseline data needs for this type of market.",
+          "confidenceReasoning": "2-3 sentences. Format: 'Confidence is [level] because: [1] data quality metric, [2] consensus level, [3] gap or strength.' Be direct and quantitative where possible.",
           
           "caveats": [
-            "Specific methodological limitation with impact (e.g., 'Twitter sample limited to X accounts - may miss emerging sentiment from smaller influencers with <Y followers')",
-            "Specific data constraint with impact (e.g., 'Articles only from last 30 days - earlier developments that set current context may be underweighted')",
-            "Specific analytical uncertainty with impact (e.g., 'Stock correlation analysis based on qualitative reasoning, not quantitative modeling - actual price impacts may differ')"
+            "[Limitation]: [Impact in 15 words or less]",
+            "[Limitation]: [Impact in 15 words or less]",
+            "[Limitation]: [Impact in 15 words or less]"
           ]
         }}
 
-        CRITICAL REQUIREMENTS:
-        1. CITE SOURCES: Every claim must reference a specific source - use "@username (X followers)" for tweets, "[Outlet] on [date]" for articles, "$TICKER (market cap $X)" for stocks
-        2. BE VERBOSE: Minimum word counts above are REQUIRED. Provide detailed analysis, not summaries.
-        3. USE REAL DATA: Pull actual numbers, dates, names, quotes from the <data> section. No generic placeholders.
-        4. QUANTIFY EVERYTHING: Instead of "many" say "X out of Y", instead of "recently" say "between [date] and [date]"
-        5. EXPLAIN CAUSALITY: Don't just state facts - explain WHY they matter and HOW they impact the market outcome
-        6. RISK WARNINGS: Must be SPECIFIC to this market - no generic warnings. Assess: data quality, market liquidity, information completeness, manipulation risk, timeline uncertainty, bias risks
-        7. NO HEDGING: Be direct and specific. Replace "appears to" with concrete analysis. Replace "may indicate" with "indicates because..."
+        FORMATTING RULES FOR READABILITY:
+        1. Use line breaks (\\n) between distinct points within a field
+        2. Use bullets (•) or numbered lists for multiple items
+        3. Use bold (**text**) for section headers within longer fields
+        4. Keep individual sentences under 25 words when possible
+        5. Front-load key numbers and facts - details after
+        6. Use "X out of Y" format for proportions, not percentages alone
+        
+        CITATION FORMAT (keep concise):
+        - Twitter: "@handle (XK followers, date)" 
+        - Articles: "[Outlet], date" or "[Outlet]: [headline]"
+        - Stocks: "$TICK (cap: $XB)"
+        
+        CONTENT PRIORITIES:
+        1. SCANNABLE: Reader should grasp key points in 30 seconds
+        2. CITED: Every major claim needs a source, but keep citations brief
+        3. ACTIONABLE: Focus on what matters for the market outcome
+        4. SPECIFIC: Real numbers, dates, names - no generic language
+        5. BALANCED: Show both bull and bear evidence
         
         CONFIDENCE CALIBRATION:
-        - HIGH: 20+ quality sources, strong consensus (>70%), primary sources present, resolution criteria clear, <30 days to close
-        - MEDIUM: 10-20 sources, mixed signals, mostly secondary sources, some ambiguity in resolution, 30-90 days to close  
-        - LOW: <10 sources, high divergence, no primary sources, unclear resolution criteria, >90 days to close or major info gaps
+        - HIGH: 20+ sources, >70% consensus, primary sources, <30 days to close
+        - MEDIUM: 10-20 sources, mixed signals, 30-90 days to close  
+        - LOW: <10 sources, high divergence, >90 days to close
 
-        Return ONLY valid JSON with all required fields populated with VERBOSE, CITED analysis.
+        Return ONLY valid JSON. Make every field easy to scan while being evidence-based.
         """
     )
 

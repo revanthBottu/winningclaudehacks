@@ -29,6 +29,7 @@ dist-ssr
 .env*.local
 backend/.env
 backend/.env.local
+backend/secret.py
 backend/twitter_cache.json
 claude_desktop_config.json
 **/agent-eval-report*

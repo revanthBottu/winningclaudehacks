@@ -1,61 +1,71 @@
-import { useState } from 'react'
-import { Toaster } from '@/components/ui/sonner'
-import { Tabs, TabsContent, TabsList, TabsTrigger } from '@/components/ui/tabs'
-import { Button } from '@/components/ui/button'
-import { Badge } from '@/components/ui/badge'
-import { ArrowClockwise, ChartLine } from '@phosphor-icons/react'
-import { MarketSnapshot } from '@/components/MarketSnapshot'
-import { EntityMonitor } from '@/components/EntityMonitor'
-import { NarrativeTimeline } from '@/components/NarrativeTimeline'
-import { AISummary } from '@/components/AISummary'
-import { AnalyticsChatbot } from '@/components/AnalyticsChatbot'
-import { demoData, alternativeEvents } from '@/lib/mockData'
-import type { AnalyticsData } from '@/lib/types'
-import { toast } from 'sonner'
+import { useState } from "react";
+import { Toaster } from "@/components/ui/sonner";
+import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
+import { Button } from "@/components/ui/button";
+import { Badge } from "@/components/ui/badge";
+import { ArrowClockwise, ChartLine } from "@phosphor-icons/react";
+import { MarketSnapshot } from "@/components/MarketSnapshot";
+import { EntityMonitor } from "@/components/EntityMonitor";
+import { NarrativeTimeline } from "@/components/NarrativeTimeline";
+import { AISummary } from "@/components/AISummary";
+import { AnalyticsChatbot } from "@/components/AnalyticsChatbot";
+import { demoData, alternativeEvents } from "@/lib/mockData";
+import type { AnalyticsData } from "@/lib/types";
+import { toast } from "sonner";
 
 function App() {
-  const [selectedEventIndex, setSelectedEventIndex] = useState(0)
-  const [isRefreshing, setIsRefreshing] = useState(false)
-  
-  const allEvents = [demoData, ...alternativeEvents]
-  const currentData: AnalyticsData = allEvents[selectedEventIndex]
+  const [selectedEventIndex, setSelectedEventIndex] = useState(0);
+  const [isRefreshing, setIsRefreshing] = useState(false);
+
+  const allEvents = [demoData, ...alternativeEvents];
+  const currentData: AnalyticsData = allEvents[selectedEventIndex];
 
   const handleRefresh = () => {
-    setIsRefreshing(true)
-    toast.info('Refreshing data...')
-    
+    setIsRefreshing(true);
+    toast.info("Refreshing data...");
+
     setTimeout(() => {
-      setIsRefreshing(false)
-      toast.success('Data updated')
-    }, 1500)
-  }
+      setIsRefreshing(false);
+      toast.success("Data updated");
+    }, 1500);
+  };
 
   return (
     <div className="min-h-screen bg-background">
       <Toaster position="top-right" />
-      
+
       <header className="border-b border-border bg-card/50 backdrop-blur-sm sticky top-0 z-50">
         <div className="container mx-auto px-6 py-4">
           <div className="flex items-center justify-between">
             <div className="flex items-center gap-3">
               <ChartLine size={32} weight="duotone" className="text-accent" />
               <div>
-                <h1 className="text-2xl font-bold text-foreground font-data">Prediction Market Analytics</h1>
-                <p className="text-sm text-muted-foreground">Market Intelligence Dashboard</p>
+                <h1 className="text-2xl font-bold text-foreground font-data">
+                  Prediction Market Analytics
+                </h1>
+                <p className="text-sm text-muted-foreground">
+                  Market Intelligence Dashboard
+                </p>
               </div>
             </div>
             <div className="flex items-center gap-3">
-              <Badge variant="outline" className="bg-accent/10 text-accent border-accent/20 font-data">
+              <Badge
+                variant="outline"
+                className="bg-accent/10 text-accent border-accent/20 font-data"
+              >
                 Demo Mode
               </Badge>
-              <Button 
-                variant="ghost" 
-                size="sm" 
+              <Button
+                variant="ghost"
+                size="sm"
                 onClick={handleRefresh}
                 disabled={isRefreshing}
                 className="gap-2"
               >
-                <ArrowClockwise size={16} className={isRefreshing ? 'animate-spin' : ''} />
+                <ArrowClockwise
+                  size={16}
+                  className={isRefreshing ? "animate-spin" : ""}
+                />
                 Refresh
               </Button>
             </div>
@@ -64,17 +74,28 @@ function App() {
       </header>
 
       <main className="container mx-auto px-6 py-8">
-        <Tabs value={selectedEventIndex.toString()} onValueChange={(v) => setSelectedEventIndex(parseInt(v))}>
+        <Tabs
+          value={selectedEventIndex.toString()}
+          onValueChange={(v) => setSelectedEventIndex(parseInt(v))}
+        >
           <TabsList className="mb-6">
             {allEvents.map((event, index) => (
-              <TabsTrigger key={event.event.id} value={index.toString()} className="font-data">
+              <TabsTrigger
+                key={event.event.id}
+                value={index.toString()}
+                className="font-data"
+              >
                 {event.event.category}
               </TabsTrigger>
             ))}
           </TabsList>
 
           {allEvents.map((data, index) => (
-            <TabsContent key={data.event.id} value={index.toString()} className="space-y-6">
+            <TabsContent
+              key={data.event.id}
+              value={index.toString()}
+              className="space-y-6"
+            >
               <MarketSnapshot event={data.event} />
 
               <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
@@ -99,7 +120,7 @@ function App() {
 
       <AnalyticsChatbot data={currentData} />
     </div>
-  )
+  );
 }
 
-export default App
+export default App;

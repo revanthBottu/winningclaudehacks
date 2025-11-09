@@ -261,8 +261,8 @@ def generate_summary_with_ai(
     """Create a verbose structured summary using Claude."""
     prompt = dedent(
         f"""
-        You are a data aggregator. Present factual information about the prediction market "{market_title}" 
-        in bullet-point format. DO NOT add opinions, assessments, or interpretations - just state what the data shows.
+        You are a data reporter. Write a clear, quick-to-read summary of the prediction market "{market_title}" 
+        using the data below. Present facts in flowing prose, not bullet points. Keep it concise and scannable.
 
         <data>
         {json.dumps(payload, indent=2, ensure_ascii=False)}
@@ -270,55 +270,55 @@ def generate_summary_with_ai(
 
         Return JSON with the following shape (no additional keys):
         {{
-          "marketSnapshot": "Data coverage:\\n• X tweets analyzed from Y accounts\\n• Z articles from W sources\\n• N stocks tracked\\n• Coverage period: [dates]",
+          "marketSnapshot": "2-3 short sentences. Start with data coverage (X tweets from Y accounts, Z articles, N stocks over [timeframe]), then state the main theme or focus emerging from sources. Keep under 50 words total.",
           
-          "keyFiguresNarrative": "Key voices found:\\n• @username (XK followers) - Posted on [date]: '[quote or summary]'\\n• @username2 (XK followers) - Posted on [date]: '[quote or summary]'\\n• [continue for 3-4 key figures]",
+          "keyFiguresNarrative": "2-3 sentences highlighting top voices. Format: '@username (XK followers) posted on [date] that [brief quote/summary]. [Name/Org] reported [fact]. [Third source if relevant].' Cite sources inline, keep flowing.",
           
-          "newsNarrative": "Article coverage:\\n• [Outlet], [date]: [headline] - [1 key fact/number]\\n• [Outlet], [date]: [headline] - [1 key fact/number]\\n• [continue for 2-3 articles]",
+          "newsNarrative": "2-3 sentences on media coverage. Format: '[Outlet] reported on [date] that [fact]. [Another outlet] noted [different fact]. Coverage centers on [common theme with specific data point].' Natural flow with inline citations.",
           
-          "marketMovers": "Upcoming events:\\n• [Date]: [Event name]\\n• [Date]: [Event name]\\n• [continue if more events]",
+          "marketMovers": "1-2 sentences listing upcoming events. Format: 'Key dates include [Event] on [date] and [Event] on [date]. [Add impact context if clear from data].' Keep factual and brief.",
           
-          "stockExposure": "Related stocks:\\n• $TICKER ([Company], cap: $XB) - [1 line connection to market]\\n• $TICKER ([Company], cap: $XB) - [1 line connection to market]",
+          "stockExposure": "1-2 sentences on related stocks. Format: '$TICKER and $TICKER are connected due to [brief reason]. [Add specific data point if available].' Skip if no stocks identified.",
           
-          "inference": "Data signals:\\n\\n**Supporting factors:**\\n• [Fact with source]\\n• [Fact with source]\\n\\n**Opposing factors:**\\n• [Fact with source]\\n• [Fact with source]\\n\\n**Consensus:** [X out of Y sources lean toward/against outcome]",
+          "inference": "3-4 sentences presenting the data balance. Format: 'Sources favoring the outcome cite [fact with source] and [fact with source]. Sources opposing cite [fact with source] and [fact with source]. Overall, X out of Y sources lean [direction].' State facts, not predictions.",
           
           "riskWarnings": [
-            "⚠️ Sample size: [specific number/limitation]",
-            "⚠️ Data coverage: [specific gap]",
-            "⚠️ Timeline: [specific constraint]"
+            "Sample limited to X sources over Y-day period",
+            "Coverage gaps in [specific area]",
+            "Data may not reflect [specific limitation]"
           ],
           
           "confidence": "high/medium/low",
           
-          "confidenceReasoning": "Data quality:\\n• Sources analyzed: [X]\\n• Consensus level: [Y out of Z agree]\\n• Data gaps: [specific limitations]",
+          "confidenceReasoning": "1-2 sentences. Format: 'Analysis based on X sources with Y% showing consensus. Primary limitation: [main gap].' Direct and factual.",
           
           "caveats": [
-            "Data limited to [specific constraint]",
-            "Coverage excludes [specific gap]",
-            "Analysis period: [specific timeframe]"
+            "Data coverage: [specific constraint]",
+            "Time window: [specific limitation]",
+            "Source diversity: [specific gap]"
           ]
         }}
 
-        CRITICAL RULES:
-        1. FACTS ONLY: State what sources said/reported, not what you think it means
-        2. BULLET FORMAT: Start every distinct point with "•" and line break (\\n)
-        3. CITATIONS REQUIRED: Every fact must include source (@handle, [Outlet], $TICKER)
-        4. NO INTERPRETATION: Don't say "suggests", "indicates", "signals" - just report the data
-        5. KEEP IT SHORT: Each bullet = 1 fact with 1 source, max 15 words
-        6. QUANTIFY: Use exact numbers (X out of Y) not qualitative terms (many, some, most)
+        WRITING RULES:
+        1. FLOWING PROSE: Write naturally, not in bullet format
+        2. SHORT SENTENCES: Max 20 words per sentence
+        3. CITE INLINE: Weave sources into the text naturally
+        4. NO OPINIONS: State what sources say, not what you think
+        5. BE SPECIFIC: Use exact numbers, dates, names
+        6. SCANNABLE: Break concepts across sentences for easy reading
         
-        BAD (too interpretive): "Experts are bearish on this outcome"
-        GOOD (factual): "• @expert1 (100K) posted Nov 5: 'Unlikely to happen'\\n• @expert2 (50K) posted Nov 6: 'Low probability'"
+        GOOD EXAMPLE:
+        "@elonmusk (180M followers) posted on Nov 5 stating the deal is 'highly unlikely.' Bloomberg reported on Nov 6 that insiders expect delays. Coverage focuses on regulatory hurdles with 3 of 4 analysts citing compliance issues."
         
-        BAD (no structure): "Several articles covered this topic recently"
-        GOOD (bullet format): "• Reuters, Nov 8: [Headline] - Reports X data\\n• Bloomberg, Nov 7: [Headline] - Cites Y figure"
+        BAD EXAMPLE (too verbose):
+        "According to a highly influential Twitter account belonging to Elon Musk, who has approximately 180 million followers and is considered a thought leader in the technology space, he posted on November 5th that he believes the deal is highly unlikely to proceed as planned."
         
-        CONFIDENCE CALIBRATION (based on data quantity only):
-        - HIGH: 20+ sources analyzed
+        CONFIDENCE LEVELS (data quantity based):
+        - HIGH: 20+ quality sources analyzed
         - MEDIUM: 10-20 sources analyzed
         - LOW: <10 sources analyzed
 
-        Return ONLY valid JSON. Present raw data in bullet format with no analytical spin.
+        Return ONLY valid JSON. Write clear, quick summaries with inline citations.
         """
     )
 

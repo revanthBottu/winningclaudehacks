@@ -1,22 +1,22 @@
 {
   "event": {
-    "id": "event-nuclear-weapon-detonation-in-2025",
-    "question": "Nuclear Weapon Detonation In 2025",
+    "id": "event-which-party-will-win-the-house-in-2026",
+    "question": "Which Party Will Win The House In 2026",
     "category": "Trade & Legal",
     "resolutionDate": "2026-04-08",
-    "currentProbability": 45,
+    "currentProbability": 55,
     "probabilityChange24h": 0.0,
-    "volume": 800000,
+    "volume": 900000,
     "trend": [
-      42,
-      43,
-      44,
-      45,
-      46,
-      47,
-      48
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58
     ],
-    "lastUpdated": "2025-11-09T12:40:14.240753"
+    "lastUpdated": "2025-11-09T13:30:01.804835"
   },
   "entities": [
     {
@@ -31,37 +31,97 @@
     },
     {
       "id": "entity-2",
-      "name": "Northrop Grumman Corporation (NOC)",
-      "role": "Aerospace & Defense",
-      "mentionCount": 100,
-      "mentionTrend": -1,
-      "sentiment": "negative",
-      "sentimentScore": -0.0059,
-      "recentHighlight": "Stock price: $568.61 (-0.59%)"
+      "name": "DraftKings Inc. (DKNG)",
+      "role": "Gambling",
+      "mentionCount": 583,
+      "mentionTrend": 9,
+      "sentiment": "positive",
+      "sentimentScore": 0.0865,
+      "recentHighlight": "Stock price: $30.40 (+8.65%)"
     },
     {
       "id": "entity-3",
-      "name": "Boeing Company (BA)",
-      "role": "Aerospace & Defense",
-      "mentionCount": 122,
-      "mentionTrend": -1,
+      "name": "Enphase Energy Inc. (ENPH)",
+      "role": "Solar",
+      "mentionCount": 252,
+      "mentionTrend": -3,
       "sentiment": "negative",
-      "sentimentScore": -0.0096,
-      "recentHighlight": "Stock price: $194.61 (-0.96%)"
+      "sentimentScore": -0.0312,
+      "recentHighlight": "Stock price: $30.21 (-3.12%)"
     },
     {
       "id": "entity-4",
-      "name": "Raytheon Technologies Corporation (RTX)",
-      "role": "Aerospace & Defense",
-      "mentionCount": 129,
-      "mentionTrend": 1,
+      "name": "Exxon Mobil Corporation (XOM)",
+      "role": "Oil & Gas Integrated",
+      "mentionCount": 207,
+      "mentionTrend": 2,
       "sentiment": "positive",
-      "sentimentScore": 0.0107,
-      "recentHighlight": "Stock price: $176.97 (+1.07%)"
+      "sentimentScore": 0.0238,
+      "recentHighlight": "Stock price: $117.22 (+2.38%)"
     },
     {
       "id": "entity-5",
-      "name": "@elonmusk",
+      "name": "HCA Healthcare Inc. (HCA)",
+      "role": "Medical Care Facilities",
+      "mentionCount": 131,
+      "mentionTrend": 1,
+      "sentiment": "positive",
+      "sentimentScore": 0.0111,
+      "recentHighlight": "Stock price: $476.61 (+1.11%)"
+    },
+    {
+      "id": "entity-6",
+      "name": "First Solar Inc. (FSLR)",
+      "role": "Solar",
+      "mentionCount": 160,
+      "mentionTrend": -2,
+      "sentiment": "negative",
+      "sentimentScore": -0.016,
+      "recentHighlight": "Stock price: $267.64 (-1.60%)"
+    },
+    {
+      "id": "entity-7",
+      "name": "The GEO Group Inc. (GEO)",
+      "role": "Security & Protection Services",
+      "mentionCount": 174,
+      "mentionTrend": -2,
+      "sentiment": "negative",
+      "sentimentScore": -0.0182,
+      "recentHighlight": "Stock price: $15.13 (-1.82%)"
+    },
+    {
+      "id": "entity-8",
+      "name": "@HakeemJeffries",
+      "role": "Influential Voice",
+      "mentionCount": 3,
+      "mentionTrend": 5,
+      "sentiment": "neutral",
+      "sentimentScore": 0.0,
+      "recentHighlight": "3 relevant tweets in last 14 days"
+    },
+    {
+      "id": "entity-9",
+      "name": "@NateSilver538",
+      "role": "Influential Voice",
+      "mentionCount": 2,
+      "mentionTrend": 0,
+      "sentiment": "neutral",
+      "sentimentScore": 0.0,
+      "recentHighlight": "2 relevant tweets in last 14 days"
+    },
+    {
+      "id": "entity-10",
+      "name": "@Redistrict",
+      "role": "Influential Voice",
+      "mentionCount": 3,
+      "mentionTrend": 5,
+      "sentiment": "neutral",
+      "sentimentScore": 0.0,
+      "recentHighlight": "3 relevant tweets in last 14 days"
+    },
+    {
+      "id": "entity-11",
+      "name": "@CookPolitical",
       "role": "Influential Voice",
       "mentionCount": 5,
       "mentionTrend": 5,
@@ -70,179 +130,275 @@
       "recentHighlight": "5 relevant tweets in last 14 days"
     },
     {
-      "id": "entity-6",
-      "name": "@SecBlinken",
+      "id": "entity-12",
+      "name": "@axios",
       "role": "Influential Voice",
       "mentionCount": 1,
       "mentionTrend": 0,
       "sentiment": "neutral",
       "sentimentScore": 0.0,
       "recentHighlight": "1 relevant tweets in last 14 days"
+    },
+    {
+      "id": "entity-13",
+      "name": "@PunchbowlNews",
+      "role": "Influential Voice",
+      "mentionCount": 2,
+      "mentionTrend": 0,
+      "sentiment": "neutral",
+      "sentimentScore": 0.0,
+      "recentHighlight": "2 relevant tweets in last 14 days"
     }
   ],
   "timeline": [
     {
-      "id": "timeline-1",
-      "timestamp": "2025-11-09T12:40:14.240753",
-      "type": "news",
-      "source": "Associated Press",
-      "title": "Trump's testing plans for US nuclear weapons won't include explosions ...",
-      "content": "Energy Secretary Chris Wright says that new tests of the U.S. nuclear weapons system ordered up by President Donald Trump will not include nuclear explosions.",
-      "entityIds": [
-        "entity-1"
-      ],
-      "engagement": null,
-      "url": "https://apnews.com/article/trump-nuclear-weapons-testing-explosions-wright-energy-a920fc10aff85243cb6895fad55b2839"
-    },
-    {
-      "id": "timeline-2",
-      "timestamp": "2025-11-09T12:40:14.240753",
-      "type": "news",
-      "source": "Bloomberg",
-      "title": "Trump official signals no US nuclear test blasts planned for now",
-      "content": "US Energy Secretary Chris Wright said he expects US nuclear-weapons testing sought by President Donald Trump to stop short of actual warhead tests for now.",
-      "entityIds": [
-        "entity-1"
-      ],
-      "engagement": null,
-      "url": "https://www.bloomberg.com/news/articles/2025-11-02/trump-official-signals-no-us-nuclear-test-blasts-planned-for-now"
-    },
-    {
-      "id": "timeline-3",
-      "timestamp": "2025-11-09T12:40:14.240753",
-      "type": "news",
-      "source": "Usatoday",
-      "title": "Nuclear explosions won't be part of weapons testing, Chris Wright says",
-      "content": "Energy Secretary Chris Wright says President Donald Trump's call for immediate resumption of nuclear weapons tests will not include explosions.",
-      "entityIds": [
-        "entity-1"
-      ],
-      "engagement": null,
-      "url": "https://www.usatoday.com/story/news/politics/2025/11/03/nuclear-explosions-wont-be-part-of-weapons-testing-chris-wright-says/87068514007/"
-    },
-    {
-      "id": "timeline-4",
-      "timestamp": "2025-11-09T12:40:14.240753",
-      "type": "news",
-      "source": "Washington Post",
-      "title": "Trump energy secretary says no nuclear explosions for now",
-      "content": "Trump energy secretary says no nuclear explosions for now After the president called for resuming nuclear testing \"immediately,\" the official said the administration is planning only system tests.",
-      "entityIds": [
-        "entity-1"
-      ],
-      "engagement": null,
-      "url": "https://www.washingtonpost.com/politics/2025/11/02/nuclear-testing-trump-energy-secretary/"
-    },
-    {
-      "id": "timeline-9",
-      "timestamp": "2025-11-09T12:40:14.240753",
+      "id": "timeline-15",
+      "timestamp": "2025-11-09T13:30:01.804835",
       "type": "reddit_search",
       "source": "Reddit Search Suggestion #1",
-      "title": "Search: \"nuclear conflict probability 2025\"",
-      "content": "Captures expert and informed speculation about potential nuclear escalation scenarios Suggested subreddits: r/geopolitics, r/worldnews, r/nuclear",
+      "title": "Search: \"2026 midterm elections House predictions\"",
+      "content": "Directly targets discussions about the 2026 House races and predictions about which party will control the chamber Suggested subreddits: politics, PoliticalDiscussion, Ask_Politics, neutralpolitics",
       "entityIds": [],
       "engagement": null,
-      "url": "https://www.reddit.com/search?q=nuclear+conflict+probability+2025"
+      "url": "https://www.reddit.com/search?q=2026+midterm+elections+House+predictions"
     },
     {
-      "id": "timeline-10",
-      "timestamp": "2025-11-09T12:40:14.240753",
+      "id": "timeline-16",
+      "timestamp": "2025-11-09T13:30:01.804835",
       "type": "reddit_search",
       "source": "Reddit Search Suggestion #2",
-      "title": "Search: \"russia ukraine nuclear threat timeline\"",
-      "content": "Focuses on current geopolitical tensions most likely to trigger potential nuclear event Suggested subreddits: r/politics, r/worldnews, r/ukraine",
+      "title": "Search: \"House majority 2026 Democrats Republicans\"",
+      "content": "Captures discussions comparing both parties' chances of winning House control in 2026, including polling and analysis Suggested subreddits: politics, PoliticalDiscussion, moderatepolitics, fivethirtyeight",
       "entityIds": [],
       "engagement": null,
-      "url": "https://www.reddit.com/search?q=russia+ukraine+nuclear+threat+timeline"
+      "url": "https://www.reddit.com/search?q=House+majority+2026+Democrats+Republicans"
     },
     {
-      "id": "timeline-11",
-      "timestamp": "2025-11-09T12:40:14.240753",
+      "id": "timeline-17",
+      "timestamp": "2025-11-09T13:30:01.804835",
       "type": "reddit_search",
       "source": "Reddit Search Suggestion #3",
-      "title": "Search: \"likelihood of nuclear weapon use in next two years\"",
-      "content": "Targets analytical discussions about strategic nuclear risk assessment Suggested subreddits: r/geopolitics, r/international_relations, r/security",
+      "title": "Search: \"2026 congressional races competitive districts\"",
+      "content": "Finds discussions about specific House races and competitive districts that will determine overall party control Suggested subreddits: politics, VoteDEM, Republican, PoliticalDiscussion",
       "entityIds": [],
       "engagement": null,
-      "url": "https://www.reddit.com/search?q=likelihood+of+nuclear+weapon+use+in+next+two+years"
+      "url": "https://www.reddit.com/search?q=2026+congressional+races+competitive+districts"
+    },
+    {
+      "id": "timeline-18",
+      "timestamp": "2025-11-09T13:30:01.804835",
+      "type": "reddit_search",
+      "source": "Reddit Search Suggestion #4",
+      "title": "Search: \"midterm election forecast 2026\"",
+      "content": "Identifies analytical discussions and forecasting models predicting the 2026 midterm outcomes for House control Suggested subreddits: fivethirtyeight, politics, PoliticalDiscussion, Ask_Politics",
+      "entityIds": [],
+      "engagement": null,
+      "url": "https://www.reddit.com/search?q=midterm+election+forecast+2026"
     },
     {
       "id": "timeline-12",
-      "timestamp": "2025-11-09T12:40:14.240753",
-      "type": "reddit_search",
-      "source": "Reddit Search Suggestion #4",
-      "title": "Search: \"global nuclear conflict risk assessment 2024-2025\"",
-      "content": "Captures broader strategic discussions about potential nuclear escalation risks Suggested subreddits: r/futurology, r/geopolitics, r/worldnews",
-      "entityIds": [],
-      "engagement": null,
-      "url": "https://www.reddit.com/search?q=global+nuclear+conflict+risk+assessment+2024-2025"
+      "timestamp": "2025-11-09T12:50:00+00:00",
+      "type": "social",
+      "source": "Twitter/@axios",
+      "title": "Tweet from @axios",
+      "content": "\"Shocking\" number of white clergy run as Democrats in 2026 https://t.co/Z5pF7FvqO9",
+      "entityIds": [
+        "entity-12"
+      ],
+      "engagement": 3,
+      "url": "https://twitter.com/axios"
     },
     {
-      "id": "timeline-6",
-      "timestamp": "2025-11-09T06:39:21+00:00",
+      "id": "timeline-14",
+      "timestamp": "2025-11-07T23:40:00+00:00",
       "type": "social",
-      "source": "Twitter/@elonmusk",
-      "title": "Tweet from @elonmusk",
-      "content": "RT @jasondebolt: Moral outrage is, more often than not, envy and jealousy in disguise, especially when directed at successful people. Nobod…",
+      "source": "Twitter/@PunchbowlNews",
+      "title": "Tweet from @PunchbowlNews",
+      "content": "About two-thirds of K Street leaders say Republicans will shoulder more blame for the prolonged shutdown than Democrats.\n\n@shaniajshelton has more from our Canvass survey:\nhttps://t.co/twWfcTy8vS",
       "entityIds": [
-        "entity-5"
+        "entity-13"
       ],
-      "engagement": 691,
-      "url": "https://twitter.com/elonmusk"
+      "engagement": 2,
+      "url": "https://twitter.com/PunchbowlNews"
+    },
+    {
+      "id": "timeline-13",
+      "timestamp": "2025-11-07T23:24:41+00:00",
+      "type": "social",
+      "source": "Twitter/@PunchbowlNews",
+      "title": "Tweet from @PunchbowlNews",
+      "content": "News: Utah Republicans will not mount a referendum campaign to try to block a new congressional map from taking effect in 2026.\n\n@allymutnick has the details:\nhttps://t.co/5zzYidx0pZ",
+      "entityIds": [
+        "entity-13"
+      ],
+      "engagement": 3,
+      "url": "https://twitter.com/PunchbowlNews"
     },
     {
       "id": "timeline-5",
-      "timestamp": "2025-11-09T06:13:16+00:00",
+      "timestamp": "2025-11-07T22:16:15+00:00",
       "type": "social",
-      "source": "Twitter/@elonmusk",
-      "title": "Tweet from @elonmusk",
-      "content": "It sure is a tall order 😂\n\nAnyone can buy Tesla stock right now and come along for the ride. \n\nThere will inevitably be some bumps along the way, but, with a truly immense amount of work, I think these goals can be accomplished.",
+      "source": "Twitter/@NateSilver538",
+      "title": "Tweet from @NateSilver538",
+      "content": "Poor guy. 😿 Oren is feeling pouty after Democrats won a bunch of elections on affordability on Tuesday night.",
       "entityIds": [
-        "entity-5"
+        "entity-9"
       ],
-      "engagement": 3554,
-      "url": "https://twitter.com/elonmusk"
+      "engagement": 16,
+      "url": "https://twitter.com/NateSilver538"
     },
     {
-      "id": "timeline-7",
-      "timestamp": "2025-11-09T05:58:58+00:00",
+      "id": "timeline-1",
+      "timestamp": "2025-11-07T17:37:34+00:00",
       "type": "social",
-      "source": "Twitter/@elonmusk",
-      "title": "Tweet from @elonmusk",
-      "content": "RT @cb_doge: Download @Grok\n\nIt's a good app. https://t.co/8hA7oFfWMC",
+      "source": "Twitter/@HakeemJeffries",
+      "title": "Tweet from @HakeemJeffries",
+      "content": "Democracy certainly dies in Darkness.\n\nThe Washington Post editorial board inexplicably defended Donald Trump’s scheme to steal five seats in Texas.\n\nThey are now hypocritically attacking Maryland’s effort to ensure a fair national map.\n\nGe",
       "entityIds": [
-        "entity-5"
+        "entity-8"
       ],
-      "engagement": 581,
-      "url": "https://twitter.com/elonmusk"
+      "engagement": 3586,
+      "url": "https://twitter.com/HakeemJeffries"
+    },
+    {
+      "id": "timeline-4",
+      "timestamp": "2025-11-07T16:21:32+00:00",
+      "type": "social",
+      "source": "Twitter/@NateSilver538",
+      "title": "Tweet from @NateSilver538",
+      "content": "I've got a chat up at NYT with @KSoltisAnderson and @FrankBruni where I continue to make cheery, optimistic noises about Democrats' performance on Tuesday. (The secret to Nate saying nice things about your party is winning elections.)\n\nhttp",
+      "entityIds": [
+        "entity-9"
+      ],
+      "engagement": 23,
+      "url": "https://twitter.com/NateSilver538"
+    },
+    {
+      "id": "timeline-9",
+      "timestamp": "2025-11-07T16:00:09+00:00",
+      "type": "social",
+      "source": "Twitter/@CookPolitical",
+      "title": "Tweet from @CookPolitical",
+      "content": "RT @JessicaTaylor: Tuesday’s elections showed a 7-9 pt shift in Trump’s ‘24 numbers. If we see that same shift (could be smaller or larger)…",
+      "entityIds": [
+        "entity-11"
+      ],
+      "engagement": 5,
+      "url": "https://twitter.com/CookPolitical"
+    },
+    {
+      "id": "timeline-11",
+      "timestamp": "2025-11-07T15:38:26+00:00",
+      "type": "social",
+      "source": "Twitter/@CookPolitical",
+      "title": "Tweet from @CookPolitical",
+      "content": "RT @amyewalter: A chocked-full @CookPolitical newsletter today; @JessicaTaylor on whether Tues. results alter SEN control math; @MattKleinO…",
+      "entityIds": [
+        "entity-11"
+      ],
+      "engagement": 4,
+      "url": "https://twitter.com/CookPolitical"
+    },
+    {
+      "id": "timeline-10",
+      "timestamp": "2025-11-07T02:41:08+00:00",
+      "type": "social",
+      "source": "Twitter/@CookPolitical",
+      "title": "Tweet from @CookPolitical",
+      "content": "Following Rep. Jared Golden's retirement announcement this week, we move ME-02 from Toss Up -&gt; Likely Republican.\n\nRead this from @ercovey: \n\nhttps://t.co/A66g38AIgz",
+      "entityIds": [
+        "entity-11"
+      ],
+      "engagement": 5,
+      "url": "https://twitter.com/CookPolitical"
+    },
+    {
+      "id": "timeline-2",
+      "timestamp": "2025-11-06T22:00:13+00:00",
+      "type": "social",
+      "source": "Twitter/@HakeemJeffries",
+      "title": "Tweet from @HakeemJeffries",
+      "content": "Republicans got smoked on Election Day.\n\nAnd everyone but the clueless House GOP knows it. https://t.co/05JnL8kEy1",
+      "entityIds": [
+        "entity-8"
+      ],
+      "engagement": 622,
+      "url": "https://twitter.com/HakeemJeffries"
     },
     {
       "id": "timeline-8",
-      "timestamp": "2025-01-16T23:29:01+00:00",
+      "timestamp": "2025-11-05T19:42:33+00:00",
       "type": "social",
-      "source": "Twitter/@SecBlinken",
-      "title": "Tweet from @SecBlinken",
-      "content": "After 15 months of conflict, we have brokered a deal based on the plan @POTUS proposed in May that will bring hostages home, stop the fighting, surge humanitarian aid to the people of Gaza, and create space to forge a permanent ceasefire. h",
+      "source": "Twitter/@Redistrict",
+      "title": "Tweet from @Redistrict",
+      "content": "RT @CookPolitical: A blue wave is building; the only question now is whether it can be sustained for another twelve months. \n\nRead our anal…",
       "entityIds": [
-        "entity-6"
+        "entity-10"
       ],
-      "engagement": 522,
-      "url": "https://twitter.com/SecBlinken"
+      "engagement": 38,
+      "url": "https://twitter.com/Redistrict"
+    },
+    {
+      "id": "timeline-3",
+      "timestamp": "2025-11-05T19:29:04+00:00",
+      "type": "social",
+      "source": "Twitter/@HakeemJeffries",
+      "title": "Tweet from @HakeemJeffries",
+      "content": "Donald Trump’s endorsed candidates went down in flames throughout America.\n\nNow he’s trying to distance himself from the ass kicking.\n\nNobody is buying it. https://t.co/IVR758slS8",
+      "entityIds": [
+        "entity-8"
+      ],
+      "engagement": 494,
+      "url": "https://twitter.com/HakeemJeffries"
+    },
+    {
+      "id": "timeline-6",
+      "timestamp": "2025-11-05T13:14:19+00:00",
+      "type": "social",
+      "source": "Twitter/@Redistrict",
+      "title": "Tweet from @Redistrict",
+      "content": "RT @amyewalter: Meanwhile, TX GOPers looking at the results last night should not feel great about basing their hopes for flipping redrawn…",
+      "entityIds": [
+        "entity-10"
+      ],
+      "engagement": 393,
+      "url": "https://twitter.com/Redistrict"
+    },
+    {
+      "id": "timeline-7",
+      "timestamp": "2025-11-05T03:47:26+00:00",
+      "type": "social",
+      "source": "Twitter/@Redistrict",
+      "title": "Tweet from @Redistrict",
+      "content": "If there's a consolation for Republicans, it's that they're on track to hold all the Trump 5-10 districts in VA (if narrowly in some cases), meaning the bottom didn't entirely drop out.",
+      "entityIds": [
+        "entity-10"
+      ],
+      "engagement": 108,
+      "url": "https://twitter.com/Redistrict"
     }
   ],
   "summary": {
-    "eventId": "event-nuclear-weapon-detonation-in-2025",
-    "headline": "Nuclear Weapon Detonation In 2025",
-    "marketSnapshot": "The 'Nuclear Weapon Detonation in 2025' prediction market shows limited but focused discussion across 6 tweets, 4 articles, and 4 defense stock analyses. Market signals suggest heightened geopolitical tension but no immediate nuclear escalation risk.",
-    "keyFiguresNarrative": "Key influencers like Secretary Blinken and Elon Musk are monitoring global tensions, with defense contractors like Lockheed Martin (LMT at $458.35) and Northrop Grumman (NOC at $568.61) potentially positioned to respond to strategic shifts.",
-    "newsNarrative": "Four major news outlets including Associated Press and Washington Post have published articles suggesting no imminent nuclear testing plans, with coverage emphasizing diplomatic restraint and strategic caution around potential nuclear scenarios.",
-    "inference": "Current market indicators suggest a low probability of nuclear weapon detonation in 2025, with geopolitical discussions focused more on prevention and diplomatic resolution than active conflict escalation.",
-    "confidence": "medium",
+    "eventId": "event-which-party-will-win-the-house-in-2026",
+    "headline": "Which Party Will Win The House In 2026",
+    "marketSnapshot": "Analysis covers 16 tweets from 6 accounts, 7 stocks, and 1 Reddit thread. Discussion centers on recent Democratic election performance and redistricting battles, with key political figures debating momentum heading into 2026.",
+    "keyFiguresNarrative": "@HakeemJeffries (House Democratic Leader) posted that Republicans got smoked on Election Day and everyone but House GOP knows it. @NateSilver538 noted Democrats won elections on affordability issues Tuesday night. @CookPolitical retweeted analysis showing a 7-9 point shift from Trump's 2024 numbers in recent elections.",
+    "newsNarrative": "No authoritative news articles passed the relevance filter for this analysis period. @axios tweeted about a shocking number of white clergy running as Democrats in 2026. Coverage remains limited to social media commentary rather than traditional reporting.",
+    "inference": "Sources favoring Democratic momentum cite recent election wins with 7-9 point swings from 2024 Trump numbers per @CookPolitical. @HakeemJeffries claims Republicans got smoked on Election Day. However, the sample includes only 16 tweets with limited engagement (highest at 3,586). No polling data or race-specific forecasts appear in the dataset. Stock movements suggest markets pricing in policy uncertainty around energy and healthcare.",
+    "confidence": "low",
     "caveats": [
-      "Limited tweet and article sample size",
-      "Geopolitical dynamics can change rapidly",
-      "Predictive models have inherent uncertainty"
+      "Data coverage: Only 16 tweets from 6 accounts, zero news articles",
+      "Time window: Recent tweets reference Tuesday elections but timeframe unclear",
+      "Source diversity: Missing polling aggregators, race ratings, and district forecasts"
     ],
-    "generatedAt": "2025-11-09T12:40:14.240753"
+    "generatedAt": "2025-11-09T13:30:01.804835",
+    "marketMovers": "No specific upcoming events or dates identified in the available data. Sources reference recent Tuesday elections but do not cite future debate dates, filing deadlines, or polling releases.",
+    "stockExposure": "$DKNG rose 8.6% while $ENPH fell 3.1% and $FSLR dropped 1.6%. Republican control would favor gambling deregulation and fossil fuels but threaten renewable energy subsidies. Defense stocks like $LMT and private prison operator $GEO also show exposure to House control outcomes.",
+    "riskWarnings": [
+      "Sample limited to 16 tweets over unspecified period",
+      "Coverage gaps in polling data and race forecasts",
+      "Data may not reflect broader media consensus or voter sentiment"
+    ],
+    "confidenceReasoning": "Analysis based on only 16 tweets with no articles or polling data. Primary limitation: extremely narrow source base lacking quantitative election forecasts or district-level analysis."
   }
 }

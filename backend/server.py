@@ -8,7 +8,11 @@ from flask_cors import CORS
 from twitter_service import TwitterService
 from polymarket_api import PolymarketAPI
 from polymarket_scraper import PolymarketScraper
+from pathlib import Path
+import subprocess
 import os
+import sys
+import json
 
 app = Flask(__name__)
 CORS(app)  # Enable CORS for all routes
@@ -27,6 +31,19 @@ polymarket_api = PolymarketAPI()
 
 # Initialize Polymarket Scraper
 polymarket_scraper = PolymarketScraper()
+
+
+def _read_frontend_json() -> dict:
+    """Load the latest generated frontend_data.json if it exists."""
+    repo_root = Path(__file__).resolve().parent.parent
+    frontend_path = repo_root / "public" / "data" / "frontend_data.json"
+    if not frontend_path.exists():
+        return {}
+    try:
+        return json.loads(frontend_path.read_text(encoding="utf-8"))
+    except Exception as exc:  # noqa: BLE001
+        print(f"[server] Failed to read frontend data: {exc}")
+        return {}
 
 @app.route('/', methods=['GET'])
 def index():
@@ -57,6 +74,14 @@ def index():
 def health_check():
     """Health check endpoint"""
     return jsonify({'status': 'ok', 'message': 'Twitter background service is running'})
+
+@app.route('/api/data', methods=['GET'])
+def get_frontend_data():
+    """Serve the latest frontend_data.json"""
+    data = _read_frontend_json()
+    if not data:
+        return jsonify({'error': 'No data available'}), 404
+    return jsonify(data)
 
 @app.route('/api/twitter/user/<username>/tweets/recent', methods=['GET'])
 def get_user_recent_tweets(username):
@@ -166,6 +191,89 @@ def scrape_polymarket_url():
         return jsonify(market_data)
     except Exception as e:
         return jsonify({'error': str(e)}), 500
+
+
+@app.route('/api/analyze', methods=['POST'])
+def run_full_analysis_endpoint():
+    """Trigger the full analysis pipeline for a given Polymarket market title."""
+    try:
+        payload = request.get_json(force=True)
+    except Exception:  # noqa: BLE001
+        payload = {}
+
+    # Accept either 'title' or 'url' in the request
+    market_title = (payload or {}).get('title')
+    url = (payload or {}).get('url')
+    
+    if not market_title and not url:
+        return jsonify({'error': 'Request body must include "title" or "url"'}), 400
+
+    # If URL is provided but no title, extract title from URL
+    if url and not market_title:
+        print(f"[server] Extracting title from URL: {url}")
+        # Try to get market data from Polymarket API
+        try:
+            polymarket_market = polymarket_api.get_market(url)
+            market_title = polymarket_market.get('question')
+            print(f"[server] Got title from API: {market_title}")
+        except Exception as exc:  # noqa: BLE001
+            print(f"[server] Failed to fetch from Polymarket API: {exc}")
+            # Just use a generic title from the URL slug
+            slug = url.split('/')[-1].split('?')[0]
+            market_title = slug.replace('-', ' ').title()
+            print(f"[server] Using slug as title: {market_title}")
+
+    if not market_title:
+        return jsonify({'error': 'Unable to determine market title'}), 500
+
+    print(f"[server] Running analysis for: {market_title}")
+    
+    # Run the analysis pipeline with the market title
+    script_path = Path(__file__).resolve().parent / 'run_full_analysis.py'
+    command = [sys.executable, str(script_path), market_title]
+
+    try:
+        print(f"[server] Executing: {' '.join(command)}")
+        print(f"[server] === Analysis Pipeline Starting ===")
+        # Don't capture output - let it stream to console in real-time
+        completed = subprocess.run(
+            command,
+            cwd=str(script_path.parent),
+            capture_output=False,  # Let output stream to console
+            text=True,
+            check=True,
+            timeout=300,  # 5 minute timeout (was 120)
+        )
+        print(f"[server] === Analysis Pipeline Completed ===")
+        print(f"[server] Analysis completed successfully")
+    except subprocess.TimeoutExpired:
+        return jsonify({
+            'error': 'Analysis timed out',
+            'message': 'The analysis took longer than 5 minutes'
+        }), 504
+    except subprocess.CalledProcessError as exc:
+        print(f"[server] === Analysis Pipeline Failed ===")
+        print(f"[server] Exit code: {exc.returncode}")
+        return jsonify({
+            'error': 'Analysis pipeline failed',
+            'returncode': exc.returncode,
+            'message': 'Check server logs for details'
+        }), 500
+
+    # Load the generated frontend data
+    frontend_data = _read_frontend_json()
+    
+    if not frontend_data:
+        return jsonify({'error': 'Analysis completed but no data was generated'}), 500
+    
+    print(f"[server] Successfully loaded frontend data")
+    
+    # Return success response
+    return jsonify({
+        'success': True,
+        'marketTitle': market_title,
+        'message': 'Analysis completed successfully'
+    })
 
 if __name__ == '__main__':
     port = int(os.getenv('PORT', 5001))  # Changed from 5000 to 5001

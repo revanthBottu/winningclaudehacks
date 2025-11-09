@@ -4,30 +4,30 @@
     "question": "Supreme Court rules in favor of Trump's tariffs?",
     "category": "Trade & Legal",
     "resolutionDate": "2026-04-08",
-    "currentProbability": 30,
+    "currentProbability": 25,
     "probabilityChange24h": 0.0,
-    "volume": 750000,
+    "volume": 800000,
     "trend": [
+      22,
+      23,
+      24,
+      25,
+      26,
       27,
-      28,
-      29,
-      30,
-      31,
-      32,
-      33
+      28
     ],
-    "lastUpdated": "2025-11-09T02:12:15.800720"
+    "lastUpdated": "2025-11-09T03:00:07.864205"
   },
   "entities": [
     {
       "id": "entity-1",
-      "name": "NVIDIA Corporation (NVDA)",
-      "role": "Semiconductors",
-      "mentionCount": 67,
+      "name": "Apple Inc. (AAPL)",
+      "role": "Consumer Electronics",
+      "mentionCount": 93,
       "mentionTrend": 0,
       "sentiment": "neutral",
-      "sentimentScore": 0.0004,
-      "recentHighlight": "Stock price: $188.15 (+0.04%)"
+      "sentimentScore": -0.0048,
+      "recentHighlight": "Stock price: $268.47 (-0.48%)"
     },
     {
       "id": "entity-2",
@@ -41,13 +41,13 @@
     },
     {
       "id": "entity-3",
-      "name": "Apple Inc. (AAPL)",
-      "role": "Consumer Electronics",
-      "mentionCount": 93,
-      "mentionTrend": 0,
-      "sentiment": "neutral",
-      "sentimentScore": -0.0048,
-      "recentHighlight": "Stock price: $268.47 (-0.48%)"
+      "name": "Dell Technologies (DELL)",
+      "role": "Computer Hardware",
+      "mentionCount": 164,
+      "mentionTrend": -2,
+      "sentiment": "negative",
+      "sentimentScore": -0.0166,
+      "recentHighlight": "Stock price: $146.70 (-1.66%)"
     },
     {
       "id": "entity-4",
@@ -58,12 +58,42 @@
       "sentiment": "positive",
       "sentimentScore": 0.0185,
       "recentHighlight": "Stock price: $13.21 (+1.85%)"
+    },
+    {
+      "id": "entity-5",
+      "name": "NVIDIA Corporation (NVDA)",
+      "role": "Semiconductors",
+      "mentionCount": 67,
+      "mentionTrend": 0,
+      "sentiment": "neutral",
+      "sentimentScore": 0.0004,
+      "recentHighlight": "Stock price: $188.15 (+0.04%)"
+    },
+    {
+      "id": "entity-6",
+      "name": "@SCOTUSblog",
+      "role": "Influential Voice",
+      "mentionCount": 5,
+      "mentionTrend": 5,
+      "sentiment": "neutral",
+      "sentimentScore": 0.0,
+      "recentHighlight": "5 relevant tweets in last 14 days"
+    },
+    {
+      "id": "entity-7",
+      "name": "@JonathanTurley",
+      "role": "Influential Voice",
+      "mentionCount": 1,
+      "mentionTrend": 0,
+      "sentiment": "neutral",
+      "sentimentScore": 0.0,
+      "recentHighlight": "1 relevant tweets in last 14 days"
     }
   ],
   "timeline": [
     {
       "id": "timeline-1",
-      "timestamp": "2025-11-09T02:12:15.800720",
+      "timestamp": "2025-11-09T03:00:07.864205",
       "type": "news",
       "source": "Usatoday",
       "title": "What a SCOTUS ruling against Trump's tariffs…",
@@ -76,7 +106,20 @@
     },
     {
       "id": "timeline-2",
-      "timestamp": "2025-11-09T02:12:15.800720",
+      "timestamp": "2025-11-09T03:00:07.864205",
+      "type": "news",
+      "source": "Cbsnews",
+      "title": "Supreme Court ruling against Trump on IEEPA wouldn't mean the end of ...",
+      "content": "High tariffs on America's trading partners are likely to remain in place even if the Supreme Court rules that President Trump improperly invoked federal emergency powers to impose the levies ...",
+      "entityIds": [
+        "entity-1"
+      ],
+      "engagement": null,
+      "url": "https://www.cbsnews.com/news/supreme-court-ieepa-tariffs-ruling-trump/"
+    },
+    {
+      "id": "timeline-3",
+      "timestamp": "2025-11-09T03:00:07.864205",
       "type": "news",
       "source": "Associated Press",
       "title": "Here's what to know after Supreme Court case on Trump tariffs | AP News",
@@ -88,32 +131,71 @@
       "url": "https://apnews.com/article/supreme-court-trump-tariffs-6de9d1a477ddd59b995e8b87edf86372"
     },
     {
-      "id": "timeline-3",
-      "timestamp": "2025-11-09T02:12:15.800720",
-      "type": "news",
-      "source": "Usatoday",
-      "title": "If Supreme Court rules against Trump tariffs, here's what you can expect",
-      "content": "If the Supreme Court strikes down many of the tariffs President Donald Trump issued during his second term in office, businesses could expect refunds and consumers could expect some potential ...",
+      "id": "timeline-7",
+      "timestamp": "2025-11-08T17:25:14+00:00",
+      "type": "social",
+      "source": "Twitter/@JonathanTurley",
+      "title": "Tweet from @JonathanTurley",
+      "content": "Former Clinton campaign general counsel Marc Elias just called Sean Dunn, who hit a federal officer with a sandwich, \"a hero.\" Dunn was acquitted last week in D.C. despite admitting that he threw the object at the officer. Elias said Dunn w",
       "entityIds": [
-        "entity-1"
+        "entity-7"
       ],
-      "engagement": null,
-      "url": "https://www.usatoday.com/story/money/2025/09/17/what-to-expect-supreme-court-trump-tariffs/86075784007/"
+      "engagement": 202,
+      "url": "https://twitter.com/JonathanTurley"
+    },
+    {
+      "id": "timeline-4",
+      "timestamp": "2025-11-08T02:29:22+00:00",
+      "type": "social",
+      "source": "Twitter/@SCOTUSblog",
+      "title": "Tweet from @SCOTUSblog",
+      "content": "In an order released to reporters at 9:17 p.m. EST on Friday, Justice Ketanji Brown Jackson issued the administrative stay that the government had requested, giving the court of appeals time to weigh in on the Trump administration's motion ",
+      "entityIds": [
+        "entity-6"
+      ],
+      "engagement": 72,
+      "url": "https://twitter.com/SCOTUSblog"
+    },
+    {
+      "id": "timeline-6",
+      "timestamp": "2025-11-08T02:15:37+00:00",
+      "type": "social",
+      "source": "Twitter/@SCOTUSblog",
+      "title": "Tweet from @SCOTUSblog",
+      "content": "NEW: The Trump administration on Friday night asked the Supreme Court to pause a ruling by a federal judge in Rhode Island that requires the government to pay $4 billion to fully fund the federal food-stamp program for November.\n\nhttps://t.",
+      "entityIds": [
+        "entity-6"
+      ],
+      "engagement": 47,
+      "url": "https://twitter.com/SCOTUSblog"
+    },
+    {
+      "id": "timeline-5",
+      "timestamp": "2025-11-06T23:13:37+00:00",
+      "type": "social",
+      "source": "Twitter/@SCOTUSblog",
+      "title": "Tweet from @SCOTUSblog",
+      "content": "Supreme Court sides with Trump administration on sex designations on passports\n\nhttps://t.co/aTBy8Cp0Jy",
+      "entityIds": [
+        "entity-6"
+      ],
+      "engagement": 48,
+      "url": "https://twitter.com/SCOTUSblog"
     }
   ],
   "summary": {
     "eventId": "event-supreme-court-rules-in-favor-of-trump-s-tariffs",
     "headline": "Supreme Court rules in favor of Trump's tariffs?",
-    "marketSnapshot": "The Supreme Court tariff ruling prediction market remains in a state of anticipation, with zero relevant tweets but three substantive news articles analyzing potential outcomes. Major technology and manufacturing stocks like NVIDIA, Apple, and Caterpillar show negative sentiment, suggesting market apprehension about potential tariff implications.",
-    "keyFiguresNarrative": "Key stocks in technology and manufacturing sectors are signaling potential market disruption, with NVIDIA, Apple, and Caterpillar experiencing stock price fluctuations between -1.17% and -0.48%. The economic stakes involve global supply chains and international trade barriers that could significantly impact manufacturing input costs.",
-    "newsNarrative": "Three in-depth articles from USA Today and Associated Press are tracking the Supreme Court deliberations, with word counts ranging from 714 to 1,381, indicating substantial journalistic investment in understanding the potential ruling's ramifications. The coverage suggests a complex legal and economic landscape surrounding Trump's tariff policies.",
-    "inference": "The market appears to be pricing in a potential ruling against Trump's tariffs, with technology and manufacturing stocks preemptively adjusting to potential increased trade barriers. The consistent negative stock impact suggests market participants anticipate significant legal and economic repercussions.",
+    "marketSnapshot": "The prediction market for 'Supreme Court rules in favor of Trump's tariffs' shows limited but focused discussion across 6 relevant tweets, 3 articles, and 5 stock analyses. Market participants are closely monitoring potential legal and economic implications of a potential Supreme Court decision on tariff policies.",
+    "keyFiguresNarrative": "Key voices include @SCOTUSblog and @JonathanTurley, with engagement levels ranging from 47 to 202 interactions. Stock indicators suggest significant market sensitivity, with major tech and manufacturing companies like Apple (AAPL), Caterpillar (CAT), and Dell (DELL) showing negative price movements related to potential tariff impacts.",
+    "newsNarrative": "Three major news outlets (USA Today, CBS News, and Associated Press) have published in-depth articles examining the Supreme Court case, totaling over 2,600 words of analysis. Coverage suggests complex legal considerations around international trade regulations and presidential trade authority.",
+    "inference": "The market appears to be pricing in a cautious scenario where Supreme Court intervention could potentially limit Trump's tariff strategies. Stock movements indicate corporate sectors are preparing for potential regulatory constraints on international trade policies.",
     "confidence": "medium",
     "caveats": [
-      "Limited tweet data reduces social sentiment insights",
-      "Stock analysis relies on qualitative impact reasoning",
-      "Ruling prediction depends on complex legal interpretations"
+      "Limited tweet and article sample size",
+      "Potential bias in news source selection",
+      "Speculative nature of predictive market analysis"
     ],
-    "generatedAt": "2025-11-09T02:12:15.800720"
+    "generatedAt": "2025-11-09T03:00:07.864205"
   }
 }

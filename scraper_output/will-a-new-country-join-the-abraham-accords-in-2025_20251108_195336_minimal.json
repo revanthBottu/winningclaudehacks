@@ -1,0 +1,17 @@
+{
+  "market_id": "will-a-new-country-join-the-abraham-accords-in-2025",
+  "url": "https://polymarket.com/event/will-a-new-country-join-the-abraham-accords-in-2025?tid=1762655442089",
+  "question": "Will a new country join the Abraham Accords in 2025?",
+  "description": "This market will resolve to \"Yes\" if any country not already a part of the Abraham Accords formally signs a normalization agreement with Israel under the framework of the Abraham Accords by December 31, 2025, 11:59 PM ET. Otherwise, this market will resolve to \"No\".\n\nA formal signing refers to an official agreement between Israel and another country that is publicly acknowledged by both governments and clearly attributed to the Abraham Accords or their continuation.\n\nCountries already part of the Abraham Accords as of June 26, 2025—including the United Arab Emirates, Bahrain, Morocco, and Sudan—will not count.\n\nThe resolution source will be official government statements, however a consensus for credible reporting may also be used.",
+  "outcomes": [
+    {
+      "title": "Will a new country join the Abraham Accords in 2025?",
+      "probability": 74.5,
+      "price_change_24h": null
+    }
+  ],
+  "status": "Active",
+  "end_date": "2026-01-01T00:00:00Z",
+  "category": "Politics",
+  "scraped_at": "2025-11-08T19:53:36.025759"
+}

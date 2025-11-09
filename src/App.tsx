@@ -28,7 +28,8 @@ function App() {
   const [isRefreshing, setIsRefreshing] = useState(false);
   const [importedEvents, setImportedEvents] = useState<AnalyticsData[]>([]);
 
-  const { events, primaryEvent, isLoading, isLive, refresh } = useAnalyticsData();
+  const { events, primaryEvent, isLoading, isLive, refresh } =
+    useAnalyticsData();
 
   // Polymarket extension integration
   const { isExtensionAvailable, hasNewData, latestData, clearNewDataFlag } =
@@ -65,7 +66,8 @@ function App() {
   }, [hasNewData, latestData, clearNewDataFlag]);
 
   const allEvents = [...importedEvents, ...events];
-  const currentData: AnalyticsData = allEvents[selectedEventIndex] ?? primaryEvent;
+  const currentData: AnalyticsData =
+    allEvents[selectedEventIndex] ?? primaryEvent;
 
   const handleRefresh = async () => {
     setIsRefreshing(true);

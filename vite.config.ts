@@ -24,9 +24,15 @@ export default defineConfig({
   },
   server: {
     port: 5173,
+    strictPort: true, // Fail if port 5173 is not available
     proxy: {
       "/api/twitter": {
-        target: "http://localhost:5000",
+        target: "http://localhost:5001",  // Changed from 5000 to 5001
+        changeOrigin: true,
+        secure: false,
+      },
+      "/api/polymarket": {
+        target: "http://localhost:5001",  // Changed from 5000 to 5001
         changeOrigin: true,
         secure: false,
       },

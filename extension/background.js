@@ -1,3 +1,174 @@
+// Background service worker for the Polymarket extension
+// Handles communication between content script, popup, and external app
+
+console.log('[Polymarket Extractor] Background service worker started');
+
+// Store the latest extracted data
+let latestMarketData = null;
+
+// Configuration for the dashboard app
+const DASHBOARD_URL = 'http://localhost:5173'; // Update this to match your app's URL
+
+/**
+ * Listen for messages from content script and popup
+ */
+chrome.runtime.onMessage.addListener((request, sender, sendResponse) => {
+  console.log('[Background] Received message:', request.type);
+
+  if (request.type === 'POLYMARKET_DATA_EXTRACTED') {
+    // Store the data
+    latestMarketData = request.data;
+    
+    // Save to chrome.storage for persistence
+    chrome.storage.local.set({ 
+      latestMarketData: latestMarketData,
+      lastUpdate: new Date().toISOString()
+    }, () => {
+      console.log('[Background] Data saved to storage');
+    });
+
+    // Show notification
+    chrome.action.setBadgeText({ text: '1' });
+    chrome.action.setBadgeBackgroundColor({ color: '#4CAF50' });
+
+    sendResponse({ success: true, message: 'Data received and stored' });
+  } 
+  else if (request.type === 'GET_LATEST_DATA') {
+    sendResponse({ success: true, data: latestMarketData });
+  }
+  else if (request.type === 'SEND_TO_DASHBOARD') {
+    // Send data to the dashboard application
+    sendToDashboard(latestMarketData)
+      .then(() => {
+        sendResponse({ success: true, message: 'Data sent to dashboard' });
+      })
+      .catch((error) => {
+        sendResponse({ success: false, error: error.message });
+      });
+    return true; // Keep the message channel open for async response
+  }
+  else if (request.type === 'CLEAR_BADGE') {
+    chrome.action.setBadgeText({ text: '' });
+    sendResponse({ success: true });
+  }
+
+  return true;
+});
+
+/**
+ * Send data to the dashboard application
+ */
+async function sendToDashboard(marketData) {
+  try {
+    // Transform Polymarket data to match your app's AnalyticsData format
+    const transformedData = transformPolymarketData(marketData);
+
+    // Send via postMessage to the dashboard if it's open
+    const tabs = await chrome.tabs.query({ url: `${DASHBOARD_URL}/*` });
+    
+    if (tabs.length > 0) {
+      // Send to open dashboard tabs
+      for (const tab of tabs) {
+        await chrome.tabs.sendMessage(tab.id, {
+          type: 'POLYMARKET_DATA_UPDATE',
+          data: transformedData
+        });
+      }
+      console.log('[Background] Data sent to dashboard tabs');
+    } else {
+      // Open dashboard in new tab and send data
+      const newTab = await chrome.tabs.create({ url: DASHBOARD_URL });
+      
+      // Wait for tab to load, then send data
+      chrome.tabs.onUpdated.addListener(function listener(tabId, changeInfo) {
+        if (tabId === newTab.id && changeInfo.status === 'complete') {
+          chrome.tabs.sendMessage(tabId, {
+            type: 'POLYMARKET_DATA_UPDATE',
+            data: transformedData
+          });
+          chrome.tabs.onUpdated.removeListener(listener);
+        }
+      });
+      console.log('[Background] Dashboard opened in new tab');
+    }
+
+    // Also save to storage for the dashboard to fetch
+    await chrome.storage.local.set({ 
+      dashboardData: transformedData,
+      lastDashboardUpdate: new Date().toISOString()
+    });
+
+  } catch (error) {
+    console.error('[Background] Error sending to dashboard:', error);
+    throw error;
+  }
+}
+
+/**
+ * Transform Polymarket data to AnalyticsData format
+ */
+function transformPolymarketData(polymarketData) {
+  if (!polymarketData) return null;
+
+  // Calculate probability from outcomes
+  const yesOutcome = polymarketData.outcomes.find(o => 
+    o.name.toLowerCase() === 'yes' || o.probability > 50
+  );
+  const currentProbability = yesOutcome ? yesOutcome.probability : 50;
+
+  // Create the transformed data matching your app's types
+  const transformed = {
+    event: {
+      id: polymarketData.marketId || `pm-${Date.now()}`,
+      question: polymarketData.question || 'Untitled Market',
+      category: polymarketData.category || 'Polymarket',
+      resolutionDate: polymarketData.endDate || new Date(Date.now() + 30*24*60*60*1000).toISOString(),
+      currentProbability: currentProbability,
+      probabilityChange24h: 0, // We don't have historical data yet
+      volume: polymarketData.volume || 0,
+      trend: [currentProbability], // Single data point for now
+      lastUpdated: polymarketData.extractedAt
+    },
+    entities: [], // Will be populated from description analysis
+    timeline: [
+      {
+        id: `tl-${Date.now()}`,
+        timestamp: polymarketData.extractedAt,
+        type: 'market',
+        source: 'Polymarket',
+        title: 'Market Data Imported',
+        content: polymarketData.description || 'Market data imported from Polymarket',
+        entityIds: [],
+        url: polymarketData.url
+      }
+    ],
+    summary: {
+      eventId: polymarketData.marketId || `pm-${Date.now()}`,
+      headline: polymarketData.question || 'Polymarket Market',
+      marketSnapshot: `Current probability: ${currentProbability.toFixed(1)}%. Volume: $${(polymarketData.volume || 0).toLocaleString()}.`,
+      keyFiguresNarrative: 'Imported from Polymarket - entity analysis pending.',
+      newsNarrative: polymarketData.description || 'No description available.',
+      inference: `This market is trading at ${currentProbability.toFixed(1)}% probability.`,
+      confidence: 'high',
+      caveats: ['Data imported from Polymarket', 'Historical trends not yet available'],
+      generatedAt: polymarketData.extractedAt
+    },
+    polymarketRaw: polymarketData // Keep raw data for reference
+  };
+
+  return transformed;
+}
+
+/**
+ * Handle extension installation
+ */
+chrome.runtime.onInstalled.addListener((details) => {
+  if (details.reason === 'install') {
+    console.log('[Background] Extension installed');
+    // Open welcome page or instructions
+  } else if (details.reason === 'update') {
+    console.log('[Background] Extension updated');
+  }
 // background.js - simple service worker placeholder for manifest v3
 // Currently unused but required by manifest. Keeps the extension alive for potential messaging.
 chrome.runtime.onInstalled.addListener(() => {

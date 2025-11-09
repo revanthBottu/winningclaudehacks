@@ -1,0 +1,130 @@
+{
+  "test_info": {
+    "market_title": "# of views of next MrBeast video on day 1?",
+    "timestamp": "2025-11-08T18:18:39.174262",
+    "test_purpose": "Test complete pipeline: Web Search -> Article Extraction"
+  },
+  "step_1_search": {
+    "query": "# of views of next MrBeast video on day 1?",
+    "articles_found": [
+      {
+        "title": "MrBeast reveals he made $250,000 from X video - BBC News",
+        "url": "https://www.bbc.com/news/technology-68061020.amp",
+        "source": "BBC",
+        "snippet": "The world's most popular YouTuber, MrBeast, has revealed he made more than $250,000 (£197,000) from posting a video on X, formerly known as Twitter."
+      },
+      {
+        "title": "Election Day 2025 live updates as voters weigh in on key state and ...",
+        "url": "https://www.cbsnews.com/live-updates/election-day-2025-voting-results/",
+        "source": "Cbsnews",
+        "snippet": "Candidates from different wings of the Democratic Party won key races on Election Day 2025 in the biggest test since President Trump's victory last year."
+      },
+      {
+        "title": "What's Next for MrBeast? Class Consciousness.",
+        "url": "https://www.nytimes.com/2025/02/06/arts/television/mrbeast-beast-games-reality-tv-youtube.html",
+        "source": "New York Times",
+        "snippet": "On YouTube, he's long prompted people to do extreme tasks for money. But on his new reality show and in social media posts, MrBeast is showing a new motivation."
+      },
+      {
+        "title": "MrBeast burning house YouTube competition video draws backlash",
+        "url": "https://www.usatoday.com/story/entertainment/celebrities/2025/09/30/mrbeast-burning-house-video-controversy/86435344007/",
+        "source": "Usatoday",
+        "snippet": "MrBeast is one of the most-watched creators on the website, garnering millions of views on each video. Saturday's video currently stands at nearly 53 million views."
+      },
+      {
+        "title": "Video Behind the staggering success of YouTube superstar MrBeast",
+        "url": "https://abcnews.go.com/Nightline/video/staggering-success-youtube-superstar-mrbeast-118726481",
+        "source": "Abcnews.Go",
+        "snippet": "Behind the staggering success of YouTube superstar MrBeast At 26, Mr. Beast, whose real name is Jimmy Donaldson, is the most-watched person on YouTube, with over 360 million subscribers."
+      },
+      {
+        "title": "YouTube Star MrBeast Is Building an Entertainment Empire - Bloomberg",
+        "url": "https://www.bloomberg.com/news/features/2025-09-22/youtube-star-mrbeast-is-building-an-entertainment-empire",
+        "source": "Bloomberg",
+        "snippet": "MrBeast on His Quest to Turn YouTube Fame Into an Entertainment Empire The master of viral videos now has a CEO to rein in spending on Lambos—and give his \"banger content\" an even wider reach."
+      },
+      {
+        "title": "MrBeast's Amazon competition show, 'Beast Games,' is here. What to know.",
+        "url": "https://www.nbcnews.com/pop-culture/beast-games-amazon-prime-mrbeast-reality-show-premieres-rcna184009",
+        "source": "Nbcnews",
+        "snippet": "Amazon's big bet on one of YouTube's most popular — and increasingly contentious — personalities is here. Jimmy \"MrBeast\" Donaldson's reality series, \"Beast Games,\" debuted ..."
+      },
+      {
+        "title": "YouTuber MrBeast sparks controversy by filming at Mexico's ...",
+        "url": "https://www.cnn.com/2025/05/14/americas/youtuber-mrbeast-controversy-mexico-archaeological-sites-intl-latam",
+        "source": "CNN",
+        "snippet": "American YouTuber Jimmy Donaldson, better known as MrBeast, has ignited a firestorm in Mexico after filming a video at several of the country's most protected archaeological sites, sparking ..."
+      },
+      {
+        "title": "MrBeast buzz risks being new media's old story | Reuters",
+        "url": "https://www.reuters.com/breakingviews/mrbeast-buzz-risks-being-new-medias-old-story-2025-02-28/",
+        "source": "Reuters",
+        "snippet": "YouTube sensation MrBeast, best known for beloved-by-kids viral videos in which he gives away bundles of cash, now wants some for himself. His business is seeking to raise maybe $200 million ..."
+      },
+      {
+        "title": "Disneyland says MrBeast's viral date video was after-hours experience",
+        "url": "https://www.usatoday.com/story/entertainment/celebrities/2025/06/12/mrbeast-disneyland-disney-date/84150017007/",
+        "source": "Usatoday",
+        "snippet": "MrBeast's viral date at the theme park was held as part of an after-hours experience. Variations of the experience are available to the public."
+      }
+    ]
+  },
+  "step_2_extraction": {
+    "results": [
+      {
+        "article": {
+          "title": "MrBeast reveals he made $250,000 from X video - BBC News",
+          "url": "https://www.bbc.com/news/technology-68061020.amp",
+          "source": "BBC",
+          "snippet": "The world's most popular YouTuber, MrBeast, has revealed he made more than $250,000 (£197,000) from posting a video on X, formerly known as Twitter."
+        },
+        "success": true,
+        "word_count": 900,
+        "saved_to": "test_articles_output/articles\\MrBeast reveals he made $250,000 from X video - BBC News.txt"
+      },
+      {
+        "article": {
+          "title": "Election Day 2025 live updates as voters weigh in on key state and ...",
+          "url": "https://www.cbsnews.com/live-updates/election-day-2025-voting-results/",
+          "source": "Cbsnews",
+          "snippet": "Candidates from different wings of the Democratic Party won key races on Election Day 2025 in the biggest test since President Trump's victory last year."
+        },
+        "success": true,
+        "word_count": 10311,
+        "saved_to": "test_articles_output/articles\\Election Day 2025 live updates as voters weigh in on key state and ....txt"
+      },
+      {
+        "article": {
+          "title": "What's Next for MrBeast? Class Consciousness.",
+          "url": "https://www.nytimes.com/2025/02/06/arts/television/mrbeast-beast-games-reality-tv-youtube.html",
+          "source": "New York Times",
+          "snippet": "On YouTube, he's long prompted people to do extreme tasks for money. But on his new reality show and in social media posts, MrBeast is showing a new motivation."
+        },
+        "success": false,
+        "error": "Could not extract article content"
+      },
+      {
+        "article": {
+          "title": "MrBeast burning house YouTube competition video draws backlash",
+          "url": "https://www.usatoday.com/story/entertainment/celebrities/2025/09/30/mrbeast-burning-house-video-controversy/86435344007/",
+          "source": "Usatoday",
+          "snippet": "MrBeast is one of the most-watched creators on the website, garnering millions of views on each video. Saturday's video currently stands at nearly 53 million views."
+        },
+        "success": true,
+        "word_count": 664,
+        "saved_to": "test_articles_output/articles\\MrBeast burning house YouTube competition video draws backlash.txt"
+      },
+      {
+        "article": {
+          "title": "Video Behind the staggering success of YouTube superstar MrBeast",
+          "url": "https://abcnews.go.com/Nightline/video/staggering-success-youtube-superstar-mrbeast-118726481",
+          "source": "Abcnews.Go",
+          "snippet": "Behind the staggering success of YouTube superstar MrBeast At 26, Mr. Beast, whose real name is Jimmy Donaldson, is the most-watched person on YouTube, with over 360 million subscribers."
+        },
+        "success": false,
+        "error": "Could not extract article content"
+      }
+    ],
+    "total_articles_tested": 5
+  }
+}

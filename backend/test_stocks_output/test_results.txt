@@ -1,0 +1,199 @@
+================================================================================
+STOCK ANALYSIS PIPELINE TEST RESULTS
+================================================================================
+
+Market Title: # of views of next MrBeast video on day 1?
+Test Date: 2025-11-08 18:18:50
+
+================================================================================
+
+STEP 1: STOCKS ANALYSIS PROMPT
+--------------------------------------------------------------------------------
+You are a financial research assistant with web search capabilities. Given a Polymarket title, identify publicly traded stocks affected by this prediction.\n\nPolymarket Title: "# of views of next MrBeast video on day 1?"\n\nCRITICAL REQUIREMENTS:\n1. Only publicly traded companies (real tickers)\n2. Verify tickers are currently trading\n3. Direct impact on stock price (not tangential)\n4. Major companies (market cap >$1B preferred)\n\nProvide JSON in this exact format (MINIMAL fields only):\n\n{\n  "market_title": "# of views of next MrBeast video on day 1?",\n  "stocks": [\n    {\n      "ticker": "SYMBOL",\n      "company": "Company Name",\n      "exchange": "NYSE/NASDAQ",\n      "impact": "positive/negative/neutral",\n      "relevance": "brief 1-line reason"\n    }\n  ]\n}\n\nFind 5-10 most impacted stocks. NO detailed analysis, NO market caps - just ticker/company/impact/brief relevance.\nReturn ONLY valid JSON.
+
+================================================================================
+
+STEP 2: CLAUDE AI RESPONSE
+--------------------------------------------------------------------------------
+{
+  "market_title": "# of views of next MrBeast video on day 1?",
+  "stocks": [
+    {
+      "ticker": "GOOGL",
+      "company": "Alphabet Inc",
+      "exchange": "NASDAQ",
+      "impact": "positive",
+      "relevance": "YouTube platform hosting MrBeast content"
+    },
+    {
+      "ticker": "META",
+      "company": "Meta Platforms",
+      "exchange": "NASDAQ", 
+      "impact": "neutral",
+      "relevance": "Social media sharing platform for video content"
+    },
+    {
+      "ticker": "SNAP",
+      "company": "Snap Inc",
+      "exchange": "NYSE",
+      "impact": "neutral", 
+      "relevance": "Social media platform for video distribution"
+    },
+    {
+      "ticker": "DISCA",
+      "company": "Discovery Inc",
+      "exchange": "NASDAQ",
+      "impact": "neutral",
+      "relevance": "Digital media and content platform"
+    }
+  ]
+}
+
+================================================================================
+
+STEP 3: FINNHUB API RESULTS
+--------------------------------------------------------------------------------
+
+1. GOOGL - Alphabet Inc
+   Impact: positive
+   Relevance: YouTube platform hosting MrBeast content
+
+   PRICE & TRADING:
+   • Current Price: $278.83
+   • Change: -5.92 (-2.08%)
+   • Day Range: $275.19 - $283.78
+   • Volume: 34,479,588 (Avg: 33,657,387)
+   • 52-Week Range: $140.53 - $291.59
+   • 52-Week Change: +54.60%
+
+   COMPANY INFO:
+   • Name: Alphabet Inc.
+   • Industry: Internet Content & Information
+   • Sector: Communication Services
+   • Country: United States
+   • Employees: 190,167
+
+   VALUATION:
+   • Market Cap: $3.37T
+   • Enterprise Value: $3.31T
+   • P/E Ratio: 27.55
+   • Forward P/E: 31.12
+   • Price to Book: 8.7
+   • Price to Sales: 8.74
+
+   FINANCIAL HEALTH:
+   • Revenue: $385.48B
+   • Profit Margin: 32.23%
+   • Operating Margin: 30.51%
+   • Return on Equity: 35.45%
+   • Debt to Equity: 11.42
+   • Current Ratio: 1.75
+
+   GROWTH & PERFORMANCE:
+   • Revenue Growth: 15.9%
+   • Earnings Growth: 35.3%
+   • Beta: 1.08
+
+   ANALYST OUTLOOK:
+   • Rating: 1.5 - Strong Buy
+   • Recommendation: STRONG_BUY
+   • Target Price: $316.39
+
+2. META - Meta Platforms
+   Impact: neutral
+   Relevance: Social media sharing platform for video content
+
+   PRICE & TRADING:
+   • Current Price: $621.71
+   • Change: +2.77 (+0.45%)
+   • Day Range: $601.20 - $622.13
+   • Volume: 29,946,826 (Avg: 14,566,814)
+   • 52-Week Range: $479.80 - $796.25
+   • 52-Week Change: +6.61%
+
+   COMPANY INFO:
+   • Name: Meta Platforms, Inc.
+   • Industry: Internet Content & Information
+   • Sector: Communication Services
+   • Country: United States
+   • Employees: 78,450
+
+   VALUATION:
+   • Market Cap: $1.57T
+   • Enterprise Value: $1.57T
+   • P/E Ratio: 27.47
+   • Forward P/E: 24.57
+   • Price to Book: 8.08
+   • Price to Sales: 8.27
+
+   FINANCIAL HEALTH:
+   • Revenue: $189.46B
+   • Profit Margin: 30.89%
+   • Operating Margin: 40.08%
+   • Return on Equity: 32.64%
+   • Debt to Equity: 26.31
+   • Current Ratio: 1.98
+
+   GROWTH & PERFORMANCE:
+   • Revenue Growth: 26.2%
+   • Earnings Growth: -82.6%
+   • Beta: 1.27
+
+   ANALYST OUTLOOK:
+   • Rating: 1.4 - Strong Buy
+   • Recommendation: STRONG_BUY
+   • Target Price: $843.08
+
+3. SNAP - Snap Inc
+   Impact: neutral
+   Relevance: Social media platform for video distribution
+
+   PRICE & TRADING:
+   • Current Price: $8.21
+   • Change: +0.20 (+2.50%)
+   • Day Range: $7.93 - $8.24
+   • Volume: 62,124,931 (Avg: 92,191,843)
+   • 52-Week Range: $6.90 - $13.28
+   • 52-Week Change: -31.35%
+
+   COMPANY INFO:
+   • Name: Snap Inc.
+   • Industry: Internet Content & Information
+   • Sector: Communication Services
+   • Country: United States
+   • Employees: 5,194
+
+   VALUATION:
+   • Market Cap: $14.12B
+   • Enterprise Value: $15.28B
+   • P/E Ratio: None
+   • Forward P/E: 20.02
+   • Price to Book: 6.31
+   • Price to Sales: 2.45
+
+   FINANCIAL HEALTH:
+   • Revenue: $5.77B
+   • Profit Margin: -8.6%
+   • Operating Margin: -8.52%
+   • Return on Equity: -22.38%
+   • Debt to Equity: 186.48
+   • Current Ratio: 3.67
+
+   GROWTH & PERFORMANCE:
+   • Revenue Growth: 9.8%
+   • Earnings Growth: N/A
+   • Beta: 0.85
+
+   ANALYST OUTLOOK:
+   • Rating: 2.9 - Hold
+   • Recommendation: HOLD
+   • Target Price: $9.67
+
+4. DISCA - Discovery Inc
+   Impact: neutral
+   Relevance: Digital media and content platform
+   ✗ Error: Unknown error
+
+================================================================================
+END OF TEST RESULTS
+================================================================================

@@ -1,0 +1,281 @@
+{
+  "test_info": {
+    "market_title": "# of views of next MrBeast video on day 1?",
+    "timestamp": "2025-11-08T18:18:50.745239",
+    "test_purpose": "Test complete pipeline: Claude -> Finnhub API"
+  },
+  "step_1_prompt": {
+    "prompt": "You are a financial research assistant with web search capabilities. Given a Polymarket title, identify publicly traded stocks affected by this prediction.\\n\\nPolymarket Title: \"# of views of next MrBeast video on day 1?\"\\n\\nCRITICAL REQUIREMENTS:\\n1. Only publicly traded companies (real tickers)\\n2. Verify tickers are currently trading\\n3. Direct impact on stock price (not tangential)\\n4. Major companies (market cap >$1B preferred)\\n\\nProvide JSON in this exact format (MINIMAL fields only):\\n\\n{\\n  \"market_title\": \"# of views of next MrBeast video on day 1?\",\\n  \"stocks\": [\\n    {\\n      \"ticker\": \"SYMBOL\",\\n      \"company\": \"Company Name\",\\n      \"exchange\": \"NYSE/NASDAQ\",\\n      \"impact\": \"positive/negative/neutral\",\\n      \"relevance\": \"brief 1-line reason\"\\n    }\\n  ]\\n}\\n\\nFind 5-10 most impacted stocks. NO detailed analysis, NO market caps - just ticker/company/impact/brief relevance.\\nReturn ONLY valid JSON.",
+    "length": 929
+  },
+  "step_2_claude": {
+    "raw_response": "{\n  \"market_title\": \"# of views of next MrBeast video on day 1?\",\n  \"stocks\": [\n    {\n      \"ticker\": \"GOOGL\",\n      \"company\": \"Alphabet Inc\",\n      \"exchange\": \"NASDAQ\",\n      \"impact\": \"positive\",\n      \"relevance\": \"YouTube platform hosting MrBeast content\"\n    },\n    {\n      \"ticker\": \"META\",\n      \"company\": \"Meta Platforms\",\n      \"exchange\": \"NASDAQ\", \n      \"impact\": \"neutral\",\n      \"relevance\": \"Social media sharing platform for video content\"\n    },\n    {\n      \"ticker\": \"SNAP\",\n      \"company\": \"Snap Inc\",\n      \"exchange\": \"NYSE\",\n      \"impact\": \"neutral\", \n      \"relevance\": \"Social media platform for video distribution\"\n    },\n    {\n      \"ticker\": \"DISCA\",\n      \"company\": \"Discovery Inc\",\n      \"exchange\": \"NASDAQ\",\n      \"impact\": \"neutral\",\n      \"relevance\": \"Digital media and content platform\"\n    }\n  ]\n}",
+    "parsed_data": {
+      "market_title": "# of views of next MrBeast video on day 1?",
+      "stocks": [
+        {
+          "ticker": "GOOGL",
+          "company": "Alphabet Inc",
+          "exchange": "NASDAQ",
+          "impact": "positive",
+          "relevance": "YouTube platform hosting MrBeast content"
+        },
+        {
+          "ticker": "META",
+          "company": "Meta Platforms",
+          "exchange": "NASDAQ",
+          "impact": "neutral",
+          "relevance": "Social media sharing platform for video content"
+        },
+        {
+          "ticker": "SNAP",
+          "company": "Snap Inc",
+          "exchange": "NYSE",
+          "impact": "neutral",
+          "relevance": "Social media platform for video distribution"
+        },
+        {
+          "ticker": "DISCA",
+          "company": "Discovery Inc",
+          "exchange": "NASDAQ",
+          "impact": "neutral",
+          "relevance": "Digital media and content platform"
+        }
+      ]
+    },
+    "stocks_found": [
+      {
+        "ticker": "GOOGL",
+        "company": "Alphabet Inc",
+        "exchange": "NASDAQ",
+        "impact": "positive",
+        "relevance": "YouTube platform hosting MrBeast content"
+      },
+      {
+        "ticker": "META",
+        "company": "Meta Platforms",
+        "exchange": "NASDAQ",
+        "impact": "neutral",
+        "relevance": "Social media sharing platform for video content"
+      },
+      {
+        "ticker": "SNAP",
+        "company": "Snap Inc",
+        "exchange": "NYSE",
+        "impact": "neutral",
+        "relevance": "Social media platform for video distribution"
+      },
+      {
+        "ticker": "DISCA",
+        "company": "Discovery Inc",
+        "exchange": "NASDAQ",
+        "impact": "neutral",
+        "relevance": "Digital media and content platform"
+      }
+    ]
+  },
+  "step_3_finnhub": {
+    "results": [
+      {
+        "stock_info": {
+          "ticker": "GOOGL",
+          "company": "Alphabet Inc",
+          "exchange": "NASDAQ",
+          "impact": "positive",
+          "relevance": "YouTube platform hosting MrBeast content"
+        },
+        "finnhub_data": {
+          "ticker": "GOOGL",
+          "success": true,
+          "quote": {
+            "ticker": "GOOGL",
+            "current_price": 278.83,
+            "change": -5.920000000000016,
+            "percent_change": -2.079016681299391,
+            "high": 283.78,
+            "low": 275.19,
+            "open": 283.13,
+            "previous_close": 284.75,
+            "volume": 34479588,
+            "avg_volume": 33657387,
+            "fifty_two_week_low": 140.53,
+            "fifty_two_week_high": 291.59,
+            "fifty_two_week_change_percent": 54.604936,
+            "timestamp": "2025-11-08T18:18:49.681330"
+          },
+          "profile": {
+            "ticker": "GOOGL",
+            "name": "Alphabet Inc.",
+            "industry": "Internet Content & Information",
+            "sector": "Communication Services",
+            "exchange": "NMS",
+            "country": "United States",
+            "employees": 190167,
+            "market_cap": 3369345482752,
+            "market_cap_formatted": "$3.37T",
+            "enterprise_value": 3310340538368,
+            "enterprise_value_formatted": "$3.31T",
+            "pe_ratio": 27.55,
+            "forward_pe": 31.12,
+            "price_to_book": 8.7,
+            "price_to_sales": 8.74,
+            "revenue": 385476001792,
+            "revenue_formatted": "$385.48B",
+            "profit_margin": 32.23,
+            "operating_margin": 30.51,
+            "roe": 35.45,
+            "roa": 16.28,
+            "debt_to_equity": 11.42,
+            "current_ratio": 1.75,
+            "revenue_growth": 15.9,
+            "earnings_growth": 35.3,
+            "beta": 1.08,
+            "analyst_rating": "1.5 - Strong Buy",
+            "target_price": 316.39,
+            "recommendation": "STRONG_BUY"
+          }
+        },
+        "success": true
+      },
+      {
+        "stock_info": {
+          "ticker": "META",
+          "company": "Meta Platforms",
+          "exchange": "NASDAQ",
+          "impact": "neutral",
+          "relevance": "Social media sharing platform for video content"
+        },
+        "finnhub_data": {
+          "ticker": "META",
+          "success": true,
+          "quote": {
+            "ticker": "META",
+            "current_price": 621.71,
+            "change": 2.769999999999982,
+            "percent_change": 0.4475393414547423,
+            "high": 622.1348,
+            "low": 601.2,
+            "open": 616.485,
+            "previous_close": 618.94,
+            "volume": 29946826,
+            "avg_volume": 14566814,
+            "fifty_two_week_low": 479.8,
+            "fifty_two_week_high": 796.25,
+            "fifty_two_week_change_percent": 6.608713,
+            "timestamp": "2025-11-08T18:18:49.942723"
+          },
+          "profile": {
+            "ticker": "META",
+            "name": "Meta Platforms, Inc.",
+            "industry": "Internet Content & Information",
+            "sector": "Communication Services",
+            "exchange": "NMS",
+            "country": "United States",
+            "employees": 78450,
+            "market_cap": 1567037325312,
+            "market_cap_formatted": "$1.57T",
+            "enterprise_value": 1573649252352,
+            "enterprise_value_formatted": "$1.57T",
+            "pe_ratio": 27.47,
+            "forward_pe": 24.57,
+            "price_to_book": 8.08,
+            "price_to_sales": 8.27,
+            "revenue": 189458006016,
+            "revenue_formatted": "$189.46B",
+            "profit_margin": 30.89,
+            "operating_margin": 40.08,
+            "roe": 32.64,
+            "roa": 18.01,
+            "debt_to_equity": 26.31,
+            "current_ratio": 1.98,
+            "revenue_growth": 26.2,
+            "earnings_growth": -82.6,
+            "beta": 1.27,
+            "analyst_rating": "1.4 - Strong Buy",
+            "target_price": 843.08,
+            "recommendation": "STRONG_BUY"
+          }
+        },
+        "success": true
+      },
+      {
+        "stock_info": {
+          "ticker": "SNAP",
+          "company": "Snap Inc",
+          "exchange": "NYSE",
+          "impact": "neutral",
+          "relevance": "Social media platform for video distribution"
+        },
+        "finnhub_data": {
+          "ticker": "SNAP",
+          "success": true,
+          "quote": {
+            "ticker": "SNAP",
+            "current_price": 8.21,
+            "change": 0.20000000000000107,
+            "percent_change": 2.4968789013732966,
+            "high": 8.24,
+            "low": 7.93,
+            "open": 7.905,
+            "previous_close": 8.01,
+            "volume": 62124931,
+            "avg_volume": 92191843,
+            "fifty_two_week_low": 6.9,
+            "fifty_two_week_high": 13.281,
+            "fifty_two_week_change_percent": -31.354516999999998,
+            "timestamp": "2025-11-08T18:18:50.158183"
+          },
+          "profile": {
+            "ticker": "SNAP",
+            "name": "Snap Inc.",
+            "industry": "Internet Content & Information",
+            "sector": "Communication Services",
+            "exchange": "NYQ",
+            "country": "United States",
+            "employees": 5194,
+            "market_cap": 14115934208,
+            "market_cap_formatted": "$14.12B",
+            "enterprise_value": 15276153856,
+            "enterprise_value_formatted": "$15.28B",
+            "pe_ratio": null,
+            "forward_pe": 20.02,
+            "price_to_book": 6.31,
+            "price_to_sales": 2.45,
+            "revenue": 5772269056,
+            "revenue_formatted": "$5.77B",
+            "profit_margin": -8.6,
+            "operating_margin": -8.52,
+            "roe": -22.38,
+            "roa": -5.02,
+            "debt_to_equity": 186.48,
+            "current_ratio": 3.67,
+            "revenue_growth": 9.8,
+            "earnings_growth": null,
+            "beta": 0.85,
+            "analyst_rating": "2.9 - Hold",
+            "target_price": 9.67,
+            "recommendation": "HOLD"
+          }
+        },
+        "success": true
+      },
+      {
+        "stock_info": {
+          "ticker": "DISCA",
+          "company": "Discovery Inc",
+          "exchange": "NASDAQ",
+          "impact": "neutral",
+          "relevance": "Digital media and content platform"
+        },
+        "finnhub_data": {
+          "ticker": "DISCA",
+          "success": false,
+          "quote": null,
+          "profile": null
+        },
+        "success": false
+      }
+    ],
+    "total_stocks_tested": 4
+  }
+}

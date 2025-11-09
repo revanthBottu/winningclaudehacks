@@ -1,0 +1,225 @@
+{
+  "event": {
+    "id": "event-will-trump-be-elected-in-2028",
+    "question": "will trump be elected in 2028?",
+    "category": "Trade & Legal",
+    "resolutionDate": "2026-04-08",
+    "currentProbability": 55,
+    "probabilityChange24h": 0.0,
+    "volume": 800000,
+    "trend": [52, 53, 54, 55, 56, 57, 58],
+    "lastUpdated": "2025-11-09T03:34:26.861398"
+  },
+  "entities": [
+    {
+      "id": "entity-1",
+      "name": "Meta Platforms (META)",
+      "role": "Internet Content & Information",
+      "mentionCount": 91,
+      "mentionTrend": 0,
+      "sentiment": "neutral",
+      "sentimentScore": 0.0045,
+      "recentHighlight": "Stock price: $621.71 (+0.45%)"
+    },
+    {
+      "id": "entity-2",
+      "name": "Walt Disney Company (DIS)",
+      "role": "Entertainment",
+      "mentionCount": 78,
+      "mentionTrend": 0,
+      "sentiment": "neutral",
+      "sentimentScore": 0.0023,
+      "recentHighlight": "Stock price: $110.74 (+0.23%)"
+    },
+    {
+      "id": "entity-3",
+      "name": "Fox Corporation (FOXA)",
+      "role": "Entertainment",
+      "mentionCount": 88,
+      "mentionTrend": 0,
+      "sentiment": "neutral",
+      "sentimentScore": 0.004,
+      "recentHighlight": "Stock price: $65.97 (+0.40%)"
+    },
+    {
+      "id": "entity-4",
+      "name": "@realDonaldTrump",
+      "role": "Influential Voice",
+      "mentionCount": 5,
+      "mentionTrend": 5,
+      "sentiment": "neutral",
+      "sentimentScore": 0.0,
+      "recentHighlight": "5 relevant tweets in last 14 days"
+    },
+    {
+      "id": "entity-5",
+      "name": "@ProjectLincoln",
+      "role": "Influential Voice",
+      "mentionCount": 1,
+      "mentionTrend": 0,
+      "sentiment": "neutral",
+      "sentimentScore": 0.0,
+      "recentHighlight": "1 relevant tweets in last 14 days"
+    }
+  ],
+  "timeline": [
+    {
+      "id": "timeline-1",
+      "timestamp": "2025-11-09T03:34:26.861398",
+      "type": "news",
+      "source": "Usatoday",
+      "title": "Can Trump run in 2028? The Constitution bars him from a third term",
+      "content": "President Donald Trump made comments about running in 2028, but he is barred from being elected to a third term.",
+      "entityIds": ["entity-1"],
+      "engagement": null,
+      "url": "https://www.usatoday.com/story/news/politics/2025/10/28/donald-trump-2028-third-term/86942942007/"
+    },
+    {
+      "id": "timeline-2",
+      "timestamp": "2025-11-09T03:34:26.861398",
+      "type": "news",
+      "source": "Cbsnews",
+      "title": "Can Trump run again in 2028? Get the details on term limits for ...",
+      "content": "But this means that Donald Trump, who was elected to office in 2016 and in 2024, cannot be elected president again in 2028.",
+      "entityIds": ["entity-1"],
+      "engagement": null,
+      "url": "https://www.cbsnews.com/news/can-trump-run-again-2028/"
+    },
+    {
+      "id": "timeline-3",
+      "timestamp": "2025-11-09T03:34:26.861398",
+      "type": "news",
+      "source": "Abcnews.Go",
+      "title": "Trump says 'it's pretty clear' he can't run for 3rd term",
+      "content": "The 22nd Amendment explicitly states that no person shall be elected president more than twice. On Monday, Trump said he would \"love to do it\" when asked about a potential 2028 bid.",
+      "entityIds": ["entity-1"],
+      "engagement": null,
+      "url": "https://abcnews.go.com/Politics/trump-pretty-clear-run-3rd-term/story?id=126968713"
+    },
+    {
+      "id": "timeline-4",
+      "timestamp": "2025-11-09T03:34:26.861398",
+      "type": "news",
+      "source": "BBC",
+      "title": "Can Trump serve a third term as US president? - BBC",
+      "content": "Donald Trump is selling \"Trump 2028\" caps, and he's suggested there may be a loophole to the two-term limit.",
+      "entityIds": ["entity-1"],
+      "engagement": null,
+      "url": "https://www.bbc.com/news/articles/cx20lwedn23o"
+    },
+    {
+      "id": "timeline-5",
+      "timestamp": "2025-11-09T03:34:26.861398",
+      "type": "news",
+      "source": "Usatoday",
+      "title": "Can Trump run for president again? He said he won't despite 2028 merch",
+      "content": "President Trump has remained a divisive figure, prompting mass protests and receiving low approval ratings. Can he run again in 2028? Does he want to?",
+      "entityIds": ["entity-1"],
+      "engagement": null,
+      "url": "https://www.usatoday.com/story/news/politics/2025/06/23/trump-2028-campaign-president-terms/84316126007/"
+    },
+    {
+      "id": "timeline-10",
+      "timestamp": "2025-11-09T03:34:26.861398",
+      "type": "reddit_search",
+      "source": "Reddit Search Suggestion #1",
+      "title": "Search: \"Trump 2028 presidential campaign\"",
+      "content": "Directly targets discussions about Trump's potential future presidential run Suggested subreddits: r/politics, r/Republican, r/PoliticalDiscussion",
+      "entityIds": [],
+      "engagement": null,
+      "url": "https://www.reddit.com/search?q=Trump+2028+presidential+campaign"
+    },
+    {
+      "id": "timeline-11",
+      "timestamp": "2025-11-09T03:34:26.861398",
+      "type": "reddit_search",
+      "source": "Reddit Search Suggestion #2",
+      "title": "Search: \"Trump eligibility 2028 election\"",
+      "content": "Captures legal and procedural discussions about Trump's potential candidacy Suggested subreddits: r/law, r/politics, r/news",
+      "entityIds": [],
+      "engagement": null,
+      "url": "https://www.reddit.com/search?q=Trump+eligibility+2028+election"
+    },
+    {
+      "id": "timeline-12",
+      "timestamp": "2025-11-09T03:34:26.861398",
+      "type": "reddit_search",
+      "source": "Reddit Search Suggestion #3",
+      "title": "Search: \"Trump 2028 GOP nomination chances\"",
+      "content": "Focuses on Reeepublican party dynamics and Trump's potential nomination Suggested subreddits: r/Conservative, r/Republican, r/PoliticalDiscussion",
+      "entityIds": [],
+      "engagement": null,
+      "url": "https://www.reddit.com/search?q=Trump+2028+GOP+nomination+chances"
+    },
+    {
+      "id": "timeline-13",
+      "timestamp": "2025-11-09T03:34:26.861398",
+      "type": "reddit_search",
+      "source": "Reddit Search Suggestion #4",
+      "title": "Search: \"Trump presidential run after 2024\"",
+      "content": "Broad query to capture speculative discussions about Trump's future political ambitions Suggested subreddits: r/politics, r/news, r/PoliticalDiscussion",
+      "entityIds": [],
+      "engagement": null,
+      "url": "https://www.reddit.com/search?q=Trump+presidential+run+after+2024"
+    },
+    {
+      "id": "timeline-9",
+      "timestamp": "2025-11-09T00:12:25+00:00",
+      "type": "social",
+      "source": "Twitter/@ProjectLincoln",
+      "title": "Tweet from @ProjectLincoln",
+      "content": "WATCH: Democrats can win everywhere—rural, suburban, and urban—if they stop chasing purity tests and start focusing on affordability and economic reality. @TheRickWilson on @Velshi https://t.co/wSeyBSffQt",
+      "entityIds": ["entity-5"],
+      "engagement": 394,
+      "url": "https://twitter.com/ProjectLincoln"
+    },
+    {
+      "id": "timeline-8",
+      "timestamp": "2025-10-14T02:46:13+00:00",
+      "type": "social",
+      "source": "Twitter/@realDonaldTrump",
+      "title": "Tweet from @realDonaldTrump",
+      "content": "https://t.co/08KV4EtQDZ",
+      "entityIds": ["entity-4"],
+      "engagement": 56176,
+      "url": "https://twitter.com/realDonaldTrump"
+    },
+    {
+      "id": "timeline-7",
+      "timestamp": "2025-09-30T00:35:34+00:00",
+      "type": "social",
+      "source": "Twitter/@realDonaldTrump",
+      "title": "Tweet from @realDonaldTrump",
+      "content": "https://t.co/JzQYLShOCt",
+      "entityIds": ["entity-4"],
+      "engagement": 82543,
+      "url": "https://twitter.com/realDonaldTrump"
+    },
+    {
+      "id": "timeline-6",
+      "timestamp": "2025-09-11T01:15:39+00:00",
+      "type": "social",
+      "source": "Twitter/@realDonaldTrump",
+      "title": "Tweet from @realDonaldTrump",
+      "content": "TO MY GREAT FELLOW AMERICANS… https://t.co/oRsrE5TTHr",
+      "entityIds": ["entity-4"],
+      "engagement": 196777,
+      "url": "https://twitter.com/realDonaldTrump"
+    }
+  ],
+  "summary": {
+    "eventId": "event-will-trump-be-elected-in-2028",
+    "headline": "will trump be elected in 2028?",
+    "marketSnapshot": "The 2028 Trump election prediction market shows moderate engagement across 6 tweets, 5 articles, and 3 stock analyses, with significant focus on constitutional eligibility and potential campaign dynamics. Discussion volume suggests ongoing interest in Trump's political future despite legal and procedural uncertainties.",
+    "keyFiguresNarrative": "Donald Trump remains the central figure, with @realDonaldTrump maintaining high tweet engagement (52,899 and 56,176 interactions) and counter-narratives emerging from groups like @ProjectLincoln. Stock market reactions, particularly in media stocks like FOXA (positive impact, +0.40%), indicate potential political landscape shifts.",
+    "newsNarrative": "Major outlets like USA Today, CBS News, and BBC are extensively covering Trump's 2028 eligibility, with 5 articles exploring constitutional term limits and potential campaign scenarios. The consistent media focus suggests this remains an active and unresolved political question.",
+    "inference": "While constitutional barriers exist for a third consecutive term, Trump's persistent media presence and stock market reactions suggest continued political relevance. The prediction market appears to be pricing in complexity and uncertainty around his potential 2028 candidacy.",
+    "confidence": "medium",
+    "caveats": [
+      "Limited tweet and article sample size",
+      "Constitutional interpretation remains fluid",
+      "Early-stage speculative market dynamics"
+    ],
+    "generatedAt": "2025-11-09T03:34:26.861398"
+  }
+}

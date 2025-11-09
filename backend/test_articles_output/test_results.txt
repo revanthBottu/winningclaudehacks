@@ -1,0 +1,96 @@
+================================================================================
+ARTICLE ANALYSIS PIPELINE TEST RESULTS
+================================================================================
+
+Market Title: # of views of next MrBeast video on day 1?
+Test Date: 2025-11-08 18:18:39
+
+================================================================================
+
+STEP 1: WEB SEARCH RESULTS
+--------------------------------------------------------------------------------
+Query: # of views of next MrBeast video on day 1?
+Articles found: 10
+
+1. MrBeast reveals he made $250,000 from X video - BBC News
+   Source: BBC
+   URL: https://www.bbc.com/news/technology-68061020.amp
+
+2. Election Day 2025 live updates as voters weigh in on key state and ...
+   Source: Cbsnews
+   URL: https://www.cbsnews.com/live-updates/election-day-2025-voting-results/
+
+3. What's Next for MrBeast? Class Consciousness.
+   Source: New York Times
+   URL: https://www.nytimes.com/2025/02/06/arts/television/mrbeast-beast-games-reality-tv-youtube.html
+
+4. MrBeast burning house YouTube competition video draws backlash
+   Source: Usatoday
+   URL: https://www.usatoday.com/story/entertainment/celebrities/2025/09/30/mrbeast-burning-house-video-controversy/86435344007/
+
+5. Video Behind the staggering success of YouTube superstar MrBeast
+   Source: Abcnews.Go
+   URL: https://abcnews.go.com/Nightline/video/staggering-success-youtube-superstar-mrbeast-118726481
+
+6. YouTube Star MrBeast Is Building an Entertainment Empire - Bloomberg
+   Source: Bloomberg
+   URL: https://www.bloomberg.com/news/features/2025-09-22/youtube-star-mrbeast-is-building-an-entertainment-empire
+
+7. MrBeast's Amazon competition show, 'Beast Games,' is here. What to know.
+   Source: Nbcnews
+   URL: https://www.nbcnews.com/pop-culture/beast-games-amazon-prime-mrbeast-reality-show-premieres-rcna184009
+
+8. YouTuber MrBeast sparks controversy by filming at Mexico's ...
+   Source: CNN
+   URL: https://www.cnn.com/2025/05/14/americas/youtuber-mrbeast-controversy-mexico-archaeological-sites-intl-latam
+
+9. MrBeast buzz risks being new media's old story | Reuters
+   Source: Reuters
+   URL: https://www.reuters.com/breakingviews/mrbeast-buzz-risks-being-new-medias-old-story-2025-02-28/
+
+10. Disneyland says MrBeast's viral date video was after-hours experience
+   Source: Usatoday
+   URL: https://www.usatoday.com/story/entertainment/celebrities/2025/06/12/mrbeast-disneyland-disney-date/84150017007/
+
+
+================================================================================
+
+STEP 2: ARTICLE EXTRACTION RESULTS
+--------------------------------------------------------------------------------
+
+Article 1: MrBeast reveals he made $250,000 from X video - BBC News
+  Source: BBC
+  URL: https://www.bbc.com/news/technology-68061020.amp
+  Date: N/A
+  ✓ Successfully extracted 900 words
+  ✓ Saved to: test_articles_output/articles\MrBeast reveals he made $250,000 from X video - BBC News.txt
+
+Article 2: Election Day 2025 live updates as voters weigh in on key state and ...
+  Source: Cbsnews
+  URL: https://www.cbsnews.com/live-updates/election-day-2025-voting-results/
+  Date: N/A
+  ✓ Successfully extracted 10311 words
+  ✓ Saved to: test_articles_output/articles\Election Day 2025 live updates as voters weigh in on key state and ....txt
+
+Article 3: What's Next for MrBeast? Class Consciousness.
+  Source: New York Times
+  URL: https://www.nytimes.com/2025/02/06/arts/television/mrbeast-beast-games-reality-tv-youtube.html
+  Date: N/A
+  ✗ Error: Could not extract article content
+
+Article 4: MrBeast burning house YouTube competition video draws backlash
+  Source: Usatoday
+  URL: https://www.usatoday.com/story/entertainment/celebrities/2025/09/30/mrbeast-burning-house-video-controversy/86435344007/
+  Date: N/A
+  ✓ Successfully extracted 664 words
+  ✓ Saved to: test_articles_output/articles\MrBeast burning house YouTube competition video draws backlash.txt
+
+Article 5: Video Behind the staggering success of YouTube superstar MrBeast
+  Source: Abcnews.Go
+  URL: https://abcnews.go.com/Nightline/video/staggering-success-youtube-superstar-mrbeast-118726481
+  Date: N/A
+  ✗ Error: Could not extract article content
+
+================================================================================
+END OF TEST RESULTS
+================================================================================
